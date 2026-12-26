@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "group_i58n",
+  "name": {
+    "translate": "collapsible_groups.group.group_i58n",
+    "fallback": "晶芽"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:small_quartz_bud"
+      },
+      {
+        "type": "item",
+        "id": "ae2:medium_quartz_bud"
+      },
+      {
+        "type": "item",
+        "id": "ae2:large_quartz_bud"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:entro_cluster_small"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:entro_cluster_medium"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:small_quartzite_bud"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:entro_cluster_large"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:medium_quartzite_bud"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:large_quartzite_bud"
+      }
+    ]
+  }
+}

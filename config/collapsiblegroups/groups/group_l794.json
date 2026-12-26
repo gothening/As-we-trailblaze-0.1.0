@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "group_l794",
+  "name": {
+    "translate": "collapsible_groups.group.group_l794",
+    "fallback": "磨珠"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "enderio:energetic_alloy_grinding_ball"
+      },
+      {
+        "type": "item",
+        "id": "enderio:vibrant_alloy_grinding_ball"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_alloy_grinding_ball"
+      },
+      {
+        "type": "item",
+        "id": "enderio:conductive_alloy_grinding_ball"
+      },
+      {
+        "type": "item",
+        "id": "enderio:dark_steel_grinding_ball"
+      },
+      {
+        "type": "item",
+        "id": "enderio:soularium_grinding_ball"
+      },
+      {
+        "type": "item",
+        "id": "enderio:end_steel_grinding_ball"
+      },
+      {
+        "type": "item",
+        "id": "avaritia_integration:infinity_grinding_ball"
+      },
+      {
+        "type": "item",
+        "id": "avaritia_integration:neutron_grinding_ball"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:alloy_ball_construction_alloy"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:crude_steel_ball"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:alloy_ball_energetic_silver"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:alloy_ball_crystalline_alloy"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:alloy_ball_melodic_alloy"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:alloy_ball_stellar_alloy"
+      },
+      {
+        "type": "item",
+        "id": "enderio:pulsating_alloy_grinding_ball"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:alloy_ball_vivid_alloy"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:alloy_ball_crystalline_pink_slime"
+      }
+    ]
+  }
+}

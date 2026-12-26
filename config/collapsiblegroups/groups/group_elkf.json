@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "group_elkf",
+  "name": {
+    "translate": "collapsible_groups.group.group_elkf",
+    "fallback": "刚玉"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "quark:red_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:waxed_red_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_corundum_pane"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_corundum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "quark:orange_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:waxed_orange_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:orange_corundum_pane"
+      },
+      {
+        "type": "item",
+        "id": "quark:orange_corundum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "quark:yellow_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:waxed_yellow_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:yellow_corundum_pane"
+      },
+      {
+        "type": "item",
+        "id": "quark:yellow_corundum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "quark:green_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:waxed_green_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:green_corundum_pane"
+      },
+      {
+        "type": "item",
+        "id": "quark:green_corundum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:waxed_blue_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_corundum_pane"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_corundum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "quark:indigo_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:waxed_indigo_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:indigo_corundum_pane"
+      },
+      {
+        "type": "item",
+        "id": "quark:indigo_corundum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "quark:violet_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:waxed_violet_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:violet_corundum_pane"
+      },
+      {
+        "type": "item",
+        "id": "quark:violet_corundum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "quark:white_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:waxed_white_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:white_corundum_pane"
+      },
+      {
+        "type": "item",
+        "id": "quark:white_corundum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "quark:black_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:waxed_black_corundum"
+      },
+      {
+        "type": "item",
+        "id": "quark:black_corundum_pane"
+      },
+      {
+        "type": "item",
+        "id": "quark:black_corundum_cluster"
+      },
+      {
+        "type": "item",
+        "id": "quark:black_crystal_lamp"
+      },
+      {
+        "type": "item",
+        "id": "quark:white_crystal_lamp"
+      },
+      {
+        "type": "item",
+        "id": "quark:violet_crystal_lamp"
+      },
+      {
+        "type": "item",
+        "id": "quark:indigo_crystal_lamp"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_crystal_lamp"
+      },
+      {
+        "type": "item",
+        "id": "quark:green_crystal_lamp"
+      },
+      {
+        "type": "item",
+        "id": "quark:yellow_crystal_lamp"
+      },
+      {
+        "type": "item",
+        "id": "quark:orange_crystal_lamp"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_crystal_lamp"
+      }
+    ]
+  }
+}

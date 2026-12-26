@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "chickens": [
+    {
+      "enabled": true,
+      "id": "grains",
+      "name": "无限粉鸡",
+      "tier": 2,
+      "output": {
+        "item": "enderio:grains_of_infinity",
+        "count": 1
+      },
+      "breeding": {
+        "time": 20,
+        "seed_tier": 1
+      },
+      "copy": {
+        "enabled": true,
+        "time": 20,
+        "seed_tier": 1
+      },
+      "roost": {
+        "time": 20,
+        "seed_tier": 1
+      },
+      "texture": {
+        "from": "c_gray"
+      },
+      "egg_time": 600
+    }
+  ]
+}

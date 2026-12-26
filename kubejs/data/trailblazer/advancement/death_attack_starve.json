@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:rotten_flesh"
+    },
+    "title": {
+      "text": "饿了么"
+    },
+    "description": {
+      "text": "饥饿值耗尽后饿死"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "death": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

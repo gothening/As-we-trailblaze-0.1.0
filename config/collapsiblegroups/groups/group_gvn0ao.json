@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "id": "group_gvn0ao",
+  "name": {
+    "translate": "collapsible_groups.group.group_gvn0ao",
+    "fallback": "能量立方"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_energy_cube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_energy_cube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_energy_cube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_energy_cube"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "mekanism:creative_energy_cube",
+            "components": {
+              "mekanism:side_config": {
+                "config": {
+                  "energy": {
+                    "side": {
+                      "front": "input",
+                      "left": "input",
+                      "right": "input",
+                      "back": "input",
+                      "top": "input",
+                      "bottom": "input"
+                    }
+                  },
+                  "items": {
+                    "side": {
+                      "front": "output",
+                      "left": "input",
+                      "right": "input",
+                      "back": "input",
+                      "top": "input",
+                      "bottom": "input"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "mekanism:creative_energy_cube",
+            "components": {
+              "mekanism:side_config": {
+                "config": {
+                  "energy": {
+                    "side": {
+                      "front": "output",
+                      "left": "output",
+                      "right": "output",
+                      "back": "output",
+                      "top": "output",
+                      "bottom": "output"
+                    },
+                    "eject": true
+                  },
+                  "items": {
+                    "side": {
+                      "front": "output",
+                      "left": "input",
+                      "right": "input",
+                      "back": "input",
+                      "top": "input",
+                      "bottom": "input"
+                    }
+                  }
+                }
+              },
+              "mekanism:energy": {
+                "energy_containers": [
+                  9223372036854775807
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_energy_cube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_energy_cube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_energy_cube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_energy_cube"
+      }
+    ]
+  }
+}

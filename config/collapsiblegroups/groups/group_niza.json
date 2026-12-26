@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "group_niza",
+  "name": {
+    "translate": "collapsible_groups.group.group_niza",
+    "fallback": "蘑菇"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:brown_mushroom"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:red_mushroom"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mushgloom"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:mystic_shrooms"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blue_glowshroom"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:green_glowshroom"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:orange_glowshroom"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:purple_glowshroom"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_glowshroom"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:red_mushroom_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:brown_mushroom_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mushroom_stem"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:brown_mushroom_colony"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:red_mushroom_colony"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:black_mushroom_stem"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blue_mushroom_stem"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:purple_mushroom_stem"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_mushroom_stem"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blue_mushroom_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:green_mushroom_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:orange_mushroom_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:purple_mushroom_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:black_mushroom_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:green_mushroom_stem"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:orange_mushroom_stem"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_mushroom_block"
+      }
+    ]
+  }
+}

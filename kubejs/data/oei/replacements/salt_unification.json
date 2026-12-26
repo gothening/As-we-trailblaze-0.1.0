@@ -1,0 +1,22 @@
+[
+  {
+    "matchItems": [
+      "mekanism:salt",
+      "oneiricconcept:deep_marrow_rock_salt",
+      "oneiricconcept:salt",
+      "oneiricconcept:salt_dust",
+      "kaleidoscope_chinesefood:salt"
+    ],
+    "resultItems": "flavor_immersed_daily:salt",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  }
+]

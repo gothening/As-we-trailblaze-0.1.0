@@ -1,0 +1,2879 @@
+{
+	autofocus_id: "3DF8D983371C2295"
+	default_hide_dependency_lines: false
+	default_quest_shape: "awt_diamond"
+	filename: "3ccce39be0e7de70"
+	group: "64455473278BA5BB"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:apple"
+	}
+	id: "3CCCE39BE0E7DE70"
+	images: [
+		{
+			click_action: "none:"
+			height: 1.5d
+			id: "6AC22210000000A5"
+			image: "awt:textures/atlas/rail.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: -0.5d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000A6"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000A7"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000AB"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000AC"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000B0"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000B1"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000B5"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 0.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000B6"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000BA"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000BB"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC22210000000C0"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 2.0d
+			y: 5.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC22210000000C1"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			alpha: 100
+			click_action: "none:"
+			height: 9.0d
+			id: "23754D95ADA13EC6"
+			image: "flavor_immersed_daily:item/temperatewildfruit"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 9.0d
+			x: -8.0d
+			y: -17.5d
+		}
+		{
+			alpha: 100
+			click_action: "none:"
+			height: 7.0d
+			id: "1E01E82047A316CA"
+			image: "flavor_immersed_daily:item/tropicalwild_fruit"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 7.0d
+			x: -0.5d
+			y: -19.0d
+		}
+		{
+			alpha: 100
+			click_action: "none:"
+			height: 6.0d
+			id: "7D8EA61D238611A1"
+			image: "flavor_immersed_daily:item/wildfruitincoldzone"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.0d
+			x: 6.5d
+			y: -16.5d
+		}
+		{
+			alpha: 100
+			click_action: "none:"
+			height: 8.0d
+			id: "52B2EA3C4C4DEB58"
+			image: "flavor_immersed_daily:item/wildflowerandleaf"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.0d
+			x: 9.5d
+			y: -10.5d
+		}
+		{
+			alpha: 100
+			click_action: "none:"
+			height: 8.0d
+			id: "7E19CF5B8D6BD411"
+			image: "flavor_immersed_daily:item/wildgrainplant"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.0d
+			x: -11.0d
+			y: -10.5d
+		}
+		{
+			alpha: 100
+			click_action: "none:"
+			height: 6.0d
+			id: "3F148EA2D1E6FF7B"
+			image: "flavor_immersed_daily:item/wildmushroomplant"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			alpha: 100
+			click_action: "none:"
+			height: 8.0d
+			id: "10D83619BF1B41AB"
+			image: "flavor_immersed_daily:item/wildseedplant"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 8.0d
+			x: -7.5d
+			y: -2.0d
+		}
+		{
+			alpha: 100
+			click_action: "none:"
+			height: 6.0d
+			id: "77FF0D1DFF2A54E3"
+			image: "flavor_immersed_daily:item/wildtuberplants"
+			position_locked: 1b
+			rotation: 0.0d
+			width: 6.0d
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:4.0:37:kaleidoscope_chinesefood:couplet_font温带"
+			height: 0.4583333333333333d
+			id: "3F19983ABCAF5E6B"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -10.5d
+			y: -21.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:4.0:37:kaleidoscope_chinesefood:couplet_font热带"
+			height: 0.4583333333333333d
+			id: "082781841DBABEE4"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: 2.0d
+			y: -21.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:4.0:37:kaleidoscope_chinesefood:couplet_font寒带"
+			height: 0.4583333333333333d
+			id: "08D180F3E95D3076"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: 9.5d
+			y: -17.5d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:4.0:37:kaleidoscope_chinesefood:couplet_font花叶"
+			height: 0.4583333333333333d
+			id: "31DA200341507BC9"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: 13.0d
+			y: -10.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:4.0:37:kaleidoscope_chinesefood:couplet_font块茎"
+			height: 0.4583333333333333d
+			id: "3C25EC8CBC543167"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:4.0:37:kaleidoscope_chinesefood:couplet_font菌菇"
+			height: 0.4583333333333333d
+			id: "1B45E7B5F0524CE9"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:4.0:37:kaleidoscope_chinesefood:couplet_font籽叶"
+			height: 0.4583333333333333d
+			id: "51102AB76EC87469"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -12.0d
+			y: 0.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:4.0:37:kaleidoscope_chinesefood:couplet_font谷物"
+			height: 0.4583333333333333d
+			id: "5E820EB48C1C3F6C"
+			image: ""
+			rotation: 0.0d
+			width: 1.4166666666666667d
+			x: -15.0d
+			y: -10.5d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "2B281CD3C318AC76"
+			preset: "normal"
+			rewards: [{
+				id: "38456671A1DCE83C"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [
+				{
+					id: "488B78ABD65974B4"
+					item: { count: 1, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					id: "59EAC182B608E865"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "01EA5B5316B060D4"
+			preset: "normal"
+			rewards: [{
+				id: "0B8AE85AC17B01D8"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "7798348531E5832F"
+				item: { count: 1, id: "minecraft:potato" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "77FFFEBAB6D4AC34"
+			preset: "normal"
+			rewards: [{
+				id: "728A238A33F80928"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [
+				{
+					id: "36AA980B08563A06"
+					item: { count: 1, id: "minecraft:melon_slice" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6CC28AAD42600BA1"
+					item: { count: 1, id: "minecraft:melon" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "74FAFB247C6417B1"
+			rewards: [{
+				id: "39BE8B478FD0993A"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [
+				{
+					id: "401545EB42E9C499"
+					item: { count: 1, id: "minecraft:apple" }
+					type: "item"
+				}
+				{
+					id: "7D3487CBCA8ED3C5"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -7.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "798370B7CF10DFB8"
+			preset: "normal"
+			rewards: [{
+				id: "01DE0ED7BDDEAEAC"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "1DBC56C82265446F"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:crops/ginger)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "21B9C2F4A55F4429"
+			preset: "normal"
+			rewards: [{
+				id: "273291FCC598E8ED"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "4FF7F2D506C04601"
+				item: { count: 1, id: "flavor_immersed_daily:banana" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "4226FDAB1233461F"
+			preset: "normal"
+			rewards: [{
+				id: "253E20A055D1F487"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "2CDF69890A08456E"
+				item: { count: 1, id: "flavor_immersed_daily:carambola" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "41EDE9A80AE24CEC"
+			preset: "normal"
+			rewards: [{
+				id: "71CA8F5BC08E51F7"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "191E6064DE624B69"
+				item: { count: 1, id: "flavor_immersed_daily:dragonfruit" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "60F73A999EBF441F"
+			preset: "normal"
+			rewards: [{
+				id: "528B31ACAB3AC15E"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "257B1336C03EDE82"
+				item: { count: 1, id: "flavor_immersed_daily:hamimelon" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "1656F00EF4FE30CA"
+			preset: "normal"
+			rewards: [{
+				id: "188AE6A3539ADF60"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "5DC1440703354C75"
+				item: { count: 1, id: "flavor_immersed_daily:hawthorn" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "52C320ACD3A248ED"
+			rewards: [{
+				id: "52F1CC70CA2F5517"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "7A451EB44AC2400E"
+				item: { count: 1, id: "flavor_immersed_daily:honeypeach" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "1609CA2D73840DEC"
+			rewards: [{
+				id: "4775A900AE3172C3"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "5E41E5C584BD11FE"
+				item: { count: 1, id: "flavor_immersed_daily:kiwifruit" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "367C4CD0F3C4424B"
+			rewards: [{
+				id: "70C24EEAC8827901"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0BD00A515D954453"
+				item: { count: 1, id: "flavor_immersed_daily:lemon" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "2A22E8DDACDB45EA"
+			preset: "normal"
+			rewards: [{
+				id: "7DBD00EBC1D01F0D"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "3E10684184F1508A"
+				item: { count: 1, id: "flavor_immersed_daily:loquat" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "6005AFAE90AB4661"
+			preset: "normal"
+			rewards: [{
+				id: "579CDA588F091FFA"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "586CC08DDDE94BD8"
+				item: { count: 1, id: "flavor_immersed_daily:lychee" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "1A2032195307B5A2"
+			preset: "normal"
+			rewards: [{
+				id: "11B342AAFD042692"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "207A278FCF014905"
+				item: { count: 1, id: "flavor_immersed_daily:mangosteen" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "5633906F3D3C43FB"
+			rewards: [{
+				id: "2A4D8375A30F14BC"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "304A751F99946937"
+				item: { count: 1, id: "flavor_immersed_daily:nectarine" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "75207F4CF0FF647B"
+			preset: "normal"
+			rewards: [{
+				id: "18A857B8C79298B6"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "559289DDA4229322"
+				item: { count: 1, id: "flavor_immersed_daily:orange" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "0B9FEDEE311C4A61"
+			preset: "normal"
+			rewards: [{
+				id: "2BFD898F9FF3D072"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "59010760EF184BF1"
+				item: { count: 1, id: "flavor_immersed_daily:pear" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "19F27800EBA70A50"
+			preset: "normal"
+			rewards: [{
+				id: "677A51AD8AFEF528"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "706F6DDE871FDA0C"
+				item: { count: 1, id: "flavor_immersed_daily:pineapple" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "07B444CFC98B048D"
+			preset: "normal"
+			rewards: [{
+				id: "49233EECF696D457"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "4EFB243192D74ECD"
+				item: { count: 1, id: "flavor_immersed_daily:pistachionut" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "5757A0935807A82D"
+			rewards: [{
+				id: "24CE48DBC6143646"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "42D17463ADBD2CCB"
+				item: { count: 1, id: "flavor_immersed_daily:plum" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "41CECA5C12C44505"
+			rewards: [{
+				id: "5C5BE4D3298DEBA7"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "1FB7632B371FAE2E"
+				item: { count: 1, id: "flavor_immersed_daily:pomegranate" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "7F0C923AA9BEC444"
+			preset: "normal"
+			rewards: [{
+				id: "0FAAAE5D24CC07D8"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "714ADF090D2D4A37"
+				item: { count: 1, id: "flavor_immersed_daily:reddate" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "6CE2FD0F1AE0441D"
+			rewards: [{
+				id: "093F81D1DB31872A"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0CACAE9ACF66428E"
+				item: { count: 1, id: "flavor_immersed_daily:sweetmelon" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "0E31DFB302AE4322"
+			preset: "normal"
+			rewards: [{
+				id: "4EE404FFC50A9E51"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "197B8D3983775277"
+				item: { count: 1, id: "flavor_immersed_daily:tangerine" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -20.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "21758781B64E4EE3"
+			preset: "normal"
+			rewards: [{
+				id: "40A2960445B8C575"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "604736C2408A9466"
+				item: { count: 1, id: "flavor_immersed_daily:walnut" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "02ECE01D9E0141C1"
+			rewards: [{
+				id: "6AA90CB707A23B44"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "62AD5B0DEDCE43CF"
+				item: { count: 1, id: "flavor_immersed_daily:winterjujube" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "19C9119B872E3B00"
+			preset: "normal"
+			rewards: [{
+				id: "2575296B0907C40E"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "679752AD116B4F40"
+				item: { count: 1, id: "flavor_immersed_daily:aniseed_0" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "207C40B168F3C79E"
+			preset: "normal"
+			rewards: [{
+				id: "5E3FE9D62EC8A050"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "6F4549E3B9B74104"
+				item: { count: 1, id: "flavor_immersed_daily:blackfungus" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "5105347D7682BB43"
+			preset: "normal"
+			rewards: [{
+				id: "01E6471D295E10A4"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "68CDE407808A4973"
+				item: { count: 1, id: "flavor_immersed_daily:chineseyam" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "77DBC9E78CC344EC"
+			preset: "normal"
+			rewards: [{
+				id: "202B1C011D2684B2"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "750A5164403F4F0D"
+				item: { count: 1, id: "flavor_immersed_daily:enokimushroom" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "278D77869B8D9F1F"
+			preset: "normal"
+			rewards: [{
+				id: "434356AFAF9EFF58"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "51D432BA71AC46B4"
+				item: { count: 1, id: "flavor_immersed_daily:fennel" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "64C766847A9844F7"
+			preset: "normal"
+			rewards: [{
+				id: "5841DBA811F1F6B8"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "0AFEA2A349575F5C"
+				item: { count: 1, id: "flavor_immersed_daily:fragrantmushroom" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "560FD5BCD7F2F4A7"
+			preset: "normal"
+			rewards: [{
+				id: "0304E6889B255FEC"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [
+				{
+					id: "2FF12F94FACE462D"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:crops/garlic)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "27F7D0957F86B347"
+					item: { count: 1, id: "flavor_immersed_daily:garlicpedicel" }
+					type: "item"
+				}
+			]
+			x: -8.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "378BD6E5843B43DD"
+			preset: "normal"
+			rewards: [{
+				id: "116248FE6BC44EB5"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [
+				{
+					id: "0BD672EE7EBE0C10"
+					item: { count: 1, id: "flavor_immersed_daily:greenpepper" }
+					type: "item"
+				}
+				{
+					id: "1BFBABB02C8B58A2"
+					item: { count: 1, id: "kaleidoscope_cookery:green_chili" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "77341B165869416C"
+			preset: "normal"
+			rewards: [{
+				id: "3DA976B0832F1005"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5804021B60D93231"
+				item: { count: 1, id: "flavor_immersed_daily:pleurotuseryngii" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "085E4A5BC26A4FCF"
+			preset: "normal"
+			rewards: [{
+				id: "2E0B6763C2ED8A74"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "2FBA5245484A633F"
+				item: { count: 1, id: "flavor_immersed_daily:purplesweetpotato" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "384C821A6206C01D"
+			preset: "normal"
+			rewards: [{
+				id: "72EFFA59D525347E"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [
+				{
+					id: "0D21E360272847C6"
+					item: { count: 1, id: "flavor_immersed_daily:redrepper" }
+					type: "item"
+				}
+				{
+					id: "177F3C264F11D92D"
+					item: { count: 1, id: "kaleidoscope_cookery:red_chili" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "6F508C9F64E74FB7"
+			preset: "normal"
+			rewards: [{
+				id: "64127C7F57446D8D"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "33172D2FEE8B4F06"
+				item: { count: 1, id: "flavor_immersed_daily:sweetgreenpepper" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "5A097B824AAB34CA"
+			preset: "normal"
+			rewards: [{
+				id: "1AA9CCD309B0AF3B"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "38CEF8EF0814C435"
+				item: { count: 1, id: "flavor_immersed_daily:tremella" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "6B49BC3228813B56"
+			preset: "normal"
+			rewards: [{
+				id: "41105DDD1BF6791A"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "3418F1D2EB801DDC"
+				item: { count: 1, id: "flavor_immersed_daily:blueberry" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "18E24BA6764E4BF6"
+			preset: "normal"
+			rewards: [{
+				id: "5B3ACD73225094F3"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "75D43A1AA21B45DC"
+				item: { count: 1, id: "flavor_immersed_daily:cassava" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "6247658033DE4302"
+			preset: "normal"
+			rewards: [{
+				id: "549D65F189F9FAB2"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			size: 1.0d
+			tasks: [
+				{
+					id: "5E92340000234A38"
+					item: { count: 1, id: "flavor_immersed_daily:grape" }
+					type: "item"
+				}
+				{
+					id: "4CC3B096EE3782DF"
+					item: { count: 1, id: "flavor_immersed_daily:goldengrape" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -6.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "31601421107D4F32"
+			rewards: [{
+				id: "415EC54CDE0785F6"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "3134935D941E4E99"
+				item: { count: 1, id: "flavor_immersed_daily:greengrape" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "7650FD8BE7B25404"
+			preset: "normal"
+			rewards: [{
+				id: "1F08D507896C1FD7"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "29340D060D434973"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:crops/lotus_root)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "2641B055A0C34FA2"
+			rewards: [{
+				id: "00696162B6273B07"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "242306A1BFA74F34"
+				item: { count: 1, id: "flavor_immersed_daily:mulberry" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "766BA35CF5C74EBB"
+			preset: "normal"
+			rewards: [{
+				id: "27A49258F836ED72"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [
+				{
+					id: "4A9A839C7AD7A886"
+					item: { count: 1, id: "flavor_immersed_daily:onion" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "08E5D2C278292BCD"
+					item: { count: 1, id: "kaleidoscope_grilling:onion" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -8.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "2F7774E1A4E94E0A"
+			preset: "normal"
+			rewards: [{
+				id: "6EA030FBFBAB07C5"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "23E1B41BBF7D43D3"
+				item: { count: 1, id: "flavor_immersed_daily:radish" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "0D66B9EFB78B4E6D"
+			rewards: [{
+				id: "0F2C1BA824FBEA54"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "02AA4C7CC0F44213"
+				item: { count: 1, id: "flavor_immersed_daily:strawberry" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "7D860D611D194C9C"
+			rewards: [{
+				id: "7D13E35901F95FC6"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tasks: [
+				{
+					id: "6A28A553917D142B"
+					item: { count: 1, id: "flavor_immersed_daily:tomato" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5DEA3E32F1DAB953"
+					item: { count: 1, id: "flavor_immersed_daily:tomato" }
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "4CD1955C44B65496"
+			preset: "normal"
+			rewards: [{
+				id: "2DE0AC996D4B397C"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "196D64E9F54BA0B5"
+				item: { count: 1, id: "flavor_immersed_daily:whitemushroom" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "009B1516B8084105"
+			rewards: [{
+				id: "6522E429525468AD"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "5377616D02A542C0"
+				item: { count: 1, id: "flavor_immersed_daily:apricot" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "523500B93FF5FACE"
+			preset: "normal"
+			rewards: [{
+				id: "7C37943663CDDC3A"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "26370205CE8E607C"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:crops/cherry)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "1C3706BFDA6A1232"
+			preset: "normal"
+			rewards: [{
+				id: "628B30150C908E5D"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "772564BEB67A40A6"
+				item: { count: 1, id: "flavor_immersed_daily:coconut" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "2436E0AF53B7D24F"
+			preset: "normal"
+			rewards: [{
+				id: "2C54C34818224754"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "7DFC2628A2348633"
+				item: { count: 1, id: "flavor_immersed_daily:durian" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "3FC39933E0E4ECFC"
+			preset: "normal"
+			rewards: [{
+				id: "04A5A69C6A783E7F"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "0C1007C3748EAD19"
+				item: { count: 1, id: "flavor_immersed_daily:mango" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "4AE1C073ACFF4F7E"
+			preset: "normal"
+			rewards: [{
+				id: "5C8FC22B281A5306"
+				type: "xp"
+				xp: 3
+			}]
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "70472EB450D85F9E"
+				item: { count: 1, id: "flavor_immersed_daily:pawpaw" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -19.0d
+		}
+		{
+			dependencies: [
+				"22F1F5F59DD38D29"
+				"1B0B450CB9A3322D"
+			]
+			entity_vis_size: 1.0f
+			hide_dependent_lines: true
+			id: "3DF8D983371C2295"
+			rewards: [{
+				id: "57ACA550D874F35A"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "awt_circle"
+			size: 6.0d
+			tags: ["atlas"]
+			tasks: [{
+				id: "5DECF54C43251D20"
+				item: { count: 1, id: "flavor_immersed_daily:kitchenscissor" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "6A50257051A5DDF2"
+			preset: "normal"
+			rewards: [{
+				id: "6FD6E255D0D01DFB"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "19FBED8B080995C4"
+				item: { count: 1, id: "flavor_immersed_daily:mustard" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "479BD653721C08B6"
+			preset: "normal"
+			rewards: [{
+				id: "640397AA60420330"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "537FB3797F193A5B"
+				item: { count: 1, id: "flavor_immersed_daily:sesame" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "4564DA1AC2D2DE21"
+			preset: "normal"
+			rewards: [{
+				id: "127EBE440A904652"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "74DF18E78A0B1C03"
+				item: { count: 1, id: "flavor_immersed_daily:cinnamon" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "333C68AC4818065C"
+			preset: "normal"
+			rewards: [{
+				id: "2F3AE91F6F284E5A"
+				type: "xp"
+				xp: 3
+			}]
+			tasks: [
+				{
+					id: "44D884C37773E527"
+					item: { count: 1, id: "flavor_immersed_daily:si_chuan_pepper_seed" }
+					type: "item"
+				}
+				{
+					id: "20D4C9B4D9596C66"
+					item: { count: 1, id: "flavor_immersed_daily:drysichuanpepper" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "72ECD9728CE43558"
+			preset: "normal"
+			rewards: [{
+				id: "2E8C6695AAFA8A32"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "2A5CBB4C3E0373AF"
+				item: { count: 1, id: "flavor_immersed_daily:nutmegseed" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "53597CD9C7572E3E"
+			preset: "normal"
+			rewards: [{
+				id: "4CF50742EFCA5C33"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "44C2005020FAC17C"
+				item: { count: 1, id: "flavor_immersed_daily:lilac_seed" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "6CDD909A25678149"
+			preset: "normal"
+			rewards: [{
+				id: "5255BBDF1D07A8A3"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "37ED672E45EB45CD"
+				item: { count: 1, id: "flavor_immersed_daily:cumin" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "19DD56022EE30EA6"
+			preset: "normal"
+			rewards: [{
+				id: "3396A68E2B3C7232"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "25898A0F5B9A278C"
+				item: { count: 1, id: "flavor_immersed_daily:greenplum" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -15.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "4E28674CD56334FB"
+			preset: "normal"
+			rewards: [{
+				id: "12E62835C2BAB9F7"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "09F529B1EAD436AA"
+				item: { count: 1, id: "flavor_immersed_daily:chineseleaves" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "57281CBF04A05C02"
+			preset: "normal"
+			rewards: [{
+				id: "3037F917EB4BC4AF"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "495C2DBB08E6DAF4"
+				item: { count: 1, id: "flavor_immersed_daily:spinach" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "15B28F45C3BE2719"
+			preset: "normal"
+			rewards: [{
+				id: "265536C501A42ABE"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "401CE89B2F1B2ECC"
+				item: { count: 1, id: "flavor_immersed_daily:sacllion" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "4BFF865E710281C5"
+			preset: "normal"
+			rewards: [{
+				id: "59D9B9387CABF1C3"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "3FE0759AC48643BD"
+				item: { count: 1, id: "flavor_immersed_daily:cucumber" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "577D8C1DCF570CB0"
+			preset: "normal"
+			rewards: [{
+				id: "23A592E34706720B"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "7B79E6AD12B669E6"
+				item: { count: 1, id: "flavor_immersed_daily:chinesechives" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "5583140A9180CAFF"
+			preset: "normal"
+			rewards: [{
+				id: "5C025A297EFDC44F"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "330E95CD1BA294DA"
+				item: { count: 1, id: "flavor_immersed_daily:waxgourd" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "68B0774D452CC7F4"
+			preset: "normal"
+			rewards: [{
+				id: "5D744F78E9FC2DD7"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "49D71F2A5903584E"
+				item: { count: 1, id: "flavor_immersed_daily:greentealeaves" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "0C0DF03DCE0B3B47"
+			preset: "normal"
+			rewards: [{
+				id: "3E618A4F2C17DCD5"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "0C6762E4BA1F7DD8"
+				item: { count: 1, id: "flavor_immersed_daily:redtealeaves" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "1A3D5998236F88AC"
+			preset: "normal"
+			rewards: [{
+				id: "6830E8B490924E0C"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "39E36F00EE6B4F2F"
+				item: { count: 1, id: "flavor_immersed_daily:cauliflower" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "55B15A7414FBA2ED"
+			preset: "normal"
+			rewards: [{
+				id: "1B819F4568546D94"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "098F6B247B27F5C4"
+				item: { count: 1, id: "flavor_immersed_daily:zucchini" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "05AF879FA7D0F3F9"
+			preset: "normal"
+			rewards: [{
+				id: "41F7622BDDC2204A"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "316DAA9E6F944F3C"
+				item: { count: 1, id: "flavor_immersed_daily:broccoil" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "3E928EA6812E56CD"
+			preset: "normal"
+			rewards: [{
+				id: "6AEC0BB4F828F1AC"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "4BFDFE66C9D3E8D4"
+				item: { count: 1, id: "flavor_immersed_daily:cowpea" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "3C97688FE4E0A2B9"
+			preset: "normal"
+			rewards: [{
+				id: "60675EED9FFB085F"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "58D63FF833692533"
+				item: { count: 1, id: "flavor_immersed_daily:loofah" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "77A6808E7D07513D"
+			preset: "normal"
+			rewards: [{
+				id: "4E7B8F078617E1ED"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "2B6D8E9B319D6ADF"
+				item: { count: 1, id: "flavor_immersed_daily:kidneybean" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "4E3FDB5B554477A6"
+			preset: "normal"
+			rewards: [{
+				id: "4D9BE8CA8DFC4083"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "666748A9DCF9F1BA"
+				item: { count: 1, id: "flavor_immersed_daily:tomato" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "5625D4D7A39CED6E"
+			preset: "normal"
+			rewards: [{
+				id: "76B52F098B67839D"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "48636C3F0B69C7B9"
+				item: { count: 1, id: "flavor_immersed_daily:aubergine" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "2C1F1BBBF8D2812A"
+			preset: "normal"
+			rewards: [{
+				id: "401BF43635828FF5"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "3E0787DD3A041AE9"
+				item: { count: 1, id: "flavor_immersed_daily:celery" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "22DF662F1944819F"
+			preset: "normal"
+			rewards: [{
+				id: "007544AECAEF81B3"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "6512371224B23774"
+				item: { count: 1, id: "flavor_immersed_daily:gumbo" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "6F9575A96546C2C6"
+			preset: "normal"
+			rewards: [{
+				id: "697351B751FBFE3B"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "0A4C64272EEE0556"
+				item: { count: 1, id: "flavor_immersed_daily:oilseedrape" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "503B432034AD8834"
+			preset: "normal"
+			rewards: [{
+				id: "132B581E70330601"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "19B091D33F859F38"
+				item: { count: 1, id: "flavor_immersed_daily:cabbage" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "0CBDE4EF7A5D7021"
+			preset: "normal"
+			rewards: [{
+				id: "3DD343A16AC8D0A8"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "48DD04B2EA935D3B"
+				item: { count: 1, id: "flavor_immersed_daily:paddyseeds" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "1BAB759470F5D1FB"
+			preset: "normal"
+			rewards: [{
+				id: "001192DF8B1723F0"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "4F64635C06B97DDE"
+				item: { count: 1, id: "flavor_immersed_daily:millet" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "6215A6CEC5C3C34C"
+			preset: "normal"
+			rewards: [{
+				id: "1C483A098AA24305"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "15B44B8200CEDC78"
+				item: { count: 1, id: "flavor_immersed_daily:oat" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "5F6FDA08D4070ED6"
+			preset: "normal"
+			rewards: [{
+				id: "12EDC888D1B8B095"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "0A33E56DE29BF25E"
+				item: { count: 1, id: "flavor_immersed_daily:glutinousseeds" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "603AF87277013086"
+			preset: "normal"
+			rewards: [{
+				id: "7C4C2F95CEDF0AA1"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "464D9884DE4034C6"
+				item: { count: 1, id: "flavor_immersed_daily:kao_liang_seed" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "125FA466D76A5161"
+			preset: "normal"
+			rewards: [{
+				id: "24BB98F15F12A65E"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "767CD38BAFA0CB2E"
+				item: { count: 1, id: "flavor_immersed_daily:peanut" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "62F0694292946BD4"
+			preset: "normal"
+			rewards: [{
+				id: "252199B2E3299F12"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "3F0AC26839C835CA"
+				item: { count: 1, id: "flavor_immersed_daily:mungbean" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -11.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "586F285FE3F6E53B"
+			preset: "normal"
+			rewards: [{
+				id: "2E272A40A924BE7B"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "043737F88EB9732F"
+				item: { count: 1, id: "flavor_immersed_daily:red_bean_block" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "25D5E226DD0C1481"
+			preset: "normal"
+			rewards: [{
+				id: "23A970AB04AD8D35"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "631A03EB620DDA1D"
+				item: { count: 1, id: "flavor_immersed_daily:soybean" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "15A678B46FA13621"
+			preset: "normal"
+			rewards: [{
+				id: "2DC4114312D9B962"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "2FAC1D9B4D447ED7"
+				item: { count: 1, id: "flavor_immersed_daily:buckwheat" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "7774E8A73CBDAE17"
+			preset: "normal"
+			rewards: [{
+				id: "5F4297947043FBA4"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "3997D1C6A806CC34"
+				item: { count: 1, id: "flavor_immersed_daily:pea" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "44FDBCADC01C376A"
+			preset: "normal"
+			rewards: [{
+				id: "7E78D2721C19CD65"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "64398B39B3194FA6"
+				item: { count: 1, id: "flavor_immersed_daily:corn" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "198B21B1CAA40770"
+			preset: "normal"
+			rewards: [{
+				id: "5134713715E44B42"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "12017F8D6B0A4524"
+				item: { count: 1, id: "flavor_immersed_daily:coffeebeanseed" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "20A14A5A498FC476"
+			preset: "normal"
+			rewards: [{
+				id: "52216259CEC0A849"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "1ED486E48909AF71"
+				item: { count: 1, id: "minecraft:wheat_seeds" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "6613C239BDFFC4BE"
+			preset: "normal"
+			rewards: [{
+				id: "5E7CD06EF02D3F4E"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "061B97CA0FEFE6E0"
+				item: { count: 1, id: "minecraft:brown_mushroom" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "6041747F62C53B92"
+			preset: "normal"
+			rewards: [{
+				id: "56A4E8C5EAC4A8BD"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "2F2A84F64219B5DA"
+				item: { count: 1, id: "minecraft:red_mushroom" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "704394248E9800CC"
+			preset: "normal"
+			rewards: [{
+				id: "6C638700390370D0"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "60A2F9B73DB635D4"
+				item: { count: 1, id: "flavor_immersed_daily:sweetpotato" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "0D7E6250F1167201"
+			preset: "normal"
+			rewards: [{
+				id: "204E3479C02E062A"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "1C3B14AB9A3AF7FF"
+				item: { count: 1, id: "flavor_immersed_daily:bloodorange" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "3FAA8064740D621E"
+			preset: "normal"
+			rewards: [{
+				id: "640EDB6A526B0C59"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "7E688B499A88AB14"
+				item: { count: 1, id: "flavor_immersed_daily:tangerine_1" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "2206E9719418E360"
+			preset: "normal"
+			rewards: [{
+				id: "43958189DF951FF4"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "5857E82BAD73C246"
+				item: { count: 1, id: "flavor_immersed_daily:uglyorange" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -19.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "7A0E51CB5111E03A"
+			rewards: [{
+				id: "05BB1E255D9B613C"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "7AD6B44FAED31C0C"
+				item: { count: 1, id: "flavor_immersed_daily:sweetmelon_1" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "278A2C7370C0A356"
+			rewards: [{
+				id: "123BC83F04C3442B"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "33918D90296197F5"
+				item: { count: 1, id: "flavor_immersed_daily:lifepeach" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "2C9BFB3008B99112"
+			rewards: [{
+				id: "36D5FFCE74C64193"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "46F1E97F21D57739"
+				item: { count: 1, id: "flavor_immersed_daily:greenapple" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -15.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "671C3B69F94877FA"
+			preset: "normal"
+			rewards: [{
+				id: "765E9D454CAF22F6"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "205E55ACE22F5563"
+				item: { count: 1, id: "flavor_immersed_daily:greenmango" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "2F1F6A70B0A647EE"
+			rewards: [{
+				id: "66394F00EDEF2AFB"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6690F7FA062220D5"
+				item: { count: 1, id: "flavor_immersed_daily:yellowpeach" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "50D61B0D149D68C3"
+			preset: "normal"
+			rewards: [{
+				id: "53C0254635C06008"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "4CC55EA0AD27394F"
+				item: { count: 1, id: "flavor_immersed_daily_argo:shepherds_purse" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "168084A8463D5540"
+			rewards: [{
+				id: "3777ADAD02BD6855"
+				type: "xp"
+				xp: 3
+			}]
+			shape: "none"
+			tags: ["atlas"]
+			tasks: [{
+				id: "0D761098E82A3D7F"
+				item: { count: 1, id: "flavor_immersed_daily_argo:pomelo" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -18.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "0309DB04D7AD5E39"
+			preset: "normal"
+			rewards: [{
+				id: "4159CC281F2CB5A7"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "2E4F51BD8AF15733"
+				item: { count: 1, id: "flavor_immersed_daily_argo:chestnut" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -16.0d
+		}
+		{
+			dependencies: ["3DF8D983371C2295"]
+			entity_vis_size: 1.0f
+			id: "2A3D43A4CF734EA0"
+			preset: "normal"
+			rewards: [{
+				id: "617BE66949596F14"
+				type: "xp"
+				xp: 3
+			}]
+			tags: ["atlas"]
+			tasks: [{
+				id: "020D1092EAA90824"
+				item: { count: 1, id: "flavor_immersed_daily_argo:guava" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -17.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank1.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000A8"
+			optional: true
+			rewards: [{
+				count: 5
+				id: "6AC22210000000AA"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC22210000000A9"
+				target: 10
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -3.0d
+			y: 5.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank2.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000AD"
+			optional: true
+			rewards: [{
+				count: 10
+				id: "6AC22210000000AF"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC22210000000AE"
+				target: 20
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -2.0d
+			y: 5.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank3.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000B2"
+			optional: true
+			rewards: [{
+				count: 20
+				id: "6AC22210000000B4"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC22210000000B3"
+				target: 40
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -1.0d
+			y: 5.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank4.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000B7"
+			optional: true
+			rewards: [{
+				count: 40
+				id: "6AC22210000000B9"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC22210000000B8"
+				target: 50
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 0.0d
+			y: 5.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank5.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000BC"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC22210000000BE"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6AC22210000000BF"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AC22210000000BD"
+				target: 70
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 1.0d
+			y: 5.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank6.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC22210000000C2"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC22210000000C4"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "6AC22210000000C5"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6AC22210000000C6"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AC22210000000C3"
+				target: 100
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 2.0d
+			y: 5.98d
+		}
+	]
+}

@@ -1,0 +1,16 @@
+{
+  "tabs_by_namespace": {
+    "kaleidoscope_cookery": [
+      "kaleidoscope_cookery:cookery_main",
+      "kaleidoscope_cookery:cookery_food"
+    ],
+    "flavor_immersed_daily": [
+      "flavor_immersed_daily:agriculture",
+      "flavor_immersed_daily:food",
+      "flavor_immersed_daily:ingredient"
+    ]
+  },
+  "search_tabs": [
+    "minecraft:search"
+  ]
+}

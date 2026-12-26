@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "id": "group_dwe5de",
+  "name": {
+    "translate": "collapsible_groups.group.group_dwe5de",
+    "fallback": "金属单质粒"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chemlib:lithium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:scandium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:titanium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:vanadium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chromium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gallium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:yttrium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zirconium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:niobium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:molybdenum_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ruthenium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhodium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:palladium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:silver_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:indium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tin_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lanthanum_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cerium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:praseodymium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:neodymium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:samarium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:europium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gadolinium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:terbium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:dysprosium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:holmium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:erbium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thulium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ytterbium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lutetium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tantalum_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tungsten_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhenium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:osmium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iridium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:platinum_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thallium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:bismuth_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:polonium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:francium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:radium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:actinium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thorium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:protactinium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:uranium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hafnium_nugget"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "group_ebwl",
+  "name": {
+    "translate": "collapsible_groups.group.group_ebwl",
+    "fallback": "军刀"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_wood"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_iron"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_diamond"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_copper"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_osmium"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_bronze"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_steel"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_obsidian"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_netherite"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_gold"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_swift_blade_stone"
+      }
+    ]
+  }
+}

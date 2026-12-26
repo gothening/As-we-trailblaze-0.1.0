@@ -1,0 +1,1706 @@
+{
+  "minerals": [
+    {
+      "name": "spodumene",
+      "displayName": "Spodumene",
+      "formula": "LiAl(SiO₃)₂",
+      "composition": {
+        "lithium": 1,
+        "aluminum": 1,
+        "silicon": 2,
+        "oxygen": 6
+      },
+      "oreStyle": "gems",
+      "rawStyle": "raw_3",
+      "color": "#E3AFC6",
+      "secondaryColor": "#8F5E7B",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": -16,
+        "maxY": 48,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "beryl",
+      "displayName": "Beryl",
+      "formula": "Be₃Al₂(SiO₃)₆",
+      "composition": {
+        "beryllium": 3,
+        "aluminum": 2,
+        "silicon": 6,
+        "oxygen": 18
+      },
+      "oreStyle": "gems",
+      "rawStyle": "raw_3",
+      "color": "#57D992",
+      "secondaryColor": "#1E5C3C",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": -16,
+        "maxY": 48,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "borax",
+      "displayName": "Borax",
+      "formula": "Na₂B₄O₇·10H₂O",
+      "composition": {
+        "boron": 4,
+        "sodium": 2,
+        "oxygen": 17,
+        "hydrogen": 20
+      },
+      "oreStyle": "sandy",
+      "rawStyle": "raw_2",
+      "color": "#EAE6DA",
+      "secondaryColor": "#9C9884",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 8,
+        "veinsPerChunk": 5,
+        "minY": 48,
+        "maxY": 128,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "graphite",
+      "displayName": "Graphite",
+      "formula": "C",
+      "composition": {
+        "carbon": 1
+      },
+      "oreStyle": "lignite",
+      "rawStyle": "raw_2",
+      "color": "#4A4A4E",
+      "secondaryColor": "#232326",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 8,
+        "veinsPerChunk": 6,
+        "minY": -16,
+        "maxY": 64,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "niter",
+      "displayName": "Niter",
+      "formula": "KNO₃",
+      "composition": {
+        "nitrogen": 1,
+        "potassium": 1,
+        "oxygen": 3
+      },
+      "oreStyle": "sandy",
+      "rawStyle": "raw_2",
+      "color": "#E7E0C4",
+      "secondaryColor": "#A39C7A",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 7,
+        "veinsPerChunk": 5,
+        "minY": 48,
+        "maxY": 128,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "fluorite",
+      "displayName": "Fluorite",
+      "formula": "CaF₂",
+      "composition": {
+        "fluorine": 2,
+        "calcium": 1
+      },
+      "oreStyle": "gems",
+      "rawStyle": "raw_3",
+      "color": "#B26AE0",
+      "secondaryColor": "#5C2E80",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 7,
+        "veinsPerChunk": 5,
+        "minY": -16,
+        "maxY": 64,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "halite",
+      "displayName": "Halite",
+      "formula": "NaCl",
+      "composition": {
+        "sodium": 1,
+        "chlorine": 1
+      },
+      "oreStyle": "gems3",
+      "rawStyle": "raw_3",
+      "color": "#F2DCD4",
+      "secondaryColor": "#B08A80",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 12,
+        "veinsPerChunk": 8,
+        "minY": 32,
+        "maxY": 128,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "magnesite",
+      "displayName": "Magnesite",
+      "formula": "MgCO₃",
+      "composition": {
+        "magnesium": 1,
+        "carbon": 1,
+        "oxygen": 3
+      },
+      "oreStyle": "normal",
+      "rawStyle": "raw_1",
+      "color": "#E2DFD6",
+      "secondaryColor": "#8F8C82",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 9,
+        "veinsPerChunk": 7,
+        "minY": 0,
+        "maxY": 112,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "bauxite",
+      "displayName": "Bauxite",
+      "formula": "Al(OH)₃",
+      "composition": {
+        "aluminum": 1,
+        "oxygen": 3,
+        "hydrogen": 3
+      },
+      "oreStyle": "sandy",
+      "rawStyle": "raw_2",
+      "color": "#C67B4F",
+      "secondaryColor": "#6E3E24",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 12,
+        "veinsPerChunk": 8,
+        "minY": 48,
+        "maxY": 144,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "quartz",
+      "displayName": "Quartz",
+      "formula": "SiO₂",
+      "composition": {
+        "silicon": 1,
+        "oxygen": 2
+      },
+      "oreStyle": "gems",
+      "rawStyle": "raw_3",
+      "color": "#EFEFF4",
+      "secondaryColor": "#9C9CA8",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 10,
+        "veinsPerChunk": 10,
+        "minY": -16,
+        "maxY": 128,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "apatite",
+      "displayName": "Apatite",
+      "formula": "Ca₅(PO₄)₃F",
+      "composition": {
+        "phosphorus": 3,
+        "calcium": 5,
+        "oxygen": 12,
+        "fluorine": 1
+      },
+      "oreStyle": "lapis",
+      "rawStyle": "raw_2",
+      "color": "#4FC3D9",
+      "secondaryColor": "#1F6B7A",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 8,
+        "veinsPerChunk": 6,
+        "minY": 0,
+        "maxY": 112,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "sylvite",
+      "displayName": "Sylvite",
+      "formula": "KCl",
+      "composition": {
+        "potassium": 1,
+        "chlorine": 1
+      },
+      "oreStyle": "sandy",
+      "rawStyle": "raw_2",
+      "color": "#E2A374",
+      "secondaryColor": "#8F5E3C",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 8,
+        "veinsPerChunk": 5,
+        "minY": 48,
+        "maxY": 128,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "calcite",
+      "displayName": "Calcite",
+      "formula": "CaCO₃",
+      "composition": {
+        "calcium": 1,
+        "carbon": 1,
+        "oxygen": 3
+      },
+      "oreStyle": "normal2",
+      "rawStyle": "raw_1",
+      "color": "#EAEAE2",
+      "secondaryColor": "#95958C",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 12,
+        "veinsPerChunk": 10,
+        "minY": 0,
+        "maxY": 160,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "rutile",
+      "displayName": "Rutile",
+      "formula": "TiO₂",
+      "composition": {
+        "titanium": 1,
+        "oxygen": 2
+      },
+      "oreStyle": "normal3",
+      "rawStyle": "raw_1",
+      "color": "#8A4E3A",
+      "secondaryColor": "#42241A",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 5,
+        "minY": 0,
+        "maxY": 64,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "vanadinite",
+      "displayName": "Vanadinite",
+      "formula": "Pb₅(VO₄)₃Cl",
+      "composition": {
+        "vanadium": 3,
+        "lead": 5,
+        "oxygen": 12,
+        "chlorine": 1
+      },
+      "oreStyle": "gems3",
+      "rawStyle": "raw_3",
+      "color": "#E05A2B",
+      "secondaryColor": "#7A2C12",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 5,
+        "veinsPerChunk": 3,
+        "minY": 0,
+        "maxY": 64,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "pyrolusite",
+      "displayName": "Pyrolusite",
+      "formula": "MnO₂",
+      "composition": {
+        "manganese": 1,
+        "oxygen": 2
+      },
+      "oreStyle": "normal4",
+      "rawStyle": "raw_1",
+      "color": "#4C4D54",
+      "secondaryColor": "#26272B",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 8,
+        "veinsPerChunk": 6,
+        "minY": 0,
+        "maxY": 112,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "garnierite",
+      "displayName": "Garnierite",
+      "formula": "(Ni,Mg)₃Si₂O₅(OH)₄",
+      "composition": {
+        "nickel": 2,
+        "magnesium": 1,
+        "silicon": 2,
+        "oxygen": 9,
+        "hydrogen": 4
+      },
+      "oreStyle": "normal2",
+      "rawStyle": "raw_1",
+      "color": "#7FBF8E",
+      "secondaryColor": "#3E6E4C",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 7,
+        "veinsPerChunk": 5,
+        "minY": 32,
+        "maxY": 112,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "smithsonite",
+      "displayName": "Smithsonite",
+      "formula": "ZnCO₃",
+      "composition": {
+        "zinc": 1,
+        "carbon": 1,
+        "oxygen": 3
+      },
+      "oreStyle": "gems2",
+      "rawStyle": "raw_3",
+      "color": "#6FC9B8",
+      "secondaryColor": "#31705F",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 8,
+        "veinsPerChunk": 6,
+        "minY": 0,
+        "maxY": 80,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "celestine",
+      "displayName": "Celestine",
+      "formula": "SrSO₄",
+      "composition": {
+        "strontium": 1,
+        "sulfur": 1,
+        "oxygen": 4
+      },
+      "oreStyle": "lapis",
+      "rawStyle": "raw_2",
+      "color": "#A8C8E8",
+      "secondaryColor": "#54749C",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": 16,
+        "maxY": 96,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "barite",
+      "displayName": "Barite",
+      "formula": "BaSO₄",
+      "composition": {
+        "barium": 1,
+        "sulfur": 1,
+        "oxygen": 4
+      },
+      "oreStyle": "normal2",
+      "rawStyle": "raw_1",
+      "color": "#E2DED2",
+      "secondaryColor": "#8E8A7E",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 7,
+        "veinsPerChunk": 5,
+        "minY": 0,
+        "maxY": 112,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "cassiterite",
+      "displayName": "Cassiterite",
+      "formula": "SnO₂",
+      "composition": {
+        "tin": 1,
+        "oxygen": 2
+      },
+      "oreStyle": "normal",
+      "rawStyle": "raw_1",
+      "color": "#6E5A46",
+      "secondaryColor": "#362A1E",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 8,
+        "veinsPerChunk": 6,
+        "minY": -16,
+        "maxY": 80,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "cerussite",
+      "displayName": "Cerussite",
+      "formula": "PbCO₃",
+      "composition": {
+        "lead": 1,
+        "carbon": 1,
+        "oxygen": 3
+      },
+      "oreStyle": "normal2",
+      "rawStyle": "raw_1",
+      "color": "#BCBCC6",
+      "secondaryColor": "#5E5E68",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 7,
+        "veinsPerChunk": 5,
+        "minY": 0,
+        "maxY": 80,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "lepidolite",
+      "displayName": "Lepidolite",
+      "formula": "K(Li,Rb)₂Al(Si₄O₁₀)(F,OH)₂",
+      "composition": {
+        "rubidium": 1,
+        "lithium": 2,
+        "potassium": 1,
+        "aluminum": 1,
+        "silicon": 4,
+        "oxygen": 11,
+        "fluorine": 1,
+        "hydrogen": 1
+      },
+      "oreStyle": "gems2",
+      "rawStyle": "raw_3",
+      "color": "#C9A0DC",
+      "secondaryColor": "#6E4C80",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": -16,
+        "maxY": 48,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "pollucite",
+      "displayName": "Pollucite",
+      "formula": "Cs₂Al₂Si₄O₁₂·2H₂O",
+      "composition": {
+        "cesium": 2,
+        "aluminum": 2,
+        "silicon": 4,
+        "oxygen": 14,
+        "hydrogen": 4
+      },
+      "oreStyle": "normal",
+      "rawStyle": "raw_1",
+      "color": "#DEDAD0",
+      "secondaryColor": "#8A8678",
+      "variants": [
+        "stone"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 5,
+        "veinsPerChunk": 3,
+        "minY": -16,
+        "maxY": 48,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "chromite",
+      "displayName": "Chromite",
+      "formula": "FeCr₂O₄",
+      "composition": {
+        "chromium": 2,
+        "iron": 1,
+        "oxygen": 4
+      },
+      "oreStyle": "normal3",
+      "rawStyle": "raw_1",
+      "color": "#54453C",
+      "secondaryColor": "#2A211C",
+      "variants": [
+        "deepslate"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 5,
+        "minY": -64,
+        "maxY": 8,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "native_silver",
+      "displayName": "Native Silver",
+      "formula": "Ag",
+      "composition": {
+        "silver": 1
+      },
+      "oreStyle": "normal2",
+      "rawStyle": "raw_1",
+      "color": "#DCDCEA",
+      "secondaryColor": "#84849C",
+      "variants": [
+        "deepslate"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 5,
+        "veinsPerChunk": 4,
+        "minY": -64,
+        "maxY": 8,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "sperrylite",
+      "displayName": "Sperrylite",
+      "formula": "PtAs₂",
+      "composition": {
+        "platinum": 1,
+        "arsenic": 2
+      },
+      "oreStyle": "gems",
+      "rawStyle": "raw_3",
+      "color": "#D8DDE6",
+      "secondaryColor": "#7E8492",
+      "variants": [
+        "deepslate"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 2,
+        "minY": -64,
+        "maxY": 8,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "uraninite",
+      "displayName": "Uraninite",
+      "formula": "UO₂",
+      "composition": {
+        "uranium": 1,
+        "oxygen": 2
+      },
+      "oreStyle": "normal4",
+      "rawStyle": "raw_1",
+      "color": "#4E5A46",
+      "secondaryColor": "#46FA46",
+      "variants": [
+        "deepslate"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 2,
+        "minY": -64,
+        "maxY": 8,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "thorianite",
+      "displayName": "Thorianite",
+      "formula": "ThO₂",
+      "composition": {
+        "thorium": 1,
+        "oxygen": 2
+      },
+      "oreStyle": "normal4",
+      "rawStyle": "raw_1",
+      "color": "#3E3E4A",
+      "secondaryColor": "#1E1E26",
+      "variants": [
+        "deepslate"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 2,
+        "minY": -64,
+        "maxY": 8,
+        "distribution": "triangle"
+      }
+    },
+    {
+      "name": "native_sulfur",
+      "displayName": "Native Sulfur",
+      "formula": "S",
+      "composition": {
+        "sulfur": 1
+      },
+      "oreStyle": "sandy",
+      "rawStyle": "raw_2",
+      "color": "#E8D44D",
+      "secondaryColor": "#8F7E1E",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 12,
+        "veinsPerChunk": 10,
+        "minY": 10,
+        "maxY": 110,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "cinnabar",
+      "displayName": "Cinnabar",
+      "formula": "HgS",
+      "composition": {
+        "mercury": 1,
+        "sulfur": 1
+      },
+      "oreStyle": "gems3",
+      "rawStyle": "raw_3",
+      "color": "#C0392B",
+      "secondaryColor": "#5E1810",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "stibnite",
+      "displayName": "Stibnite",
+      "formula": "Sb₂S₃",
+      "composition": {
+        "antimony": 2,
+        "sulfur": 3
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#8E8E9A",
+      "secondaryColor": "#46464E",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 8,
+        "veinsPerChunk": 6,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "realgar",
+      "displayName": "Realgar",
+      "formula": "As₄S₄",
+      "composition": {
+        "arsenic": 4,
+        "sulfur": 4
+      },
+      "oreStyle": "gems3",
+      "rawStyle": "raw_3",
+      "color": "#E06030",
+      "secondaryColor": "#7A2E12",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 7,
+        "veinsPerChunk": 5,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "bismuthinite",
+      "displayName": "Bismuthinite",
+      "formula": "Bi₂S₃",
+      "composition": {
+        "bismuth": 2,
+        "sulfur": 3
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#BCA4B0",
+      "secondaryColor": "#64505C",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "molybdenite",
+      "displayName": "Molybdenite",
+      "formula": "MoS₂",
+      "composition": {
+        "molybdenum": 1,
+        "sulfur": 2
+      },
+      "oreStyle": "normal4",
+      "rawStyle": "raw_1",
+      "color": "#7E8EA0",
+      "secondaryColor": "#3C4854",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "greenockite",
+      "displayName": "Greenockite",
+      "formula": "CdS",
+      "composition": {
+        "cadmium": 1,
+        "sulfur": 1
+      },
+      "oreStyle": "gems2",
+      "rawStyle": "raw_3",
+      "color": "#E8C838",
+      "secondaryColor": "#8A7314",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "cobaltite",
+      "displayName": "Cobaltite",
+      "formula": "CoAsS",
+      "composition": {
+        "cobalt": 1,
+        "arsenic": 1,
+        "sulfur": 1
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#6D8FD1",
+      "secondaryColor": "#31497A",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 5,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "calaverite",
+      "displayName": "Calaverite",
+      "formula": "AuTe₂",
+      "composition": {
+        "tellurium": 2,
+        "gold": 1
+      },
+      "oreStyle": "normal2",
+      "rawStyle": "raw_1",
+      "color": "#D9CBA0",
+      "secondaryColor": "#7E7250",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 5,
+        "veinsPerChunk": 3,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "clausthalite",
+      "displayName": "Clausthalite",
+      "formula": "PbSe",
+      "composition": {
+        "selenium": 1,
+        "lead": 1
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#9AA0A8",
+      "secondaryColor": "#4C5056",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "lorandite",
+      "displayName": "Lorandite",
+      "formula": "TlAsS₂",
+      "composition": {
+        "thallium": 1,
+        "arsenic": 1,
+        "sulfur": 2
+      },
+      "oreStyle": "gems3",
+      "rawStyle": "raw_3",
+      "color": "#A03448",
+      "secondaryColor": "#521622",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 2,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "germanite",
+      "displayName": "Germanite",
+      "formula": "Cu₁₃Fe₂Ge₂S₁₆",
+      "composition": {
+        "germanium": 2,
+        "copper": 13,
+        "iron": 2,
+        "sulfur": 16
+      },
+      "oreStyle": "normal3",
+      "rawStyle": "raw_1",
+      "color": "#C08A8A",
+      "secondaryColor": "#6E4646",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "gallite",
+      "displayName": "Gallite",
+      "formula": "CuGaS₂",
+      "composition": {
+        "gallium": 1,
+        "copper": 1,
+        "sulfur": 2
+      },
+      "oreStyle": "normal3",
+      "rawStyle": "raw_1",
+      "color": "#A8B0B8",
+      "secondaryColor": "#565C62",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 5,
+        "veinsPerChunk": 3,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "indite",
+      "displayName": "Indite",
+      "formula": "FeIn₂S₄",
+      "composition": {
+        "indium": 2,
+        "iron": 1,
+        "sulfur": 4
+      },
+      "oreStyle": "normal4",
+      "rawStyle": "raw_1",
+      "color": "#8A7A9A",
+      "secondaryColor": "#443A50",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 5,
+        "veinsPerChunk": 3,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "rheniite",
+      "displayName": "Rheniite",
+      "formula": "ReS₂",
+      "composition": {
+        "rhenium": 1,
+        "sulfur": 2
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#B2BAC4",
+      "secondaryColor": "#5A6068",
+      "variants": [
+        "nether"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 2,
+        "minY": 10,
+        "maxY": 90,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "wolframite",
+      "displayName": "Wolframite",
+      "formula": "(Fe,Mn)WO₄",
+      "composition": {
+        "tungsten": 1,
+        "iron": 1,
+        "oxygen": 4
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#463C2C",
+      "secondaryColor": "#201A10",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "tantalite",
+      "displayName": "Tantalite",
+      "formula": "(Fe,Mn)Ta₂O₆",
+      "composition": {
+        "tantalum": 2,
+        "manganese": 1,
+        "oxygen": 6
+      },
+      "oreStyle": "normal4",
+      "rawStyle": "raw_1",
+      "color": "#3B3743",
+      "secondaryColor": "#1B1920",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 5,
+        "veinsPerChunk": 3,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "columbite",
+      "displayName": "Columbite",
+      "formula": "(Fe,Mn)Nb₂O₆",
+      "composition": {
+        "niobium": 2,
+        "iron": 1,
+        "oxygen": 6
+      },
+      "oreStyle": "normal4",
+      "rawStyle": "raw_1",
+      "color": "#544640",
+      "secondaryColor": "#28211E",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 5,
+        "veinsPerChunk": 3,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "zircon",
+      "displayName": "Zircon",
+      "formula": "ZrSiO₄",
+      "composition": {
+        "zirconium": 1,
+        "silicon": 1,
+        "oxygen": 4
+      },
+      "oreStyle": "gems",
+      "rawStyle": "raw_3",
+      "color": "#C27A5A",
+      "secondaryColor": "#6E3C28",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "hafnon",
+      "displayName": "Hafnon",
+      "formula": "HfSiO₄",
+      "composition": {
+        "hafnium": 1,
+        "silicon": 1,
+        "oxygen": 4
+      },
+      "oreStyle": "gems",
+      "rawStyle": "raw_3",
+      "color": "#CCC4B2",
+      "secondaryColor": "#787060",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 2,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "thortveitite",
+      "displayName": "Thortveitite",
+      "formula": "Sc₂Si₂O₇",
+      "composition": {
+        "scandium": 2,
+        "silicon": 2,
+        "oxygen": 7
+      },
+      "oreStyle": "normal3",
+      "rawStyle": "raw_1",
+      "color": "#8FA88F",
+      "secondaryColor": "#465846",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 3,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "xenotime",
+      "displayName": "Xenotime",
+      "formula": "YPO₄",
+      "composition": {
+        "yttrium": 1,
+        "phosphorus": 1,
+        "oxygen": 4
+      },
+      "oreStyle": "gems2",
+      "rawStyle": "raw_3",
+      "color": "#C4A455",
+      "secondaryColor": "#6E5A24",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 5,
+        "veinsPerChunk": 3,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "bastnasite",
+      "displayName": "Bastnasite",
+      "formula": "La(CO₃)F",
+      "composition": {
+        "lanthanum": 1,
+        "carbon": 1,
+        "oxygen": 3,
+        "fluorine": 1
+      },
+      "oreStyle": "gems3",
+      "rawStyle": "raw_3",
+      "color": "#D9A45B",
+      "secondaryColor": "#7A5726",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 5,
+        "veinsPerChunk": 3,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "monazite",
+      "displayName": "Monazite",
+      "formula": "CePO₄",
+      "composition": {
+        "cerium": 1,
+        "phosphorus": 1,
+        "oxygen": 4
+      },
+      "oreStyle": "sandy",
+      "rawStyle": "raw_2",
+      "color": "#A85B32",
+      "secondaryColor": "#542A14",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 6,
+        "veinsPerChunk": 4,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "aeschynite",
+      "displayName": "Aeschynite",
+      "formula": "(Nd,Ce)(Ti,Nb)₂O₆",
+      "composition": {
+        "neodymium": 1,
+        "titanium": 2,
+        "oxygen": 6
+      },
+      "oreStyle": "normal3",
+      "rawStyle": "raw_1",
+      "color": "#5C4C44",
+      "secondaryColor": "#2C2420",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 2,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "samarskite",
+      "displayName": "Samarskite",
+      "formula": "(Sm,Y)FeNb₂O₈",
+      "composition": {
+        "samarium": 1,
+        "iron": 1,
+        "niobium": 2,
+        "oxygen": 8
+      },
+      "oreStyle": "normal4",
+      "rawStyle": "raw_1",
+      "color": "#3C3C40",
+      "secondaryColor": "#1E1D20",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 2,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "gadolinite",
+      "displayName": "Gadolinite",
+      "formula": "Gd₂FeBe₂Si₂O₁₀",
+      "composition": {
+        "gadolinium": 2,
+        "beryllium": 2,
+        "iron": 1,
+        "silicon": 2,
+        "oxygen": 10
+      },
+      "oreStyle": "normal3",
+      "rawStyle": "raw_1",
+      "color": "#4C5A48",
+      "secondaryColor": "#242C22",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 2,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "keiviite",
+      "displayName": "Keiviite",
+      "formula": "Yb₂Si₂O₇",
+      "composition": {
+        "ytterbium": 2,
+        "silicon": 2,
+        "oxygen": 7
+      },
+      "oreStyle": "gems2",
+      "rawStyle": "raw_3",
+      "color": "#D2D2C8",
+      "secondaryColor": "#7C7C72",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 4,
+        "veinsPerChunk": 2,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "laurite",
+      "displayName": "Laurite",
+      "formula": "RuS₂",
+      "composition": {
+        "ruthenium": 1,
+        "sulfur": 2
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#4E4E58",
+      "secondaryColor": "#26262C",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 3,
+        "veinsPerChunk": 2,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "hollingworthite",
+      "displayName": "Hollingworthite",
+      "formula": "RhAsS",
+      "composition": {
+        "rhodium": 1,
+        "arsenic": 1,
+        "sulfur": 1
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#9EA6AA",
+      "secondaryColor": "#4E545A",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 3,
+        "veinsPerChunk": 2,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "vysotskite",
+      "displayName": "Vysotskite",
+      "formula": "PdS",
+      "composition": {
+        "palladium": 1,
+        "sulfur": 1
+      },
+      "oreStyle": "normal2",
+      "rawStyle": "raw_1",
+      "color": "#C6CCD2",
+      "secondaryColor": "#6E747A",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 3,
+        "veinsPerChunk": 2,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "osmiridium",
+      "displayName": "Osmiridium",
+      "formula": "Os₃Ir",
+      "composition": {
+        "osmium": 3,
+        "iridium": 1
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#A8B4C0",
+      "secondaryColor": "#545C66",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 3,
+        "veinsPerChunk": 2,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "iridosmine",
+      "displayName": "Iridosmine",
+      "formula": "Ir₃Os",
+      "composition": {
+        "iridium": 3,
+        "osmium": 1
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#D8DCE2",
+      "secondaryColor": "#808690",
+      "variants": [
+        "end"
+      ],
+      "miningTier": "diamond",
+      "worldgen": {
+        "veinSize": 3,
+        "veinsPerChunk": 2,
+        "minY": 16,
+        "maxY": 72,
+        "distribution": "uniform"
+      }
+    },
+    {
+      "name": "magnetite",
+      "displayName": "Magnetite",
+      "formula": "Fe₃O₄",
+      "composition": {
+        "iron": 3,
+        "oxygen": 4
+      },
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#4A4E58",
+      "secondaryColor": "#24262C",
+      "variants": [
+        "stone",
+        "deepslate"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 9,
+        "veinsPerChunk": 8,
+        "minY": 0,
+        "maxY": 112,
+        "distribution": "triangle"
+      },
+      "replacesVanilla": {
+        "ore": "minecraft:iron_ore",
+        "deepslateOre": "minecraft:deepslate_iron_ore",
+        "raw": "minecraft:raw_iron",
+        "rawBlock": "minecraft:raw_iron_block"
+      },
+      "generate": false
+    },
+    {
+      "name": "malachite",
+      "displayName": "Malachite",
+      "formula": "Cu₂CO₃(OH)₂",
+      "composition": {
+        "copper": 2,
+        "carbon": 1,
+        "oxygen": 5,
+        "hydrogen": 2
+      },
+      "oreStyle": "gems2",
+      "rawStyle": "raw_3",
+      "color": "#1FA774",
+      "secondaryColor": "#0B5B3C",
+      "variants": [
+        "stone",
+        "deepslate"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 9,
+        "veinsPerChunk": 8,
+        "minY": 0,
+        "maxY": 112,
+        "distribution": "triangle"
+      },
+      "replacesVanilla": {
+        "ore": "minecraft:copper_ore",
+        "deepslateOre": "minecraft:deepslate_copper_ore",
+        "raw": "minecraft:raw_copper",
+        "rawBlock": "minecraft:raw_copper_block"
+      },
+      "generate": false
+    },
+    {
+      "name": "native_gold",
+      "displayName": "Native Gold",
+      "formula": "Au",
+      "composition": {
+        "gold": 1
+      },
+      "oreStyle": "normal2",
+      "rawStyle": "raw_1",
+      "color": "#FDF55F",
+      "secondaryColor": "#978C2A",
+      "variants": [
+        "stone",
+        "deepslate",
+        "nether"
+      ],
+      "miningTier": "iron",
+      "worldgen": {
+        "veinSize": 9,
+        "veinsPerChunk": 8,
+        "minY": 0,
+        "maxY": 112,
+        "distribution": "triangle"
+      },
+      "replacesVanilla": {
+        "ore": "minecraft:gold_ore",
+        "deepslateOre": "minecraft:deepslate_gold_ore",
+        "netherOre": "minecraft:nether_gold_ore",
+        "raw": "minecraft:raw_gold",
+        "rawBlock": "minecraft:raw_gold_block"
+      },
+      "generate": false
+    },
+    {
+      "name": "lignite",
+      "displayName": "Lignite",
+      "formula": "C",
+      "composition": {
+        "carbon": 1
+      },
+      "oreStyle": "lignite",
+      "rawStyle": "raw_2",
+      "color": "#38322C",
+      "secondaryColor": "#1A1714",
+      "variants": [
+        "stone",
+        "deepslate"
+      ],
+      "miningTier": "wood",
+      "worldgen": {
+        "veinSize": 9,
+        "veinsPerChunk": 8,
+        "minY": 0,
+        "maxY": 112,
+        "distribution": "triangle"
+      },
+      "replacesVanilla": {
+        "ore": "minecraft:coal_ore",
+        "deepslateOre": "minecraft:deepslate_coal_ore"
+      },
+      "generate": false
+    },
+    {
+      "name": "lazurite",
+      "displayName": "Lazurite",
+      "formula": "Na₃Ca(Al₃Si₃O₁₂)S",
+      "composition": {
+        "sodium": 3,
+        "calcium": 1,
+        "aluminum": 3,
+        "silicon": 3,
+        "oxygen": 12,
+        "sulfur": 1
+      },
+      "oreStyle": "lapis",
+      "rawStyle": "raw_2",
+      "color": "#2E5AC8",
+      "secondaryColor": "#142C6E",
+      "variants": [
+        "stone",
+        "deepslate"
+      ],
+      "miningTier": "stone",
+      "worldgen": {
+        "veinSize": 9,
+        "veinsPerChunk": 8,
+        "minY": 0,
+        "maxY": 112,
+        "distribution": "triangle"
+      },
+      "replacesVanilla": {
+        "ore": "minecraft:lapis_ore",
+        "deepslateOre": "minecraft:deepslate_lapis_ore"
+      },
+      "generate": false
+    }
+  ]
+}

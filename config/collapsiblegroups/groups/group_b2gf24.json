@@ -1,0 +1,1085 @@
+{
+  "schema_version": 1,
+  "id": "group_b2gf24",
+  "name": {
+    "translate": "collapsible_groups.group.group_b2gf24",
+    "fallback": "压缩方块"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:coal_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:iron_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:gold_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:redstone_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:emerald_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:lapis_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:diamond_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:netherite_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:quartz_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:amethyst_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bone_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:raw_iron_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:raw_copper_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:raw_gold_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dried_kelp_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:hay_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:slime_block"
+      },
+      {
+        "type": "item",
+        "id": "ae2:quartz_block"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_salt"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_bronze"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_steel"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_charcoal"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_refined_obsidian"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_refined_glowstone"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_osmium"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_tin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_lead"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_uranium"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_raw_osmium"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_raw_tin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_raw_lead"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_raw_uranium"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:block_fluorite"
+      },
+      {
+        "type": "item",
+        "id": "avaritia:neutron"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:quantum_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "create:raw_zinc_block"
+      },
+      {
+        "type": "item",
+        "id": "create:zinc_block"
+      },
+      {
+        "type": "item",
+        "id": "create:andesite_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "create:brass_block"
+      },
+      {
+        "type": "item",
+        "id": "create:cardboard_block"
+      },
+      {
+        "type": "item",
+        "id": "create:experience_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio:conductive_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio:energetic_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio:vibrant_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio:pulsating_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio:dark_steel_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio:soularium_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio:end_steel_block"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:maze_slime_block"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:ironwood_block"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:steeleaf_block"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:fiery_block"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:knightmetal_block"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:carminite_block"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:arctic_fur_block"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:silicon_block"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:piglich_heart_block"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:allthemodium_block"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:vibranium_block"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:unobtainium_block"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:raw_allthemodium_block"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:raw_vibranium_block"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:raw_unobtainium_block"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:unobtainium_allthemodium_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:unobtainium_vibranium_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:vibranium_allthemodium_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:scandium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:titanium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:vanadium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chromium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gallium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:yttrium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zirconium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:niobium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:molybdenum_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ruthenium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhodium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:palladium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:silver_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:indium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lanthanum_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cerium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:praseodymium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:neodymium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:samarium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:europium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gadolinium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:terbium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:dysprosium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:holmium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:erbium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thulium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ytterbium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lutetium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hafnium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tantalum_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tungsten_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhenium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iridium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:platinum_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thallium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:bismuth_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:polonium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:francium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:radium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:actinium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thorium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:protactinium_metal_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:crude_steel_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:construction_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:energetic_silver_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:vivid_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:crystalline_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:crystalline_pink_slime_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:melodic_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:stellar_alloy_block"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:nebulite_block"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:shadoline_block"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:drift_jelly_block"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_yellow"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_coal_block_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_yellow"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_quartz_block_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_yellow"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_redstone_block_black"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:totemic_gold_block"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:poseidite_block"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:shulkerate_block"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:sculkium_block"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:eternium_block"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:block_silver"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:block_raw_silver"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:block_naquadah"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:block_raw_naquadah"
+      },
+      {
+        "type": "item",
+        "id": "quark:blaze_lantern"
+      },
+      {
+        "type": "item",
+        "id": "quark:charcoal_block"
+      },
+      {
+        "type": "item",
+        "id": "quark:sugar_cane_block"
+      },
+      {
+        "type": "item",
+        "id": "quark:cactus_block"
+      },
+      {
+        "type": "item",
+        "id": "quark:potato_crate"
+      },
+      {
+        "type": "item",
+        "id": "quark:carrot_crate"
+      },
+      {
+        "type": "item",
+        "id": "quark:golden_carrot_crate"
+      },
+      {
+        "type": "item",
+        "id": "quark:beetroot_crate"
+      },
+      {
+        "type": "item",
+        "id": "quark:cocoa_beans_sack"
+      },
+      {
+        "type": "item",
+        "id": "quark:nether_wart_sack"
+      },
+      {
+        "type": "item",
+        "id": "quark:chorus_fruit_block"
+      },
+      {
+        "type": "item",
+        "id": "quark:stick_block"
+      },
+      {
+        "type": "item",
+        "id": "quark:apple_crate"
+      },
+      {
+        "type": "item",
+        "id": "quark:golden_apple_crate"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:carrot_crate"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:potato_crate"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:beetroot_crate"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:cabbage_crate"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:tomato_crate"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:onion_crate"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:rice_bale"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:rice_bag"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:straw_bale"
+      },
+      {
+        "type": "item",
+        "id": "quark:gunpowder_sack"
+      },
+      {
+        "type": "item",
+        "id": "quark:berry_sack"
+      },
+      {
+        "type": "item",
+        "id": "quark:glowberry_sack"
+      },
+      {
+        "type": "item",
+        "id": "quark:bonded_leather"
+      },
+      {
+        "type": "item",
+        "id": "quark:bonded_rabbit_hide"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:soap_block"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:flax_block"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:flint_block"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:feather_block"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:sugar_cube"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:desh_block"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:raw_desh_block"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:ostrum_block"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:raw_ostrum_block"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:calorite_block"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:raw_calorite_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:energite_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:nickel_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:biosteel_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:platinum_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:adamant_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:electrum_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:duratium_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:biomass_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:plastic_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:fluxite_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:silicon_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:raw_nickel_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:raw_platinum_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:uranium_dust_block"
+      },
+      {
+        "type": "item",
+        "id": "appflux:charged_redstone_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baronyte_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blazium_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bloodstone_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:crystallite_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:elecanium_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:emberstone_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:gemenyte_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ghastly_ingot_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ghoulish_ingot_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:jade_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:jewelyte_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:limonite_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunar_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lyon_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:mystite_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornamyte_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyregem_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyrestone_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:skeletal_ingot_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:varsium_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:raw_limonite_block"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:raw_emberstone_block"
+      }
+    ]
+  }
+}

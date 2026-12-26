@@ -1,0 +1,88 @@
+#Whether to log the dirt block on common setup
+logDirtBlock = true
+#A magic number
+# Default: 42
+# Range: > 0
+magicNumber = 42
+#What you want the introduction message to be for the magic number
+magicNumberIntroduction = "The magic number is... "
+#A list of items to log on common setup.
+items = ["minecraft:iron_ingot"]
+#Whether to give every player one Guide Book the first time they join. Each player only gets it once.
+giveGuideBookOnFirstJoin = true
+#Whether to give every player one Fishing Handbook the first time they join. Each player only gets it once.
+giveFishingHandbookOnFirstJoin = true
+#How many mice may exist in a single chunk at the same time. Reaching this number stops further spawns in that chunk.
+# Default: 2
+# Range: 1 ~ 64
+mouseChunkLimit = 2
+#Whether mice spawn naturally around mature crops. Off by default; temporarily toggle in game with /mouse spawn <true|false>, or use a mouse spawn egg.
+mouseNaturalSpawning = false
+#Whether this mod's livestock and poultry (ducks, geese, quail, pigeons, turkeys, bullfrogs, bamboo rats) spawn naturally in the overworld. Off by default: they are meant to be bought as spawn eggs from the market. Enabling this makes them appear on their own.
+landAnimalNaturalSpawning = true
+#Whether this mod's freshwater aquatic animals spawn naturally in rivers, lakes, swamps and other non-ocean water. Off by default; they are sold as spawn eggs in the market.
+freshwaterNaturalSpawning = true
+#Whether this mod's saltwater aquatic animals spawn naturally in ocean biomes. Off by default; they are sold as spawn eggs in the market.
+saltwaterNaturalSpawning = true
+#Whether to remind players on login that fruit trees need the flavor_immersed_daily mod.
+warnMissingParentMod = true
+#Whether cats and wolves leave droppings like livestock do. Off by default so pets do not spoil the look of a base; livestock and poultry still produce droppings either way.
+petExcretion = false
+#How many points satiety, thirst and cleanliness lose on each 30-second decay tick.
+# Default: 1
+# Range: 0 ~ 10
+animalDecayAmount = 1
+#How many points thirst / cleanliness regain every 5 seconds from drinking water, standing in water or rain.
+# Default: 1
+# Range: 0 ~ 10
+animalRestoreAmount = 1
+#Satiety gained each time a player hand-feeds an animal.
+# Default: 3
+# Range: 0 ~ 10
+animalFeedSatiety = 3
+#Mood gained each time a player hand-feeds an animal.
+# Default: 1
+# Range: 0 ~ 10
+animalFeedMood = 1
+#How much of the standard weight is gained or lost per 30-second tick when the animal is in good or bad condition (0.02 = 2%).
+# Default: 0.02
+# Range: 0.0 ~ 1.0
+animalWeightStepRatio = 0.02
+#Chance to leave a dropping on each animalPoopIntervalTicks attempt while fed and not starving (0.25 = 25%; 0 disables excretion).
+# Default: 0.25
+# Range: 0.0 ~ 1.0
+animalPoopChance = 0.25
+#Extra cleanliness lost per decay tick while the animal has fly bite.
+# Default: 5
+# Range: 0 ~ 10
+animalFlyBiteCleanLoss = 5
+#An animal comes to the feeding trough only when its satiety (or thirst for water) is at or below this value.
+# Default: 5
+# Range: 0 ~ 9
+troughNeedThreshold = 5
+#Satiety / thirst restored by one portion from the feeding trough.
+# Default: 5
+# Range: 1 ~ 10
+troughRestoreAmount = 5
+#Ticks between two portions while an animal keeps eating at the trough.
+# Default: 20
+# Range: 1 ~ 72000
+troughEatIntervalTicks = 20
+#Extra animal entity ids (e.g. "othermod:animal") that can be kept like livestock and eat Grass Feed. They also get the animal status panel.
+extraFeedAnimals = []
+#Extra animal entity ids that eat Seed Feed. They also get the animal status panel.
+extraSeedFeedAnimals = []
+#Extra animal entity ids that eat Meat Feed. They also get the animal status panel.
+extraMeatFeedAnimals = []
+#Maximum animals per chunk for natural/world-generation spawns (land and aquatic combined, excluding mice). Default 2. Existing animals count, but are never removed. Eggs, breeding and commands are not blocked; 0 stops natural spawns.
+# Default: 2
+# Range: 0 ~ 64
+animalChunkLimit = 2
+#Minimum ticks between two hand-feedings of the same animal (20 ticks = 1 second). 0 removes the limit. Trough feeding is paced by troughEatIntervalTicks instead.
+# Default: 20
+# Range: 0 ~ 72000
+animalFeedCooldownTicks = 20
+#Ticks between excretion attempts per player-fed animal (20 ticks = 1 second, default 600 = 30 seconds). Independent of hunger decay; only animals directly fed by a player may excrete. Trough feeding does not qualify.
+# Default: 600
+# Range: 1 ~ 72000
+animalPoopIntervalTicks = 600

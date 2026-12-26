@@ -1,0 +1,8 @@
+{
+  "iron_slab": {
+    "hasModels": true,
+    "bottomModel": "kubejs:block/iron_slab",
+    "topModel": "kubejs:block/iron_slab_top",
+    "doubleModel": "minecraft:block/iron_block"
+  }
+}

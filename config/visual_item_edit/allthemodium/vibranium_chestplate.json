@@ -1,0 +1,22 @@
+{
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.armor",
+      "slot": "chest",
+      "amount": 14.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.armor_toughness",
+      "slot": "chest",
+      "amount": 9.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.knockback_resistance",
+      "slot": "chest",
+      "amount": 0.8,
+      "operation": "add_value"
+    }
+  ]
+}

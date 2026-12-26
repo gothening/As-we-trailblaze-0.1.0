@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "minecraft:villager",
+          "nbt": "{VillagerData:{profession:\"kaleidoscope_cookery:chef\"}}"
+        },
+        "item": {
+          "items": "kaleidoscope_cookery:stuffed_dough_food",
+          "count": 3
+        }
+      }
+    }
+  }
+}

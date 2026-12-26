@@ -1,0 +1,56 @@
+{
+  "twilight_oak_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  },
+  "dark_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  },
+  "mining_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  },
+  "sorting_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  },
+  "canopy_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  },
+  "transformation_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  },
+  "time_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  },
+  "aurora_slab": {
+    "hasModels": true,
+    "bottomModel": "twilightforest:block/aurora_slab",
+    "topModel": "twilightforest:block/aurora_slab",
+    "doubleModel": "twilightforest:block/aurora_slab_double"
+  },
+  "mangrove_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  }
+}

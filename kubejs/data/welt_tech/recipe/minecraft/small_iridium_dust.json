@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "welt_tech:small_iridium_dust" },
+    { "item": "welt_tech:small_iridium_dust" },
+    { "item": "welt_tech:small_iridium_dust" },
+    { "item": "welt_tech:small_iridium_dust" },
+    { "item": "welt_tech:small_iridium_dust" },
+    { "item": "welt_tech:small_iridium_dust" },
+    { "item": "welt_tech:small_iridium_dust" },
+    { "item": "welt_tech:small_iridium_dust" },
+    { "item": "welt_tech:small_iridium_dust" }
+  ],
+  "result": { "count": 1, "id": "moremekanismprocessing:dust_iridium" }
+}

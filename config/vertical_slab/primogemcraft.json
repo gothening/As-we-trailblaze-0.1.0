@@ -1,0 +1,50 @@
+{
+  "d_13": {
+    "hasModels": true,
+    "bottomModel": "primogemcraft:block/d_13",
+    "topModel": "primogemcraft:block/d_13_top",
+    "doubleModel": "primogemcraft:block/d_13_full"
+  },
+  "lianjiamolakuaibankuai": {
+    "hasModels": true,
+    "bottomModel": "primogemcraft:block/lianjiamolakuaibankuai",
+    "topModel": "primogemcraft:block/lianjiamolakuaibankuai_top",
+    "doubleModel": "primogemcraft:block/lianjiamolakuaibankuai_full"
+  },
+  "caomu_32": {
+    "hasModels": true,
+    "bottomModel": "primogemcraft:block/caomu_32",
+    "topModel": "primogemcraft:block/caomu_32_top",
+    "doubleModel": "primogemcraft:block/caomu_32_full"
+  },
+  "caomu_22": {
+    "hasModels": true,
+    "bottomModel": "primogemcraft:block/caomu_22",
+    "topModel": "primogemcraft:block/caomu_22_top",
+    "doubleModel": "primogemcraft:block/caomu_22_full"
+  },
+  "cangsangshizhuantaijie": {
+    "hasModels": true,
+    "bottomModel": "primogemcraft:block/cangsangshizhuantaijie",
+    "topModel": "primogemcraft:block/cangsangshizhuantaijie_top",
+    "doubleModel": "primogemcraft:block/cangsangshizhuantaijie_full"
+  },
+  "yiyishijieyuanmubanzhuan": {
+    "hasModels": true,
+    "bottomModel": "primogemcraft:block/yiyishijieyuanmubanzhuan",
+    "topModel": "primogemcraft:block/yiyishijieyuanmubanzhuan_top",
+    "doubleModel": "primogemcraft:block/yiyishijieyuanmubanzhuan_full"
+  },
+  "ceshi_mucaibao_slab": {
+    "hasModels": true,
+    "bottomModel": "primogemcraft:block/ceshi_mucaibao_slab",
+    "topModel": "primogemcraft:block/ceshi_mucaibao_slab_top",
+    "doubleModel": "primogemcraft:block/ceshi_mucaibao_slab_full"
+  },
+  "yishijiemuban_slab": {
+    "hasModels": true,
+    "bottomModel": "primogemcraft:block/yishijiemuban_slab",
+    "topModel": "primogemcraft:block/yishijiemuban_slab_top",
+    "doubleModel": "primogemcraft:block/yishijiemuban_slab_full"
+  }
+}

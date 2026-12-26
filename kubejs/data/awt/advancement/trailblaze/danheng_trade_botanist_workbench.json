@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "minecraft:villager",
+          "nbt": "{VillagerData:{profession:\"beautify:botanist\"}}"
+        },
+        "item": {
+          "items": "beautify:botanist_workbench",
+          "count": 1
+        }
+      }
+    }
+  }
+}

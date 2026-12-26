@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "mek",
+  "name": {
+    "translate": "collapsible_groups.group.mek",
+    "fallback": "Mek升级"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mek_ex:upgrade_capacity"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:upgrade_creative"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:upgrade_ionic_membrane"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:upgrade_stack"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:upgrade_stone_generator"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:upgrade_anchor"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:upgrade_chemical"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:upgrade_muffling"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:upgrade_filter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:upgrade_energy"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:upgrade_speed"
+      }
+    ]
+  }
+}

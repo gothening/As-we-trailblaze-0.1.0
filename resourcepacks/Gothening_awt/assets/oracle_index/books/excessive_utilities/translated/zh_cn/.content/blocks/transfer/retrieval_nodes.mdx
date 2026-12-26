@@ -1,0 +1,18 @@
+---
+title: 回收节点
+id: excessive_utilities:retrieval_nodes
+related_items: [excessive_utilities:item_retrieval_node, excessive_utilities:fluid_retrieval_node, excessive_utilities:energy_retrieval_node]
+icon: excessive_utilities:item_retrieval_node
+type: block
+---
+**回收节点**就像[传输节点](@excessive_utilities:transfer_nodes)的反向版本；它不是推，而是拉。
+
+它沿着[传输管道](@excessive_utilities:transfer_pipe)搜索，然后把找到的东西带回自己的缓冲区，再从缓冲区推入它所放置的方块。
+
+## 升级
+
+可以在相应的回收节点中安装[物品过滤器](@excessive_utilities:item_filter)或[流体过滤器](@excessive_utilities:fluid_filter)，以限制允许进入缓冲区的物品。
+
+[速度升级](@excessive_utilities:speed_upgrades)会增加回收节点每 tick 的工作次数。
+
+[堆叠升级](@excessive_utilities:stack_upgrade)会增加插入缓冲区的数量。

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_mw74tr",
+  "name": {
+    "translate": "collapsible_groups.group.group_mw74tr",
+    "fallback": "工厂安装器"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_tier_installer"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_tier_installer"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_tier_installer"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_tier_installer"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_tier_installer"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_tier_installer"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_tier_installer"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_tier_installer"
+      }
+    ]
+  }
+}

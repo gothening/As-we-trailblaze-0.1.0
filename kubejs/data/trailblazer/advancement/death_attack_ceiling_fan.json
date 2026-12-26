@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "refurbished_furniture:ceiling_fan"
+    },
+    "title": {
+      "text": "天旋地转"
+    },
+    "description": {
+      "text": "被旋转的吊扇持续伤害致死"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "death": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

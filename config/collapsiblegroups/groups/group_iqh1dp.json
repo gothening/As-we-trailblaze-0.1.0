@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_iqh1dp",
+  "name": {
+    "translate": "collapsible_groups.group.group_iqh1dp",
+    "fallback": "过载线缆"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_white"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_orange"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_magenta"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_yellow"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_lime"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_pink"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_gray"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_cyan"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_purple"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_blue"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_brown"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_green"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_red"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:overloaded_cable_black"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "附魔",
+  "stars": 3,
+  "base": 0.04,
+  "step": 0.02,
+  "effect": "enchanting_luck",
+  "params": {
+    "lapis_refund_chance": 0.1
+  }
+}

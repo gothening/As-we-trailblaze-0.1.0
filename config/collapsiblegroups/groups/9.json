@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "9",
+  "name": {
+    "translate": "collapsible_groups.group.9",
+    "fallback": "9级鸡"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:c_titanium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_unobtainium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_awakeneddraconium"
+      }
+    ]
+  }
+}

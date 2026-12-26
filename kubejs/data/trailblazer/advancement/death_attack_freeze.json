@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:powder_snow_bucket"
+    },
+    "title": {
+      "text": "冻作片"
+    },
+    "description": {
+      "text": "因细雪冻结或冻结类魔法伤害而死亡"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "death": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

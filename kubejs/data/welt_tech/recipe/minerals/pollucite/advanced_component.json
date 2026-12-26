@@ -1,0 +1,24 @@
+{
+  "type": "oritech:assembler",
+  "ingredients": [
+    {
+      "item": "welt_tech:pollucite_concentrate"
+    },
+    {
+      "tag": "c:plates/plastic"
+    },
+    {
+      "item": "oritech:fluxite"
+    },
+    {
+      "tag": "c:ingots/electrum"
+    }
+  ],
+  "results": [
+    {
+      "count": 1,
+      "id": "oritech:processing_unit"
+    }
+  ],
+  "time": 120
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_ax9qza",
+  "name": {
+    "translate": "collapsible_groups.group.group_ax9qza",
+    "fallback": "压射工厂"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_injecting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_injecting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_injecting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_injecting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_injecting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_injecting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_injecting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_injecting_factory"
+      }
+    ]
+  }
+}

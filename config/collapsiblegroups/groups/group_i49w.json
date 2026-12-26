@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "group_i49w",
+  "name": {
+    "translate": "collapsible_groups.group.group_i49w",
+    "fallback": "木桌"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "refurbished_furniture:oak_table"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:spruce_table"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:birch_table"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:jungle_table"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:acacia_table"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:dark_oak_table"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:mangrove_table"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cherry_table"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:crimson_table"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:warped_table"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:oak_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:spruce_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:birch_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:jungle_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:dark_oak_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:mangrove_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:cherry_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:acacia_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:crimson_desk"
+      },
+      {
+        "type": "item",
+        "id": "refurbished_furniture:warped_desk"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:porcelain_inlaid_table"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:small_table"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:small_ebony_table"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:large_table"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:long_table"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:table"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:rose_table"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:garden_table"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blueberry_lemon_table"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:star_table"
+      }
+    ]
+  }
+}

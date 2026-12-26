@@ -1,0 +1,50 @@
+#Enable Basic Tier Machines
+#Whether to register Basic tier (LV cable) MEK machines for MI.
+[enableBasicMachines]
+	enableBasicMachines = true
+
+#Enable Advanced Tier Machines
+#Whether to register Advanced tier (MV cable) MEK machines for MI.
+[enableAdvancedMachines]
+	enableAdvancedMachines = true
+
+#Enable Elite Tier Machines
+#Whether to register Elite tier (HV cable) MEK machines for MI.
+[enableEliteMachines]
+	enableEliteMachines = true
+
+#Enable Ultimate Tier Machines
+#Whether to register Ultimate tier (EV cable) MEK machines for MI.
+[enableUltimateMachines]
+	enableUltimateMachines = true
+
+#Chemical Machines
+#Register chemical hatches and chemical processors when Mekanism integration is enabled.
+[mekanism]
+	enableMekanismIntegration = true
+	enableMekanismExtrasCompatibility = false
+	enableChemicalMachines = true
+
+#Energy Conversion
+#Override MI Forge Energy per EU; zero follows the MI server configuration.
+[energy]
+	# Default: 0
+	# Range: > 0
+	forgeEnergyPerEuOverride = 0
+
+#Enable Multi-Slot Fluid Hatches
+#Whether to enable multi-slot fluid input/output hatches for all tiers.
+[enableMultiSlotFluidHatches]
+	enableMultiSlotFluidHatches = true
+
+#Enable Parallel Control Hatches
+#Whether to enable parallel control hatches for MI multiblocks.
+[enableParallelHatches]
+	enableParallelHatches = true
+
+#Maximum Parallel Count
+#Maximum parallel processing count for Ultimate tier parallel control hatch.
+[maxParallelCount]
+	# Default: 512
+	# Range: > 1
+	maxParallelCount = 512

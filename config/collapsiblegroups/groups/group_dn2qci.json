@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_dn2qci",
+  "name": {
+    "translate": "collapsible_groups.group.group_dn2qci",
+    "fallback": "染色灯串"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_white"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_gray"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_black"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_brown"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_red"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_orange"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_yellow"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_lime"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_green"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_cyan"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_blue"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_purple"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_magenta"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:string_lights_pink"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:red_bed"
+    },
+    "title": {
+      "text": "同床异梦"
+    },
+    "description": {
+      "text": "在不该睡觉的地方，也要试着睡个好觉"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "wrong_dim_bed": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "id": "group_medb",
+  "name": {
+    "translate": "collapsible_groups.group.group_medb",
+    "fallback": "羊肉"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepblood"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawdicedsheepmeat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepface"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepfat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepeye"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepstomach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepliver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepintestine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepkidney"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepheart"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepsparerib"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepspine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepfeet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sheepbread"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheeptail"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookeddicedsheepmeat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepface"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepeye"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheeptail"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepstomach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepliver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepintestine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepkidney"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepheart"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepsparerlip"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepspine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepfeet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsheepoffal"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedsheepfat"
+      }
+    ]
+  }
+}

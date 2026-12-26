@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_nawa9",
+  "name": {
+    "translate": "collapsible_groups.group.group_nawa9",
+    "fallback": "高脚凳"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:white_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:light_gray_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:gray_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:brown_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:red_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:yellow_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:lime_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:green_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:cyan_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:light_blue_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:blue_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:purple_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:magenta_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:pink_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:orange_bar_stool"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:black_bar_stool"
+      }
+    ]
+  }
+}

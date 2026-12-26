@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:dissolution",
+  "item_input": {
+    "item": "elementarium:raw_celestine",
+    "count": 1
+  },
+  "chemical_input": {
+    "chemical": "mekanism:sulfuric_acid",
+    "amount": 100
+  },
+  "output": {
+    "id": "welt_tech:dirty_strontium",
+    "amount": 1000
+  },
+  "per_tick_usage": false
+}

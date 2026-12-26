@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "naturalist:hedgehog_spawn_egg"
+    },
+    "title": {
+      "text": "刺猬快递，签收失败"
+    },
+    "description": {
+      "text": "被投掷的刺猬撞击致死"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "death": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

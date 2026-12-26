@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "4",
+  "name": {
+    "translate": "collapsible_groups.group.4",
+    "fallback": "4级鸡"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:c_platinum"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_obsidian"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_slime"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_tin"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_zinc"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_blazerod"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_blazepowder"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_signalum"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_silicon"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_electrum"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_diamond"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_amber"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_salt"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_magmaslime"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_prismarineshard"
+      }
+    ]
+  }
+}

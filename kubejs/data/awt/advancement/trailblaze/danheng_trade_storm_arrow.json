@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "minecraft:villager",
+          "nbt": "{VillagerData:{profession:\"minecraft:fletcher\"}}"
+        },
+        "item": {
+          "items": "l2archery:storm_arrow",
+          "count": 4
+        }
+      }
+    }
+  }
+}

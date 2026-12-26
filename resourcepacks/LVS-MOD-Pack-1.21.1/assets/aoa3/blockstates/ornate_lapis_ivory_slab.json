@@ -1,0 +1,67 @@
+{
+  "variants": {
+    "vanilla_mode=false,type=double": {
+      "model": "aoa3:block/ornate_lapis_ivory",
+      "uvlock": true
+    },
+    "vanilla_mode=true,type=double": {
+      "model": "aoa3:block/ornate_lapis_ivory",
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=east,type=top": {
+      "model": "aoa3:block/ornate_lapis_ivory_slab",
+      "x": 90,
+      "y": 270,
+      "uvlock": true
+    },
+    "vanilla_mode=true,type=bottom": {
+      "model": "aoa3:block/ornate_lapis_ivory_slab",
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=west,type=top": {
+      "model": "aoa3:block/ornate_lapis_ivory_slab",
+      "x": 90,
+      "y": 90,
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=north,type=top": {
+      "model": "aoa3:block/ornate_lapis_ivory_slab",
+      "x": 90,
+      "y": 180,
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=south,type=top": {
+      "model": "aoa3:block/ornate_lapis_ivory_slab",
+      "x": 90,
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=east,type=bottom": {
+      "model": "aoa3:block/ornate_lapis_ivory_slab",
+      "x": 90,
+      "y": 270,
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=south,type=bottom": {
+      "model": "aoa3:block/ornate_lapis_ivory_slab",
+      "x": 90,
+      "uvlock": true
+    },
+    "vanilla_mode=true,type=top": {
+      "model": "aoa3:block/ornate_lapis_ivory_slab_top",
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=west,type=bottom": {
+      "model": "aoa3:block/ornate_lapis_ivory_slab",
+      "x": 90,
+      "y": 90,
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=north,type=bottom": {
+      "model": "aoa3:block/ornate_lapis_ivory_slab",
+      "x": 90,
+      "y": 180,
+      "uvlock": true
+    }
+  },
+  "is_mod_pack": true
+}

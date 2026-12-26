@@ -1,0 +1,18 @@
+{
+  "type": "oritech:foundry",
+  "ingredients": [
+    {
+      "item": "moremekanismprocessing:dust_magnesium"
+    },
+    {
+      "item": "moremekanismprocessing:dust_magnesium"
+    }
+  ],
+  "results": [
+    {
+      "id": "elementarium:magnesium_ingot",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

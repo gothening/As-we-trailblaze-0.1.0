@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "id": "1",
+  "name": {
+    "translate": "collapsible_groups.group.1",
+    "fallback": "1级鸡"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:c_soulsand"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_ink"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_bonemeal"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_bone"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_flint"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_red"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_yellow"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_white"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_green"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_tuff"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_vanilla"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_blue"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_quartz"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_sprucewood"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_wool"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_stone"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_diorite"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_honeycomb"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_junglewood"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_acaciawood"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_darkoak"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_netherbrick"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_feather"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_queenslime"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_oakwood"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_birchwood"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_andesite"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_granit"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_gravel"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_sand"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_cobble"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_black"
+      }
+    ]
+  }
+}

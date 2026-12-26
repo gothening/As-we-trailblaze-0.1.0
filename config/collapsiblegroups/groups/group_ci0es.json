@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "id": "group_ci0es",
+  "name": {
+    "translate": "collapsible_groups.group.group_ci0es",
+    "fallback": "冰淇淋"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:apricoticecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:bananaicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:blueberryicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:carambolaicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cherryicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:chocolateicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:coconuticecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetmelonicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetberryicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:strawberryicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pomegranateicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:plumicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pineappleicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pearicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pawpawicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orangeicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:nectarineicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mulberryicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:milkicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangosteenicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangoicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lycheeicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:loquaticecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lemonicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:kiwifruiticecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:honeypeachicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:hawthornicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:hamimelonicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greenplumicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greengrapeicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:grapeicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:durianicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:dragonfruiticecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:coffeeicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:tangerineicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:watermelonicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:winterjujubeicecream"
+      },
+      {
+        "type": "item",
+        "id": "moderndelight:ice_cream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:appleicecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:pomelo_icecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:guava_icecream"
+      }
+    ]
+  }
+}

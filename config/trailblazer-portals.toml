@@ -1,0 +1,11 @@
+[customNetherPortals]
+	enabled = true
+	# Default: 64
+	# Range: 1 ~ 256
+	maxWidth = 64
+	# Default: 64
+	# Range: 1 ~ 256
+	maxHeight = 64
+	# Default: 4096
+	# Range: 1 ~ 16384
+	maxArea = 4096

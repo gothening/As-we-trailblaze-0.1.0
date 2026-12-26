@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "id": "group_jmq6",
+  "name": {
+    "translate": "collapsible_groups.group.group_jmq6",
+    "fallback": "烤串"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_grilling:secret_skewer",
+            "components": {
+              "minecraft:custom_data": {
+                "SkewerIngredients": [
+                  "minecraft:apple",
+                  "kaleidoscope_grilling:beef_chunks",
+                  "minecraft:brown_mushroom"
+                ],
+                "SkewerModelVariants": [
+                  4,
+                  8,
+                  6
+                ],
+                "CreativeSkewerPreview": 1
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_beef_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_pork_belly_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_chicken_skin_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_mid_wing_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_squid_tentacle_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_fish_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_sweet_potato_sheet_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_potato_slice_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_caterpillar_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_mushroom_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_bun_slice_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_ender_pearl_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_meatball_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_slime_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_meat_and_bone_skewer"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_grilling:mysterious_skewer",
+            "components": {
+              "minecraft:custom_data": {
+                "FailedSkewerSource": "custom",
+                "SkewerModelVariants": [
+                  4,
+                  8,
+                  6
+                ],
+                "Cooked": 1,
+                "SkewerIngredients": [
+                  "minecraft:apple",
+                  "kaleidoscope_grilling:beef_chunks",
+                  "minecraft:brown_mushroom"
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:ordinary_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_golden_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_lamb_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_gluten_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_fried_egg_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_meat_and_bone_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_slime_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_meatball_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_ender_pearl_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_bun_slice_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_mushroom_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_caterpillar_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_potato_slice_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_sweet_potato_sheet_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_fish_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_mid_wing_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_pork_belly_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_beef_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_golden_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_lamb_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_gluten_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:raw_fried_egg_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_squid_tentacle_skewer"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:grilled_chicken_skin_skewer"
+      }
+    ]
+  }
+}

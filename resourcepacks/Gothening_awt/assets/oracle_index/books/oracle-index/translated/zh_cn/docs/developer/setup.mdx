@@ -1,0 +1,62 @@
+---
+title: 游戏内模组视图配置
+---
+
+本页面向希望让自己的 Wiki 能通过神谕索引模组访问的开发者。
+
+## 项目配置
+1. 按 moddedmc.wiki 的说明，照常创建你的 Wiki 目录 / 内容布局。
+2. 确保你的 _meta.json 文件为**所有**内容都写了条目。神谕索引使用 meta.json 文件来构建
+导航栏。
+3. 把整个 Wiki 复制到模组的 resources 目录。这一步可以自动化，见[自动 Gradle 同步](../developer/gradle_task)。正确路径是："resources/assets/oracle_index/books/你的模组ID/"。
+5. 神谕索引会自动加载你模组的资源。
+
+最终的目录树应该长这样：
+
+<center>
+<ModAsset location="oracle-index:folder_layout" width={600} />
+</center>
+
+没有热重载。请使用 moddedmc.wiki 的实时预览来创作 Wiki 内容。不过重新加载资源会在游戏内刷新内容。
+
+游戏内 Wiki 资源也可以通过资源包添加（资源包也可以放在模组里）。想看如何配置，可以参考 oritech 仓库。
+
+### 限制
+神谕索引只带一个简易的 Markdown 解析器，这意味着大部分 HTML 标签都不被支持。
+大多数 Markdown 特性，比如标题、加粗、斜体、页面间链接等，都受支持。部分 moddedmc 专有的 HTML 标签，例如 "ModAsset"、"Callout" 或 "CraftingRecipe"，
+也受支持。不支持的 HTML 标签会被
+忽略，完全不会显示。
+
+如果你想使用其他 HTML 标签，欢迎提 PR。
+
+如果某个 `<ModAsset>`（或物品资源）图像对应到游戏内已存在的物品，就会直接显示真正的游戏内物品（或方块物品）。这意味着你不需要自己提供物品的渲染贴图。
+所有图像都应放在 ".assets/modid/" 文件夹，而不是 ".assets/item/modid" 子文件夹。内容型 Wiki 的物品属性会
+直接从游戏内注册表收集，而不是使用预定义的 json 文件。
+
+如果段落里有你不想在游戏内 Wiki 里显示的内容（例如表格或其他不支持的元件），可以把该段落包进这样的 div：
+`<div onlineOnly="true" >`
+
+### 物品链接
+神谕索引额外增加了一个功能：为 Wiki 页面关联相关物品。做法是在 mdx frontmatter 里新增参数："related_items"，它是一个
+游戏内物品 ID 数组。看起来像这样：
+```
+---
+title: 发电机
+icon: oritech:basic_generator_block
+related_items: [oritech:basic_generator_block, oritech:bio_generator_block, oritech:lava_generator_block, oritech:fuel_generator_block, oritech:big_solar_panel_block]
+---
+这里写你的内容。
+```
+
+这些链接会为内容型 Wiki 条目自动生成。
+
+### 自定义书本 / 打开界面
+神谕索引默认不附带任何指南书。不过在你的模组里，你可以很轻松地新增一个书本物品，并在使用时打开想要的界面。
+你也可以通过其他方式打开这本书，例如另一个界面里的按钮。
+
+在客户端调用下面这段代码：
+```
+// 这里的 Oritech 是 wiki 名称。
+// 第二个参数是要打开的条目。命名空间始终是 "oracle_index"
+OracleClient.openScreen("oritech", "oracle_index:books/oritech/intro.mdx");
+```

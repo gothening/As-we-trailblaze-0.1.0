@@ -1,0 +1,35 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:blue_ice"
+    },
+    "title": {
+      "text": "冰冰冰"
+    },
+    "description": {
+      "text": "冰冰冰"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "ice": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:ice"
+          },
+          {
+            "items": "minecraft:packed_ice"
+          },
+          {
+            "items": "minecraft:blue_ice"
+          }
+        ]
+      }
+    }
+  }
+}

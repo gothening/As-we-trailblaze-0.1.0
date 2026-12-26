@@ -1,0 +1,641 @@
+{
+  "schema_version": 1,
+  "id": "group_esfd",
+  "name": {
+    "translate": "collapsible_groups.group.group_esfd",
+    "fallback": "原木"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_stem"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_hyphae"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_stem"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_hyphae"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_log"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:stripped_murublight_stem"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_stem"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:stripped_celestial_hyphae"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_hyphae"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:stripped_celestial_stem"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_stem"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:stripped_veiled_wood"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_wood"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:stripped_veiled_log"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_log"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_log_2"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_log_1"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_log_0"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_log"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:demonic_log"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_log_2"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_log_1"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_log_0"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_wood"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_hyphae"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:stripped_murublight_hyphae"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:magical_wood"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:solarwood_log"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orchard_heartwood_log"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:stonebark_log"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_wood"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_wood"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_wood"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_log"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_log"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_wood"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_log"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_wood"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:stripped_the_another_world_log"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:ambrosial_arbor_log"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:ambrosial_arbor_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:achony_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:achony_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunide_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunide_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:iro_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:iro_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_purpling_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_purpling_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_flashing_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_flashing_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_eyes_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_eyes_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_eye_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:eyeball_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:eyeball_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dawn_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dawn_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:churry_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:churry_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blood_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blood_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shadow_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shadow_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyre_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyre_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:toxic_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_wood"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:vineheart_timber_log"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:the_another_world_log"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:the_another_world_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:toxic_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_spruce_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_birch_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_jungle_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_acacia_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_dark_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_vangrove_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_cherry_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_twilight_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_canopy_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_mangrove_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_time_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_dark_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_spruce_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_birch_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_jungle_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_acacia_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_dark_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_mangrove_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_transformation_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_cherry_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_ancient_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_azalea_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:giant_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_sorting_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:hollow_blossom_log"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:pepper_log"
+      },
+      {
+        "type": "item",
+        "id": "spawn:date_log"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_wood"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_wood"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_wood"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_wood"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_wood"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:rotten_wood"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": {
+      "text": "战意奔涌"
+    },
+    "description": {
+      "text": "击杀第一只生物时，战意开始奔涌。"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "first_kill": {
+      "trigger": "minecraft:player_killed_entity"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "badmobs.configuration.allowConversions": "转化",
+  "badmobs.configuration.allowNormalSpawning": "正常生成",
+  "badmobs.configuration.allowSpawnEggs": "刷怪蛋",
+  "badmobs.configuration.allowSpawners": "刷怪笼"
+}

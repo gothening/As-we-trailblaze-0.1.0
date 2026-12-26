@@ -1,0 +1,15 @@
+{
+  "display_name": "流光定影",
+  "probabilities": {
+    "blue": 0.926,
+    "purple": 0.066,
+    "gold": 0.008
+  },
+  "tables": {
+    "blue": "trailblazer:gacha/light_cone_event_warp/blue",
+    "purple": "trailblazer:gacha/light_cone_event_warp/purple",
+    "gold": "trailblazer:gacha/light_cone_event_warp/gold"
+  },
+  "dependency": "",
+  "featured": "trailblazer:once_upon_a_time"
+}

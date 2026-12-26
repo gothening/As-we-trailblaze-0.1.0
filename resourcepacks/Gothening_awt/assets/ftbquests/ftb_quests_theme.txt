@@ -1,0 +1,66 @@
+# As We Trailblaze - Trailblaze Archives v2.0
+# Minecraft 1.21.1 / FTB Quests 2101.1.x
+[*]
+extra_quest_shapes: awt_diamond,awt_hexagon,awt_circle
+background: awt:textures/gui/quest_theme/archive_background.png
+chapter_panel_background: color:#EE202832; border=#405F6974
+key_reference_background: color:#EE202832; border=#405F6974
+selected_chapter_highlight_1: #50D8C39A
+selected_chapter_highlight_2: #28EAE7DF
+
+text_color: #FFEAE7DF
+hover_text_color: #FFFFE5B6
+disabled_text_color: #FF9299A2
+widget_border: #666F7B89
+widget_background: #46202A37
+button: hollow_rectangle:{{widget_border}}
+disabled_button: hollow_rectangle:#40515761
+hover_button: color:#403D4B5C; border=#BBD8C39A
+context_menu: color:#F5232B36; border=#887F8B98
+scroll_bar_background: color:#40202A37
+scroll_bar: color:#A695A2B0
+
+hidden_icon: awt:textures/gui/quest_theme/hidden.png
+lock_icon: awt:textures/gui/quest_theme/lock.png
+check_icon: awt:textures/gui/quest_theme/check.png
+
+# Quest details and native task/reward controls
+full_screen_quest: 0
+quest_view_background: color:#EB292E36; border=#807A838E
+quest_view_border: #587A838E
+quest_view_title: #FFF5F0E6
+tasks_text_color: #FFB9D9E2
+rewards_text_color: #FFD8C39A
+
+# Node state colors (AARRGGBB)
+quest_started_color: #FFEAE7DF
+quest_not_started_color: #FF79B9CA
+quest_completed_color: #FFA2BCA5
+quest_locked_color: #FF515761
+
+# Custom orbit line; reduced thickness and quiet default state.
+dependency_line_texture: awt:textures/gui/quest_theme/orbit_line.png
+dependency_line_thickness: 0.12D
+dependency_line_selected_speed: 0.45D
+dependency_line_unselected_speed: 0.0D
+dependency_line_uncompleted_color: #A087A0B3
+dependency_line_completed_color: #D0A2BCA5
+dependency_line_unavailable_color: #807A8796
+dependency_line_requires_color: #FFD8C39A
+dependency_line_required_for_color: #FFEAE7DF
+
+# Optional quest tags. Apply only to actual matching quests after inspection.
+[#awt_main]
+quest_not_started_color: #FFD8C39A
+
+[#awt_exploration]
+quest_not_started_color: #FF79B9CA
+
+[#awt_technology]
+quest_not_started_color: #FF95AFCF
+
+[#awt_adventure]
+quest_not_started_color: #FFAEA3D3
+
+[#awt_life]
+quest_not_started_color: #FFB6C58E

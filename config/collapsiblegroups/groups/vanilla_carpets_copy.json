@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_carpets_copy",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_carpets_copy",
+    "fallback": "地毯"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:yellow_carpet",
+    "minecraft:purple_carpet"
+  ],
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "tag": "minecraft:wool_carpets"
+      },
+      {
+        "type": "item",
+        "namespace": "minecraft"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "group_6r2t3s",
+  "name": {
+    "translate": "collapsible_groups.group.group_6r2t3s",
+    "fallback": "气体化合物"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chemlib:acetylene"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ammonia"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ammonium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:butane"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:carbon_dioxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:carbon_monoxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ethane"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ethylene"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hydrogen_sulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:methane"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nitric_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nitrogen_dioxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:propane"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sulfur_dioxide"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "group_dhx6wc",
+  "name": {
+    "translate": "collapsible_groups.group.group_dhx6wc",
+    "fallback": "柔彩木板"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_white_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_yellow_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_orange_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_red_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_magenta_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_pink_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_purple_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_light_blue_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_blue_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_green_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_lime_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_cyan_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_stars_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_beach_wood"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pastel_primary_wood"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "resource": "tomato",
+  "canonical": "flavor_immersed_daily:tomato",
+  "aliases": {
+    "kaleidoscope_cookery:tomato": {
+      "state": "REDIRECTED",
+      "hidden": true,
+      "source": "canonical_items/tomato.json"
+    }
+  }
+}

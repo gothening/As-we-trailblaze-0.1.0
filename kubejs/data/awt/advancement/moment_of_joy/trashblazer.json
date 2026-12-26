@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "primogemcraft:trash_can"
+    },
+    "title": {
+      "text": "垃圾啊，我已归来"
+    },
+    "description": {
+      "text": "打开 50 个野外的垃圾桶。"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "open_trash": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

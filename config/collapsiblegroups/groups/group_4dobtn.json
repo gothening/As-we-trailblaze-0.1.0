@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "id": "group_4dobtn",
+  "name": {
+    "translate": "collapsible_groups.group.group_4dobtn",
+    "fallback": "金属元素板材"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chemlib:uranium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:protactinium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thorium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:actinium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:radium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:francium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:polonium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:bismuth_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thallium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gold_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:platinum_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:palladium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:silver_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:indium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tin_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lanthanum_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cerium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:praseodymium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:neodymium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:samarium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:europium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gadolinium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:terbium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:dysprosium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:holmium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:erbium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thulium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ytterbium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lutetium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hafnium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tantalum_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tungsten_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhenium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:osmium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ruthenium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhodium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iridium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:molybdenum_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:niobium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zirconium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:yttrium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gallium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chromium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:vanadium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:titanium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:scandium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_plate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_plate"
+      }
+    ]
+  }
+}

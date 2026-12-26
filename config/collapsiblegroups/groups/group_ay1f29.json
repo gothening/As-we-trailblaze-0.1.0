@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "group_ay1f29",
+  "name": {
+    "translate": "collapsible_groups.group.group_ay1f29",
+    "fallback": "挑战关卡"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "gateways:gate_pearl"
+  }
+}

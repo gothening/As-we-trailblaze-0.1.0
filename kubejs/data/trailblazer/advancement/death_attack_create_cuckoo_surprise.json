@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "create:cuckoo_clock"
+    },
+    "title": {
+      "text": "准点报时"
+    },
+    "description": {
+      "text": "被爆炸型布谷鸟闹钟炸死"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "death": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "display": {
+    "description": {
+      "translate": "nomansland.advancements.ignite_flammable_enemy.description"
+    },
+    "icon": {
+      "id": "nomansland:resin_oil_bottle"
+    },
+    "title": {
+      "translate": "nomansland.advancements.ignite_flammable_enemy.title"
+    }
+  },
+  "parent": "awt:eager_for_battle/root",
+  "criteria": {
+    "ignite_flammable_entity": {
+      "trigger": "nomansland:ignite_flammable_entity"
+    }
+  }
+}

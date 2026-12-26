@@ -1,0 +1,55 @@
+{
+  "flour": [
+    "flour",
+    "wheat_flour",
+    "wheatflour",
+    "fine_flour"
+  ],
+  "dough": [
+    "dough",
+    "wheat_dough",
+    "raw_dough",
+    "flourpaste"
+  ],
+  "breadcrumb": [
+    "breadcrumb",
+    "bread_crumb",
+    "crumbs"
+  ],
+  "sugar": [
+    "sugar"
+  ],
+  "syrup": [
+    "syrup"
+  ],
+  "salt": [
+    "salt"
+  ],
+  "milk": [
+    "milk"
+  ],
+  "cream": [
+    "cream"
+  ],
+  "butter": [
+    "butter"
+  ],
+  "cheese": [
+    "cheese"
+  ],
+  "juice": [
+    "juice"
+  ],
+  "coffee": [
+    "coffee"
+  ],
+  "tea": [
+    "tea"
+  ],
+  "oil": [
+    "oil"
+  ],
+  "sauce": [
+    "sauce"
+  ]
+}

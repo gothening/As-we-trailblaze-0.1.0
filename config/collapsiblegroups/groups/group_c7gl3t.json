@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_c7gl3t",
+  "name": {
+    "translate": "collapsible_groups.group.group_c7gl3t",
+    "fallback": "富集物质"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism_extras:enriched_spectrum"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:enriched_shining"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:enriched_thermonuclear"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:enriched_radiance"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:enriched_lead"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:enriched_osmium"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:enriched_silver"
+      },
+      {
+        "type": "item",
+        "id": "avaritia_integration:enriched_neutron"
+      },
+      {
+        "type": "item",
+        "id": "avaritia_integration:enriched_infinity"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:enriched_iron"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:enriched_tin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:enriched_gold"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:enriched_refined_obsidian"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:enriched_diamond"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:enriched_redstone"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:enriched_carbon"
+      }
+    ]
+  }
+}

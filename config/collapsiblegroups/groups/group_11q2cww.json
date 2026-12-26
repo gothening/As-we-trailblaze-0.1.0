@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_11q2cww",
+  "name": {
+    "translate": "collapsible_groups.group.group_11q2cww",
+    "fallback": "货币战争简易装备"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:roller_skates"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:folding_knife"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:peace_pistol"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:lucky_star"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:flower_of_life"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:mass_production_armor"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:ethereal_drill"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:photon_battery"
+      }
+    ]
+  }
+}

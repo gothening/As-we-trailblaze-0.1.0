@@ -1,0 +1,103 @@
+# Default: 16.0
+# Range: 0.1 ~ 100.0
+zipline_speed_blocks_per_second = 16.0
+# Default: 25
+# Range: 0 ~ 100
+capturing_radiance_chance = 25
+# Default: 90
+# Range: 1 ~ 1000
+weapon_max_level = 90
+# Default: 10
+# Range: 0 ~ 1000
+weapon_max_level_bonus = 10
+# Default: 10
+# Range: 1 ~ 100000
+weapon_level_xp_base = 10
+# Default: 6
+# Range: 0 ~ 100
+weapon_level_xp_growth = 6
+# Default: 9
+# Range: 0 ~ 1000
+weapon_damage_multiplier = 9
+# Default: 20
+# Range: 1 ~ 100000
+enhancement_ore_xp = 20
+# Default: 100
+# Range: 1 ~ 100000
+fine_enhancement_ore_xp = 100
+# Default: 500
+# Range: 1 ~ 100000
+mystic_enhancement_ore_xp = 500
+# Default: 1
+# Range: 0 ~ 100
+event_drop_chance = 1
+# Default: 5
+# Range: 0 ~ 1000
+event_world_limit = 5
+# Default: 6000
+# Range: 20 ~ 240000
+event_recovery_ticks = 6000
+# Default: 6000
+# Range: 100 ~ 240000
+event_entity_lifetime = 6000
+# Default: 20
+# Range: 0 ~ 1200
+event_drop_cooldown = 20
+# Default: 3600
+# Range: 100 ~ 240000
+event_challenge_ticks = 3600
+# Default: 25
+# Range: 0 ~ 100
+abundance_chance = 25
+# Default: 1
+# Range: 0 ~ 100
+blight_zombie_chance = 1
+# Default: 256
+# Range: 0 ~ 100000
+mara_health_threshold = 256
+#Per-level weapon experience requirement, entry N is the experience needed to go from level N to level N + 1.
+#Leave it empty to derive every entry from weapon_level_xp_base and weapon_level_xp_growth.
+weapon_level_xp_requirements = []
+#GenshinCraft only. Ratio the max-health-to-attack conversion of Staff of Homa and Primordial Jade Cutter is multiplied with;
+#without GenshinCraft the weapons use the ratio their description shows.
+# Default: 0.025
+# Range: 0.0 ~ 1000.0
+genshincraft_health_conversion_scale = 0.025
+#GenshinCraft only. Regeneration and wither level Splendor of Tranquil Waters applies per refinement layer.
+# Default: 32
+# Range: 0 ~ 1000
+genshincraft_regeneration_scale = 32
+#GenshinCraft only. Health Cleansing Bubble restores per tick.
+# Default: 20
+# Range: 0 ~ 100000
+genshincraft_bubble_heal = 20
+#GenshinCraft only. Damage Persistent Freeze deals every 10 ticks per amplifier.
+# Default: 25
+# Range: 0 ~ 1000
+genshincraft_freeze_damage_scale = 25
+#GenshinCraft only. Weakness level the geo form of Philosophies of Prosperity applies;
+#without GenshinCraft the weapon applies the level its description shows.
+# Default: 5.0
+# Range: 0.0 ~ 1000.0
+genshincraft_geo_weakness_amplifier = 5.0
+# Default: 1.0
+# Range: 0.0 ~ 1000.0
+anemo_damage_multiplier = 1.0
+# Default: 1.0
+# Range: 0.0 ~ 1000.0
+geo_damage_multiplier = 1.0
+# Default: 1.0
+# Range: 0.0 ~ 1000.0
+electro_damage_multiplier = 1.0
+# Default: 1.0
+# Range: 0.0 ~ 1000.0
+dendro_damage_multiplier = 1.0
+# Default: 1.0
+# Range: 0.0 ~ 1000.0
+hydro_damage_multiplier = 1.0
+# Default: 1.0
+# Range: 0.0 ~ 1000.0
+pyro_damage_multiplier = 1.0
+# Default: 1.0
+# Range: 0.0 ~ 1000.0
+cryo_damage_multiplier = 1.0

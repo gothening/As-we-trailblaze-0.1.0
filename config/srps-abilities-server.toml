@@ -1,0 +1,40 @@
+#Path Simulation · Ability Node Settings
+[abilityNodes]
+	#Maximum nodes per Path graph. Lowering this setting preserves existing nodes but prevents adding more while over the limit.
+	# Default: 48
+	# Range: 1 ~ 256
+	nodeLimit = 48
+	#Maximum connections per Path graph. Lowering this setting preserves existing connections but prevents adding more while over the limit.
+	# Default: 64
+	# Range: 1 ~ 512
+	edgeLimit = 64
+	#Extra node cost percentage for poor affinity. 30 means +30%; 0 disables it.
+	# Default: 30.0
+	# Range: 0.0 ~ 1000.0
+	affinityMismatchPercent = 30.0
+	#Extra node cost percentage for conflicting affinity. 80 means +80%; 0 disables it.
+	# Default: 80.0
+	# Range: 0.0 ~ 1000.0
+	affinityConflictPercent = 80.0
+	#The first interface opens at level 20 with up to 12 capacity. Later interfaces start at 0. Lowering the limit refunds excess purchases.
+	# Default: 30
+	# Range: 1 ~ 1000
+	interfaceCapacityLimit = 30
+	#Extra cost for the first action strength increase from 100% to 120%. Each later increase costs 1.6 times the previous increase. Tier 5 is 100%. Affinity multipliers do not apply to this extra cost.
+	# Default: 0.5
+	# Range: 0.0 ~ 1000.0
+	skillTierExtraCost = 0.5
+
+[amberCluster]
+	# Default: 8
+	# Range: 1 ~ 64
+	blocksPerHit = 8
+	# Default: 12
+	# Range: 0 ~ 64
+	refreshRadius = 12
+	# Default: 3
+	# Range: 1 ~ 10
+	lifetimeSeconds = 3
+	# Default: 512
+	# Range: 1 ~ 4096
+	searchLimit = 512

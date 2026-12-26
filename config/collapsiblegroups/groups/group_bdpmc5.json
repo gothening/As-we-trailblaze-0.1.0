@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_bdpmc5",
+  "name": {
+    "translate": "collapsible_groups.group.group_bdpmc5",
+    "fallback": "回收工厂"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekmm:basic_recycling_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:advanced_recycling_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:elite_recycling_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:ultimate_recycling_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_recycling_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_recycling_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_recycling_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_recycling_factory"
+      }
+    ]
+  }
+}

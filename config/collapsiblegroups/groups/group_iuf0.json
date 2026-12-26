@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "group_iuf0",
+  "name": {
+    "translate": "collapsible_groups.group.group_iuf0",
+    "fallback": "母岩"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:budding_amethyst"
+      },
+      {
+        "type": "item",
+        "id": "ae2:flawless_budding_quartz"
+      },
+      {
+        "type": "item",
+        "id": "ae2:flawed_budding_quartz"
+      },
+      {
+        "type": "item",
+        "id": "ae2:chipped_budding_quartz"
+      },
+      {
+        "type": "item",
+        "id": "ae2:damaged_budding_quartz"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:entro_budding_fully"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:entro_budding_mostly"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:entro_budding_half"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:entro_budding_hardly"
+      },
+      {
+        "type": "item",
+        "id": "extendedae_plus:lattra_budding_hardly"
+      },
+      {
+        "type": "item",
+        "id": "extendedae_plus:lattra_budding_half"
+      },
+      {
+        "type": "item",
+        "id": "extendedae_plus:lattra_budding_mostly"
+      },
+      {
+        "type": "item",
+        "id": "extendedae_plus:lattra_budding_fully"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:budding_quartzite"
+      }
+    ]
+  }
+}

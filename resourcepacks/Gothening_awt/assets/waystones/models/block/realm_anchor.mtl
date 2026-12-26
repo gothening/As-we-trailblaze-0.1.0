@@ -1,0 +1,27 @@
+# Generated materials for the refined Realm Anchor model.
+newmtl realm_anchor_base
+Ka 1.000000 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000 1.000000
+Ns 0.000000
+d 1.000000
+illum 1
+map_Kd waystones:block/realm_anchor
+
+newmtl realm_anchor_glow
+Ka 1.000000 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000 1.000000
+Ns 0.000000
+d 1.000000
+illum 1
+map_Kd waystones:block/realm_anchor_glow
+
+newmtl realm_anchor_core
+Ka 1.000000 1.000000 1.000000 1.000000
+Kd 1.000000 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000 1.000000
+Ns 0.000000
+d 1.000000
+illum 1
+map_Kd waystones:block/realm_anchor_core

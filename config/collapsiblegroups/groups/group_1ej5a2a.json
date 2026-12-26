@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "id": "group_1ej5a2a",
+  "name": {
+    "translate": "collapsible_groups.group.group_1ej5a2a",
+    "fallback": "元素单质粉末"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chemlib:lithium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:boron_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:carbon_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:silicon_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:phosphorus_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sulfur_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:scandium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:titanium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:vanadium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chromium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gallium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:germanium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:arsenic_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:selenium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:yttrium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zirconium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:niobium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:molybdenum_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ruthenium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhodium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:palladium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhenium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tungsten_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tantalum_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hafnium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lutetium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ytterbium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thulium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:erbium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:holmium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:dysprosium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:terbium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gadolinium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:europium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:samarium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:neodymium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:praseodymium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cerium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lanthanum_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iodine_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tellurium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:antimony_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tin_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:indium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:silver_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:osmium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iridium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:platinum_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gold_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thallium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:bismuth_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:polonium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:astatine_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:francium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:radium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:actinium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thorium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:protactinium_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:uranium_dust"
+      }
+    ]
+  }
+}

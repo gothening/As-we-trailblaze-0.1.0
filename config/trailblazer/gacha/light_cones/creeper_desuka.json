@@ -1,0 +1,10 @@
+{
+  "name": "Creeper?",
+  "stars": 4,
+  "base": 0.06,
+  "step": 0.03,
+  "effect": "creeper_slayer",
+  "params": {
+    "damage_bonus": 0.5
+  }
+}

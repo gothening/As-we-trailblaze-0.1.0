@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "id": "group_tm0",
+  "name": {
+    "translate": "collapsible_groups.group.group_tm0",
+    "fallback": "门"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_door"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_door"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_door"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_door"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_door"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:japanese_sliding_door"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:wooden_sliding_door"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_door"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_door"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:strophar_door"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:aeronos_door"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:steel_door"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:netherite_door"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:gold_door"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_door"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_door"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_door"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_door"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_door"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_door"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_door"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:demonic_door"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_door"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_door"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_door"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_door"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_door"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_door"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_door"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_door"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:iron_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_door"
+      },
+      {
+        "type": "item",
+        "id": "create:framed_glass_door"
+      },
+      {
+        "type": "item",
+        "id": "create:train_door"
+      },
+      {
+        "type": "item",
+        "id": "create:copper_door"
+      },
+      {
+        "type": "item",
+        "id": "create:brass_door"
+      },
+      {
+        "type": "item",
+        "id": "create:andesite_door"
+      },
+      {
+        "type": "item",
+        "id": "spawn:date_door"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_door"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_door"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_door"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_door"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_door"
+      }
+    ]
+  }
+}

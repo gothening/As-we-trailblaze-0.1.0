@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "input": {
+    "chemical": "welt_tech:clean_manganese",
+    "amount": 200
+  },
+  "output": {
+    "id": "elementarium:manganese_dust",
+    "count": 1
+  }
+}

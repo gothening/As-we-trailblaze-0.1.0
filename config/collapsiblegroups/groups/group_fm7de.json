@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "id": "group_fm7de",
+  "name": {
+    "translate": "collapsible_groups.group.group_fm7de",
+    "fallback": "木栅栏"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_fence"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:nether_brick_fence"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_fence"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_fence"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_fence"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_fence"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_fence"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_fence"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_fence"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_fence"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_wooden_fence"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:demonic_wooden_fence"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_wooden_fence"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_fence"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_fence"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_fence"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:solarwood_fence"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orchard_heartwood_fence"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:stonebark_fence"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:vineheart_timber_fence"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_fence"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_fence"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_fence"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_fence"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:rosewood_fence"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:yishijiemuzhalan"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:yishijiemuban_fence"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:d_14"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:ceshi_mucaibao_fence"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:caomo_23"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:caomu_33"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:xiumuzhalan"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:aeronos_fence"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:strophar_fence"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_fence"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_fence"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_fence"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:achony_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bloodwood_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:churry_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dawnwood_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hauntedwood_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irowood_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunide_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shadow_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyre_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:toxicwood_fence"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:twinklestone_fence"
+      },
+      {
+        "type": "item",
+        "id": "spawn:date_fence"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_fence"
+      },
+      {
+        "type": "item",
+        "id": "create_connected:copycat_fence"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_fence"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_fence"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_fence"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_fence"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:otherworld_wood_fence"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:dendro_core_planks_fence"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:monochrome_otherworld_planks_fence"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:blue_monochrome_otherworld_planks_fence"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:rotten_wood_fence"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:carved_wooden_railing"
+      }
+    ]
+  }
+}

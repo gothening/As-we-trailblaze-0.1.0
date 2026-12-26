@@ -1,0 +1,25 @@
+{
+  "type": "oritech:centrifuge_fluid",
+  "fluidInput": {
+    "fluid": "minecraft:water",
+    "amount": 250
+  },
+  "ingredients": [
+    {
+      "item": "welt_tech:lepidolite_dust"
+    }
+  ],
+  "results": [
+    {
+      "id": "oritech:quartz_dust",
+      "count": 1
+    }
+  ],
+  "fluidOutputs": [
+    {
+      "fluid": "welt_tech:lithium_concentrate_slurry",
+      "amount": 250
+    }
+  ],
+  "time": 120
+}

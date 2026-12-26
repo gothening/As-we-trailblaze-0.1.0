@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "group_4j93t0",
+  "name": {
+    "translate": "collapsible_groups.group.group_4j93t0",
+    "fallback": "机械加工合金"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "create:andesite_alloy"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:alloy_infused"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:alloy_reinforced"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:alloy_atomic"
+      },
+      {
+        "type": "item",
+        "id": "avaritia_integration:alloy_infinity"
+      },
+      {
+        "type": "item",
+        "id": "avaritia_integration:alloy_neutron"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:alloy_radiance"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:alloy_thermonuclear"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:alloy_shining"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:alloy_spectrum"
+      },
+      {
+        "type": "item",
+        "id": "mekanismsun:supernova_alloy"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+[
+ {
+  "matchItems": [
+   "quark:limestone"
+  ],
+  "resultItems": "create:limestone",
+  "rules": {
+   "data": {
+    "recipe": "replace",
+    "loot_table": "replace",
+    "advancement": "replace"
+   },
+   "tag": {
+    "item": "replace"
+   }
+  }
+ }
+]

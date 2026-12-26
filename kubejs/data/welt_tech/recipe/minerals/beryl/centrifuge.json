@@ -1,0 +1,19 @@
+{
+  "type": "oritech:centrifuge",
+  "ingredients": [
+    {
+      "item": "chemlib:beryl_dust"
+    }
+  ],
+  "results": [
+    {
+      "id": "welt_tech:beryl_concentrate",
+      "count": 1
+    },
+    {
+      "id": "oritech:quartz_dust",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

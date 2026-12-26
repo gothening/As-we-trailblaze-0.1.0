@@ -1,0 +1,375 @@
+{
+  "flour": {
+    "tag": "c:foods/flour",
+    "strict": true,
+    "tier": 1,
+    "same_path_auto": true,
+    "auto": [
+      "create:wheat_flour",
+      "moderndelight:wheat_flour",
+      "gan_delight_reborn:flour",
+      "kaleidoscope_cookery:flour"
+    ],
+    "review": [
+      "flavor_immersed_daily:wheatflour",
+      "flavor_immersed_daily:modulatedwheatflour",
+      "flavor_immersed_daily:tapiocaflour",
+      "flavor_immersed_daily:peaflour",
+      "gan_delight_reborn:sweet_potato_flour"
+    ],
+    "ignore": []
+  },
+  "dough": {
+    "tag": "c:foods/dough",
+    "strict": true,
+    "tier": 1,
+    "same_path_auto": true,
+    "auto": [
+      "create:dough",
+      "farmersdelight:wheat_dough",
+      "moderndelight:wheat_dough",
+      "flavor_immersed_daily:dough"
+    ],
+    "review": [
+      "culturaldelights:corn_dough",
+      "gan_delight_reborn:rice_dough",
+      "kaleidoscope_cookery:raw_dough",
+      "moderndelight:mixed_dough",
+      "flavor_immersed_daily:eggdough",
+      "flavor_immersed_daily:longdough",
+      "flavor_immersed_daily:rawglutinousdough",
+      "flavor_immersed_daily:sweetpotatodough",
+      "flavor_immersed_daily:flourpaste",
+      "flavor_immersed_daily:fermentedflourpaste",
+      "flavor_immersed_daily:walnutflourpaste"
+    ],
+    "ignore": [
+      "flavor_immersed_daily:flourskin",
+      "flavor_immersed_daily:oiledflourskin",
+      "flavor_immersed_daily:rawflourroll",
+      "flavor_immersed_daily:rawflourpancake",
+      "flavor_immersed_daily:rawglutinousriceflourpancake"
+    ]
+  },
+  "breadcrumb": {
+    "tag": "c:foods/breadcrumb",
+    "strict": true,
+    "tier": 1,
+    "auto": [],
+    "review": [
+      "alexscaves:gingerbread_crumbs"
+    ],
+    "ignore": []
+  },
+  "sugar": {
+    "tag": "c:foods/sugar",
+    "strict": true,
+    "tier": 1,
+    "same_path_auto": true,
+    "auto": [
+      "minecraft:sugar"
+    ],
+    "review": [
+      "flavor_immersed_daily:brownsugar",
+      "flavor_immersed_daily:crystalsugar"
+    ],
+    "ignore": [
+      "chicken_roost:c_sugar"
+    ]
+  },
+  "syrup": {
+    "tag": "c:foods/syrup",
+    "strict": true,
+    "tier": 1,
+    "auto": [],
+    "review": [
+      "rusticdelight:syrup",
+      "flavor_immersed_daily:whitesugarsyrup",
+      "flavor_immersed_daily:brownsugarsyrup",
+      "flavor_immersed_daily:concentratedsyrup"
+    ],
+    "ignore": [
+      "flavor_immersed_daily:eggnoodleswrappedinsyrup",
+      "flavor_immersed_daily:noodleswrappedinsyrup",
+      "rusticdelight:syrup_coffee",
+      "rusticdelight:syrup_cookie",
+      "rusticdelight:syrup_sandwich",
+      "rusticdelight:syrup_cheesecake",
+      "rusticdelight:syrup_cheesecake_slice"
+    ]
+  },
+  "salt": {
+    "tag": "c:foods/salt",
+    "strict": true,
+    "tier": 1,
+    "same_path_auto": true,
+    "auto": [
+      "gan_delight_reborn:salt",
+      "kaleidoscope_chinesefood:salt",
+      "flavor_immersed_daily:salt"
+    ],
+    "review": [
+      "flavor_immersed_daily:saltpiece",
+      "flavor_immersed_daily:pepperedsalt",
+      "moderndelight:sea_salt",
+      "gan_delight_reborn:shuibei_salt_powder"
+    ],
+    "ignore": [
+      "chicken_roost:c_salt",
+      "mekanism:salt",
+      "kaleidoscope_chinesefood:salt_block",
+      "kaleidoscope_chinesefood:salt_bucket",
+      "flavor_immersed_daily:saltwater",
+      "flavor_immersed_daily:salteggyolk",
+      "flavor_immersed_daily:saltyegg",
+      "flavor_immersed_daily:pepperandsaltmass"
+    ]
+  },
+  "milk": {
+    "tag": "c:foods/milk",
+    "strict": true,
+    "tier": 1,
+    "auto": [],
+    "review": [
+      "minecraft:milk_bucket",
+      "farmersdelight:milk_bottle",
+      "flavor_immersed_daily:milkbottle"
+    ],
+    "ignore": [
+      "flavor_immersed_daily:frozenmilk",
+      "flavor_immersed_daily:driedmilk",
+      "flavor_immersed_daily:rawsoybeanmilk",
+      "flavor_immersed_daily:soyamilk",
+      "flavor_immersed_daily:wheatmilk",
+      "flavor_immersed_daily:healthpeanutmilk",
+      "flavor_immersed_daily:sweetmilk",
+      "flavor_immersed_daily:rawwrappedmilk"
+    ]
+  },
+  "cream": {
+    "tag": "c:foods/cream",
+    "strict": true,
+    "tier": 1,
+    "same_path_auto": true,
+    "auto": [
+      "flavor_immersed_daily:cream",
+      "moderndelight:cream"
+    ],
+    "review": [
+    ],
+    "ignore": [
+      "culturaldelights:creamed_corn",
+      "flavor_immersed_daily:creamcornkernels",
+      "flavor_immersed_daily:creampopcorn",
+      "flavor_immersed_daily:bakedwhitemushroomswithcream",
+      "flavor_immersed_daily:healthloquatcream",
+      "moderndelight:cream_of_mushroom_soup"
+    ]
+  },
+  "butter": {
+    "tag": "c:foods/butter",
+    "strict": true,
+    "tier": 1,
+    "same_path_auto": true,
+    "auto": [
+      "flavor_immersed_daily:butter",
+      "moderndelight:butter"
+    ],
+    "review": [
+    ],
+    "ignore": [
+      "moderndelight:butter_bread_slice",
+      "moderndelight:butterfly_crisp"
+    ]
+  },
+  "cheese": {
+    "tag": "c:foods/cheese",
+    "strict": true,
+    "tier": 1,
+    "auto": [],
+    "review": [
+      "moderndelight:cheese"
+    ],
+    "ignore": [
+      "farmersdelight:sweet_berry_cheesecake",
+      "farmersdelight:sweet_berry_cheesecake_slice",
+      "rusticdelight:cherry_blossom_cheesecake",
+      "rusticdelight:cherry_blossom_cheesecake_slice",
+      "rusticdelight:coffee_cheesecake",
+      "rusticdelight:coffee_cheesecake_slice",
+      "rusticdelight:syrup_cheesecake",
+      "rusticdelight:syrup_cheesecake_slice",
+      "moderndelight:cheese_burger",
+      "moderndelight:cheese_ball",
+      "moderndelight:cheese_baked_potato",
+      "moderndelight:cheese_rice_ball"
+    ]
+  },
+  "juice": {
+    "tag": "c:foods/juice",
+    "strict": true,
+    "tier": 1,
+    "auto": [],
+    "review": [
+      "farmersdelight:melon_juice",
+      "flavor_immersed_daily:applejuice",
+      "flavor_immersed_daily:apricotjuice",
+      "flavor_immersed_daily:bananajuice",
+      "flavor_immersed_daily:blueberryjuice",
+      "flavor_immersed_daily:carambolajuice",
+      "flavor_immersed_daily:cherryjuice",
+      "flavor_immersed_daily:coconutjuice",
+      "flavor_immersed_daily:dragonfruiejuice",
+      "flavor_immersed_daily:durianjuice",
+      "flavor_immersed_daily:grapejuice",
+      "flavor_immersed_daily:greengrapejuice",
+      "flavor_immersed_daily:greenplumjuice",
+      "flavor_immersed_daily:hamimelonjuice",
+      "flavor_immersed_daily:kiwifruitjuice",
+      "flavor_immersed_daily:lemonjuice",
+      "flavor_immersed_daily:loquatjuice",
+      "flavor_immersed_daily:lycheejuice",
+      "flavor_immersed_daily:majuice",
+      "flavor_immersed_daily:mangojuice",
+      "flavor_immersed_daily:mangosteenjuice",
+      "flavor_immersed_daily:nectarinejuice",
+      "flavor_immersed_daily:orangejuice",
+      "flavor_immersed_daily:pawpawjuice",
+      "flavor_immersed_daily:pearjuice",
+      "flavor_immersed_daily:pineapplejuice",
+      "flavor_immersed_daily:pkumjuice",
+      "flavor_immersed_daily:plumjuice",
+      "flavor_immersed_daily:pomegranatejuice",
+      "flavor_immersed_daily:strawberryjuice",
+      "flavor_immersed_daily:sweetberryjuice",
+      "flavor_immersed_daily:sweetmelonjuice",
+      "flavor_immersed_daily:tangerinejuice",
+      "flavor_immersed_daily:watermelonjuice",
+      "flavor_immersed_daily:winterjujubejuice"
+    ],
+    "ignore": []
+  },
+  "coffee": {
+    "tag": "c:foods/coffee",
+    "strict": true,
+    "tier": 1,
+    "auto": [],
+    "review": [
+      "rusticdelight:coffee",
+      "rusticdelight:dark_coffee",
+      "rusticdelight:milk_coffee",
+      "rusticdelight:honey_coffee",
+      "rusticdelight:pumpkin_coffee",
+      "rusticdelight:coffee_beans",
+      "rusticdelight:roasted_coffee_beans",
+      "rusticdelight:golden_coffee_beans",
+      "flavor_immersed_daily:coffeepowder",
+      "flavor_immersed_daily:coffeebean",
+      "flavor_immersed_daily:drycoffeebean"
+    ],
+    "ignore": [
+      "rusticdelight:coffee_cookie",
+      "rusticdelight:coffee_pancake",
+      "rusticdelight:coffee_pancakes",
+      "rusticdelight:coffee_braised_beef",
+      "rusticdelight:coffee_cheesecake",
+      "rusticdelight:coffee_cheesecake_slice",
+      "rusticdelight:coffee_food_ingredients",
+      "rusticdelight:coffee_ingredients",
+      "flavor_immersed_daily:coffeeicecream",
+      "flavor_immersed_daily:coffeepopsicle"
+    ]
+  },
+  "tea": {
+    "tag": "c:foods/tea",
+    "strict": true,
+    "tier": 1,
+    "auto": [],
+    "review": [
+      "create:builders_tea",
+      "kaleidoscope_cookery:barley_tea",
+      "kaleidoscope_cookery:flower_tea",
+      "kaleidoscope_chinesefood:hk_milk_tea",
+      "ends_delight:bubble_tea",
+      "ends_delight:chorus_flower_tea",
+      "ends_delight:chorus_fruit_milk_tea",
+      "flavor_immersed_daily:greentea",
+      "flavor_immersed_daily:redtea",
+      "flavor_immersed_daily:buckwheattea",
+      "flavor_immersed_daily:green_tea_lattes",
+      "flavor_immersed_daily:icedblacktea",
+      "flavor_immersed_daily:icedblackteablue",
+      "flavor_immersed_daily:lemonredtea",
+      "flavor_immersed_daily:greenplumtea"
+    ],
+    "ignore": [
+      "kaleidoscope_twilight:tea_date",
+      "flavor_immersed_daily:greentealeaves",
+      "flavor_immersed_daily:redtealeaves",
+      "flavor_immersed_daily:greentealeavesseed",
+      "flavor_immersed_daily:red_tea_seed",
+      "flavor_immersed_daily:drygreentea",
+      "flavor_immersed_daily:dryredtea",
+      "flavor_immersed_daily:greenteapowder",
+      "flavor_immersed_daily:redteapowder"
+    ]
+  },
+  "oil": {
+    "tag": "c:foods/oil",
+    "strict": true,
+    "tier": 1,
+    "auto": [],
+    "review": [
+      "kaleidoscope_cookery:oil",
+      "rusticdelight:cooking_oil",
+      "gan_delight_reborn:cook_oil",
+      "gan_delight_reborn:sesame_oil",
+      "gan_delight_reborn:soyaoil",
+      "flavor_immersed_daily:cookingoil",
+      "flavor_immersed_daily:sesameoil",
+      "flavor_immersed_daily:oilrapeseed",
+      "flavor_immersed_daily:oilseedrape"
+    ],
+    "ignore": [
+      "kaleidoscope_cookery:oil_block",
+      "kaleidoscope_cookery:oil_pot",
+      "kaleidoscope_cookery:oil_in_millstone",
+      "kaleidoscope_cookery:pot_has_oil",
+      "kaleidoscope_cookery:pot_no_oil",
+      "kaleidoscope_cookery:kitchen_shovel_has_oil",
+      "kaleidoscope_cookery:kitchen_shovel_no_oil",
+      "kaleidoscope_cookery:oil_splashed_fish",
+      "gan_delight_reborn:chilli_oil",
+      "gan_delight_reborn:soy_chili_oil",
+      "flavor_immersed_daily:boiled_chickenwith_scallion_oil",
+      "flavor_immersed_daily:chickenwith_scallion_oil",
+      "flavor_immersed_daily:sliced_fishin_hot_chili_oil"
+    ]
+  },
+  "sauce": {
+    "tag": "c:foods/sauce",
+    "strict": true,
+    "tier": 1,
+    "auto": [],
+    "review": [
+      "farmersdelight:tomato_sauce",
+      "gan_delight_reborn:soy_sauce",
+      "gan_delight_reborn:lobster_sauce",
+      "gan_delight_reborn:soy_chili_oil",
+      "gan_delight_reborn:chilli_oil",
+      "flavor_immersed_daily:cocoasauce",
+      "flavor_immersed_daily:thickbroadbeansauce",
+      "moderndelight:chocolate_sauce",
+      "ends_delight:chorus_sauce"
+    ],
+    "ignore": [
+      "kaleidoscope_twilight:sauced_snake_feast",
+      "flavor_immersed_daily:beanwithsesamesauce",
+      "flavor_immersed_daily:boiled_chickenwith_sauce",
+      "flavor_immersed_daily:friedshreddedporkwithsweetandsoursauce",
+      "flavor_immersed_daily:steamed_chickenwith_chili_sauce",
+      "flavor_immersed_daily:stewedporkwithbrownsauce",
+      "flavor_immersed_daily:stirfriedboiledporkslicesinhotsauce"
+    ]
+  }
+}

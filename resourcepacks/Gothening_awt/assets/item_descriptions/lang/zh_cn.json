@@ -1,0 +1,11 @@
+{
+  "config.item_descriptions.add_to_recipe_viewers": "添加到配方查看器",
+  "config.item_descriptions.add_to_recipe_viewers.tooltip": "使用 Reliable Recipe Viewer 时将物品描述信息配方添加到配方查看器",
+  "config.item_descriptions.effect_descriptions.add_to_recipe_viewers": "添加到配方查看器",
+  "config.item_descriptions.effect_descriptions.add_to_recipe_viewers.tooltip": "使用 Reliable Recipe Viewer 时将效果描述信息配方添加到药水",
+  "config.item_descriptions.enchantment_descriptions.add_to_recipe_viewers": "添加到配方查看器",
+  "config.item_descriptions.enchantment_descriptions.add_to_recipe_viewers.tooltip": "使用 Reliable Recipe Viewer 时将附魔描述信息配方添加到附魔书",
+  "tag.minecraft.concrete_powders.description": "受重力影响，遇水会变固体的方块。",
+  "tag.minecraft.concrete.description": "将混凝土粉末丢入水中形成的彩色方块。",
+  "tag.minecraft.glazed_terracotta.description": "放置后会形成重复图案的装饰性方块。"
+}

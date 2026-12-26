@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_ddu7ek",
+  "name": {
+    "translate": "collapsible_groups.group.group_ddu7ek",
+    "fallback": "末地群系"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "minecraft:end_midlands"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "minecraft:small_end_islands"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "minecraft:end_barrens"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "minecraft:end_highlands"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "minecraft:the_end"
+      }
+    ]
+  }
+}

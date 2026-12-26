@@ -1,0 +1,15 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "item": "elementarium:raw_bauxite"
+    }
+  ],
+  "results": [
+    {
+      "id": "welt_tech:bauxite_dust",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

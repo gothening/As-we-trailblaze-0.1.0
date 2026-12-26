@@ -1,0 +1,16 @@
+{
+  "type": "oritech:refinery",
+  "fluidInput": {
+    "fluid": "welt_tech:vanadium_concentrate_slurry",
+    "amount": 250
+  },
+  "ingredients": [],
+  "results": [
+    {
+      "id": "welt_tech:vanadium_pentoxide_dust",
+      "count": 1
+    }
+  ],
+  "fluidOutputs": [],
+  "time": 120
+}

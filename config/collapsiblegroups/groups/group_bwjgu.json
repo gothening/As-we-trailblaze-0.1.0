@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "group_bwjgu",
+  "name": {
+    "translate": "collapsible_groups.group.group_bwjgu",
+    "fallback": "中岛柜"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:floor_cabinet_island_roses"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:floor_cabinet_island_corner_roses"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:floor_cabinet_island_garden"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:floor_cabinet_island_corner_garden"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:floor_cabinet_island_lemon_blueberry"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:floor_cabinet_island_corner_lemon_blueberyy"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:floor_cabinet_island_stars"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:floor_cabinet_island_corner_stars"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:floor_cabinet_island_seaglass"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:floor_cabinet_island_corner_seaglass"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_green_island_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_green_island_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_orange_island_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_orange_island_cabinet_corner"
+      }
+    ]
+  }
+}

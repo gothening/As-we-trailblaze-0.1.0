@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_ac5zco",
+  "name": {
+    "translate": "collapsible_groups.group.group_ac5zco",
+    "fallback": "下界群系"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "minecraft:nether_wastes"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "minecraft:soul_sand_valley"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "minecraft:crimson_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "minecraft:warped_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "minecraft:basalt_deltas"
+      }
+    ]
+  }
+}

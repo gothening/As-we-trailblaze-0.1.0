@@ -1,0 +1,5 @@
+cb = "Colorblindmode:"
+breeder_cb = true
+trainer_cb = true
+extractor_cb = true
+roost_cb = true

@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "id": "group_10h55q6",
+  "name": {
+    "translate": "collapsible_groups.group.group_10h55q6",
+    "fallback": "不直接查阅"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "fluid",
+        "id": "flavor_immersed_daily_argo:waterwheel_water"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:hydrogen_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:helium_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:nitrogen_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:oxygen_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:fluorine_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:neon_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:chlorine_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:argon_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:bromine_liquid"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:krypton_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:xenon_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:mercury_liquid"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:radon_gas"
+      },
+      {
+        "type": "fluid",
+        "id": "elementarium:oganesson_gas"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:hpyxg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:djppxianzhi"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:djqjkjxgxianzhi"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:chicunb"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:chicuna"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:jingu"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:jiazuxianzhi"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:sztsxcwdp"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:tczdgxg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:xishoulengque"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:ysrzxg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:qianyelengque"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:qwjlbbgsx_2"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:shijianbuchufa"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaerominimap:no_cave_maps"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaerominimap:no_cave_maps_harmful"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaerominimap:no_entity_radar"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaerominimap:no_entity_radar_harmful"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaerominimap:no_minimap"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaerominimap:no_minimap_harmful"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaerominimap:no_waypoints"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaerominimap:no_waypoints_harmful"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaeroworldmap:no_cave_maps"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaeroworldmap:no_cave_maps_harmful"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaeroworldmap:no_world_map"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "xaeroworldmap:no_world_map_harmful"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "ad_astra:lunar_wastelands"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "ad_astra:martian_canyon_creek"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "ad_astra:martian_wastelands"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "quark:glimmering_weald"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "excessive_utilities:the_depths"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "deeperdarker:blooming_caverns"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:dark_forest_center"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:spooky_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:clearing"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:oak_savannah"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:dense_mushroom_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:firefly_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:mushroom_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "enderscape:void_depths"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "allthemodium:soul_sand_valley"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "allthemodium:warped_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "allthemodium:the_other"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "allthemodium:crimson_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "enderscape:void_sky_islands"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "enderscape:void_skies"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "deeperdarker:overcast_columns"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "deeperdarker:echoing_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:glacier"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "kaleidoscope_twilight:sunflower_plains"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:fire_swamp"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:enchanted_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:final_plateau"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:highlands"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:dark_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:swamp"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "twilightforest:snowy_forest"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "deeperdarker:deeplands"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "enderscape:magnia_crags"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "enderscape:celestial_grove"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "enderscape:veiled_woodlands"
+      },
+      {
+        "type": "org.hp.jei_structures.jei.StructureBiomeIcon",
+        "id": "enderscape:corrupt_barrens"
+      }
+    ]
+  }
+}

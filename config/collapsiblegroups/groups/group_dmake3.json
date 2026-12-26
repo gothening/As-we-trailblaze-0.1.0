@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "id": "group_dmake3",
+  "name": {
+    "translate": "collapsible_groups.group.group_dmake3",
+    "fallback": "梁枋彩画"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ultramarine:green_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_and_blue_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_and_blue_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_and_blue_fangxin_edge_variant"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_blue_white_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_blue_white_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_and_green_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_patterned_nianyuzhuang_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_patterned_nianyuzhuang_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_nianyuzhuang_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_nianyuzhuang_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:qing_blue_plain_jinzhuomo_shinianyu_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:ming_green_gilded_jinzhuomo_shinianyu_xuanzi_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:ming_green_gilded_jinzhuomo_shinianyu_xuanzi_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:ming_blue_gilded_jinzhuomo_shinianyu_xuanzi_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:ming_blue_gilded_jinzhuomo_shinianyu_xuanzi_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:ming_blue_jinzhuomo_shinianyu_xuanzi_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_and_yellow_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_blue_red_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_blue_cyan_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_cyan_red_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_cyan_red_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_cyan_blue_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_cyan_blue_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_cyan_blue_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:white_and_blue_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:white_and_blue_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:white_and_cyan_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:white_and_cyan_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_and_dark_blue_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_and_white_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:dark_blue_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:dark_blue_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yellow_and_green_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_green_nianyuzhuang_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_green_nianyuzhuang_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_patterned_wuchaizhuang_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_patterned_wuchaizhuang_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_green_wuchaizhuang_fangxin"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_green_wuchaizhuang_fangxin_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_zhaotou_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_and_blue_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_and_green_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_and_green_double_layered_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_and_red_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_and_blue_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:gray_black_red_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_green_red_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_and_blue_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_and_yellow_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_green_blue_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:white_blue_green_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:ming_yanzhuomo_shinianyu_outer_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:ming_yanzhuomo_shinianyu_outer_zhaotou_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_nianyuzhuang_zhaotou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_nianyuzhuang_zhaotou_connection"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_blue_black_gutou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_green_yellow_gutou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_and_yellow_gutou"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:ming_yanzhuomo_shinianyu_outer_gutou_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yuan_nianyuzhuang_gutou"
+      }
+    ]
+  }
+}

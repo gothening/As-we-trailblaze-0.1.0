@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "group_kjy7",
+  "name": {
+    "translate": "collapsible_groups.group.group_kjy7",
+    "fallback": "瓷砖"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:big_tiled_red"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:star_tiles"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:seaglass_tiles"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blueberry_lemon_tiles"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:garden_tiles"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:roses_tiles"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:big_tiled_orange"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:big_tiled_yellow"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:big_tiled_lime"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:big_tiled_green"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:big_tiled_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:big_tiled_cyan"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:big_tiled_purple"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:big_tiled_pink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:big_tiled_magenta"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:small_tiled_harvest_dark"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:small_tiled_harvest_light"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:small_tiled_citrus"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:small_tiled_sun_glazed"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:small_tiled_phlox"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:small_tiled_ocean_waters"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:small_tiled_matcha"
+      }
+    ]
+  }
+}

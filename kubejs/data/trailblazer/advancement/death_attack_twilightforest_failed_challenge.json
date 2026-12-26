@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "twilightforest:brittle_potion_flask"
+    },
+    "title": {
+      "text": "自罚三杯"
+    },
+    "description": {
+      "text": "饮用带负面效果的脆弱药剂后受到致命伤害"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "death": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "group_iatl",
+  "name": {
+    "translate": "collapsible_groups.group.group_iatl",
+    "fallback": "格栅"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "beautify:oak_trellis"
+      },
+      {
+        "type": "item",
+        "id": "beautify:spruce_trellis"
+      },
+      {
+        "type": "item",
+        "id": "beautify:birch_trellis"
+      },
+      {
+        "type": "item",
+        "id": "beautify:jungle_trellis"
+      },
+      {
+        "type": "item",
+        "id": "beautify:acacia_trellis"
+      },
+      {
+        "type": "item",
+        "id": "beautify:dark_oak_trellis"
+      },
+      {
+        "type": "item",
+        "id": "beautify:crimson_trellis"
+      },
+      {
+        "type": "item",
+        "id": "beautify:warped_trellis"
+      },
+      {
+        "type": "item",
+        "id": "quark:mud_brick_lattice"
+      },
+      {
+        "type": "item",
+        "id": "beautify:mangrove_trellis"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:glazed_tile_grid_window"
+      }
+    ]
+  }
+}

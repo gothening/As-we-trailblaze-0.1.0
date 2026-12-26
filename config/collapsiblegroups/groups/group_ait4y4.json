@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "group_ait4y4",
+  "name": {
+    "translate": "collapsible_groups.group.group_ait4y4",
+    "fallback": "乐魂挽具"
+  },
+  "enabled": true,
+  "icon": [
+    "happy_ghast_legacy:yellow_harness",
+    "happy_ghast_legacy:purple_harness"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:purple_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:blue_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:light_gray_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:green_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:magenta_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:pink_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:cyan_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:light_blue_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:gray_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:lime_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:orange_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:red_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:white_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:yellow_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:black_harness"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:brown_harness"
+      }
+    ]
+  }
+}

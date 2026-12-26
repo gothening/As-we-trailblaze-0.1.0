@@ -1,0 +1,318 @@
+[heatSmelter]
+	#Base number of game ticks the heat smelter takes to complete a recipe when running at full speed.
+	# Default: 100
+	# Range: > 1
+	baseSpeed = 100
+	#The capacity of the output fluid buffer in heat smelter, in buckets.
+	# Default: 36
+	# Range: > 1
+	fluidCapacity = 36
+	#Temperature in Kelvin the Heat Smelter must reach to process recipes at 100% base speed.
+	# Default: 1000.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	fullSpeedTemperature = 1000.0
+	#Temperature in Kelvin below which the Heat Smelter cannot process recipes.
+	# Default: 300.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	baseTemperature = 300.0
+	#Heat capacity of the Heat Smelter in J/K, controlling how quickly its temperature changes.
+	# Default: 50.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	heatCapacity = 50.0
+	#Inverse conduction coefficient of the Heat Smelter, controlling how readily it exchanges heat with adjacent blocks.
+	# Default: 5.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseConductionCoefficient = 5.0
+	#Inverse insulation coefficient of the Heat Smelter, controlling how readily it loses heat to the environment.
+	# Default: 3.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseInsulationCoefficient = 3.0
+	#Temperature in Kelvin at which the Heat Smelter stops burning fuel. Note the temperature can be raised by, e.g., resistive heaters beyond this point.
+	# Default: 1000.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	maxFuelTemperature = 1000.0
+	#Total heat consumed by the Heat Smelter per plain smelting recipe (spread over the recipe's processing ticks). Heated smelting and melting recipes can override their heat cost via their recipe's optional "heat" field; omitted values fall back to this.
+	# Default: 120.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	heatPerSmelt = 120.0
+	#Cap on the large heat smelter's parallel processing heat multiplier. A batch of operations costs sqrt(operationCount)x one operation's heat (e.g. 8 operations cost sqrt(8)x, 64 operations cost 8x), making a large smelter more heat-efficient than the equivalent number of separate smelters. This caps the multiplier: 8 corresponds to sqrt(64), so structures larger than 64 blocks stop paying more heat while still processing everything at once.
+	# Default: 8.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	maxHeatMultiplier = 8.0
+
+[shaker]
+	#Base number of game ticks the shaker takes to complete a recipe.
+	# Default: 200
+	# Range: > 1
+	baseSpeed = 200
+	#Energy consumed per tick.
+	# Default: 40
+	# Range: 0 ~ 9223372036854775807
+	energyPerTick = 40
+	#Max energy in Joules that the Shaker can hold,
+	# Default: 80000
+	# Range: 0 ~ 9223372036854775807
+	maxEnergy = 80000
+
+[condenser]
+	#Base number of game ticks the condenser takes to complete a recipe when running at full speed (coldest).
+	# Default: 200
+	# Range: > 1
+	baseSpeed = 200
+	#The capacity of the input fluid buffer in the condenser, in buckets.
+	# Default: 10
+	# Range: > 1
+	fluidCapacity = 10
+	#Temperature in Kelvin at which the Condenser cannot process recipes (0% speed).
+	# Default: 500.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	maxTemperature = 500.0
+	#Temperature in Kelvin at which the Condenser processes recipes at 100% base speed.
+	# Default: 100.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	fullSpeedTemperature = 100.0
+	#Heat capacity of the Condenser in J/K, controlling how quickly its temperature changes.
+	# Default: 50.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	heatCapacity = 50.0
+	#Inverse conduction coefficient of the Condenser, controlling how readily it exchanges heat with adjacent blocks.
+	# Default: 5.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseConductionCoefficient = 5.0
+	#Inverse insulation coefficient of the Condenser, controlling how readily it loses heat to the environment.
+	# Default: 5.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseInsulationCoefficient = 5.0
+
+[quenchingEnrichmentChamber]
+	#Base number of game ticks the Quenching Enrichment Chamber takes to complete a recipe, before speed upgrades.
+	# Default: 200
+	# Range: > 1
+	processingTime = 200
+	#Energy in Joules the Quenching Enrichment Chamber consumes per tick while processing a recipe. Each operation therefore costs energyPerTick * processingTime Joules.
+	# Default: 375
+	# Range: 0 ~ 9223372036854775807
+	energyPerTick = 375
+	#Max energy in Joules that the Quenching Enrichment Chamber can hold,
+	# Default: 150000
+	# Range: 0 ~ 9223372036854775807
+	maxEnergy = 150000
+	#The capacity of the Quenching Enrichment Chamber's input fluid buffer, in buckets.
+	# Default: 10
+	# Range: > 1
+	inputFluidCapacity = 10
+	#The capacity of the Quenching Enrichment Chamber's output fluid buffer, in buckets.
+	# Default: 10
+	# Range: > 1
+	outputFluidCapacity = 10
+
+[fractionation]
+	#The maximum height of fractionation tower.
+	# Default: 27
+	# Range: 4 ~ 127
+	towerMaxHeight = 27
+	#Fluid capacity in mB each interior block of height contributes to the feed sump or an output bank.
+	# Default: 10000
+	# Range: > 1
+	fluidPerLayer = 10000
+	#Heat capacity in J/K added per block of tower height.
+	# Default: 100.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	heatCapacityPerHeight = 100.0
+	#Coefficient controlling how quickly the tower loses heat to the environment (larger means faster loss). Must be positive.
+	# Default: 1.0E-6
+	# Range: 0.0 ~ 1.7976931348623157E308
+	heatDissipation = 1.0E-6
+
+[fusedNetwork]
+	#How often (in ticks) the fused network pulls items from pull sides. The pulled amount is scaled by this interval to keep the average rate constant. Pushing always happens every tick.
+	# Default: 10
+	# Range: > 1
+	itemPullInterval = 10
+	#How often (in ticks) the fused network pulls chemicals from pull sides. The pulled amount is scaled by this interval to keep the average rate constant. Pushing always happens every tick.
+	# Default: 2
+	# Range: > 1
+	chemicalPullInterval = 2
+	#How often (in ticks) the fused network pulls fluids from pull sides. The pulled amount is scaled by this interval to keep the average rate constant. Pushing always happens every tick.
+	# Default: 2
+	# Range: > 1
+	fluidPullInterval = 2
+	#How often (in ticks) the fused network pulls energy from pull sides. The pulled amount is scaled by this interval to keep the average rate constant. Pushing always happens every tick.
+	# Default: 2
+	# Range: > 1
+	energyPullInterval = 2
+	#How often (in ticks) the fused network runs its heat simulation. Heat transfers are scaled by this interval to keep the average rate constant.
+	# Default: 1
+	# Range: > 1
+	heatSimInterval = 1
+
+[cooler]
+	#Maximum amount of energy the cooler can hold in Joules.
+	# Default: 1000000
+	# Range: 1 ~ 9223372036854775807
+	maxenergy = 1000000
+	#Heat pump coefficient of performance (COP). Heat moved per joule of energy consumed.
+	# Default: 2.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	efficiency = 2.0
+	#Heat capacity of the Cooler in J/K, controlling how quickly its temperature changes.
+	# Default: 100.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	heatCapacity = 100.0
+	#Inverse conduction coefficient of the the Cooler, controlling how readily it exchanges heat with adjacent blocks.
+	# Default: 5.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseConductionCoefficient = 5.0
+	#Inverse insulation coefficient of the the Cooler, controlling how readily it loses heat to the environment.
+	# Default: 10.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseInsulationCoefficient = 10.0
+
+[reactionChamber]
+	#How many game ticks the reaction chamber waits between two operations of the same reaction recipe, for recipes that do not declare a "duration" of their own. A recipe reacts as soon as its inputs are available (a content change ticks the chamber immediately) and then goes on this cooldown. Because the fallback is applied when recipes are parsed, changing it only affects recipes that omit the field, and only after reloading datapacks.
+	# Default: 10
+	# Range: > 1
+	defaultDuration = 10
+	#The total capacity of the reaction chamber's mixed fluid/chemical buffer, in buckets. Fluids and chemicals share this pool.
+	# Default: 16
+	# Range: > 1
+	capacity = 16
+	#Heat capacity of the Reaction Chamber in J/K, controlling how quickly its temperature changes.
+	# Default: 100.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	heatCapacity = 100.0
+	#Inverse conduction coefficient of the Reaction Chamber, controlling how readily it exchanges heat with adjacent blocks.
+	# Default: 5.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseConductionCoefficient = 5.0
+	#Inverse insulation coefficient of the Reaction Chamber, controlling how readily it loses heat to the environment.
+	# Default: 5.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseInsulationCoefficient = 5.0
+
+[atmosphereHeater]
+	#How often (in game ticks) the atmosphere heater performs a work cycle: it consumes fuel and energy and then warms the surrounding chunks.
+	# Default: 40
+	# Range: > 1
+	workInterval = 40
+	#Base energy consumed per tick of a work cycle in Joules. Fuel inputs subtract from this per work cycle; the consumption never goes below zero, and any fuel reducing it beyond zero is still consumed in full.
+	# Default: 50000
+	# Range: 0 ~ 9223372036854775807
+	energyPerTick = 50000
+	#Maximum amount of energy the atmosphere heater can hold in Joules.
+	# Default: 1000000
+	# Range: 0 ~ 9223372036854775807
+	maxEnergy = 1000000
+	#Ambient temperature rise in Kelvin per work cycle at 0 K ambient, following dT = baseTempRise / 2^(T / temperatureScale) where T is the current effective ambient temperature in Kelvin.
+	# Default: 5.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	baseTempRise = 5.0
+	#Temperature scale (Kelvin) in the denominator of the heater's dT formula: larger values make the temperature rise fall off more slowly as the ambient temperature climbs. Must be greater than zero.
+	# Default: 1000.0
+	# Range: 1.0E-9 ~ 1.7976931348623157E308
+	temperatureScale = 1000.0
+	#Fraction of the temperature rise applied to the chunk containing the machine (1.0 = 100%).
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	centerEffect = 1.0
+	#Fraction of the temperature rise applied to each chunk surrounding the machine's chunk (0.5 = 50%).
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	outerEffect = 0.5
+	#Radius in chunks around the machine's own chunk that receive the outer effect. 1 corresponds to a 3x3 chunk area.
+	# Default: 1
+	# Range: 0 ~ 32
+	chunkRadius = 1
+
+[phaseChange]
+	#Melting point in Kelvin of the low-temperature phase-change block. Below it the block is an ordinary heat capacitor; at it the block absorbs heat into its latent heat buffer without warming up.
+	# Default: 1000.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	lowMeltingPoint = 1000.0
+	#Melting point in Kelvin of the medium-temperature phase-change block.
+	# Default: 1750.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	mediumMeltingPoint = 1750.0
+	#Melting point in Kelvin of the high-temperature phase-change block.
+	# Default: 3000.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	highMeltingPoint = 3000.0
+	#Latent heat in Joules every phase-change block can absorb at its melting point before its temperature starts rising again. Shared by all three tiers.
+	# Default: 1000000.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	bufferCapacity = 1000000.0
+	#Heat capacity of the phase-change blocks in J/K, controlling how quickly their temperature changes. Shared by all three tiers.
+	# Default: 100.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	heatCapacity = 100.0
+	#Inverse conduction coefficient of the phase-change blocks, controlling how readily they exchange heat with adjacent blocks. Shared by all three tiers.
+	# Default: 5.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseConductionCoefficient = 5.0
+	#Inverse insulation coefficient of the phase-change blocks, controlling how readily they lose heat to the environment. Shared by all three tiers.
+	# Default: 5.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseInsulationCoefficient = 5.0
+
+[ambientMelting]
+	#How the blocks list is interpreted. WHITELIST: only the listed blocks melt (default, with "minecraft" listed so only vanilla blocks melt). BLACKLIST: every block except the listed ones melts.
+	#Allowed Values: WHITELIST, BLACKLIST
+	mode = "WHITELIST"
+	#Blocks that the mode applies to. Each entry is either a namespace (e.g. "minecraft", matching every block in that namespace) or the qualified id of a single block (e.g. "minecraft:stone"). Air is always rejected regardless of this list.
+	blocks = ["minecraft"]
+	#Ambient temperature in Kelvin above which a chunk's blocks start melting into unstable lava.
+	# Default: 1800.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	meltThreshold = 1800.0
+	#How often (in game ticks) every ticking chunk is sampled to turn the block below unstable lava back into another unstable lava source, essentially cascading the melting process.
+	# Default: 5
+	# Range: > 1
+	sourceInterval = 5
+	#How many random positions per chunk are checked on each source pass.
+	# Default: 15
+	# Range: > 0
+	sourceSamples = 15
+	#How often (in game ticks) every ticking chunk above the melt threshold is sampled to melt one of its blocks into unstable lava.
+	# Default: 20
+	# Range: > 1
+	meltInterval = 20
+	#How many random positions per hot chunk are checked on each melt pass.
+	# Default: 1
+	# Range: > 0
+	meltSamples = 1
+
+[temperatureController]
+	#Max Joules that Temperature Controller writes to adjacent coolers and resistive heaters in energy output mode.
+	# Default: 1000000
+	# Range: 1 ~ 9223372036854775807
+	maxEnergyOutput = 1000000
+	#Ambient temperature in Kelvin at or below which the Temperature Controller's front window is entirely unlit.
+	# Default: 0.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	displayMinTemperature = 0.0
+	#Ambient temperature in Kelvin at which every row of the Temperature Controller's front window is lit. Must be above displayMinTemperature for the window to light up at all.
+	# Default: 1800.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	displayMaxTemperature = 1800.0
+	#Maximum number of characters the Temperature Controller accepts for its expression, both in the GUI text field and on the server.
+	# Default: 256
+	# Range: 1 ~ 1024
+	maxExpressionLength = 256
+	#The ticks between two output updates of the temperature controller.
+	# Default: 20
+	# Range: > 1
+	interval = 20
+
+[retroentropicArray]
+	#Heat capacity of the Retroentropic Array in J/K, controlling how quickly its temperature changes.
+	# Default: 100.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	heatCapacity = 100.0
+	#Inverse conduction coefficient of the Retroentropic Array, controlling how readily it exchanges heat with adjacent blocks.
+	# Default: 5.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseConductionCoefficient = 5.0
+	#Inverse insulation coefficient of the Retroentropic Array, controlling how readily it loses heat to the environment.
+	# Default: 5.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	inverseInsulationCoefficient = 5.0

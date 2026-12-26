@@ -1,0 +1,9 @@
+{
+  "enchantment.basicweapons.might.description": "提高造成的伤害。",
+  "tag.basicweapons.tools.clubs.description": "把这类偏钝、偏沉、专爱砸停别人的家伙都归到一起。",
+  "tag.basicweapons.tools.daggers.description": "这类走轻快贴身路子的，全都算作同一门派。",
+  "tag.basicweapons.tools.glaives.description": "具有大范围挥扫能力和较长攻击距离的武器归入此类。",
+  "tag.basicweapons.tools.hammers.description": "这一类主打分量和震退，配方和判定都会按这套来认。",
+  "tag.basicweapons.tools.quarterstaves.description": "长距离、能控场、会扫人的那些，都在这一栏里。",
+  "tag.basicweapons.tools.spears.description": "凡是靠距离和直来直去的压迫感吃饭的，都归在这里。"
+}

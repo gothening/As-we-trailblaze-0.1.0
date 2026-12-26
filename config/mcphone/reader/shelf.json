@@ -1,0 +1,20 @@
+{
+  "books": [
+    {
+      "source": "txt",
+      "id": "mcphone:txt/cd1e3591b26b1f5c"
+    },
+    {
+      "source": "txt",
+      "id": "mcphone:txt/3dea3f3a3ce7874b"
+    },
+    {
+      "source": "txt",
+      "id": "mcphone:txt/fd638b1b028b7f3f"
+    },
+    {
+      "source": "txt",
+      "id": "mcphone:txt/160431285a6dcd61"
+    }
+  ]
+}

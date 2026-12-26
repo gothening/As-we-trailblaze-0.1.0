@@ -1,0 +1,19 @@
+# Default: 1.0
+# Range: 0.5 ~ 2.0
+pathUiScale = 1.0
+# Default: 1.0
+# Range: 0.25 ~ 2.0
+subUiScale = 1.0
+galaxyRotation = true
+showOtherPlayerParticles = true
+playOtherPlayerAudio = true
+# Default: 0.0
+# Range: 0.0 ~ 1.0
+energyHudX = 0.1907514450867052
+# Default: 0.86
+# Range: 0.0 ~ 1.0
+energyHudY = 1.0
+# Default: 1.0
+# Range: 0.65 ~ 2.5
+energyHudScale = 0.8795672838504498
+theme = "srps:vanilla"

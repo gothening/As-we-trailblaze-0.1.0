@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_hcu4",
+  "name": {
+    "translate": "collapsible_groups.group.group_hcu4",
+    "fallback": "挂巾"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hanging_towel_green"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hanging_towel_pink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hanging_towel_black"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:haning_towel_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hanging_towel_white"
+      }
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+	autofocus_id: "494DA4E86CDD34E1"
+	default_hide_dependency_lines: false
+	default_quest_shape: "awt_diamond"
+	filename: "0563469a3e2cbbc1"
+	group: "374F9CF3808ED22B"
+	icon: {
+		id: "trailblazer:star_rail_special_pass"
+	}
+	id: "0563469A3E2CBBC1"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["494DA4E86CDD34E1"]
+			entity_vis_size: 1.0f
+			id: "56FB8C92FA01DAEF"
+			preset: "normal"
+			rewards: [{
+				id: "7F15DCE1D98DC505"
+				item: {
+					count: 1
+					id: "touhou_little_maid:substitute_jizo"
+				}
+				type: "item"
+			}]
+			size: 1.2d
+			tasks: [{
+				id: "39EA93EA332C21FF"
+				item: { count: 1, id: "touhou_little_maid:smart_slab_init" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "494DA4E86CDD34E1"
+			rewards: [
+				{
+					id: "219B1EF1D87DFF72"
+					item: {
+						count: 1
+						id: "trailblazer:star_rail_pass"
+					}
+					type: "item"
+				}
+				{
+					id: "1F6CDDF250804516"
+					item: {
+						count: 1
+						id: "trailblazer:star_rail_special_pass"
+					}
+					type: "item"
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				count: 64L
+				id: "308AADDD5A9CCA44"
+				item: { count: 1, id: "primogemcraft:stellar_jade" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "407EC5D14140DEF9"
+			invisible: true
+			rewards: [
+				{
+					id: "6A1EA87B1B269E18"
+					item: {
+						components: {
+							"minecraft:max_damage": 33550336
+						}
+						count: 1
+						id: "avaritia:infinity_totem"
+					}
+					type: "item"
+				}
+				{
+					id: "28C9C0A33D07E15E"
+					item: {
+						components: {
+							"minecraft:custom_name": "{\"color\":\"gold\",\"italic\":false,\"text\":\"白厄的头（模型）\"}"
+							"minecraft:lore": ["{\"color\":\"gray\",\"italic\":false,\"text\":\"愿此行，终抵群星\"}"]
+							"minecraft:profile": {
+								id: [I;
+									840324790
+									121981138
+									-2058317167
+									-1345357906
+								]
+								name: "Gothening"
+								properties: [{
+									name: "textures"
+									signature: "Y3fnmdOCa7TpZTpZNulu+SeSOxHuAw7EbFkGgO84Iu1Et5ewOLum2xZjWa1ryo7SEjzwPaCpHpwNwA0uqSWufFcYww3yb/Aw6fM/MofPUmENH0RhExmDATvutLmJjGKWzUUJqET5mn3WhO/JCsyaArPAj9CGDG3BL9blSLvNu/5qKgqxPNc/Dcjh6UcCOjrixK9URQDXvYYM/q9kLmxX2fvwa3m+jPdpEwjRwaOn9Po4y+MU/l2AlPwul1/grRPVCtwwt+29kn3OmRWk35d7rxqeNqjqogwKeoSJ/dqawBxFyJKSaa2GBWZZkwiUeQ4C4NmYiUdXcQWckDnnv6WtfIet9xlogqm+gFi4PdPbeI5DjYr5gVEjcno4WHKQk52vEg7qQaA91dOWKyve3yshmBgb6AZYunWyOBQIAWyJEcgiXx7y25Is8m94PugO688obBCCH8nw1qN5QtqG5LwqIzCM+F61atyzjs/lJgEnM/Z+usizrCcEwvp0ID55U8swod7nz/SFev5AsFMUSoPsDtxYZaLK7rUKHlrHz5gLRLEXXrijWK1IqtHb0FhKh+jHMZ8FFIy26qkK5d8vuvtyyYqflD2WNIYgnRl9E1MblBNfYGT2iyzcDtaxhTlS2rfEXWWRgF+Rj2DcWOmGayKc+xTFg8fbth5UA9xBVZu/CHI="
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTc4Njk1OTg3ODA0OSwKICAicHJvZmlsZUlkIiA6ICIzMjE2NTZiNjA3NDU0OGQyODU1MDkyOTFhZmNmNzdhZSIsCiAgInByb2ZpbGVOYW1lIiA6ICJHb3RoZW5pbmciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGVjMDE4OWVjZGNjNTMzMzBhNTM0OWUwNjUyMTQ5YjllMGNkOWM1ZWQ3MjBiMzI5NWFjM2IxNWUwN2I5MjI5NiIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjhkZTRhODE2ODhhZDE4YjQ5ZTczNWEyNzNlMDg2YzE4ZjFlMzk2Njk1NjEyM2NjYjU3NDAzNGMwNmY1ZDMzNiIKICAgIH0KICB9Cn0="
+								}]
+							}
+						}
+						count: 1
+						id: "minecraft:player_head"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3B56D2410B173AE1"
+				stat: "minecraft:deaths"
+				type: "stat"
+				value: 33550335
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["494DA4E86CDD34E1"]
+			entity_vis_size: 1.0f
+			id: "4842B209CA7CC270"
+			rewards: [{
+				id: "5882182409B74166"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.2d
+			tasks: [{
+				id: "1617384202526A24"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(curios:light_cone)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["494DA4E86CDD34E1"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "trailblazer:item/classic_soulglad"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5CDE66A6EEC118D7"
+			rewards: [{
+				auto: "disabled"
+				disable_reward_screen_blur: true
+				exclude_from_claim_all: true
+				icon: {
+					components: {
+						"ftbquests:icon": "ftbteams:textures/accept.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "65D89B62F6EB80FB"
+				ignore_reward_blocking: true
+				team_reward: false
+				type: "custom"
+			}]
+			size: 1.2d
+			tasks: [{
+				disable_toast: true
+				icon: {
+					components: {
+						"ftbquests:icon": "ftbteams:textures/accept.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "2657182A8CE6210C"
+				type: "custom"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["494DA4E86CDD34E1"]
+			entity_vis_size: 1.0f
+			id: "407D0616FDEAC2D6"
+			rewards: [{
+				id: "5AB21C8D2E8488C5"
+				item: {
+					count: 1
+					id: "flame_chase_artifacts:privilege_grant_card"
+				}
+				type: "item"
+			}]
+			size: 1.2d
+			tasks: [
+				{
+					id: "0F4AD9489EE21EA1"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(flame_chase_artifacts:currency_wars_curios)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "08DAFCBC2D504D7C"
+					item: { count: 1, id: "himeko_adventure:basic_weapon_box" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "33A90CD392E40485"
+					item: { count: 1, id: "himeko_adventure:advanced_weapon_box" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["56FB8C92FA01DAEF"]
+			entity_vis_size: 1.0f
+			id: "2C9F2B57F94FA671"
+			tasks: [{
+				id: "686A6B02CD887F8C"
+				item: { components: { "patchouli:book": "maid_restaurant:your_maid_serves" }, count: 1, id: "patchouli:guide_book" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["56FB8C92FA01DAEF"]
+			entity_vis_size: 1.0f
+			id: "763AA3AF82CF2DC1"
+			tasks: [{
+				id: "066E7011CC972CC3"
+				item: { count: 1, id: "touhou_little_maid:red_fox_scroll" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["56FB8C92FA01DAEF"]
+			entity_vis_size: 1.0f
+			id: "3BCB7855C7FE4F58"
+			tasks: [{
+				id: "06949D0C497AA84B"
+				item: { count: 1, id: "touhou_little_maid:servant_bell" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+	]
+}

@@ -1,0 +1,7 @@
+#Multiplier applied to the player's upward ladder climbing speed.
+#1.0 restores vanilla behavior.
+#2.0 doubles ladder climbing speed.
+#0.0 prevents upward climbing without breaking ladder detection.
+# Default: 2.0
+# Range: 0.0 ~ 10.0
+ladderSpeedMultiplier = 2.0

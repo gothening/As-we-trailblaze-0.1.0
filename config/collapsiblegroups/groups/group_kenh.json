@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "group_kenh",
+  "name": {
+    "translate": "collapsible_groups.group.group_kenh",
+    "fallback": "瓦当"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ultramarine:black_roof_tile_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:black_roof_tiles"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_roof_tile_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_roof_tiles"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_roof_tiles"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_roof_tile_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_roof_tiles"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:gray_roof_tiles"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:gray_roof_tile_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yellow_roof_tiles"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yellow_roof_tile_edge"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_roof_tile_edge"
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "group_n5n",
+  "name": {
+    "translate": "collapsible_groups.group.group_n5n",
+    "fallback": "画"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "twilightforest:magic_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:ysbb_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:tartaric_acid_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:cr019_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:unknown_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:master_marisa_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:son_of_man_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:david_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:girl_with_pearl_earring_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:starry_night_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:van_gogh_self_portrait_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:father_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:great_wave_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:mona_lisa_painting"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:mondrian_painting"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:space_painting"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:portrait"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:damaged_landscape_painting"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:long_yellow_hanging_painting"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:horizontal_landscape_painting"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:horizontal_old_landscape_painting"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:white_landscape_painting"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:long_hanging_painting"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:hanging_painting_fan"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:painted_screen"
+      }
+    ]
+  }
+}

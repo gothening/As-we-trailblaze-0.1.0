@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "group_b15y90",
+  "name": {
+    "translate": "collapsible_groups.group.group_b15y90",
+    "fallback": "升级插件"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "enderio_evolution:basic_batch_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:vivid_batch_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:crystalline_batch_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:melodic_batch_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:stellar_batch_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:creative_batch_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:basic_stack_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:vivid_stack_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:crystalline_stack_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:melodic_stack_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:stellar_stack_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:creative_stack_upgrade"
+      }
+    ]
+  }
+}

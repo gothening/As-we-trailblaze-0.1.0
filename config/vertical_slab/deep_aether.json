@@ -1,0 +1,134 @@
+{
+  "gilded_holystone_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/gilded_holystone_tile_slab",
+    "topModel": "deep_aether:block/gilded_holystone_tile_slab_top",
+    "doubleModel": "deep_aether:block/gilded_holystone_tiles"
+  },
+  "polished_clorite_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/polished_clorite_slab",
+    "topModel": "deep_aether:block/polished_clorite_slab_top",
+    "doubleModel": "deep_aether:block/polished_clorite"
+  },
+  "aether_mud_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/aether_mud_bricks_slab",
+    "topModel": "deep_aether:block/aether_mud_bricks_slab_top",
+    "doubleModel": "deep_aether:block/aether_mud_bricks"
+  },
+  "raw_clorite_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/raw_clorite_slab",
+    "topModel": "deep_aether:block/raw_clorite_slab_top",
+    "doubleModel": "deep_aether:block/raw_clorite"
+  },
+  "roseroot_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/roseroot_slab",
+    "topModel": "deep_aether:block/roseroot_slab_top",
+    "doubleModel": "deep_aether:block/roseroot_planks"
+  },
+  "conberry_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/conberry_slab",
+    "topModel": "deep_aether:block/conberry_slab_top",
+    "doubleModel": "deep_aether:block/conberry_planks"
+  },
+  "gilded_holystone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/gilded_holystone_brick_slab",
+    "topModel": "deep_aether:block/gilded_holystone_brick_slab_top",
+    "doubleModel": "deep_aether:block/gilded_holystone_bricks"
+  },
+  "holystone_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/holystone_tile_slab",
+    "topModel": "deep_aether:block/holystone_tile_slab_top",
+    "doubleModel": "deep_aether:block/holystone_tiles"
+  },
+  "big_holystone_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/big_holystone_bricks_slab",
+    "topModel": "deep_aether:block/big_holystone_bricks_slab_top",
+    "doubleModel": "deep_aether:block/big_holystone_bricks"
+  },
+  "blightmoss_holystone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/blightmoss_holystone_brick_slab",
+    "topModel": "deep_aether:block/blightmoss_holystone_brick_slab_top",
+    "doubleModel": "deep_aether:block/blightmoss_holystone_bricks"
+  },
+  "blightmoss_holystone_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/blightmoss_holystone_tile_slab",
+    "topModel": "deep_aether:block/blightmoss_holystone_tile_slab_top",
+    "doubleModel": "deep_aether:block/blightmoss_holystone_tiles"
+  },
+  "yagroot_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/yagroot_slab",
+    "topModel": "deep_aether:block/yagroot_slab_top",
+    "doubleModel": "deep_aether:block/yagroot_planks"
+  },
+  "sunroot_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/sunroot_slab",
+    "topModel": "deep_aether:block/sunroot_slab_top",
+    "doubleModel": "deep_aether:block/sunroot_planks"
+  },
+  "aseterite_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/aseterite_bricks_slab",
+    "topModel": "deep_aether:block/aseterite_bricks_slab_top",
+    "doubleModel": "deep_aether:block/aseterite_bricks"
+  },
+  "cobbled_aseterite_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/cobbled_aseterite_slab",
+    "topModel": "deep_aether:block/cobbled_aseterite_slab_top",
+    "doubleModel": "deep_aether:block/cobbled_aseterite"
+  },
+  "mossy_holystone_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/mossy_holystone_tile_slab",
+    "topModel": "deep_aether:block/mossy_holystone_tile_slab_top",
+    "doubleModel": "deep_aether:block/mossy_holystone_tiles"
+  },
+  "cruderoot_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/cruderoot_slab",
+    "topModel": "deep_aether:block/cruderoot_slab_top",
+    "doubleModel": "deep_aether:block/cruderoot_planks"
+  },
+  "nimbus_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/nimbus_slab",
+    "topModel": "deep_aether:block/nimbus_slab_top",
+    "doubleModel": "deep_aether:block/nimbus_stone"
+  },
+  "aseterite_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/aseterite_slab",
+    "topModel": "deep_aether:block/aseterite_slab_top",
+    "doubleModel": "deep_aether:block/aseterite"
+  },
+  "polished_aseterite_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/polished_aseterite_slab",
+    "topModel": "deep_aether:block/polished_aseterite_slab_top",
+    "doubleModel": "deep_aether:block/polished_aseterite"
+  },
+  "clorite_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/clorite_slab",
+    "topModel": "deep_aether:block/clorite_slab_top",
+    "doubleModel": "deep_aether:block/clorite"
+  },
+  "mossy_holystone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "deep_aether:block/mossy_holystone_brick_slab",
+    "topModel": "deep_aether:block/mossy_holystone_brick_slab_top",
+    "doubleModel": "deep_aether:block/mossy_holystone_bricks"
+  }
+}

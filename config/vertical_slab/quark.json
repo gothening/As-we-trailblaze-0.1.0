@@ -1,0 +1,380 @@
+{
+  "iron_plate_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/iron_plate_slab",
+    "topModel": "quark:block/iron_plate_slab_top",
+    "doubleModel": "quark:block/iron_plate"
+  },
+  "blackstone_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/blackstone_bricks_slab",
+    "topModel": "quark:block/blackstone_bricks_slab_top",
+    "doubleModel": "quark:block/blackstone_bricks"
+  },
+  "limestone_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/limestone_bricks_slab",
+    "topModel": "quark:block/limestone_bricks_slab_top",
+    "doubleModel": "quark:block/limestone_bricks"
+  },
+  "smooth_soul_sandstone_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/smooth_soul_sandstone_slab",
+    "topModel": "quark:block/smooth_soul_sandstone_slab_top",
+    "doubleModel": "quark:block/smooth_soul_sandstone"
+  },
+  "magenta_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/magenta_shingles_slab",
+    "topModel": "quark:block/magenta_shingles_slab_top",
+    "doubleModel": "quark:block/magenta_shingles"
+  },
+  "shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/shingles_slab",
+    "topModel": "quark:block/shingles_slab_top",
+    "doubleModel": "quark:block/shingles"
+  },
+  "duskbound_block_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/duskbound_block_slab",
+    "topModel": "quark:block/duskbound_block_slab_top",
+    "doubleModel": "quark:block/duskbound_block"
+  },
+  "andesite_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/andesite_bricks_slab",
+    "topModel": "quark:block/andesite_bricks_slab_top",
+    "doubleModel": "quark:block/andesite_bricks"
+  },
+  "ancient_planks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/ancient_planks_slab",
+    "topModel": "quark:block/ancient_planks_slab_top",
+    "doubleModel": "quark:block/ancient_planks"
+  },
+  "raw_iron_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/raw_iron_bricks_slab",
+    "topModel": "quark:block/raw_iron_bricks_slab_top",
+    "doubleModel": "quark:block/raw_iron_bricks"
+  },
+  "polished_myalite_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/polished_myalite_slab",
+    "topModel": "quark:block/polished_myalite_slab_top",
+    "doubleModel": "quark:block/polished_myalite"
+  },
+  "permafrost_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/permafrost_slab",
+    "topModel": "quark:block/permafrost_slab_top",
+    "doubleModel": "quark:block/permafrost"
+  },
+  "orange_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/orange_shingles_slab",
+    "topModel": "quark:block/orange_shingles_slab_top",
+    "doubleModel": "quark:block/orange_shingles"
+  },
+  "polished_limestone_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/polished_limestone_slab",
+    "topModel": "quark:block/polished_limestone_slab_top",
+    "doubleModel": "quark:block/polished_limestone"
+  },
+  "calcite_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/calcite_bricks_slab",
+    "topModel": "quark:block/calcite_bricks_slab_top",
+    "doubleModel": "quark:block/calcite_bricks"
+  },
+  "green_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/green_shingles_slab",
+    "topModel": "quark:block/green_shingles_slab_top",
+    "doubleModel": "quark:block/green_shingles"
+  },
+  "granite_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/granite_bricks_slab",
+    "topModel": "quark:block/granite_bricks_slab_top",
+    "doubleModel": "quark:block/granite_bricks"
+  },
+  "black_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/black_shingles_slab",
+    "topModel": "quark:block/black_shingles_slab_top",
+    "doubleModel": "quark:block/black_shingles"
+  },
+  "raw_copper_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/raw_copper_bricks_slab",
+    "topModel": "quark:block/raw_copper_bricks_slab_top",
+    "doubleModel": "quark:block/raw_copper_bricks"
+  },
+  "sandstone_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/sandstone_bricks_slab",
+    "topModel": "quark:block/sandstone_bricks_slab_top",
+    "doubleModel": "quark:block/sandstone_bricks"
+  },
+  "purple_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/purple_shingles_slab",
+    "topModel": "quark:block/purple_shingles_slab_top",
+    "doubleModel": "quark:block/purple_shingles"
+  },
+  "shale_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/shale_bricks_slab",
+    "topModel": "quark:block/shale_bricks_slab_top",
+    "doubleModel": "quark:block/shale_bricks"
+  },
+  "raw_gold_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/raw_gold_bricks_slab",
+    "topModel": "quark:block/raw_gold_bricks_slab_top",
+    "doubleModel": "quark:block/raw_gold_bricks"
+  },
+  "shale_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/shale_slab",
+    "topModel": "quark:block/shale_slab_top",
+    "doubleModel": "quark:block/shale"
+  },
+  "blue_nether_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/blue_nether_bricks_slab",
+    "topModel": "quark:block/blue_nether_bricks_slab_top",
+    "doubleModel": "quark:block/blue_nether_bricks"
+  },
+  "blue_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/blue_shingles_slab",
+    "topModel": "quark:block/blue_shingles_slab_top",
+    "doubleModel": "quark:block/blue_shingles"
+  },
+  "thatch_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/thatch_slab",
+    "topModel": "quark:block/thatch_slab_top",
+    "doubleModel": "quark:block/thatch"
+  },
+  "red_sandstone_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/red_sandstone_bricks_slab",
+    "topModel": "quark:block/red_sandstone_bricks_slab_top",
+    "doubleModel": "quark:block/red_sandstone_bricks"
+  },
+  "calcite_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/calcite_slab",
+    "topModel": "quark:block/calcite_slab_top",
+    "doubleModel": "minecraft:block/calcite"
+  },
+  "rusty_iron_plate_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/rusty_iron_plate_slab",
+    "topModel": "quark:block/rusty_iron_plate_slab_top",
+    "doubleModel": "quark:block/rusty_iron_plate"
+  },
+  "mossy_cobblestone_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/mossy_cobblestone_bricks_slab",
+    "topModel": "quark:block/mossy_cobblestone_bricks_slab_top",
+    "doubleModel": "quark:block/mossy_cobblestone_bricks"
+  },
+  "midori_block_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/midori_block_slab",
+    "topModel": "quark:block/midori_block_slab_top",
+    "doubleModel": "quark:block/midori_block"
+  },
+  "white_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/white_shingles_slab",
+    "topModel": "quark:block/white_shingles_slab_top",
+    "doubleModel": "quark:block/white_shingles"
+  },
+  "lime_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/lime_shingles_slab",
+    "topModel": "quark:block/lime_shingles_slab_top",
+    "doubleModel": "quark:block/lime_shingles"
+  },
+  "permafrost_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/permafrost_bricks_slab",
+    "topModel": "quark:block/permafrost_bricks_slab_top",
+    "doubleModel": "quark:block/permafrost_bricks"
+  },
+  "myalite_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/myalite_slab",
+    "topModel": "quark:block/myalite_slab_top",
+    "doubleModel": "quark:block/myalite"
+  },
+  "diorite_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/diorite_bricks_slab",
+    "topModel": "quark:block/diorite_bricks_slab_top",
+    "doubleModel": "quark:block/diorite_bricks"
+  },
+  "dripstone_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/dripstone_bricks_slab",
+    "topModel": "quark:block/dripstone_bricks_slab_top",
+    "doubleModel": "quark:block/dripstone_bricks"
+  },
+  "blossom_planks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/blossom_planks_slab",
+    "topModel": "quark:block/blossom_planks_slab_top",
+    "doubleModel": "quark:block/blossom_planks"
+  },
+  "light_blue_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/light_blue_shingles_slab",
+    "topModel": "quark:block/light_blue_shingles_slab_top",
+    "doubleModel": "quark:block/light_blue_shingles"
+  },
+  "brown_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/brown_shingles_slab",
+    "topModel": "quark:block/brown_shingles_slab_top",
+    "doubleModel": "quark:block/brown_shingles"
+  },
+  "yellow_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/yellow_shingles_slab",
+    "topModel": "quark:block/yellow_shingles_slab_top",
+    "doubleModel": "quark:block/yellow_shingles"
+  },
+  "limestone_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/limestone_slab",
+    "topModel": "quark:block/limestone_slab_top",
+    "doubleModel": "quark:block/limestone"
+  },
+  "dirt_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/dirt_bricks_slab",
+    "topModel": "quark:block/dirt_bricks_slab_top",
+    "doubleModel": "quark:block/dirt_bricks"
+  },
+  "soul_sandstone_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/soul_sandstone_bricks_slab",
+    "topModel": "quark:block/soul_sandstone_bricks_slab_top",
+    "doubleModel": "quark:block/soul_sandstone_bricks"
+  },
+  "pink_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/pink_shingles_slab",
+    "topModel": "quark:block/pink_shingles_slab_top",
+    "doubleModel": "quark:block/pink_shingles"
+  },
+  "gray_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/gray_shingles_slab",
+    "topModel": "quark:block/gray_shingles_slab_top",
+    "doubleModel": "quark:block/gray_shingles"
+  },
+  "dripstone_block_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/dripstone_block_slab",
+    "topModel": "quark:block/dripstone_block_slab_top",
+    "doubleModel": "minecraft:block/dripstone_block"
+  },
+  "netherrack_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/netherrack_bricks_slab",
+    "topModel": "quark:block/netherrack_bricks_slab_top",
+    "doubleModel": "quark:block/netherrack_bricks"
+  },
+  "polished_dripstone_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/polished_dripstone_slab",
+    "topModel": "quark:block/polished_dripstone_slab_top",
+    "doubleModel": "quark:block/polished_dripstone"
+  },
+  "soul_sandstone_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/soul_sandstone_slab",
+    "topModel": "quark:block/soul_sandstone_slab_top",
+    "doubleModel": "quark:block/soul_sandstone"
+  },
+  "polished_shale_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/polished_shale_slab",
+    "topModel": "quark:block/polished_shale_slab_top",
+    "doubleModel": "quark:block/polished_shale"
+  },
+  "azalea_planks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/azalea_planks_slab",
+    "topModel": "quark:block/azalea_planks_slab_top",
+    "doubleModel": "quark:block/azalea_planks"
+  },
+  "jasper_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/jasper_slab",
+    "topModel": "quark:block/jasper_slab_top",
+    "doubleModel": "quark:block/jasper"
+  },
+  "polished_calcite_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/polished_calcite_slab",
+    "topModel": "quark:block/polished_calcite_slab_top",
+    "doubleModel": "quark:block/polished_calcite"
+  },
+  "myalite_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/myalite_bricks_slab",
+    "topModel": "quark:block/myalite_bricks_slab_top",
+    "doubleModel": "quark:block/myalite_bricks"
+  },
+  "cut_soul_sandstone_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/cut_soul_sandstone_slab",
+    "topModel": "quark:block/cut_soul_sandstone_slab_top",
+    "doubleModel": "quark:block/cut_soul_sandstone"
+  },
+  "jasper_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/jasper_bricks_slab",
+    "topModel": "quark:block/jasper_bricks_slab_top",
+    "doubleModel": "quark:block/jasper_bricks"
+  },
+  "red_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/red_shingles_slab",
+    "topModel": "quark:block/red_shingles_slab_top",
+    "doubleModel": "quark:block/red_shingles"
+  },
+  "light_gray_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/light_gray_shingles_slab",
+    "topModel": "quark:block/light_gray_shingles_slab_top",
+    "doubleModel": "quark:block/light_gray_shingles"
+  },
+  "polished_jasper_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/polished_jasper_slab",
+    "topModel": "quark:block/polished_jasper_slab_top",
+    "doubleModel": "quark:block/polished_jasper"
+  },
+  "cobblestone_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/cobblestone_bricks_slab",
+    "topModel": "quark:block/cobblestone_bricks_slab_top",
+    "doubleModel": "quark:block/cobblestone_bricks"
+  },
+  "cyan_shingles_slab": {
+    "hasModels": true,
+    "bottomModel": "quark:block/cyan_shingles_slab",
+    "topModel": "quark:block/cyan_shingles_slab_top",
+    "doubleModel": "quark:block/cyan_shingles"
+  }
+}

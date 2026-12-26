@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "id": "group_1gmltb7",
+  "name": {
+    "translate": "collapsible_groups.group.group_1gmltb7",
+    "fallback": "化学品流体"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "fluid",
+        "id": "chemlib:hydrogen_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:helium_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:nitrogen_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:oxygen_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:fluorine_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:neon_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:chlorine_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:argon_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:bromine_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:krypton_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:xenon_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:mercury_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:radon_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:carbon_dioxide_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:ethylene_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:ethanol_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:ammonium_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:methane_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:ethane_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:propane_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:butane_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:pentane_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:hexane_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:epinephrine_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:hydrochloric_acid_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:sulfur_dioxide_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:sulfuric_acid_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:sulfur_trioxide_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:carbon_disulfide_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:nitric_oxide_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:carbon_monoxide_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:acetic_acid_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:acetylene_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:hydrogen_sulfide_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:ammonia_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:nitrogen_dioxide_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "chemlib:nitric_acid_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism_extras:naquadah_hexafluoride"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism_extras:fluorinated_naquadah_uranium_fuel"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism_extras:rich_naquadah_fuel"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism_extras:rich_uranium_fuel"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism_extras:polonium_containing_solution"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism_extras:polonium-208"
+      },
+      {
+        "type": "fluid",
+        "id": "ad_astra:oxygen"
+      },
+      {
+        "type": "fluid",
+        "id": "ad_astra:hydrogen"
+      },
+      {
+        "type": "fluid",
+        "id": "ad_astra:oil"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:nitric_oxide"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:nitrogen_dioxide"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:nitrogen"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:nitric_acid"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:methane"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:iodine"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:superheated_helium"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:hydrogen_cyanide"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:helium"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:compressed_air"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:bromine"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:beryllium"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:antimatter_fluid"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:ammonium_nitrate_solution"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:ammonium_nitrate"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:ammonia"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:potassium_chloride"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:potassium_cyanide"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:potassium_hydroxide"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:potassium_iodide"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:seawater"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:strontium"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:xenon"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:yttrium"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismelements:californium"
+      },
+      {
+        "type": "fluid",
+        "id": "brineline:molten_sodium_chloride"
+      },
+      {
+        "type": "fluid",
+        "id": "brineline:sodium_hydroxide_solution"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:lithium"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:brine"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:superheated_sodium"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:steam"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:heavy_water"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismgenerators:bioethanol"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismgenerators:deuterium"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismgenerators:fusion_fuel"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanismgenerators:tritium"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:sodium"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:ethene"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:uranium_hexafluoride"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:uranium_oxide"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:hydrofluoric_acid"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:hydrogen_chloride"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:sulfuric_acid"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:sulfur_trioxide"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:sulfur_dioxide"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:chlorine"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:oxygen"
+      },
+      {
+        "type": "fluid",
+        "id": "mekanism:hydrogen"
+      }
+    ]
+  }
+}

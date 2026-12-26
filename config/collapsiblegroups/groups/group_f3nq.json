@@ -1,0 +1,2125 @@
+{
+  "schema_version": 1,
+  "id": "group_f3nq",
+  "name": {
+    "translate": "collapsible_groups.group.group_f3nq",
+    "fallback": "台阶"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "aoa3:toxicwood_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyre_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shadow_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_limonite_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_jade_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_redstone_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_lapis_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_amethyst_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_jade_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_limonite_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_redstone_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_lapis_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_amethyst_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_jade_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_limonite_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_redstone_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_lapis_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:achony_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bloodwood_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:churry_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dawnwood_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hauntedwood_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irowood_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunide_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_amethyst_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_lapis_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_redstone_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_limonite_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_jade_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_amethyst_ivory_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_shyre_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:white_shyre_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:chiseled_runic_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:rosidian_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunar_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lelyetian_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:iro_striped_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:iro_dotted_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:greckon_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:gardencia_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dark_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:crystevia_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creeponia_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baron_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:archaic_tile_stream_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:archaic_tile_small_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:archaic_tile_node_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:cut_gloomslate_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:abyssal_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:aromatic_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baron_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bright_rock_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:coral_rock_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:crystallised_rock_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:darkened_rock_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dense_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:greckon_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hellstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:fungal_rock_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irostone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lelyetian_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:polluted_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:precasian_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:weightless_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:precasian_cobblestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:scoria_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:precasian_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baron_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hellstone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:archaic_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:primed_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:pressed_creep_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:gloomslate_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:smooth_gloomslate_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:gloomslate_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:polished_gloomslate_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:cobbled_gloomslate_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:gloomslate_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_grime_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:cut_sculk_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:smooth_sculk_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_stone_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:polished_sculk_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:cobbled_sculk_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_slab"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:red_tiles_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:green_tiles_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:gray_tiles_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:japanese_tiles_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:byzantine_tiles_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:ochre_sandstone_carved_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:red_sandstone_carved_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:sandstone_carved_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_black_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_red_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_green_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_mercury_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacio_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacio_cobblestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacio_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_glacio_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_glacio_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:permafrost_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_permafrost_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_permafrost_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_slab"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:timber_frame_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:thatch_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:mud_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_white_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_orange_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_magenta_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_light_blue_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_yellow_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_lime_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_pink_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_gray_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_light_gray_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_cyan_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_purple_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_blue_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_brown_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_mercury_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mercury_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mercury_cobblestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mercury_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_venus_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_venus_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_cobblestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_sandstone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_mars_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_mars_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mars_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mars_cobblestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mars_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:strophar_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:aeronos_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_moon_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_moon_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:moon_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:moon_cobblestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:moon_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:calorite_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:ostrum_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:desh_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:steel_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:iron_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_copper_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:thatch_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:white_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:light_gray_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:gray_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:black_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:brown_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:orange_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:yellow_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:lime_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:green_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cyan_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:light_blue_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:purple_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:magenta_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:pink_shingles_slab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:lapis_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:checker_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:rosewood_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:bamboo_mat_slab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:fine_wood_slab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:blackstone_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:ash_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:rusty_iron_plate_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:iron_plate_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_iron_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_gold_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:duskbound_block_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:midori_block_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:blackstone_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_nether_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:netherrack_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:smooth_soul_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cut_soul_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:soul_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:soul_sandstone_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_sandstone_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:sandstone_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:dirt_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_dripstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:dripstone_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:dripstone_block_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_calcite_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:calcite_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:calcite_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:permafrost_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:permafrost_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_myalite_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:myalite_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:myalite_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:kurodite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:shadoline_block_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:cut_shadoline_slab"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:solarwood_slab"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orchard_heartwood_slab"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:stonebark_slab"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:vineheart_timber_slab"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_planks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_planks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cobblestone_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_planks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:mossy_cobblestone_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:granite_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:diorite_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:andesite_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:limestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:limestone_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_limestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:jasper_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:shale_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:shale_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_shale_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_jasper_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:jasper_bricks_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_kurodite_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_veridium_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_tuff_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_granite_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_tuff_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_veridium_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:kurodite_slab"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:quantum_alloy_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_deepslate_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cobbled_deepslate_slab"
+      },
+      {
+        "type": "item",
+        "id": "kubejs:iron_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_tuff_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_veridium_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veradite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_andesite_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:smooth_quartz_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_tuff_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_scorchia_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_veradite_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_deepslate_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:andesite_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:quartz_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_scorchia_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veradite_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_scorchia_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_deepslate_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:purpur_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_diorite_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_scorchia_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:end_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:diorite_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_deepslate_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_scoria_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_granite_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_deepslate_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_blackstone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:granite_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_blackstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_dripstone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_scoria_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_polished_stone_slabs"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_scoria_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_dripstone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:blackstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mossy_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_cracked_stone_brick_slabs"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_chiseled_stone_brick_slabs"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_scoria_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_dripstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:red_nether_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:smooth_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:nether_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_dripstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_ochrum_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_mossy_stone_slabs"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_stone_slabs"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_ochrum_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_calcite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_prismarine_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mossy_cobblestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_ochrum_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_smooth_stone_slabs"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_ochrum_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_calcite_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:prismarine_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cobblestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:prismarine_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_calcite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_wooden_slabs"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:demonic_wooden_slabs"
+      },
+      {
+        "type": "item",
+        "id": "create:small_limestone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cut_red_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_calcite_slab"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_wooden_slabs"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_limestone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_andesite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:smooth_red_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:red_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_andesite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_limestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:aurora_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_mosaic_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cut_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_andesite_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_limestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_slab"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_crimsite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_andesite_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:smooth_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_diorite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_crimsite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_slab"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_crimsite_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_diorite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mud_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_diorite_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_crimsite_slab"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_slab"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_asurine_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_diorite_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:tuff_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_tuff_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_granite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_asurine_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_slab"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_asurine_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_granite_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:tuff_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_granite_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_asurine_slab"
+      },
+      {
+        "type": "item",
+        "id": "create:small_veridium_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:sky_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:sky_stone_small_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluix_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:quartz_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cut_quartz_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:smooth_quartz_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:quartz_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:chiseled_quartz_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:quartz_pillar_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:sky_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2:smooth_sky_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:mirestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_mirestone_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:mirestone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:dusk_purpur_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:purpur_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "create_connected:copycat_slab"
+      },
+      {
+        "type": "item",
+        "id": "prefab:block_glass_slab"
+      },
+      {
+        "type": "item",
+        "id": "tombstone:carmin_marble_slab"
+      },
+      {
+        "type": "item",
+        "id": "tombstone:green_marble_slab"
+      },
+      {
+        "type": "item",
+        "id": "tombstone:blue_marble_slab"
+      },
+      {
+        "type": "item",
+        "id": "tombstone:white_marble_slab"
+      },
+      {
+        "type": "item",
+        "id": "tombstone:dark_marble_slab"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_stone_brick_slabs"
+      },
+      {
+        "type": "item",
+        "id": "skylogistics:celestial_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:stone_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:black_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:brownish_red_stone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:white_and_pink_mixed_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_weathered_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:pale_yellow_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:variegated_rock_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:weathered_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_weathered_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:light_cyan_floor_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_floor_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:dark_cyan_floor_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:weathered_red_stone_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_floor_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_and_black_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_glazed_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_carved_wooden_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_carved_wooden_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_carved_wooden_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_carved_wooden_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:gilded_dark_oak_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_and_cyan_carved_architrave_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_and_blue_carved_architrave_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:empty_tuanhua_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:full_tuanhua_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_and_cyan_tuanhua_slab"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:white_and_red_slab"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:yishijiemuban_slab"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:d_13"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:cangsangshizhuantaijie"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:caomu_32"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:caomu_22"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:ceshi_mucaibao_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:path_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:path_gravel_slabs_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:path_snow_slab"
+      },
+      {
+        "type": "item",
+        "id": "oritech:machine_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "oritech:iron_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "oritech:carbon_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "oritech:nickel_plating_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:path_dirt_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:path_gravel_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:path_slabs_slab"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:path_ochre_tiles_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:end_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_end_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:white_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:white_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:orange_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:orange_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:magenta_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:magenta_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:light_blue_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:light_blue_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:yellow_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:yellow_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:lime_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:lime_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:pink_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:gray_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:gray_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:pink_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:black_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:black_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:red_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:red_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:green_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:green_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:brown_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:brown_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:blue_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:blue_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:purple_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:purple_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:cyan_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:cyan_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:light_gray_pigmee_framed_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:light_gray_pigmee_building_slab"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:shellstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:cut_shellstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_slab"
+      },
+      {
+        "type": "item",
+        "id": "spawn:algal_reefstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "spawn:blasted_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "spawn:cut_blasted_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "spawn:heliostone_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:mossy_siltstone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:shelf_mushroom_block"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:silt_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:earthen_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:coarse_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:siltstone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:shellstone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:smooth_shellstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "spawn:date_slab"
+      },
+      {
+        "type": "item",
+        "id": "spawn:reefstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "spawn:reefstone_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "spawn:smooth_blasted_sandstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "spawn:snail_shell_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:thatch_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:dross_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:mossy_coarse_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:polished_siltstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:siltstone_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:solar_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:lunar_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stellar_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:cobbled_deepslate_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:polished_stone_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:mundane_tile_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:mossy_cobblestone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:cobblestone_brick_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_slab"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_slab"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:dendro_core_planks_slab"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:monochrome_otherworld_planks_slab"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:blue_monochrome_otherworld_planks_slab"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:weathered_stone_bricks_slab"
+      }
+    ]
+  }
+}

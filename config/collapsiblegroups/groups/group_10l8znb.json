@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "id": "group_10l8znb",
+  "name": {
+    "translate": "collapsible_groups.group.group_10l8znb",
+    "fallback": "货币战争特权装备"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_anti_grav_boots"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_firestorm_surge"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_electromagnetic_catapult"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_chasing_stars"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_blooming_step_by_step"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_light_speed_propeller"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_electric_spark_boot"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_meteor_fragment_slashing_ship"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_weapon_master"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_high_frequency_chainsaw"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_kill_red_eye"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_meteoric_wings"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_confidence_injector"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_kinetic_stimulus_sword"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_battlefield_evolution_manual"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_orbital_ark"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_anti_satellite_sniper_rifle"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_cover_generating_gun"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_adaptive_exoskeleton"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_beheading_operation"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_energy_sail"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_random_dice"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_hot_blooded_fist"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_tooth_for_tooth_armor"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_flag_of_victory"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_perpetual_motion_machine"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_planetary_drilling_bomb"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_wormhole_tunneling_bit"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_photon_shield"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_flash_grenade"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_very_hard_armor"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_absolute_heat"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_substance_decomposition_liquid"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_pain_block_chip"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_ring_of_life"
+      },
+      {
+        "type": "item",
+        "id": "flame_chase_artifacts:privilege_mad_joke_engine"
+      }
+    ]
+  }
+}

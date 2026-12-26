@@ -1,0 +1,18 @@
+{
+  "type": "oritech:foundry",
+  "ingredients": [
+    {
+      "item": "elementarium:manganese_dust"
+    },
+    {
+      "item": "elementarium:manganese_dust"
+    }
+  ],
+  "results": [
+    {
+      "id": "elementarium:manganese_ingot",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

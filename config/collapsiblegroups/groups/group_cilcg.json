@@ -1,0 +1,385 @@
+{
+  "schema_version": 1,
+  "id": "group_cilcg",
+  "name": {
+    "translate": "collapsible_groups.group.group_cilcg",
+    "fallback": "元素锭"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "elementarium:lithium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:beryllium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:boron_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:sodium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:magnesium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:aluminum_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:silicon_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:potassium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:calcium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:scandium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:titanium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:vanadium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:chromium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:manganese_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cobalt_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nickel_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:zinc_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:gallium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:germanium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:arsenic_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rubidium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:strontium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:yttrium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:zirconium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:niobium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:molybdenum_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:technetium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:hafnium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lutetium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:ytterbium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thulium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:erbium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:holmium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:dysprosium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:terbium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:gadolinium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:europium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:samarium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:promethium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:neodymium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:praseodymium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cerium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lanthanum_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:barium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cesium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tellurium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:antimony_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tin_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:indium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cadmium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:silver_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:palladium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rhodium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:ruthenium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tantalum_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tungsten_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rhenium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:osmium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:iridium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:platinum_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thallium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lead_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:bismuth_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:polonium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:francium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:radium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:actinium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thorium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:protactinium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:neptunium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:plutonium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:americium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:curium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:berkelium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:californium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:einsteinium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:fermium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:mendelevium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nobelium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lawrencium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:livermorium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:moscovium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:flerovium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nihonium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:copernicium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:roentgenium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:darmstadtium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:bohrium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rutherfordium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:dubnium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:seaborgium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:hassium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:meitnerium_ingot"
+      }
+    ]
+  }
+}

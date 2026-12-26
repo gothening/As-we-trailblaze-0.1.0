@@ -1,0 +1,10 @@
+{
+  "item.brineline.sodium": "钠",
+  "chemical.brineline.sodium_hydroxide": "氢氧化钠",
+  "fluid.brineline.molten_sodium_chloride": "熔融氯化钠",
+  "block.brineline.molten_sodium_chloride": "熔融氯化钠",
+  "item.brineline.molten_sodium_chloride_bucket": "熔融氯化钠桶",
+  "fluid.brineline.sodium_hydroxide_solution": "氢氧化钠溶液",
+  "block.brineline.sodium_hydroxide_solution": "氢氧化钠溶液",
+  "item.brineline.sodium_hydroxide_solution_bucket": "氢氧化钠溶液桶"
+}

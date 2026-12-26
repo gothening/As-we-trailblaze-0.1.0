@@ -1,0 +1,26 @@
+{
+  "block_quartz_crete_smooth_slab": {
+    "hasModels": true,
+    "bottomModel": "prefab:block/block_quartz_crete_smooth_slab",
+    "topModel": "prefab:block/block_quartz_crete_smooth_slab_top",
+    "doubleModel": "prefab:block/block_quartz_crete_smooth"
+  },
+  "block_dirt_slab": {
+    "hasModels": true,
+    "bottomModel": "prefab:block/block_dirt_slab_half",
+    "topModel": "prefab:block/block_dirt_slab_upper",
+    "doubleModel": "minecraft:block/dirt"
+  },
+  "block_quartz_crete_slab": {
+    "hasModels": true,
+    "bottomModel": "prefab:block/block_quartz_crete_slab",
+    "topModel": "prefab:block/block_quartz_crete_slab_top",
+    "doubleModel": "prefab:block/block_quartz_crete"
+  },
+  "block_grass_slab": {
+    "hasModels": true,
+    "bottomModel": "prefab:block/block_grass_slab_half",
+    "topModel": "prefab:block/block_grass_slab_upper",
+    "doubleModel": "prefab:block/block_grass_cube"
+  }
+}

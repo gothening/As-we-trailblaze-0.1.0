@@ -1,0 +1,1205 @@
+{
+  "schema_version": 1,
+  "id": "group_kw06",
+  "name": {
+    "translate": "collapsible_groups.group.group_kw06",
+    "fallback": "墙"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:cobblestone_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mossy_cobblestone_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mossy_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:granite_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:diorite_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:andesite_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cobbled_deepslate_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_deepslate_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:tuff_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_tuff_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:tuff_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mud_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:sandstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:red_sandstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:prismarine_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:nether_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:red_nether_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:blackstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_blackstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_blackstone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:end_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:sky_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:smooth_sky_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_dripstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_dripstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_calcite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_calcite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_calcite_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_calcite_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_andesite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_andesite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_andesite_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_andesite_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_diorite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_diorite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_diorite_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_diorite_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_granite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_granite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_granite_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_granite_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:quartz_pillar_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:chiseled_quartz_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:quartz_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:smooth_quartz_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cut_quartz_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:quartz_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluix_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:sky_stone_small_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ae2:sky_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_dripstone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_dripstone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_deepslate_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_deepslate_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_deepslate_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_deepslate_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_tuff_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_tuff_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_tuff_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_tuff_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_asurine_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_asurine_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_asurine_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_asurine_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_crimsite_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_crimsite_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_crimsite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_crimsite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_limestone_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_limestone_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_limestone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_limestone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_ochrum_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_ochrum_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_ochrum_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_ochrum_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_scoria_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:cut_shadoline_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:shadoline_block_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:kurodite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_kurodite_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:kurodite_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veradite_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_veradite_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veradite_wall"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_mossy_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_cracked_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_chiseled_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_polished_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_smooth_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_veridium_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_veridium_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_veridium_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_veridium_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_scorchia_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_scorchia_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_scorchia_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_scorchia_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:small_scoria_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_scoria_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_scoria_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:cobblestone_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:mossy_cobblestone_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:granite_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:diorite_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:andesite_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:limestone_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:limestone_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:jasper_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:jasper_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:shale_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:shale_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:myalite_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:myalite_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:permafrost_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:permafrost_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:calcite_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:calcite_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:dripstone_block_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:dripstone_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:dirt_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:sandstone_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_sandstone_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:soul_sandstone_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:soul_sandstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:netherrack_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_nether_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:blackstone_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_blue_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_purple_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_cyan_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_light_gray_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_gray_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_pink_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_lime_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_yellow_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_light_blue_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_magenta_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_orange_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_white_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:mud_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:permafrost_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacio_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mercury_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mars_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:moon_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:lapis_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:blackstone_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:ash_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:stone_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "skylogistics:celestial_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_copper_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_gold_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_iron_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_brown_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_green_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_red_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:painted_brick_black_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:sandstone_carved_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:red_sandstone_carved_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:ochre_sandstone_carved_wall"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:snow_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:cobbled_sculk_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:polished_sculk_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_stone_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:smooth_sculk_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:cut_sculk_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_grime_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:gloomslate_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:cobbled_gloomslate_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:polished_gloomslate_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:gloomslate_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:gloomslate_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:smooth_gloomslate_wall"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:cut_gloomslate_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:abyssal_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:aromatic_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baron_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bright_rock_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creeponia_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baron_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:archaic_tile_stream_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:archaic_tile_small_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:archaic_tile_node_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:archaic_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hellstone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baron_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:precasian_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:scoria_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:precasian_cobblestone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:weightless_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:primed_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:pressed_creep_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:precasian_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:polluted_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lelyetian_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irostone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hellstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:greckon_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:fungal_rock_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dense_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:darkened_rock_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:crystallised_rock_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:coral_rock_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:crystevia_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dark_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:gardencia_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:greckon_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:iro_dotted_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:iro_striped_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lelyetian_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunar_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:rosidian_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:chiseled_runic_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:white_shyre_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_shyre_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_amethyst_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_jade_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_limonite_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_redstone_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:intricate_lapis_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_amethyst_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_jade_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_limonite_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_redstone_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:natural_lapis_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_amethyst_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_lapis_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_redstone_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_limonite_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_jade_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:patterned_amethyst_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_lapis_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_redstone_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_limonite_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_jade_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornate_ivory_wall"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:shellstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:shellstone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:cut_shellstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:smooth_shellstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "spawn:algal_reefstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "spawn:reefstone_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "spawn:blasted_sandstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "spawn:heliostone_wall"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:cobblestone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:mossy_cobblestone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:cobbled_deepslate_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:siltstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:siltstone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:coarse_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:mossy_coarse_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:mossy_siltstone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "spawn:reefstone_wall"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:quantum_alloy_wall"
+      },
+      {
+        "type": "item",
+        "id": "prefab:block_grass_wall"
+      },
+      {
+        "type": "item",
+        "id": "prefab:block_dirt_wall"
+      },
+      {
+        "type": "item",
+        "id": "prefab:block_quartz_crete_wall"
+      },
+      {
+        "type": "item",
+        "id": "prefab:block_quartz_crete_smooth_wall"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:end_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_end_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:dusk_purpur_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:purpur_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:mirestone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_mirestone_wall"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:mirestone_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:black_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:brownish_red_stone_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:white_and_pink_mixed_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_weathered_brick_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_weathered_stone_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_and_black_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_floor_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:weathered_red_stone_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:dark_cyan_floor_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_floor_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:light_cyan_floor_tile_wall"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:weathered_stone_bricks_wall"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:cheap_mora_block_wall"
+      }
+    ]
+  }
+}

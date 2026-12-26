@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_j8y9cm",
+  "name": {
+    "translate": "collapsible_groups.group.group_j8y9cm",
+    "fallback": "锯木工厂"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_sawing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_sawing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_sawing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_sawing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_sawing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_sawing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_sawing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_sawing_factory"
+      }
+    ]
+  }
+}

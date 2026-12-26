@@ -1,0 +1,34 @@
+[
+ {
+  "matchItems": [
+   "kaleidoscope_cookery:tomato"
+  ],
+  "resultItems": "flavor_immersed_daily:tomato",
+  "rules": {
+   "data": {
+    "recipe": "replace",
+    "loot_table": "replace",
+    "advancement": "replace"
+   },
+   "tag": {
+    "tags/item": "replace"
+   }
+  }
+ },
+ {
+  "matchItems": [
+   "kaleidoscope_cookery:tomato_seed"
+  ],
+  "resultItems": "flavor_immersed_daily:tomatoseed",
+  "rules": {
+   "data": {
+    "recipe": "replace",
+    "loot_table": "replace",
+    "advancement": "replace"
+   },
+   "tag": {
+    "tags/item": "replace"
+   }
+  }
+ }
+]

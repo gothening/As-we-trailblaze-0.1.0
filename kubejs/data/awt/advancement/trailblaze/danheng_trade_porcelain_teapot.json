@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "minecraft:villager",
+          "nbt": "{VillagerData:{profession:\"ultramarine:cook\"}}"
+        },
+        "item": {
+          "items": "ultramarine:porcelain_teapot",
+          "count": 1
+        }
+      }
+    }
+  }
+}

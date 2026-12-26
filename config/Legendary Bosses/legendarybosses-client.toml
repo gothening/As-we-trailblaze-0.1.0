@@ -1,0 +1,8 @@
+#Show the "Join our Discord" screen once per launch, before the title screen.
+#"Join the Discord" and "Don't show again" on that screen set this to false.
+#Default: true
+showDiscordPrompt = false
+#Null's last form (∅) turns everything past ~20 blocks pitch black: black fog and no sky.
+#Set to false to remove that dark area completely (the rest of his fight is unchanged).
+#Default: true
+nullVoidDarkness = true

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "group_rmjo",
+  "name": {
+    "translate": "collapsible_groups.group.group_rmjo",
+    "fallback": "鹅肉"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:bled_goose"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:raw_dressed_goose"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:raw_goose_meat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:raw_goose_liver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:raw_goose_intestine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:raw_goose_leg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_goose_intestine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_goose_liver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_goose_meat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_goose_leg"
+      }
+    ]
+  }
+}

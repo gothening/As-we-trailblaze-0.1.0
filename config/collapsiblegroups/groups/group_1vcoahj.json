@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_1vcoahj",
+  "name": {
+    "translate": "collapsible_groups.group.group_1vcoahj",
+    "fallback": "机械管道（流体）"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_mechanical_pipe"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_mechanical_pipe"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_mechanical_pipe"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_mechanical_pipe"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_mechanical_pipe"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_mechanical_pipe"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_mechanical_pipe"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_mechanical_pipe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,569 @@
+{
+  "schema_version": 1,
+  "id": "group_18e64tw",
+  "name": {
+    "translate": "collapsible_groups.group.group_18e64tw",
+    "fallback": "液态化学品桶"
+  },
+  "enabled": true,
+  "icon": [
+    "mekanismgenerators:bioethanol_bucket",
+    "mekanism:ethene_bucket"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:hydrogen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:oxygen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:chlorine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:sulfur_trioxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:sulfuric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:sulfur_dioxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:hydrogen_chloride_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:hydrofluoric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:uranium_oxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:uranium_hexafluoride_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ethene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:sodium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:superheated_sodium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:brine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:lithium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:steam_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:heavy_water_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:nutritional_paste_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismgenerators:bioethanol_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismgenerators:deuterium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismgenerators:fusion_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismgenerators:tritium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hydrogen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:helium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nitrogen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:oxygen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:fluorine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:neon_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chlorine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:argon_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:bromine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:krypton_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:xenon_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:mercury_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:radon_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:acetic_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:acetylene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ammonia_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ammonium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:butane_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:carbon_dioxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:carbon_disulfide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:carbon_monoxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:epinephrine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ethane_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ethanol_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ethylene_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hexane_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hydrochloric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hydrogen_sulfide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nitric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nitric_oxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:methane_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nitrogen_dioxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:pentane_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:propane_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sulfur_dioxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sulfur_trioxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sulfuric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:naquadah_hexafluoride_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:fluorinated_naquadah_uranium_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:rich_naquadah_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:rich_uranium_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:polonium_containing_solution_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:polonium-208_bucket"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:oxygen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:hydrogen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:oil_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_oil_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_biofuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_steam_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_heavy_oil_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_diesel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_naphtha_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_sulfuric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_silicon_wash_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_mineral_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_sheol_fire_bucket"
+      },
+      {
+        "type": "item",
+        "id": "oritech:still_strange_matter_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:ammonia_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:ammonium_nitrate_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:ammonium_nitrate_solution_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:antimatter_fluid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:beryllium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:bromine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:compressed_air_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:helium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:hydrogen_cyanide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:superheated_helium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:iodine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:methane_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:nitric_acid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:nitrogen_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:nitrogen_dioxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:nitric_oxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:potassium_chloride_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:potassium_cyanide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:potassium_hydroxide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:potassium_iodide_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:strontium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:xenon_bucket"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:yttrium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "brineline:molten_sodium_chloride_bucket"
+      },
+      {
+        "type": "item",
+        "id": "brineline:sodium_hydroxide_solution_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:hydrogen_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:helium_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nitrogen_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:oxygen_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:fluorine_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:neon_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:chlorine_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:argon_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:bromine_liquid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:krypton_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:xenon_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:mercury_liquid_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:radon_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:oganesson_gas_bucket"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:molten_unobtainium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:molten_vibranium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:molten_allthemodium_bucket"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:quantum_infusion_bucket"
+      },
+      {
+        "type": "item",
+        "id": "create:chocolate_bucket"
+      },
+      {
+        "type": "item",
+        "id": "create:honey_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:nutrient_distillation_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:dew_of_the_void_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:vapor_of_levity_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:hootch_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:rocket_fuel_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:fire_water_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:xp_juice_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:liquid_sunshine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:liquid_darkness_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:cloud_seed_bucket"
+      },
+      {
+        "type": "item",
+        "id": "enderio:cloud_seed_concentrated_bucket"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_lava_bucket"
+      },
+      {
+        "type": "item",
+        "id": "beyonddimensions:xp_fluid_bucket"
+      }
+    ]
+  }
+}

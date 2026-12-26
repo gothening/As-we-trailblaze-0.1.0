@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_1h1z6fj",
+  "name": {
+    "translate": "collapsible_groups.group.group_1h1z6fj",
+    "fallback": "加压反应工厂"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekmm:basic_pressurised_reacting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:advanced_pressurised_reacting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:elite_pressurised_reacting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:ultimate_pressurised_reacting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_pressurised_reacting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_pressurised_reacting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_pressurised_reacting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_pressurised_reacting_factory"
+      }
+    ]
+  }
+}

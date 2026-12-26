@@ -1,0 +1,20 @@
+{
+  "text.jei_mekanism_multiblocks.building.better_fusion_reactor": "更好的聚变反应堆",
+  "text.jei_mekanism_multiblocks.building.extra_matrix": "强化感应矩阵",
+  "text.jei_mekanism_multiblocks.clear": "清除",
+  "text.jei_mekanism_multiblocks.export": "导出",
+  "text.jei_mekanism_multiblocks.export_to_clipboard": "导出到剪贴板",
+  "text.jei_mekanism_multiblocks.exported_successfully": "导出成功",
+  "text.jei_mekanism_multiblocks.import": "导入",
+  "text.jei_mekanism_multiblocks.import_from_clipboard": "从剪贴板导入",
+  "text.jei_mekanism_multiblocks.imported_successfully": "导入成功",
+  "text.jei_mekanism_multiblocks.json_syntax_error": "JSON 语法错误",
+  "text.jei_mekanism_multiblocks.not_supported": "不支持",
+  "text.jei_mekanism_multiblocks.reset": "重置",
+  "text.jei_mekanism_multiblocks.result.boil_efficiency": "沸腾效率",
+  "text.jei_mekanism_multiblocks.result.processing_speed": "处理速度",
+  "text.jei_mekanism_multiblocks.result.supercharging_elements": "过载元件：%s",
+  "text.jei_mekanism_multiblocks.save": "保存",
+  "text.jei_mekanism_multiblocks.specs.advanced": "高级",
+  "text.jei_mekanism_multiblocks.specs.layout": "布局"
+}

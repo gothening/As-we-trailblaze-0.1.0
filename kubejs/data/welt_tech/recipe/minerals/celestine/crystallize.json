@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "input": {
+    "chemical": "welt_tech:clean_strontium",
+    "amount": 200
+  },
+  "output": {
+    "id": "chemlib:strontium_carbonate_dust",
+    "count": 1
+  }
+}

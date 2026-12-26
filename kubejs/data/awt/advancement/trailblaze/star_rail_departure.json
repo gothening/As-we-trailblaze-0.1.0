@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:minecart"
+    },
+    "title": {
+      "text": "列车，发车！"
+    },
+    "description": {
+      "text": "下一站，未知"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "minecart": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

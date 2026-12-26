@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "boss",
+  "name": {
+    "translate": "collapsible_groups.group.boss",
+    "fallback": "暮色森林boss刷怪笼"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "twilightforest:naga_boss_spawner"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:lich_boss_spawner"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:minoshroom_boss_spawner"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hydra_boss_spawner"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:knight_phantom_boss_spawner"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:ur_ghast_boss_spawner"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:alpha_yeti_boss_spawner"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:snow_queen_boss_spawner"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "gloomslate_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/gloomslate_slab",
+    "topModel": "deeperdarker:block/gloomslate_slab_top",
+    "doubleModel": "deeperdarker:block/gloomslate"
+  },
+  "sculk_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/sculk_stone_slab",
+    "topModel": "deeperdarker:block/sculk_stone_slab_top",
+    "doubleModel": "deeperdarker:block/sculk_stone"
+  },
+  "polished_sculk_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/polished_sculk_stone_slab",
+    "topModel": "deeperdarker:block/polished_sculk_stone_slab_top",
+    "doubleModel": "deeperdarker:block/polished_sculk_stone"
+  },
+  "cut_sculk_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/cut_sculk_stone_slab",
+    "topModel": "deeperdarker:block/cut_sculk_stone_slab_top",
+    "doubleModel": "deeperdarker:block/cut_sculk_stone"
+  },
+  "bloom_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/bloom_slab",
+    "topModel": "deeperdarker:block/bloom_slab_top",
+    "doubleModel": "deeperdarker:block/bloom_planks"
+  },
+  "sculk_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/sculk_stone_brick_slab",
+    "topModel": "deeperdarker:block/sculk_stone_brick_slab_top",
+    "doubleModel": "deeperdarker:block/sculk_stone_bricks"
+  },
+  "gloomslate_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/gloomslate_tile_slab",
+    "topModel": "deeperdarker:block/gloomslate_tile_slab_top",
+    "doubleModel": "deeperdarker:block/gloomslate_tiles"
+  },
+  "smooth_sculk_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/smooth_sculk_stone_slab",
+    "topModel": "deeperdarker:block/smooth_sculk_stone_slab_top",
+    "doubleModel": "deeperdarker:block/smooth_sculk_stone"
+  },
+  "smooth_gloomslate_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/smooth_gloomslate_slab",
+    "topModel": "deeperdarker:block/smooth_gloomslate_slab_top",
+    "doubleModel": "deeperdarker:block/smooth_gloomslate"
+  },
+  "sculk_grime_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/sculk_grime_brick_slab",
+    "topModel": "deeperdarker:block/sculk_grime_brick_slab_top",
+    "doubleModel": "deeperdarker:block/sculk_grime_bricks"
+  },
+  "echo_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/echo_slab",
+    "topModel": "deeperdarker:block/echo_slab_top",
+    "doubleModel": "deeperdarker:block/echo_planks"
+  },
+  "sculk_stone_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/sculk_stone_tile_slab",
+    "topModel": "deeperdarker:block/sculk_stone_tile_slab_top",
+    "doubleModel": "deeperdarker:block/sculk_stone_tiles"
+  },
+  "polished_gloomslate_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/polished_gloomslate_slab",
+    "topModel": "deeperdarker:block/polished_gloomslate_slab_top",
+    "doubleModel": "deeperdarker:block/polished_gloomslate"
+  },
+  "gloomslate_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/gloomslate_brick_slab",
+    "topModel": "deeperdarker:block/gloomslate_brick_slab_top",
+    "doubleModel": "deeperdarker:block/gloomslate_bricks"
+  },
+  "cobbled_sculk_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/cobbled_sculk_stone_slab",
+    "topModel": "deeperdarker:block/cobbled_sculk_stone_slab_top",
+    "doubleModel": "deeperdarker:block/cobbled_sculk_stone"
+  },
+  "cut_gloomslate_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/cut_gloomslate_slab",
+    "topModel": "deeperdarker:block/cut_gloomslate_slab_top",
+    "doubleModel": "deeperdarker:block/cut_gloomslate"
+  },
+  "cobbled_gloomslate_slab": {
+    "hasModels": true,
+    "bottomModel": "deeperdarker:block/cobbled_gloomslate_slab",
+    "topModel": "deeperdarker:block/cobbled_gloomslate_slab_top",
+    "doubleModel": "deeperdarker:block/cobbled_gloomslate"
+  }
+}

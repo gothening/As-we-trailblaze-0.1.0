@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:music_disc_cat"
+    },
+    "title": {
+      "text": "你用星核放歌？"
+    },
+    "description": {
+      "text": "哦对的对的"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "insert_disc": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

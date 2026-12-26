@@ -1,0 +1,19 @@
+{
+  "allthecompatibility.configuration.content": "内容",
+  "allthecompatibility.configuration.content.button": "内容设置",
+  "allthecompatibility.configuration.content.tooltip": "配置内容设置",
+  "allthecompatibility.configuration.general": "通用",
+  "allthecompatibility.configuration.general.button": "通用设置",
+  "allthecompatibility.configuration.general.tooltip": "配置通用设置",
+  "allthecompatibility.configuration.mekanism_compatibility_items": "Mekanism 兼容物品",
+  "allthecompatibility.configuration.mekanism_compatibility_items.tooltip": "AllTheOres 仅在安装 Mekanism 时生成碎片、团块和脏粉，这会使许多 ATC 配方失效，因此 ATC 允许在未安装 Mekanism 时也生成它们",
+  "allthecompatibility.configuration.patreon_rewards": "赞助者奖励",
+  "allthecompatibility.configuration.patreon_rewards.tooltip": "在首次出生时为 Patreon 和赞助者启用游戏内奖励",
+  "allthecompatibility.configuration.section.allthecompatibility.client.toml": "客户端设置",
+  "allthecompatibility.configuration.section.allthecompatibility.client.toml.title": "客户端选项",
+  "allthecompatibility.configuration.section.allthecompatibility.server.toml": "服务器设置",
+  "allthecompatibility.configuration.section.allthecompatibility.server.toml.title": "服务器选项",
+  "allthecompatibility.configuration.title": "AllTheCompatibility 配置",
+  "allthecompatibility.configuration.update-checker": "更新检查器",
+  "allthecompatibility.configuration.update-checker.tooltip": "设置游戏是否在每次世界启动时检查你的模组是否为最新版本"
+}

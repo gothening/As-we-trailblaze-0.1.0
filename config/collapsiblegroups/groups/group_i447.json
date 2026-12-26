@@ -1,0 +1,501 @@
+{
+  "schema_version": 1,
+  "id": "group_i447",
+  "name": {
+    "translate": "collapsible_groups.group.group_i447",
+    "fallback": "木板"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "aoa3:toxicwood_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyre_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shadow_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunide_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irowood_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hauntedwood_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dawnwood_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:churry_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bloodwood_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_planks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:achony_planks"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:ambrosial_arbor_plank"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_mangrove_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_cherry_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_ancient_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_azalea_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_blossom_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_bamboo_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_warped_planks"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:rosewood_planks"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:bamboo_mat"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:yishijieyuanmumuban"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:yishijiemuban_planks"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:d_11"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:caoyuanhehuamuban"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:caoyuanhehuabuban_2"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:ccaoyuanhehuamuban_3"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:aeronos_planks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:strophar_planks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_planks"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_planks"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_planks"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "quark:vertical_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_planks"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:vineheart_timber_planks"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:stonebark_planks"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orchard_heartwood_planks"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:solarwood_planks"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_yellow"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_planks_white"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_planks"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_planks"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_planks"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_planks"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_planks"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_planks"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_planks"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_planks"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_planks"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:towerwood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:cracked_towerwood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mossy_towerwood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:infested_towerwood"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_planks"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:demonic_planks"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_planks"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_planks"
+      },
+      {
+        "type": "item",
+        "id": "spawn:date_planks"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_spruce_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_pine_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_birch_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_jungle_planks"
+      },
+      {
+        "type": "item",
+        "id": "spawn:cracked_rotten_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_acacia_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_maple_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_dark_oak_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_walnut_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_willow_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_mangrove_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_cherry_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_crimson_planks"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:trimmed_warped_planks"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:otherworld_log_planks"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:dendro_core_planks"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:monochrome_otherworld_planks"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:blue_monochrome_otherworld_planks"
+      }
+    ]
+  }
+}

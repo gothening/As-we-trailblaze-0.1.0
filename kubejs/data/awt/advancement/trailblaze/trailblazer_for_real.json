@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:recovery_compass"
+    },
+    "title": {
+      "text": "这才叫开拓！"
+    },
+    "description": {
+      "text": "发现 100 个结构"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "structures": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

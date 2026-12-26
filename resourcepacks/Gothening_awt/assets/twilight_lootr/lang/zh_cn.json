@@ -1,0 +1,12 @@
+{
+  "block.twilight_lootr.boss_chest": "Boss 宝箱",
+  "twilight_lootr.advancements.1boss_chest.description": "打开一个暮色 Lootr Boss 宝箱！",
+  "twilight_lootr.advancements.1boss_chest.title": "Boss 到处逛",
+  "twilight_lootr.boss_chest.ineligible": "你没有资格打开此容器。",
+  "twilight_lootr.configuration.decay_time": "腐坏时间",
+  "twilight_lootr.configuration.decay_time.tooltip": "Boss 宝箱生成后到开始腐坏前的时间（以刻为单位）。",
+  "twilight_lootr.configuration.enable_decay": "启用腐坏",
+  "twilight_lootr.configuration.enable_decay.tooltip": "启用后，Boss 宝箱生成后会立即开始腐坏。腐坏时间结束后将被摧毁。",
+  "twilight_lootr.configuration.general": "通用",
+  "twilight_lootr.configuration.title": "暮色 Lootr"
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "waystones:waystone"
+    },
+    "title": {
+      "text": "开拓的足迹"
+    },
+    "description": {
+      "text": "激活一个界域定锚"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "activate_waystone": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

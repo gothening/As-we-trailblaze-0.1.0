@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "group_fm40p",
+  "name": {
+    "translate": "collapsible_groups.group.group_fm40p",
+    "fallback": "木板材"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ultramarine:polished_oak_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_birch_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_spruce_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_jungle_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_acacia_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_dark_oak_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_warped_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_crimson_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_mangrove_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_cherry_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_rosewood_plank"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_ebony_plank"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {"item": "chemlib:diammonium_phosphate"},
+    {"type": "neoforge:single", "fluid": "minecraft:water", "amount": 50}
+  ],
+  "results": [{"id": "flavor_immersed_daily_argo:jinkela"}]
+}

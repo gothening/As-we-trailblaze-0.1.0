@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "group_ev4i",
+  "name": {
+    "translate": "collapsible_groups.group.group_ev4i",
+    "fallback": "吊柜"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:roses_wall_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:roses_wall_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:garden_wall_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blueberry_lemon_wall_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stars_wall_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:seaglass_wall_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:seaglass_wall_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_green_wall_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_green_wall_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_orange_wall_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_orange_wall_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stars_wall_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blueberry_lemon_wall_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:garden_wall_cabinet_corner"
+      }
+    ]
+  }
+}

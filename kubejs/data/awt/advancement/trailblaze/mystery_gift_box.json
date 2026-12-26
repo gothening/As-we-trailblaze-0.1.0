@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "primogemcraft:enigmata_gift_box"
+    },
+    "title": {
+      "text": "神秘礼盒"
+    },
+    "description": {
+      "text": "拆到手软"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "gift_opened": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

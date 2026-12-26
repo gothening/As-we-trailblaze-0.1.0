@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "id": "group_pq1",
+  "name": {
+    "translate": "collapsible_groups.group.group_pq1",
+    "fallback": "船"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:twilightforest/cannon_boat_canopy"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:quark/cannon_boat_blossom"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:deeperdarker/cannon_boat_bloom"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:quark/cannon_boat_azalea"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:quark/cannon_boat_ancient"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:aoa3/cannon_boat_stranglewood"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:aoa3/cannon_boat_lucalus"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:aoa3/cannon_boat_baobab"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_cherry"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_acacia"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_jungle"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_birch"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_spruce"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_boat_oak"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_boat"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_boat"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_boat"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:twilightforest/cannon_boat_dark"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:deeperdarker/cannon_boat_echo"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:twilightforest/cannon_boat_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:twilightforest/cannon_boat_mining"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:crabbersdelight/cannon_boat_palm"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:twilightforest/cannon_boat_sorting"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:twilightforest/cannon_boat_time"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:twilightforest/cannon_boat_transformation"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:twilightforest/cannon_boat_twilight_oak"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_boat"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_boat"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_boat"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_boat"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_boat"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_boat"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_chest_raft"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_raft"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:cannon_raft_bamboo"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_boat"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_chest_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_boat"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_chest_boat"
+      }
+    ]
+  }
+}

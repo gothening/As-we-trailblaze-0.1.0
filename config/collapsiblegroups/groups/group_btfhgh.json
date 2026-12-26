@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "id": "group_btfhgh",
+  "name": {
+    "translate": "collapsible_groups.group.group_btfhgh",
+    "fallback": "污浊浆液桶"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_copper_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_gold_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_iron_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_lead_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_osmium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_tin_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_uranium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_aluminum_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_copper_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_gold_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_iridium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_iron_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_lead_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_nickel_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_osmium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_platinum_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_silver_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_tin_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_uranium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_alltheores_zinc_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_allthemodium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_unobtainium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_vibranium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_naquadah_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mekmm_silver_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_aluminum_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_apatite_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_zinc_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_tungsten_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_titanium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_sulfur_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_silver_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_sapphire_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_ruby_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_platinum_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_peridot_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_ostrum_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_nickel_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_magnesium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_lithium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_iridium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_draconium_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_desh_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_cobalt_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_cinnabar_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_calorite_slurry_bucket"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:dirty_mmp_boron_slurry_bucket"
+      }
+    ]
+  }
+}

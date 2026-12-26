@@ -1,0 +1,7 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"elementarium:raw_spodumene"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"ultramarine:raw_hematite"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"elementarium:raw_beryl"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"elementarium:raw_borax"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

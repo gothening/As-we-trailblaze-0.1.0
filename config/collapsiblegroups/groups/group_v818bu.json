@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "id": "group_v818bu",
+  "name": {
+    "translate": "collapsible_groups.group.group_v818bu",
+    "fallback": "染色优质混凝土"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_aqua"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_black"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_blue"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_brown"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_cyan"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_dark_red"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_gray"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_green"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_lime"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_magenta"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_orange"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_pink"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_purple"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_white"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_yellow"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_aqua"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_black"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_blue"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_brown"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_cyan"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_dark_red"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_gray"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_green"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_lime"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_magenta"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:clump_high_quality_concrete_red"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_orange"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_pink"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_purple"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_red"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_white"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:powder_high_quality_concrete_yellow"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:aqua_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:black_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:blue_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:green_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:cyan_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:dark_red_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:purple_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:orange_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:light_gray_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:gray_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:light_blue_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:lime_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:red_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:magenta_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:yellow_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:white_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:brown_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:pink_high_quality_concrete"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:aqua_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:black_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:blue_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:green_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:cyan_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:dark_red_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:purple_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:orange_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:light_gray_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:gray_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:light_blue_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:pink_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:brown_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:white_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:yellow_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:magenta_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:red_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:lime_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:light_blue_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:gray_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:light_gray_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:orange_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:purple_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:dark_red_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:cyan_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:green_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:blue_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:black_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:aqua_high_quality_concrete_slab"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:pink_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:brown_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:white_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:yellow_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:magenta_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:red_high_quality_concrete_stairs"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:lime_high_quality_concrete_stairs"
+      }
+    ]
+  }
+}

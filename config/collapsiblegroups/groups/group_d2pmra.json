@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "group_d2pmra",
+  "name": {
+    "translate": "collapsible_groups.group.group_d2pmra",
+    "fallback": "液体化合物"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chemlib:carbon_disulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:acetic_acid"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:epinephrine"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ethanol"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hexane"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hydrochloric_acid"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nitric_acid"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:pentane"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sulfur_trioxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sulfuric_acid"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:water"
+      }
+    ]
+  }
+}

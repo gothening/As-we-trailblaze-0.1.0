@@ -1,0 +1,38 @@
+{
+  "lapis_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "supplementaries:block/lapis_bricks_slab",
+    "topModel": "supplementaries:block/lapis_bricks_slab_top",
+    "doubleModel": "supplementaries:block/lapis_bricks"
+  },
+  "fine_wood_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  },
+  "stone_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "supplementaries:block/stone_tile_slab",
+    "topModel": "supplementaries:block/stone_tile_slab_top",
+    "doubleModel": "supplementaries:block/stone_tile"
+  },
+  "checker_slab": {
+    "hasModels": true,
+    "bottomModel": "supplementaries:block/checker_slab",
+    "topModel": "supplementaries:block/checker_slab_top",
+    "doubleModel": "supplementaries:block/checker_block"
+  },
+  "ash_bricks_slab": {
+    "hasModels": true,
+    "bottomModel": "supplementaries:block/ash_bricks_slab",
+    "topModel": "supplementaries:block/ash_bricks_slab_top",
+    "doubleModel": "supplementaries:block/ash_bricks"
+  },
+  "blackstone_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "supplementaries:block/blackstone_tile_slab",
+    "topModel": "supplementaries:block/blackstone_tile_slab_top",
+    "doubleModel": "supplementaries:block/blackstone_tile"
+  }
+}

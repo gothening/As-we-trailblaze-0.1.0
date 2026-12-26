@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "group_g9u2",
+  "name": {
+    "translate": "collapsible_groups.group.group_g9u2",
+    "fallback": "展板"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:base_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:grass_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:pink_petals_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:sunflower_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:poppy_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:cornflower_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:orchid_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:allium_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:azure_bluet_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:tulip_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:torchflower_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:wither_rose_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:peony_sandwich_board"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:pitcher_plant_sandwich_board"
+      }
+    ]
+  }
+}

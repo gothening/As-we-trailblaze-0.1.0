@@ -1,0 +1,23 @@
+[archaeology]
+	enabled = true
+	# Default: 2.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	desertPyramidMultiplier = 2.0
+	# Default: 2.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	desertWellMultiplier = 2.0
+	# Default: 2.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	warmOceanRuinMultiplier = 2.0
+	# Default: 2.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	coldOceanRuinMultiplier = 2.0
+	# Default: 2.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	trailRuinsCommonMultiplier = 2.0
+	# Default: 2.0
+	# Range: 1.0 ~ 1.7976931348623157E308
+	trailRuinsRareMultiplier = 2.0
+	# Default: 2
+	# Range: 1 ~ 10
+	brushIntervalTicks = 2

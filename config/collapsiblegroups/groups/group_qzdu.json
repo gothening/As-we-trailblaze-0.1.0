@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "group_qzdu",
+  "name": {
+    "translate": "collapsible_groups.group.group_qzdu",
+    "fallback": "魔晶"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "l2archery:upgrade"
+  }
+}

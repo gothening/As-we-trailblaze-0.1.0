@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "id": "group_spe",
+  "name": {
+    "translate": "collapsible_groups.group.group_spe",
+    "fallback": "酒"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:molotov"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:watermelon_juice"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:vinegar",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:wine",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:sakura_wine",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:champagne",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:brandy",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:carignan",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:ice_wine",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:polaris_sweet_white"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:sherry",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:mother_snow",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:miners_star",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:honey_wine",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:madame_shexiang",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:sunset_glow",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:sauvignon_blanc_dry_white",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:riesling_dry_white",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:luminous_bride",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:glowflower_brew",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:plum_wine",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:sweet_berry_wine",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:red_queen",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:vodka",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:whiskey",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "kaleidoscope_tavern:rum",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:signature_cocktail"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:mystery_cocktail"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:white_lady"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:emerald"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:brass_heart"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:godfather"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:grasshopper"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:screwdriver"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:mojito"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:allium_garden"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:bloody_mary"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:nether_special"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:sculk_special"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:depth_charge"
+      }
+    ]
+  }
+}

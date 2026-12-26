@@ -1,0 +1,23 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:clock"
+    },
+    "title": {
+      "text": "不眠之夜",
+      "color": "yellow"
+    },
+    "description": {
+      "text": "连续3天不睡觉"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "white_night": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "id": "group_dw0n2b",
+  "name": {
+    "translate": "collapsible_groups.group.group_dw0n2b",
+    "fallback": "金属元素锭"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chemlib:lithium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:scandium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:titanium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:vanadium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chromium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gallium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:yttrium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zirconium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:niobium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:molybdenum_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ruthenium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhodium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:palladium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:silver_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thallium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:platinum_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iridium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:osmium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhenium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tungsten_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tantalum_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hafnium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lutetium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ytterbium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thulium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:erbium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:holmium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:dysprosium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:terbium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gadolinium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:europium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:samarium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:neodymium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:praseodymium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cerium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lanthanum_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tin_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:indium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:bismuth_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:polonium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:francium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:radium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:actinium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thorium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:protactinium_ingot"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:uranium_ingot"
+      }
+    ]
+  }
+}

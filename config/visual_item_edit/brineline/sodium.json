@@ -1,0 +1,10 @@
+{
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.burning_time",
+      "slot": "mainhand",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "5",
+  "name": {
+    "translate": "collapsible_groups.group.5",
+    "fallback": "5级鸡"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:c_magmacream"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_cinnabar"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_lumium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_chorusfruit"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_chrome"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_enderpearl"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_endstone"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_refinediron"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_bronze"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_emerald"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_ghasttear"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_redstonealloy"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_darksteel"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_chickenosto"
+      }
+    ]
+  }
+}

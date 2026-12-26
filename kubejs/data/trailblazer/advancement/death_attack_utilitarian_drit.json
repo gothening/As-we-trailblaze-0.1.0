@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "utilitarian:drit"
+    },
+    "title": {
+      "text": "泥揍铠"
+    },
+    "description": {
+      "text": "踩上土泥方块并因此死亡"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "death": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

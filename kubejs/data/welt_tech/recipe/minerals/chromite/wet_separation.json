@@ -1,0 +1,25 @@
+{
+  "type": "oritech:centrifuge_fluid",
+  "fluidInput": {
+    "fluid": "minecraft:water",
+    "amount": 250
+  },
+  "ingredients": [
+    {
+      "item": "welt_tech:chromite_dust"
+    }
+  ],
+  "results": [
+    {
+      "id": "welt_tech:iron_concentrate",
+      "count": 1
+    }
+  ],
+  "fluidOutputs": [
+    {
+      "fluid": "welt_tech:chromium_concentrate_slurry",
+      "amount": 250
+    }
+  ],
+  "time": 120
+}

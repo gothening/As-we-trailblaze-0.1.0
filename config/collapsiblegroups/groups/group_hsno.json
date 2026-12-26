@@ -1,0 +1,1053 @@
+{
+  "schema_version": 1,
+  "id": "group_hsno",
+  "name": {
+    "translate": "collapsible_groups.group.group_hsno",
+    "fallback": "效果"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:bad_omen"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:conduit_power"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:dolphins_grace"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:hero_of_the_village"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:night_vision"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:raid_omen"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:trial_omen"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:water_breathing"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "l2archery:fast_pulling"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "l2archery:sprinting_archer"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "l2complements:bleed"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "l2complements:cleanse"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "l2complements:curse"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "l2complements:emerald_splash"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "l2complements:frost"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "l2complements:incarceration"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "l2complements:soul_burning"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:absorption"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:blindness"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:darkness"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:fire_resistance"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:glowing"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:haste"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:health_boost"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:hunger"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:infested"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:instant_damage"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:instant_health"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:invisibility"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:jump_boost"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:levitation"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:luck"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:mining_fatigue"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:nausea"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:oozing"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:poison"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:regeneration"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:resistance"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:saturation"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:slow_falling"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:slowness"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:speed"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:strength"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:unluck"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:weakness"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:weaving"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:wind_charged"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "minecraft:wither"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "ae2lt:electromagnetic_paralysis"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "artifacts:magnetism"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "avaritia:burning"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "better_beacons:long_reach"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "better_beacons:patrol_bane"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "better_beacons:phantom_bane"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "enderscape:low_gravity"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "excessive_utilities:doom"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "excessive_utilities:gravity"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "excessive_utilities:greek_fire"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "excessive_utilities:love"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "excessive_utilities:oily"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "excessive_utilities:purging"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "excessive_utilities:relapse"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "excessive_utilities:second_chance"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:acetic_erosion"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:aniseed_ward"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:bean_fury"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:butter_pitcher"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:cool_skin"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:crimson_mamba"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:crumbly_crust"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:expose_evil"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:flatulence"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:flavor_base"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:fury_assault"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:guan_yu_strike"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:hulk_leek"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:reunion_recovery"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:sesame_slip"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:solar_brew"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:yi_de_roar"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_chinesefood:lava_swim"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_chinesefood:saturation_shield"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:flatulence"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:hinder"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:instant_smelting"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:mustard"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:preservation"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:projectile_dodge"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:satiated_shield"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:sulfur"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:tundra_strider"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:vigor"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:vitality"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_cookery:warmth"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_grilling:dragon_blood"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_grilling:heavy_metal"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_grilling:heavy_metal_poisoning"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_grilling:invincible"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_grilling:numb"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_nether:crimson"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_nether:ghost"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_nether:mysterious_poison"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_nether:star_blessing"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_nether:tropical_strider"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_nether:warped"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:ardent_heat"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:bloody_mary"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:grass_stealth"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:high_heels"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:long_reach"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:shriek_attack"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:slightly_tipsy"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:tomb_raider"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:upside_down"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:vision"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:xp_drain"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "kaleidoscope_tavern:zenith"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "l2complements:armor_corrosion"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "mekanismelements:radiation_resistance"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "mekanismelements:sensory_paralysis"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "oneiricconcept:atk_buff"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "oneiricconcept:b_2sausage"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "oneiricconcept:camo"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:bnxxu"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:chunmeipaoxianzhixiaoguo"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "oneiricconcept:energy"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "oneiricconcept:oc_hunger"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "oneiricconcept:targetoffset"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:cxbd"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:cyst"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:diguixiaoguo"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:djpp"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:feixing"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:fengrao"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:fzggzxg_0"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:fzggzxg_1"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:gongjitisheng"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:gouyu"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:guoqu"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:heisenlinggz"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:hslggzfuzhipin"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:htdz"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:jdsbcf_0xg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:jdsbcf_1xg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:jdsbcf_2xg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:jingquedaima"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:jisheng"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:jqyydm"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:letoudechengfa"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:linzhong"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:ljtdwq"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:qianye"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:qiqiaodaimaxiufu"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:qskxjxtxg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:quezhushixiaoguo"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:qwymgs"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:ryfxgsx"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:rykjxg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:rykjxglq"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:skljxg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:smclxg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:smclzf"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:syzf"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:tldhy"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:wxntdmj"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:x_gsmcw"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:xxufs"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:yiji"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:yydggzxg"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:zhandouzhuangtai"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:zhengchangdaima"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:zhongguizhongjuxiaoguo"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:zhuoshao"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "quark:resilience"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "touhou_maid_affection:eternal_utopia"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "touhou_maid_affection:maids_prayer"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "twilightforest:frosted"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "apothic_attributes:bleeding"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "apothic_attributes:detonation"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "apothic_attributes:flying"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "apothic_attributes:grievous"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "apothic_attributes:knowledge"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "apothic_attributes:sundering"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "apothic_attributes:vitality"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily_argo:fly_bite"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily_argo:pregnant"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily_argo:spawning"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "naturalist:antivenom"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "nomansland:flammable"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "nomansland:happiness"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "nomansland:pacified"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "nomansland:stasis"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:absolute_failure_prescription_one"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:absolute_failure_prescription_two"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:absolute_failure_prescription_zero"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:abundance"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:at_deaths_door"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:attack_boost"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:black_forest_cuckoo_clock"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:bubble_limit"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:burning_recovery"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:burning_retaliation"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:cleansing_bubble"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:cuckoo_clock_trick"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:damage_absorption_cooldown"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:deathbed"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:dendro_set"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:fission_cuckoo_clock"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:flight"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:invalid_thought_code_machine"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:lotto_punishment"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:magatama"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:parasite"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:perpetual_cuckoo_clock"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:persistent_freeze"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:powder_snow_backlash"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:purified_armor_effect_limit"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:retaliation_cooldown"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:scorching"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:thalan_toxi_flame"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:the_past"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:trash_can_tenacity"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:warm_powder_snow"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "primogemcraft:whimsical_fancies_machinery_crew"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "settlements:bound"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "spice_of_life_berry:starvation"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "thetitansneo:advanced_wither"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "thetitansneo:death"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "thetitansneo:electric_judgment"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "thetitansneo:radiation"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:exotic_exile"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:eternal_ember"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:ember_burn"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flavor_immersed_daily:eclipse_devour"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:adaptive_exoskeleton"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:after_rain"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:anti_grav_boots"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:anti_satellite_sniper_rifle"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:bondmate"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:confidence_injector"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:electromagnetic_catapult"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:flag_of_victory"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:fragility"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:from_shattered_sky_i_free_fall"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:iron_tomb_erosion"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:numinosity"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:pain_block_chip"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:phagousa"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:ring_of_life"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:toughness_break"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:very_hard_armor"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:weaken"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "flame_chase_artifacts:weapon_master"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "srps:last_reprieve"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "legendarybosses:bound"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "legendarybosses:deep_wound"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "legendarybosses:erased"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "legendarybosses:grounded"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "legendarybosses:scorch"
+      },
+      {
+        "type": "net.minecraft.world.effect.MobEffectInstance",
+        "id": "legendarybosses:soul_burn"
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "group_ah684u",
+  "name": {
+    "translate": "collapsible_groups.group.group_ah684u",
+    "fallback": "便携元件"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:portable_item_cell_1k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_item_cell_4k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_item_cell_16k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_item_cell_64k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_item_cell_256k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_fluid_cell_1k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_fluid_cell_4k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_fluid_cell_16k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_fluid_cell_64k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:portable_fluid_cell_256k"
+      },
+      {
+        "type": "item",
+        "id": "appmek:portable_chemical_cell_1k"
+      },
+      {
+        "type": "item",
+        "id": "appmek:portable_chemical_cell_4k"
+      },
+      {
+        "type": "item",
+        "id": "appmek:portable_chemical_cell_16k"
+      },
+      {
+        "type": "item",
+        "id": "appmek:portable_chemical_cell_64k"
+      },
+      {
+        "type": "item",
+        "id": "appmek:portable_chemical_cell_256k"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_1k_portable_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_4k_portable_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_16k_portable_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_64k_portable_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_256k_portable_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_1m_portable_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_16m_portable_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_64m_portable_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_256m_portable_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_4m_portable_cell"
+      }
+    ]
+  }
+}

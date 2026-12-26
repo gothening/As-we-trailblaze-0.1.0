@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_ixjs",
+  "name": {
+    "translate": "collapsible_groups.group.group_ixjs",
+    "fallback": "沙发"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:white_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:light_gray_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:gray_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:brown_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:red_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:lime_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:cyan_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:blue_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:purple_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:magenta_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:pink_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:black_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:orange_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:yellow_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:green_sofa"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:light_blue_sofa"
+      }
+    ]
+  }
+}

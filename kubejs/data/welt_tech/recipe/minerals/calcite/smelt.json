@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "chemlib:calcium_carbonate_dust"
+  },
+  "result": {
+    "id": "mekanismelements:dust_calcium_oxide",
+    "count": 1
+  },
+  "experience": 0.3,
+  "cookingtime": 200
+}

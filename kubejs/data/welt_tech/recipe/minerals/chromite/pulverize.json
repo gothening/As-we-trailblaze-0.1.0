@@ -1,0 +1,15 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "item": "elementarium:raw_chromite"
+    }
+  ],
+  "results": [
+    {
+      "id": "welt_tech:chromite_dust",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "id": "2",
+  "name": {
+    "translate": "collapsible_groups.group.2",
+    "fallback": "2级鸡"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:c_glowstone"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_iron"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_redstone"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_string"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_orange"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_lime"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_pink"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_gray"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_cyan"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_purple"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_brown"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_crimstonstem"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_warpedstem"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_netherrack"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_paper"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_sugar"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_coal"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_charcoal"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_snow"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_apple"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_melon"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_glowberries"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_sweetberries"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_beetroot"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_carrot"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_tnt"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_nickel"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_blackquartz"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_lava"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_water"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_rotten"
+      }
+    ]
+  }
+}

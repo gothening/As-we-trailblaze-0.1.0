@@ -1,0 +1,10 @@
+{
+  "key.categories.gothenings_food_search": "Gothening 的食物搜索",
+  "key.gothenings_food_search.eat_all": "从可用存储中食用（按住 Shift 打开食物黑名单）",
+  "gui.gothenings_food_search.blacklist.title": "食物黑名单",
+  "gui.gothenings_food_search.blacklist.page": "第 %s / %s 页",
+  "gui.gothenings_food_search.blacklist.previous_page": "上一页",
+  "gui.gothenings_food_search.blacklist.next_page": "下一页",
+  "gui.gothenings_food_search.blacklist.globally_disabled": "已被服务器的全局食物黑名单禁用",
+  "gui.gothenings_food_search.blacklist.unknown_item": "未知物品（所属模组可能未安装）"
+}

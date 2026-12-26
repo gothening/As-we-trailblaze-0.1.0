@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "id": "3",
+  "name": {
+    "translate": "collapsible_groups.group.3",
+    "fallback": "3级鸡"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:c_lapis"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_glass"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_magenta"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_tintedglass"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_copper"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_soulsoil"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_basalt"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_clay"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_rabbithide"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_leather"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_lead"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_sponge"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_biofuel"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_soularium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_energeticalloy"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_conductiveiron"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_slag"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_invar"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_steel"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_silver"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_gold"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_osmium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_sulfur"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_aluminium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_spidereye"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_netherwart"
+      }
+    ]
+  }
+}

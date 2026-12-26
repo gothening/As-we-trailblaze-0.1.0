@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "group_pv9s",
+  "name": {
+    "translate": "collapsible_groups.group.group_pv9s",
+    "fallback": "镰刀"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "prefab:item_sickle_wood"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_sickle_stone"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_sickle_gold"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_sickle_iron"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_sickle_diamond"
+      },
+      {
+        "type": "item",
+        "id": "prefab:item_sickle_netherite"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:iron_sickle"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:golden_sickle"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:diamond_sickle"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:netherite_sickle"
+      }
+    ]
+  }
+}

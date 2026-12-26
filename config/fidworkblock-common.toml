@@ -1,0 +1,2 @@
+#玩家首次进入存档时是否发放教程卷轴，默认 true；关闭后不再发放
+giveStartbookOnJoin = true

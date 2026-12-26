@@ -1,0 +1,62 @@
+{
+  "chorus_slab": {
+    "hasModels": true,
+    "bottomModel": "cataclysm:block/chorus_slab",
+    "topModel": "cataclysm:block/chorus_slab_top",
+    "doubleModel": "cataclysm:block/chorus_planks"
+  },
+  "stone_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "cataclysm:block/stone_tile_slab",
+    "topModel": "cataclysm:block/stone_tile_slab_top",
+    "doubleModel": "cataclysm:block/stone_tiles"
+  },
+  "frosted_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "cataclysm:block/frosted_stone_brick_slab",
+    "topModel": "cataclysm:block/frosted_stone_brick_slab_top",
+    "doubleModel": "cataclysm:block/frosted_stone_bricks"
+  },
+  "polished_end_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "cataclysm:block/polished_end_stone_slab",
+    "topModel": "cataclysm:block/polished_end_stone_slab_top",
+    "doubleModel": "cataclysm:block/polished_end_stone"
+  },
+  "polished_azure_seastone_slab": {
+    "hasModels": true,
+    "bottomModel": "cataclysm:block/polished_azure_seastone_slab",
+    "topModel": "cataclysm:block/polished_azure_seastone_slab_top",
+    "doubleModel": "cataclysm:block/polished_azure_seastone"
+  },
+  "obsidian_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "cataclysm:block/obsidian_brick_slab",
+    "topModel": "cataclysm:block/obsidian_brick_slab_top",
+    "doubleModel": "cataclysm:block/obsidian_bricks"
+  },
+  "polished_obsidian_slab": {
+    "hasModels": true,
+    "bottomModel": "cataclysm:block/polished_obsidian_slab",
+    "topModel": "cataclysm:block/polished_obsidian_slab_top",
+    "doubleModel": "cataclysm:block/polished_obsidian"
+  },
+  "purpur_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "cataclysm:block/purpur_tile_slab",
+    "topModel": "cataclysm:block/purpur_tile_slab_top",
+    "doubleModel": "cataclysm:block/purpur_tiles"
+  },
+  "azure_seastone_slab": {
+    "hasModels": true,
+    "bottomModel": "cataclysm:block/azure_seastone_slab",
+    "topModel": "cataclysm:block/azure_seastone_slab_top",
+    "doubleModel": "cataclysm:block/azure_seastone"
+  },
+  "azure_seastone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "cataclysm:block/azure_seastone_brick_slab",
+    "topModel": "cataclysm:block/azure_seastone_brick_slab_top",
+    "doubleModel": "cataclysm:block/azure_seastone_bricks"
+  }
+}

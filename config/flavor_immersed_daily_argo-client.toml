@@ -1,0 +1,9 @@
+[fishing]
+	#钓鱼遛鱼时在准星周围显示 FPS 受击式拉力方向弧，默认开启。
+	#亮弧所在侧是鱼的即时拉扯方向；反方向转动视角顶住。关闭只隐藏提示。
+	#Show an FPS-style pull bearing arc around the crosshair during a fight.
+	showPullDirection = true
+	#反向拉扯时增加短暂鼠标阻滞、镜头咬住与释放反馈，默认开启。
+	#只影响遛鱼时的本地手感，不暂停游戏，不改写鼠标设置。
+	#Enable brief counter-pull mouse resistance and contact feedback.
+	pullResistance = true

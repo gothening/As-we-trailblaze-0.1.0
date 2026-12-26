@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "id": "group_i9zy",
+  "name": {
+    "translate": "collapsible_groups.group.group_i9zy",
+    "fallback": "棒冰"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:applepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:apricotpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:bananapopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:blueberrypopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:carambolapopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cherrypopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:chocolatepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:coconutpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:coffeepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:dragonfruitpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:durianpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:grapepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greengrapepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greenplumpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:hamimelonpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:hawthornpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:honeypeachpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:kiwifruitpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lemonpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:loquatpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lycheepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangopopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangosteenpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mulberrypopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:nectarinepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orangepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pawpawpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pearpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pineapplepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:plumpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pomegranatepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:popsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:strawberrypopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetberrypopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetmelonpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:tangerinepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:watermelonpopsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:winterjujubepopsicle"
+      },
+      {
+        "type": "item",
+        "id": "moderndelight:ice_lolly"
+      },
+      {
+        "type": "item",
+        "id": "moderndelight:wither_ice_lolly"
+      },
+      {
+        "type": "item",
+        "id": "moderndelight:matcha_ice_lolly"
+      },
+      {
+        "type": "item",
+        "id": "moderndelight:cherry_ice_lolly"
+      },
+      {
+        "type": "item",
+        "id": "moderndelight:chocolate_crunch_ice_lolly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:pomelo_popsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:guava_popsicle"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "awt:eager_for_battle/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": {
+      "text": "摧枯拉朽其一"
+    },
+    "description": {
+      "text": "单次攻击造成 50 点以上伤害。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "punish": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

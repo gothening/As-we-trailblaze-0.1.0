@@ -1,0 +1,41 @@
+{
+  "loader": "neoforge:composite",
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "waystones:block/realm_anchor"
+  },
+  "item_render_order": [
+    "base",
+    "core"
+  ],
+  "children": {
+    "base": {
+      "loader": "neoforge:obj",
+      "model": "waystones:models/block/realm_anchor_upper_base.obj",
+      "mtl_override": "waystones:models/block/realm_anchor.mtl",
+      "automatic_culling": false,
+      "shade_quads": true,
+      "flip_v": true,
+      "emissive_ambient": true,
+      "ambientocclusion": false,
+      "render_type": "minecraft:cutout",
+      "textures": {
+        "particle": "waystones:block/realm_anchor"
+      }
+    },
+    "core": {
+      "loader": "neoforge:obj",
+      "model": "waystones:models/block/realm_anchor_upper_core.obj",
+      "mtl_override": "waystones:models/block/realm_anchor.mtl",
+      "automatic_culling": false,
+      "shade_quads": true,
+      "flip_v": true,
+      "emissive_ambient": true,
+      "ambientocclusion": false,
+      "render_type": "minecraft:solid",
+      "textures": {
+        "particle": "waystones:block/realm_anchor_core"
+      }
+    }
+  }
+}

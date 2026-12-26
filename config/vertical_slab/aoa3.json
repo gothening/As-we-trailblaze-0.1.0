@@ -1,0 +1,554 @@
+{
+  "intricate_lapis_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/intricate_lapis_ivory_slab",
+    "topModel": "aoa3:block/intricate_lapis_ivory_slab_top",
+    "doubleModel": "aoa3:block/intricate_lapis_ivory"
+  },
+  "ornate_redstone_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/ornate_redstone_ivory_slab",
+    "topModel": "aoa3:block/ornate_redstone_ivory_slab_top",
+    "doubleModel": "aoa3:block/ornate_redstone_ivory"
+  },
+  "intricate_redstone_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/intricate_redstone_ivory_slab",
+    "topModel": "aoa3:block/intricate_redstone_ivory_slab_top",
+    "doubleModel": "aoa3:block/intricate_redstone_ivory"
+  },
+  "precasian_cobblestone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/precasian_cobblestone_slab",
+    "topModel": "aoa3:block/precasian_cobblestone_slab_top",
+    "doubleModel": "aoa3:block/precasian_cobblestone"
+  },
+  "crystevia_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/crystevia_brick_slab",
+    "topModel": "aoa3:block/crystevia_brick_slab_top",
+    "doubleModel": "aoa3:block/crystevia_bricks"
+  },
+  "toxicwood_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/toxicwood_slab",
+    "topModel": "aoa3:block/toxicwood_slab_top",
+    "doubleModel": "aoa3:block/toxicwood_planks"
+  },
+  "runic_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/runic_stone_brick_slab",
+    "topModel": "aoa3:block/runic_stone_brick_slab_top",
+    "doubleModel": "aoa3:block/runic_stone_bricks"
+  },
+  "crystallite_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/crystallite_brick_slab",
+    "topModel": "aoa3:block/crystallite_brick_slab_top",
+    "doubleModel": "aoa3:block/crystallite_bricks"
+  },
+  "patterned_limonite_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/patterned_limonite_ivory_slab",
+    "topModel": "aoa3:block/patterned_limonite_ivory_slab_top",
+    "doubleModel": "aoa3:block/patterned_limonite_ivory"
+  },
+  "baron_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/baron_tile_slab",
+    "topModel": "aoa3:block/baron_tile_slab_top",
+    "doubleModel": "aoa3:block/baron_tiles"
+  },
+  "iro_striped_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/iro_striped_brick_slab",
+    "topModel": "aoa3:block/iro_striped_brick_slab_top",
+    "doubleModel": "aoa3:block/iro_striped_bricks"
+  },
+  "dark_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/dark_brick_slab",
+    "topModel": "aoa3:block/dark_brick_slab_top",
+    "doubleModel": "aoa3:block/dark_bricks"
+  },
+  "white_shyre_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/white_shyre_brick_slab",
+    "topModel": "aoa3:block/white_shyre_brick_slab_top",
+    "doubleModel": "aoa3:block/white_shyre_bricks"
+  },
+  "greckon_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/greckon_brick_slab",
+    "topModel": "aoa3:block/greckon_brick_slab_top",
+    "doubleModel": "aoa3:block/greckon_bricks"
+  },
+  "archaic_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/archaic_tile_slab",
+    "topModel": "aoa3:block/archaic_tile_slab_top",
+    "doubleModel": "aoa3:block/archaic_tile"
+  },
+  "patterned_jade_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/patterned_jade_ivory_slab",
+    "topModel": "aoa3:block/patterned_jade_ivory_slab_top",
+    "doubleModel": "aoa3:block/patterned_jade_ivory"
+  },
+  "fungal_rock_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/fungal_rock_slab",
+    "topModel": "aoa3:block/fungal_rock_slab_top",
+    "doubleModel": "aoa3:block/fungal_rock"
+  },
+  "scoria_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/scoria_slab",
+    "topModel": "aoa3:block/scoria_slab_top",
+    "doubleModel": "aoa3:block/scoria"
+  },
+  "baobab_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/baobab_slab",
+    "topModel": "aoa3:block/baobab_slab_top",
+    "doubleModel": "aoa3:block/baobab_planks"
+  },
+  "hauntedwood_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/hauntedwood_slab",
+    "topModel": "aoa3:block/hauntedwood_slab_top",
+    "doubleModel": "aoa3:block/hauntedwood_planks"
+  },
+  "shyre_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/shyre_slab",
+    "topModel": "aoa3:block/shyre_slab_top",
+    "doubleModel": "aoa3:block/shyre_planks"
+  },
+  "irostone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/irostone_slab",
+    "topModel": "aoa3:block/irostone_slab_top",
+    "doubleModel": "aoa3:block/irostone"
+  },
+  "achony_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/achony_slab",
+    "topModel": "aoa3:block/achony_slab_top",
+    "doubleModel": "aoa3:block/achony_planks"
+  },
+  "irowood_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/irowood_slab",
+    "topModel": "aoa3:block/irowood_slab_top",
+    "doubleModel": "aoa3:block/irowood_planks"
+  },
+  "churry_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/churry_slab",
+    "topModel": "aoa3:block/churry_slab_top",
+    "doubleModel": "aoa3:block/churry_planks"
+  },
+  "rosidian_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/rosidian_brick_slab",
+    "topModel": "aoa3:block/rosidian_brick_slab_top",
+    "doubleModel": "aoa3:block/rosidian_bricks"
+  },
+  "greckon_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/greckon_stone_slab",
+    "topModel": "aoa3:block/greckon_stone_slab_top",
+    "doubleModel": "aoa3:block/greckon_stone"
+  },
+  "ornate_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/ornate_ivory_slab",
+    "topModel": "aoa3:block/ornate_ivory_slab_top",
+    "doubleModel": "aoa3:block/ornate_ivory"
+  },
+  "primed_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/primed_stone_slab",
+    "topModel": "aoa3:block/primed_stone_slab_top",
+    "doubleModel": "aoa3:block/primed_stone"
+  },
+  "polluted_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/polluted_stone_slab",
+    "topModel": "aoa3:block/polluted_stone_slab_top",
+    "doubleModel": "aoa3:block/polluted_stone"
+  },
+  "darkened_rock_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/darkened_rock_slab",
+    "topModel": "aoa3:block/darkened_rock_slab_top",
+    "doubleModel": "aoa3:block/darkened_rock"
+  },
+  "archaic_tile_node_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/archaic_tile_node_slab",
+    "topModel": "aoa3:block/archaic_tile_node_slab_top",
+    "doubleModel": "aoa3:block/archaic_tile_node"
+  },
+  "yellow_shyre_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/yellow_shyre_brick_slab",
+    "topModel": "aoa3:block/yellow_shyre_brick_slab_top",
+    "doubleModel": "aoa3:block/yellow_shyre_bricks"
+  },
+  "darkwash_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/darkwash_brick_slab",
+    "topModel": "aoa3:block/darkwash_brick_slab_top",
+    "doubleModel": "aoa3:block/darkwash_bricks"
+  },
+  "baron_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/baron_stone_slab",
+    "topModel": "aoa3:block/baron_stone_slab_top",
+    "doubleModel": "aoa3:block/baron_stone"
+  },
+  "bloodstone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/bloodstone_brick_slab",
+    "topModel": "aoa3:block/bloodstone_brick_slab_top",
+    "doubleModel": "aoa3:block/bloodstone_bricks"
+  },
+  "natural_lapis_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/natural_lapis_ivory_slab",
+    "topModel": "aoa3:block/natural_lapis_ivory_slab_top",
+    "doubleModel": "aoa3:block/natural_lapis_ivory"
+  },
+  "dense_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/dense_stone_slab",
+    "topModel": "aoa3:block/dense_stone_slab_top",
+    "doubleModel": "aoa3:block/dense_stone"
+  },
+  "chiseled_runic_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/chiseled_runic_stone_brick_slab",
+    "topModel": "aoa3:block/chiseled_runic_stone_brick_slab_top",
+    "doubleModel": "aoa3:block/chiseled_runic_stone_bricks"
+  },
+  "creep_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/creep_stone_slab",
+    "topModel": "aoa3:block/creep_stone_slab_top",
+    "doubleModel": "aoa3:block/creep_stone"
+  },
+  "archaic_tile_small_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/archaic_tile_small_slab",
+    "topModel": "aoa3:block/archaic_tile_small_slab_top",
+    "doubleModel": "aoa3:block/archaic_tile_small"
+  },
+  "natural_limonite_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/natural_limonite_ivory_slab",
+    "topModel": "aoa3:block/natural_limonite_ivory_slab_top",
+    "doubleModel": "aoa3:block/natural_limonite_ivory"
+  },
+  "hellstone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/hellstone_slab",
+    "topModel": "aoa3:block/hellstone_slab_top",
+    "doubleModel": "aoa3:block/hellstone"
+  },
+  "ornate_lapis_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/ornate_lapis_ivory_slab",
+    "topModel": "aoa3:block/ornate_lapis_ivory_slab_top",
+    "doubleModel": "aoa3:block/ornate_lapis_ivory"
+  },
+  "lelyetian_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/lelyetian_brick_slab",
+    "topModel": "aoa3:block/lelyetian_brick_slab_top",
+    "doubleModel": "aoa3:block/lelyetian_bricks"
+  },
+  "intricate_amethyst_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/intricate_amethyst_ivory_slab",
+    "topModel": "aoa3:block/intricate_amethyst_ivory_slab_top",
+    "doubleModel": "aoa3:block/intricate_amethyst_ivory"
+  },
+  "black_mysterium_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/black_mysterium_brick_slab",
+    "topModel": "aoa3:block/black_mysterium_brick_slab_top",
+    "doubleModel": "aoa3:block/black_mysterium_bricks"
+  },
+  "gardencia_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/gardencia_brick_slab",
+    "topModel": "aoa3:block/gardencia_brick_slab_top",
+    "doubleModel": "aoa3:block/gardencia_bricks"
+  },
+  "patterned_lapis_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/patterned_lapis_ivory_slab",
+    "topModel": "aoa3:block/patterned_lapis_ivory_slab_top",
+    "doubleModel": "aoa3:block/patterned_lapis_ivory"
+  },
+  "whitewash_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/whitewash_brick_slab",
+    "topModel": "aoa3:block/whitewash_brick_slab_top",
+    "doubleModel": "aoa3:block/whitewash_bricks"
+  },
+  "lucalus_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/lucalus_slab",
+    "topModel": "aoa3:block/lucalus_slab_top",
+    "doubleModel": "aoa3:block/lucalus_planks"
+  },
+  "runic_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/runic_stone_slab",
+    "topModel": "aoa3:block/runic_stone_slab_top",
+    "doubleModel": "aoa3:block/runic_stone"
+  },
+  "coral_rock_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/coral_rock_slab",
+    "topModel": "aoa3:block/coral_rock_slab_top",
+    "doubleModel": "aoa3:block/coral_rock"
+  },
+  "intricate_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/intricate_ivory_slab",
+    "topModel": "aoa3:block/intricate_ivory_slab_top",
+    "doubleModel": "aoa3:block/intricate_ivory"
+  },
+  "ornate_amethyst_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/ornate_amethyst_ivory_slab",
+    "topModel": "aoa3:block/ornate_amethyst_ivory_slab_top",
+    "doubleModel": "aoa3:block/ornate_amethyst_ivory"
+  },
+  "iro_dotted_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/iro_dotted_brick_slab",
+    "topModel": "aoa3:block/iro_dotted_brick_slab_top",
+    "doubleModel": "aoa3:block/iro_dotted_bricks"
+  },
+  "patterned_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/patterned_ivory_slab",
+    "topModel": "aoa3:block/patterned_ivory_slab_top",
+    "doubleModel": "aoa3:block/patterned_ivory"
+  },
+  "haunted_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/haunted_brick_slab",
+    "topModel": "aoa3:block/haunted_brick_slab_top",
+    "doubleModel": "aoa3:block/haunted_bricks"
+  },
+  "bloodwood_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/bloodwood_slab",
+    "topModel": "aoa3:block/bloodwood_slab_top",
+    "doubleModel": "aoa3:block/bloodwood_planks"
+  },
+  "precasian_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/precasian_stone_slab",
+    "topModel": "aoa3:block/precasian_stone_slab_top",
+    "doubleModel": "aoa3:block/precasian_stone"
+  },
+  "weightless_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/weightless_stone_slab",
+    "topModel": "aoa3:block/weightless_stone_slab_top",
+    "doubleModel": "aoa3:block/weightless_stone"
+  },
+  "lunide_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/lunide_slab",
+    "topModel": "aoa3:block/lunide_slab_top",
+    "doubleModel": "aoa3:block/lunide_planks"
+  },
+  "shadow_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/shadow_slab",
+    "topModel": "aoa3:block/shadow_slab_top",
+    "doubleModel": "aoa3:block/shadow_planks"
+  },
+  "patterned_amethyst_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/patterned_amethyst_ivory_slab",
+    "topModel": "aoa3:block/patterned_amethyst_ivory_slab_top",
+    "doubleModel": "aoa3:block/patterned_amethyst_ivory"
+  },
+  "dawnwood_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/dawnwood_slab",
+    "topModel": "aoa3:block/dawnwood_slab_top",
+    "doubleModel": "aoa3:block/dawnwood_planks"
+  },
+  "skeletal_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/skeletal_brick_slab",
+    "topModel": "aoa3:block/skeletal_brick_slab_top",
+    "doubleModel": "aoa3:block/skeletal_bricks"
+  },
+  "natural_amethyst_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/natural_amethyst_ivory_slab",
+    "topModel": "aoa3:block/natural_amethyst_ivory_slab_top",
+    "doubleModel": "aoa3:block/natural_amethyst_ivory"
+  },
+  "hellstone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/hellstone_brick_slab",
+    "topModel": "aoa3:block/hellstone_brick_slab_top",
+    "doubleModel": "aoa3:block/hellstone_bricks"
+  },
+  "abyssal_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/abyssal_stone_slab",
+    "topModel": "aoa3:block/abyssal_stone_slab_top",
+    "doubleModel": "aoa3:block/abyssal_stone"
+  },
+  "pressed_creep_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/pressed_creep_stone_slab",
+    "topModel": "aoa3:block/pressed_creep_stone_slab_top",
+    "doubleModel": "aoa3:block/pressed_creep_stone"
+  },
+  "precasian_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/precasian_stone_brick_slab",
+    "topModel": "aoa3:block/precasian_stone_brick_slab_top",
+    "doubleModel": "aoa3:block/precasian_stone_bricks"
+  },
+  "ornate_jade_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/ornate_jade_ivory_slab",
+    "topModel": "aoa3:block/ornate_jade_ivory_slab_top",
+    "doubleModel": "aoa3:block/ornate_jade_ivory"
+  },
+  "patterned_redstone_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/patterned_redstone_ivory_slab",
+    "topModel": "aoa3:block/patterned_redstone_ivory_slab_top",
+    "doubleModel": "aoa3:block/patterned_redstone_ivory"
+  },
+  "aromatic_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/aromatic_stone_slab",
+    "topModel": "aoa3:block/aromatic_stone_slab_top",
+    "doubleModel": "aoa3:block/aromatic_stone"
+  },
+  "intricate_jade_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/intricate_jade_ivory_slab",
+    "topModel": "aoa3:block/intricate_jade_ivory_slab_top",
+    "doubleModel": "aoa3:block/intricate_jade_ivory"
+  },
+  "creeponia_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/creeponia_brick_slab",
+    "topModel": "aoa3:block/creeponia_brick_slab_top",
+    "doubleModel": "aoa3:block/creeponia_bricks"
+  },
+  "natural_jade_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/natural_jade_ivory_slab",
+    "topModel": "aoa3:block/natural_jade_ivory_slab_top",
+    "doubleModel": "aoa3:block/natural_jade_ivory"
+  },
+  "natural_redstone_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/natural_redstone_ivory_slab",
+    "topModel": "aoa3:block/natural_redstone_ivory_slab_top",
+    "doubleModel": "aoa3:block/natural_redstone_ivory"
+  },
+  "lunar_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/lunar_brick_slab",
+    "topModel": "aoa3:block/lunar_brick_slab_top",
+    "doubleModel": "aoa3:block/lunar_bricks"
+  },
+  "crystallised_rock_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/crystallised_rock_slab",
+    "topModel": "aoa3:block/crystallised_rock_slab_top",
+    "doubleModel": "aoa3:block/crystallised_rock"
+  },
+  "runic_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/runic_slab",
+    "topModel": "aoa3:block/runic_slab_top",
+    "doubleModel": "aoa3:block/runic_planks"
+  },
+  "natural_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/natural_ivory_slab",
+    "topModel": "aoa3:block/natural_ivory_slab_top",
+    "doubleModel": "aoa3:block/natural_ivory"
+  },
+  "intricate_limonite_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/intricate_limonite_ivory_slab",
+    "topModel": "aoa3:block/intricate_limonite_ivory_slab_top",
+    "doubleModel": "aoa3:block/intricate_limonite_ivory"
+  },
+  "stranglewood_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/stranglewood_slab",
+    "topModel": "aoa3:block/stranglewood_slab_top",
+    "doubleModel": "aoa3:block/stranglewood_planks"
+  },
+  "ornate_limonite_ivory_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/ornate_limonite_ivory_slab",
+    "topModel": "aoa3:block/ornate_limonite_ivory_slab_top",
+    "doubleModel": "aoa3:block/ornate_limonite_ivory"
+  },
+  "green_mysterium_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/green_mysterium_brick_slab",
+    "topModel": "aoa3:block/green_mysterium_brick_slab_top",
+    "doubleModel": "aoa3:block/green_mysterium_bricks"
+  },
+  "creep_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/creep_slab",
+    "topModel": "aoa3:block/creep_slab_top",
+    "doubleModel": "aoa3:block/creep_planks"
+  },
+  "archaic_tile_stream_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/archaic_tile_stream_slab",
+    "topModel": "aoa3:block/archaic_tile_stream_slab_top",
+    "doubleModel": "aoa3:block/archaic_tile_stream"
+  },
+  "bright_rock_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/bright_rock_slab",
+    "topModel": "aoa3:block/bright_rock_slab_top",
+    "doubleModel": "aoa3:block/bright_rock"
+  },
+  "baron_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/baron_stone_brick_slab",
+    "topModel": "aoa3:block/baron_stone_brick_slab_top",
+    "doubleModel": "aoa3:block/baron_stone_bricks"
+  },
+  "lelyetian_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/lelyetian_stone_slab",
+    "topModel": "aoa3:block/lelyetian_stone_slab_top",
+    "doubleModel": "aoa3:block/lelyetian_stone"
+  },
+  "coral_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aoa3:block/coral_brick_slab",
+    "topModel": "aoa3:block/coral_brick_slab_top",
+    "doubleModel": "aoa3:block/coral_bricks"
+  }
+}

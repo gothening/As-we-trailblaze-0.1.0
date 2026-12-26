@@ -1,0 +1,26 @@
+{
+  "smooth_shellstone_slab": {
+    "hasModels": true,
+    "bottomModel": "naturalist:block/smooth_shellstone_slab",
+    "topModel": "naturalist:block/smooth_shellstone_slab_top",
+    "doubleModel": "naturalist:block/smooth_shellstone"
+  },
+  "shellstone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "naturalist:block/shellstone_brick_slab",
+    "topModel": "naturalist:block/shellstone_brick_slab_top",
+    "doubleModel": "naturalist:block/shellstone_bricks"
+  },
+  "cut_shellstone_slab": {
+    "hasModels": true,
+    "bottomModel": "naturalist:block/cut_shellstone_slab",
+    "topModel": "naturalist:block/cut_shellstone_slab_top",
+    "doubleModel": "naturalist:block/cut_shellstone"
+  },
+  "shellstone_slab": {
+    "hasModels": true,
+    "bottomModel": "naturalist:block/shellstone_slab",
+    "topModel": "naturalist:block/shellstone_slab_top",
+    "doubleModel": "naturalist:block/shellstone"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "oneiricconcept:honkai_shard"
+    },
+    "title": {
+      "text": "崩坏能不耐受"
+    },
+    "description": {
+      "text": "被崩坏能爆炸伤害杀死"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "death": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

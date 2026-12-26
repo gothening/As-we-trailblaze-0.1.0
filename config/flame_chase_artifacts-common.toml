@@ -1,0 +1,378 @@
+#天空诅咒：治疗量倍率；0.75 表示治疗量变为75%。
+# Default: 0.75
+# Range: 0.0 ~ 2.147483648E9
+skyCurse = 0.75
+#大地诅咒：攻击目标的护甲倍率；1.25 表示目标护甲变为125%。
+# Default: 1.25
+# Range: 0.0 ~ 2.147483648E9
+earthCurse = 1.25
+#海洋诅咒：非有益状态的持续时间倍率；1.5 表示变为150%。
+# Default: 1.5
+# Range: 0.0 ~ 2.147483648E9
+oceanCurse = 1.5
+#浪漫诅咒：攻击目标的新受击无敌时间倍率；1.5 表示变为150%。
+# Default: 1.5
+# Range: 0.0 ~ 2.147483648E9
+romanceCurse = 1.5
+#负世灼烧数额
+# Default: 2.0
+# Range: 0.0 ~ 2.147483648E9
+worldbearingCurse = 2.0
+#理性经验数额
+# Default: 0.75
+# Range: 0.0 ~ 2.147483648E9
+reasonCurse = 0.75
+#诡计诅咒：有益状态的持续时间倍率；0.5 表示变为50%。
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+trickeryCurse = 0.5
+#纷争诅咒：佩戴者护甲倍率；0.5 表示护甲变为50%。
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+strifeCurse = 0.5
+#死亡诅咒：是否禁用不死图腾的保命效果。
+deathCurse = true
+#岁月诅咒：佩戴者的新受击无敌时间倍率；0.75 表示变为75%。
+# Default: 0.75
+# Range: 0.0 ~ 2.147483648E9
+timeCurse = 0.75
+#律法诅咒：造成伤害的倍率；0.5 表示造成50%伤害。
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+lawCurse = 0.5
+#门径血量数额
+# Default: 0.20000000298023224
+# Range: 0.0 ~ 2.147483648E9
+passageCurse = 0.20000000298023224
+#天空祝福：治疗量倍率；1.5 表示治疗量变为150%。
+# Default: 1.5
+# Range: 0.0 ~ 2.147483648E9
+skyBlessing = 1.5
+#大地祝福：攻击目标的护甲倍率；0.75 表示目标护甲变为75%。
+# Default: 0.75
+# Range: 0.0 ~ 2.147483648E9
+earthBlessing = 0.75
+#海洋祝福：非有益状态的持续时间倍率；0.5 表示变为50%。
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+oceanBlessing = 0.5
+#浪漫祝福：攻击目标的新受击无敌时间倍率；0.75 表示变为75%。
+# Default: 0.75
+# Range: 0.0 ~ 2.147483648E9
+romanceBlessing = 0.75
+#负世灼烧数额
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+worldbearingBlessing = 0.5
+#理性经验数额
+# Default: 2.0
+# Range: 0.0 ~ 2.147483648E9
+reasonBlessing = 2.0
+#诡计祝福：有益状态的持续时间倍率；1.5 表示变为150%。
+# Default: 1.5
+# Range: 0.0 ~ 2.147483648E9
+trickeryBlessing = 1.5
+#纷争祝福：佩戴者护甲倍率；1.25 表示护甲变为125%。
+# Default: 1.25
+# Range: 0.0 ~ 2.147483648E9
+strifeBlessing = 1.25
+#死亡祝福：保命效果的基础冷却时间，单位：秒。
+# Default: 300.0
+# Range: 0.0 ~ 2.147483648E9
+deathBlessing = 300.0
+#岁月祝福：佩戴者的新受击无敌时间倍率；1.25 表示变为125%。
+# Default: 1.25
+# Range: 0.0 ~ 2.147483648E9
+timeBlessing = 1.25
+#律法祝福：造成伤害的倍率；1.25 表示造成125%伤害。
+# Default: 1.25
+# Range: 0.0 ~ 2.147483648E9
+lawBlessing = 1.25
+#门径限伤数额
+# Default: 0.6000000238418579
+# Range: 0.0 ~ 2.147483648E9
+passageBlessing = 0.6000000238418579
+#天空饰品：每秒恢复的最大生命值比例；0.02 表示每秒2%。
+# Default: 0.019999999552965164
+# Range: 0.0 ~ 2.147483648E9
+skyCuriosNumber = 0.019999999552965164
+#天空饰品：治疗搜索区域的边长，单位：格；15 对应约7格搜索半径。
+# Default: 15.0
+# Range: 3.0 ~ 2.147483648E9
+skyCuriosRange = 15.0
+#大地饰品：站在地面时的减伤比例；0.2 表示减少20%。
+# Default: 0.20000000298023224
+# Range: 0.0 ~ 2.147483648E9
+earthCurios = 0.20000000298023224
+#海洋饰品：施加随机负面效果的持续时间，单位：秒。
+# Default: 10.0
+# Range: 1.0 ~ 2.147483648E9
+oceanCurios = 10.0
+#浪漫饰品：光环搜索区域的边长，单位：格；25 对应约12格搜索半径。
+# Default: 25.0
+# Range: 3.0 ~ 2.147483648E9
+romanceCurios = 25.0
+#浪漫饰品：移动速度和攻击速度的额外加成比例；0.1 表示增加10%。
+# Default: 0.10000000149011612
+# Range: 0.0 ~ 2.147483648E9
+romanceCuriosNumber = 0.10000000149011612
+#负世饰品
+# Default: 0.10000000149011612
+# Range: 0.0 ~ 2.147483648E9
+worldbearingCurios = 0.10000000149011612
+#理性饰品：额外时运等级。
+# Default: 1.0
+# Range: 0.0 ~ 2.147483648E9
+reasonCuriosFortune = 1.0
+#理性饰品：额外抢夺等级。
+# Default: 1.0
+# Range: 0.0 ~ 2.147483648E9
+reasonCuriosLooting = 1.0
+#诡计饰品：额外抽取实体常规战利品表的次数；整数生效，不复制直接由代码生成的掉落。
+# Default: 1.0
+# Range: 1.0 ~ 2.147483648E9
+trickeryCurios = 1.0
+#纷争饰品
+# Default: 2.0
+# Range: 0.0 ~ 2.147483648E9
+strifeCurios = 2.0
+#死亡饰品：附加伤害相对于目标最大生命值的比例；0.01 表示1%。
+# Default: 0.009999999776482582
+# Range: 0.0 ~ 2.147483648E9
+deathCurios = 0.009999999776482582
+#岁月饰品：受击治疗量相对于本次结算伤害的比例；0.25 表示25%。
+# Default: 0.25
+# Range: 0.0 ~ 2.147483648E9
+timeCurios = 0.25
+#律法饰品
+# Default: 1.0
+# Range: 0.0 ~ 2.147483648E9
+lawCurios = 1.0
+#门径饰品：范围效果搜索区域的边长，单位：格；25 对应约12格搜索半径。
+# Default: 25.0
+# Range: 0.0 ~ 2.147483648E9
+passageCurios = 25.0
+#天空与永恒之爱联动：增益搜索区域的边长，单位：格。
+# Default: 15.0
+# Range: 3.0 ~ 2.147483648E9
+skyEgoCurios = 15.0
+#天空与永恒之爱联动：生命恢复效果等级；1 表示Ⅰ级。
+# Default: 1.0
+# Range: 1.0 ~ 2.147483648E9
+skyEgoCuriosRegenerationLevel = 1.0
+#天空与永恒之爱联动：迅捷效果等级；1 表示Ⅰ级。
+# Default: 1.0
+# Range: 1.0 ~ 2.147483648E9
+skyEgoCuriosSpeedLevel = 1.0
+#大地与永恒之爱联动：增益搜索区域的边长，单位：格。
+# Default: 15.0
+# Range: 3.0 ~ 2.147483648E9
+earthEgoCurios = 15.0
+#大地与永恒之爱联动：力量效果等级；1 表示Ⅰ级。
+# Default: 1.0
+# Range: 1.0 ~ 2.147483648E9
+earthEgoCuriosPowerLevel = 1.0
+#大地与永恒之爱联动：抗性提升效果等级；1 表示Ⅰ级。
+# Default: 1.0
+# Range: 1.0 ~ 2.147483648E9
+earthEgoCuriosReLevel = 1.0
+#海洋饰品
+# Default: 0.10000000149011612
+# Range: 0.0 ~ 2.147483648E9
+oceanEgoCurios = 0.10000000149011612
+#浪漫与永恒之爱联动：迅捷和急迫可叠加的最高等级；5 表示Ⅴ级。
+# Default: 5.0
+# Range: 0.0 ~ 2.147483648E9
+romanceEgoCuriosNumber = 5.0
+#浪漫与永恒之爱联动：迅捷和急迫的持续时间，单位：秒。
+# Default: 10.0
+# Range: 0.0 ~ 2.147483648E9
+romanceEgoCuriosTime = 10.0
+#负世饰品
+# Default: 1.0
+# Range: 0.0 ~ 2.147483648E9
+worldbearingEgoCurios = 1.0
+#理性与永恒之爱联动：附魔等级加成。
+# Default: 10.0
+# Range: 0.0 ~ 2.147483648E9
+reasonEgoCurios = 10.0
+#理性与永恒之爱联动：是否允许抽取宝藏附魔。
+reasonEgoCuriosTreasure = false
+#诡计与永恒之爱联动：免除此次数值伤害的概率；0.5 表示50%，1表示100%。
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+trickeryEgoCurios = 0.5
+#纷争饰品
+# Default: 0.4000000059604645
+# Range: 0.0 ~ 2.147483648E9
+strifeEgoCurios = 0.4000000059604645
+#死亡与永恒之爱联动：缩短保命冷却的时间，单位：秒。
+# Default: 240.0
+# Range: 0.0 ~ 2.147483648E9
+deathEgoCurios = 240.0
+#岁月与永恒之爱联动：受到同一攻击者连续攻击时的减伤比例。
+# Default: 0.25
+# Range: 0.0 ~ 2.147483648E9
+timeEgoCurios = 0.25
+#律法饰品
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+lawEgoCurios = 0.5
+#门径饰品
+# Default: 0.20000000298023224
+# Range: 0.0 ~ 2.147483648E9
+passageEgoCurios = 0.20000000298023224
+#真我：有攻击实体来源的伤害减免比例；0.3 表示减少30%。
+# Default: 0.30000001192092896
+# Range: 0.0 ~ 2.147483648E9
+egoCuriosHasSourseDamageDown = 0.30000001192092896
+#真我：没有攻击实体来源的伤害减免比例；0.5 表示减少50%。
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+egoCuriosNoSourseDamage = 0.5
+#真我：范围效果搜索区域的边长，单位：格。
+# Default: 15.0
+# Range: 3.0 ~ 2.147483648E9
+egoCuriosRange = 15.0
+#真我：额外伤害加成比例；0.5 表示增加50%。
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+egoCuriosAttack = 0.5
+#原初之罪·天空：治疗量倍率；0.25 表示治疗量变为25%。
+# Default: 0.25
+# Range: 0.0 ~ 2.147483648E9
+skyOverCurse = 0.25
+#原初之罪·大地：攻击目标的护甲倍率；0.25 表示目标护甲变为25%。
+# Default: 0.25
+# Range: 0.0 ~ 2.147483648E9
+earthOverCurse = 0.25
+#原初之罪·海洋：非有益状态的持续时间倍率。
+# Default: 2.0
+# Range: 0.0 ~ 2.147483648E9
+oceanOverCurse = 2.0
+#原初之罪·浪漫：攻击目标的新受击无敌时间倍率。
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+romanceOverCurse = 0.5
+#负世灼烧数额
+# Default: 4.0
+# Range: 0.0 ~ 2.147483648E9
+worldbearingOverCurse = 4.0
+#理性经验数额
+# Default: 3.0
+# Range: 0.0 ~ 2.147483648E9
+reasonOverCurse = 3.0
+#原初之罪·诡计：有益状态的持续时间倍率。
+# Default: 2.0
+# Range: 0.0 ~ 2.147483648E9
+trickeryOverCurse = 2.0
+#原初之罪·纷争：佩戴者护甲倍率；0.25 表示护甲变为25%。
+# Default: 0.25
+# Range: 0.0 ~ 2.147483648E9
+strifeOverCurse = 0.25
+#死亡冷却数额
+# Default: 300.0
+# Range: 0.0 ~ 2.147483648E9
+deathOverCurse = 300.0
+#原初之罪·岁月：佩戴者的新受击无敌时间倍率；0.5 表示变为50%。
+# Default: 0.5
+# Range: 0.0 ~ 2.147483648E9
+timeOverCurse = 0.5
+#原初之罪·律法：造成伤害的倍率。
+# Default: 1.75
+# Range: 0.0 ~ 2.147483648E9
+lawOverCurse = 1.75
+#门径提伤数额
+# Default: 0.4000000059604645
+# Range: 0.0 ~ 2.147483648E9
+passageOverCurse = 0.4000000059604645
+#侵蚀：最高效果等级；10 表示Ⅹ级。
+# Default: 10.0
+# Range: 0.0 ~ 2.147483648E9
+ironTombLevel = 10.0
+#侵蚀：每级增加的承伤比例；0.2 表示每级增加20%。
+# Default: 0.20000000298023224
+# Range: 0.0 ~ 2.147483648E9
+ironTombDamageUp = 0.20000000298023224
+#侵蚀：每级降低的输出伤害比例；0.05 表示每级降低5%，最低降至0伤害。
+# Default: 0.05000000074505806
+# Range: 0.0 ~ 2.147483648E9
+ironTombDamageDown = 0.05000000074505806
+#攻击提升恨意百分比
+# Default: 0.05000000074505806
+# Range: 0.0 ~ 2.147483648E9
+ironTombHatred = 0.05000000074505806
+#恨意增伤
+# Default: 0.019999999552965164
+# Range: 0.0 ~ 2.147483648E9
+ironTombHatredDamage = 0.019999999552965164
+#本模组饰品是否无视下界亚波伦封印
+over_revelation = true
+#天空：是否启用原生挑战获取方式。
+sky_get = true
+#天空：获取时单次治疗量相对于最大生命值的最低比例；0.2 表示20%。
+# Default: 0.2
+# Range: 0.0 ~ 2.147483648E9
+sky_get_number = 0.2
+#天空：获取挑战要求的最低Y坐标。
+# Default: 300.0
+# Range: -640.0 ~ 2.147483648E9
+sky_get_y = 300.0
+#大地：是否启用原生挑战获取方式。
+earth_get = true
+#海洋：是否启用原生挑战获取方式。
+ocean_get = true
+#海洋：击杀远古守卫者时所需的有害状态数量；不计算有益和中性状态。
+# Default: 4.0
+# Range: 0.0 ~ 2.147483648E9
+ocean_get_number = 4.0
+#浪漫：是否启用原生挑战获取方式。
+romance_get = true
+#负世：是否启用原生挑战获取方式。
+worldbearing_get = true
+#理性：是否启用原生挑战获取方式。
+reason_get = true
+#理性：获取挑战要求的最低经验等级；不是经验点数。
+# Default: 75.0
+# Range: 0.0 ~ 2.147483648E9
+reason_get_number = 75.0
+#诡计：是否启用原生挑战获取方式。
+trickery_get = true
+#诡计：击杀恼鬼时主手物品所需的最低有效抢夺等级，同时需要迅捷效果。
+# Default: 3.0
+# Range: 0.0 ~ 2.147483648E9
+trickery_get_number = 3.0
+#纷争：是否启用原生挑战获取方式。
+strife_get = true
+#纷争：单次实际损失生命值相对于最大生命值的最低比例；0.9 表示90%，且必须存活。
+# Default: 0.9
+# Range: 0.0 ~ 2.147483648E9
+strife_get_number = 0.9
+#死亡：是否启用原生挑战获取方式。
+death_get = true
+#死亡：击杀凋零时剩余生命值相对于最大生命值的最高比例；0.2 表示不超过20%。
+# Default: 0.2
+# Range: 0.0 ~ 2.147483648E9
+death_get_number = 0.2
+#岁月：是否启用原生挑战获取方式（佩戴流溢之恨累计时间）。
+time_get = true
+#岁月：累计佩戴流溢之恨的时间，单位：分钟；240 表示4小时。死亡后保留累计进度。
+# Default: 240.0
+# Range: 0.0 ~ 2.147483648E9
+time_get_number = 240.0
+#律法：是否启用原生挑战获取方式。
+law_get = true
+#门径：是否启用原生挑战获取方式。
+passage_get = true
+#死亡饰品：百分比附加伤害的内置冷却时间，单位：秒。
+# Default: 1.0
+# Range: 0.0 ~ 2.147483648E9
+death_curios_cooldown = 1.0
+#如我所书：是否启用原生获取方式。
+book_get = true
+#原初之罪：是否启用原生获取方式。
+sin_get = true
+#「无」：是否启用原生获取方式。
+acheron_get = true
+#是否显示火萤IV型的原生获取提示；目前没有实现获取事件，此开关不会新增获取途径。
+firefly_get = true

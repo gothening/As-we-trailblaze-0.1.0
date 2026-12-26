@@ -1,0 +1,18 @@
+{
+  "type": "oritech:foundry",
+  "ingredients": [
+    {
+      "item": "elementarium:chromium_dust"
+    },
+    {
+      "item": "elementarium:chromium_dust"
+    }
+  ],
+  "results": [
+    {
+      "id": "elementarium:chromium_ingot",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

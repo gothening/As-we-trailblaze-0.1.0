@@ -1,0 +1,15 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "item": "elementarium:raw_lepidolite"
+    }
+  ],
+  "results": [
+    {
+      "id": "welt_tech:lepidolite_dust",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

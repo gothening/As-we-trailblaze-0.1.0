@@ -1,0 +1,10 @@
+{
+  "name": "交易",
+  "stars": 3,
+  "base": 0.04,
+  "step": 0.02,
+  "effect": "trade_discount",
+  "params": {
+    "emerald_discount": 0.1
+  }
+}

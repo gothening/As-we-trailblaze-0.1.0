@@ -1,0 +1,425 @@
+[
+  {
+    "matchItems": [
+      "quark:iron_rod"
+    ],
+    "resultItems": "ad_astra:iron_rod",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "ultramarine:cobalt_dust"
+    ],
+    "resultItems": "chemlib:cobalt_dust",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "ad_astra:iron_plate",
+      "quark:iron_plate"
+    ],
+    "resultItems": "create:iron_sheet",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "ultramarine:bronze_block"
+    ],
+    "resultItems": "mekanism:block_bronze",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "oritech:raw_uranium_block"
+    ],
+    "resultItems": "mekanism:block_raw_uranium",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "ad_astra:steel_block",
+      "oritech:steel_block"
+    ],
+    "resultItems": "mekanism:block_steel",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "oritech:deepslate_uranium_ore"
+    ],
+    "resultItems": "mekanism:deepslate_uranium_ore",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "ultramarine:bronze_dust"
+    ],
+    "resultItems": "mekanism:dust_bronze",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "enderio:powdered_copper",
+      "oritech:copper_dust"
+    ],
+    "resultItems": "mekanism:dust_copper",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "enderio:powdered_gold",
+      "oritech:gold_dust"
+    ],
+    "resultItems": "mekanism:dust_gold",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "enderio:powdered_iron",
+      "oritech:iron_dust"
+    ],
+    "resultItems": "mekanism:dust_iron",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "oritech:steel_dust"
+    ],
+    "resultItems": "mekanism:dust_steel",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "enderio:powdered_tin"
+    ],
+    "resultItems": "mekanism:dust_tin",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "oritech:uranium_dust"
+    ],
+    "resultItems": "mekanism:dust_uranium",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "ultramarine:bronze_ingot"
+    ],
+    "resultItems": "mekanism:ingot_bronze",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "ad_astra:steel_ingot",
+      "oritech:steel_ingot"
+    ],
+    "resultItems": "mekanism:ingot_steel",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "ad_astra:steel_nugget"
+    ],
+    "resultItems": "mekanism:nugget_steel",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "oritech:raw_uranium"
+    ],
+    "resultItems": "mekanism:raw_uranium",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "thetitansneo:nether_gold_ore"
+    ],
+    "resultItems": "minecraft:nether_gold_ore",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "thetitansneo:magnesium_ingot"
+    ],
+    "resultItems": "moremekanismprocessing:magnesium_ingot",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "create:copper_nugget",
+      "twilightforest:copper_nugget"
+    ],
+    "resultItems": "oritech:copper_nugget",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "mekanismsun:electrum_dust"
+    ],
+    "resultItems": "oritech:electrum_dust",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "mekanismsun:electrum_ingot"
+    ],
+    "resultItems": "oritech:electrum_ingot",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "moremekanismprocessing:nickel_ingot"
+    ],
+    "resultItems": "oritech:nickel_ingot",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "moremekanismprocessing:nickel_nugget"
+    ],
+    "resultItems": "oritech:nickel_nugget",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  },
+  {
+    "matchItems": [
+      "moremekanismprocessing:platinum_ingot"
+    ],
+    "resultItems": "oritech:platinum_ingot",
+    "rules": {
+      "data": {
+        "recipe": "replace",
+        "loot_table": "replace",
+        "advancement": "replace"
+      },
+      "tag": {
+        "tags/item": "replace"
+      }
+    }
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "group_cow3n",
+  "name": {
+    "translate": "collapsible_groups.group.group_cow3n",
+    "fallback": "厨娘凳"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_oak"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_spruce"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_acacia"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_birch"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_cherry"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_crimson"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_jungle"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_warped"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:cook_stool_bamboo"
+      }
+    ]
+  }
+}

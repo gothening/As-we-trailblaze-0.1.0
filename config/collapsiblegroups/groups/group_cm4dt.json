@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "id": "group_cm4dt",
+  "name": {
+    "translate": "collapsible_groups.group.group_cm4dt",
+    "fallback": "化学品"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:americium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:ammonia"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:ammonium_nitrate"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:ammonium_nitrate_solution"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:aqua_regia"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:bromine"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:beryllium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:californium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:compressed_air"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:curium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:dissolved_spent_nuclear_waste"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:helium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:hydrogen_cyanide"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:superheated_helium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:iodine"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:methane"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:netherite_acid"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:nitric_acid"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:nitrogen"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:nitrogen_dioxide"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:nitric_oxide"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:potassium_chloride"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:potassium_cyanide"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:potassium_hydroxide"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:potassium_iodide"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:seawater"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:strontium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:superheated_sodium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:sodium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:ethene"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:uranium_hexafluoride"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:uranium_oxide"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:hydrofluoric_acid"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:hydrogen_chloride"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:sulfuric_acid"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:sulfur_trioxide"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:sulfur_dioxide"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:chlorine"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:water_vapor"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:steam"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:oxygen"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:hydrogen"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:carbon"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:redstone"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:diamond"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:refined_obsidian"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:gold"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:tin"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:fungi"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:bio"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "avaritia_integration:neutron"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "avaritia_integration:infinity"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:yttrium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismelements:xenon"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:brine"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:lithium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:osmium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:fissile_fuel"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekmm:uu_matter"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekmm:nutrient_solution"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekmm:nutritional_paste"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:antimatter"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:nuclear_waste"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:spent_nuclear_waste"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:plutonium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:polonium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekmm:unstable_dimensional_gas"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:molten_thermonuclear"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:naquadah_hexafluoride"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:fluorinated_naquadah_uranium_fuel"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:naquadah_uranium_fuel"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:rich_naquadah_fuel"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:rich_uranium_fuel"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:radiance"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:thermonuclear"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:shining"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:spectrum"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:lead"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:polonium_containing_steam"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:polonium-208"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismgenerators:deuterium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismgenerators:bioethanol"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "enderio:fluid_rocket_fuel_still"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "welt_tech:star_fuel"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "welt_tech:cinnabar"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "brineline:sodium_hydroxide"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismsun:electrum"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismsun:helium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismgenerators:fusion_fuel"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanismgenerators:tritium"
+      }
+    ]
+  }
+}

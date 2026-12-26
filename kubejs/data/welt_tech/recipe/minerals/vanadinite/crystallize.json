@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "input": {
+    "chemical": "welt_tech:clean_vanadium",
+    "amount": 200
+  },
+  "output": {
+    "id": "elementarium:vanadium_dust",
+    "count": 1
+  }
+}

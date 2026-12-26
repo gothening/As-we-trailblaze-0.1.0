@@ -1,0 +1,332 @@
+#How tough the bosses are. Changes apply to bosses summoned afterwards; a boss already
+#in a fight keeps the stats it was summoned with.
+[difficulty]
+	#AUTO    - MODDED if any mod in strongModList is installed, otherwise VANILLA
+	#VANILLA - tuned for full Protection IV netherite and a Sharpness V netherite sword
+	#MODDED  - the original numbers, made for packs with overpowered gear (Avaritia etc.)
+	#CUSTOM  - uses the [difficulty.custom] profile below
+	#Default: AUTO
+	#Allowed Values: AUTO, VANILLA, MODDED, CUSTOM
+	mode = "AUTO"
+	#Mod ids that make AUTO pick the MODDED profile.
+	#Default: ["avaritia", "draconicevolution", "mekanism", "apotheosis", "tconstruct", "projecte"]
+	strongModList = ["avaritia", "draconicevolution", "mekanism", "apotheosis", "tconstruct", "projecte"]
+
+	#Used by VANILLA (and AUTO with no strong mods installed).
+	[difficulty.vanilla]
+		#Boss max health multiplier.
+		#Default: 0.3
+		# Default: 0.3
+		# Range: 0.01 ~ 100.0
+		healthMultiplier = 0.3
+		#Boss damage multiplier (all attacks).
+		#Default: 0.45
+		# Default: 0.45
+		# Range: 0.01 ~ 100.0
+		damageMultiplier = 0.45
+		#Boss armor value, or -1 to keep each boss's own (60-75; vanilla caps armor at 30
+		#unless a mod such as AttributeFix raises the cap).
+		#Default: 18.0
+		# Default: 18.0
+		# Range: -1.0 ~ 1024.0
+		armorOverride = 18.0
+		#Boss armor toughness, or -1 to keep each boss's own.
+		#Default: 0.0
+		# Default: 0.0
+		# Range: -1.0 ~ 1024.0
+		armorToughnessOverride = 0.0
+
+	#Used by MODDED (and AUTO when a strong mod is installed).
+	[difficulty.modded]
+		#Boss max health multiplier.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		healthMultiplier = 1.0
+		#Boss damage multiplier (all attacks).
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		damageMultiplier = 1.0
+		#Boss armor value, or -1 to keep each boss's own (60-75; vanilla caps armor at 30
+		#unless a mod such as AttributeFix raises the cap).
+		#Default: -1.0
+		# Default: -1.0
+		# Range: -1.0 ~ 1024.0
+		armorOverride = -1.0
+		#Boss armor toughness, or -1 to keep each boss's own.
+		#Default: -1.0
+		# Default: -1.0
+		# Range: -1.0 ~ 1024.0
+		armorToughnessOverride = -1.0
+
+	#Used by CUSTOM. Tune freely.
+	[difficulty.custom]
+		#Boss max health multiplier.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		healthMultiplier = 1.0
+		#Boss damage multiplier (all attacks).
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		damageMultiplier = 1.0
+		#Boss armor value, or -1 to keep each boss's own (60-75; vanilla caps armor at 30
+		#unless a mod such as AttributeFix raises the cap).
+		#Default: -1.0
+		# Default: -1.0
+		# Range: -1.0 ~ 1024.0
+		armorOverride = -1.0
+		#Boss armor toughness, or -1 to keep each boss's own.
+		#Default: -1.0
+		# Default: -1.0
+		# Range: -1.0 ~ 1024.0
+		armorToughnessOverride = -1.0
+
+#Extra health for fights with more than one player.
+[multiplayer]
+	#Extra max health per additional survival player near the boss when it is summoned
+	#(0.5 = +50% per extra player). 0 turns it off.
+	#Default: 0.0
+	# Default: 0.0
+	# Range: 0.0 ~ 10.0
+	healthPerExtraPlayer = 0.0
+	#How far from the boss (in blocks) players are counted.
+	#Default: 32.0
+	# Default: 32.0
+	# Range: 1.0 ~ 256.0
+	playerScanRadius = 32.0
+
+#Per-boss settings. Multipliers stack on top of the difficulty profile.
+[bosses]
+
+	[bosses.herobrine]
+		#false: the summoning ritual does nothing.
+		#Default: true
+		enabled = true
+		#Health multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		healthMultiplier = 1.0
+		#Damage multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		damageMultiplier = 1.0
+
+	[bosses.entity303]
+		#false: the summoning ritual does nothing.
+		#Default: true
+		enabled = true
+		#Health multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		healthMultiplier = 1.0
+		#Damage multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		damageMultiplier = 1.0
+
+	[bosses.null]
+		#false: the summoning ritual does nothing.
+		#Default: true
+		enabled = true
+		#Health multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		healthMultiplier = 1.0
+		#Damage multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		damageMultiplier = 1.0
+
+	[bosses.notch]
+		#false: the summoning ritual does nothing.
+		#Default: true
+		enabled = true
+		#Health multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		healthMultiplier = 1.0
+		#Damage multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		damageMultiplier = 1.0
+
+	[bosses.naeus]
+		#false: the summoning ritual does nothing.
+		#Default: true
+		enabled = true
+		#Health multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		healthMultiplier = 1.0
+		#Damage multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		damageMultiplier = 1.0
+
+	[bosses.blackbone]
+		#false: the summoning ritual does nothing.
+		#Default: true
+		enabled = true
+		#Health multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		healthMultiplier = 1.0
+		#Damage multiplier for this boss only.
+		#Default: 1.0
+		# Default: 1.0
+		# Range: 0.01 ~ 100.0
+		damageMultiplier = 1.0
+
+#Naeus's raised dead: the archers and swordsmen he summons (Raise the Dead, Formation, the Monument's graves).
+#Read when each skeleton rises. The standard-bearer and the Dread Blade's risen dead are not affected.
+[naeusMinions]
+	#Health of each archer and swordsman. Vanilla skeleton: 20. Default: 40
+	# Default: 40.0
+	# Range: 1.0 ~ 1024.0
+	health = 40.0
+	#Armor points, on top of the chainmail chestplate's 5 when that is on. Default: 6
+	# Default: 6.0
+	# Range: 0.0 ~ 30.0
+	armor = 6.0
+	#Armor toughness. Default: 2
+	# Default: 2.0
+	# Range: 0.0 ~ 20.0
+	armorToughness = 2.0
+	#Knockback resistance (0 = vanilla, 1 = can't be knocked back). Default: 0.4
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	knockbackResistance = 0.4
+	#They rise wearing a chainmail chestplate (never dropped). Default: true
+	chainmail = true
+	#Swordsmen's base attack damage; their iron sword adds 5 on top. Vanilla skeleton: 2. Default: 5
+	# Default: 5.0
+	# Range: 0.0 ~ 100.0
+	swordsmanDamage = 5.0
+	#Swordsmen's movement speed. Vanilla skeleton: 0.25. Default: 0.31
+	# Default: 0.31
+	# Range: 0.05 ~ 1.0
+	swordsmanSpeed = 0.31
+	#A swordsman's hit adds a level of Soul Burn to players. Default: true
+	swordsmanSoulBurn = true
+	#Extra damage on every arrow an archer looses (vanilla arrows deal about 2-5). Default: 2.5
+	# Default: 2.5
+	# Range: 0.0 ~ 100.0
+	archerArrowBonus = 2.5
+
+#Signature mechanics that can be turned off.
+[mechanics]
+	#Bosses counter Re:Avaritia Infinity gear (pierce Infinity armor, resist Infinity weapons).
+	#Turning this off lets Infinity gear trivialize every fight.
+	#Default: true
+	antiInfinityCounter = true
+	#Every hit from a legend leaves a Deep Wound for this many seconds (refreshed on every hit):
+	#no healing of any kind - natural regen, Regeneration, potions, life steal, overheal, absorption.
+	#It hits whatever the legend fights, mobs too (a Wither stops regenerating). 0 turns it off. Default: 5
+	# Default: 5
+	# Range: 0 ~ 60
+	deepWoundSeconds = 5
+	#Null deletes the item in your main hand or a piece of your armor for a few seconds.
+	#Default: true
+	nullDeletesItems = true
+	#Naeus knocks the weapon out of your hand (it lands nearby and comes back to you after a few seconds).
+	#Default: true
+	naeusDisarms = true
+	#Players near a boss in combat cannot fly (elytra, Infinity armor, jetpacks...).
+	#Default: true
+	flightLock = true
+
+#Temporary terrain changes during fights. Every block is restored afterwards.
+[griefing]
+	#Null deletes blocks around the arena for a few seconds.
+	#Default: true
+	nullErasesBlocks = true
+	#Notch builds temporary walls, platforms and traps.
+	#Default: true
+	notchCreationBlocks = true
+
+#What the fight shows on screen.
+[display]
+	#Show the name of each boss move on the action bar when it is used.
+	#Default: false
+	showMoveNames = false
+
+#The Legend Codex, the book about the legends and the drop chain.
+[codex]
+	#Give every player a Legend Codex the first time they join the world. It can also be crafted
+	#(a book and a gold ingot). Default: true
+	giveCodex = true
+
+#When a player falls to a legend (never when two legends fight each other).
+[defeat]
+	#The fallen player sees a short scene before the death screen: the camera turns to the legend
+	#and it has a few words for them. Esc skips it.
+	#Default: true
+	defeatScene = true
+	#Once every survival player in the fight has fallen, the legend leaves: it despawns, no drops.
+	#While anyone is still fighting it only taunts. Off: it stays and taunts every time.
+	#Default: true
+	legendLeavesAfterWin = true
+
+#Legend ranks: the drop chain. Legends rank 1 (Entity 303) to 6 (Notch); weapons and armor rank 0 until a legend's
+#material is worked into them at a smithing table (each legend's own drop comes at its rank). Attack rank = the weapon
+#in your main hand, defense rank = your lowest armor piece. Every rank also makes the gear itself stronger (+2 attack
+#damage on a weapon, +1 heart on each armor piece). Each legend is tuned for gear one rank below him; further
+#below, the gap settings here come on top; once your gear outranks a legend, every rank above him is an edge.
+[ranks]
+	#false: no rank gap (every gear fights every legend at full strength). Ranked gear keeps its own bonus.
+	#Default: true
+	enabled = true
+	#Your damage to a legend two ranks above your weapon.
+	#Default: 0.7
+	# Default: 0.7
+	# Range: 0.0 ~ 1.0
+	twoRanksDamageDealt = 0.7
+	#A legend's damage to you when it's two ranks above your armor.
+	#Default: 1.2
+	# Default: 1.2
+	# Range: 1.0 ~ 10.0
+	twoRanksDamageTaken = 1.2
+	#Your damage to a legend three or more ranks above your weapon.
+	#Default: 0.4
+	# Default: 0.4
+	# Range: 0.0 ~ 1.0
+	threeRanksDamageDealt = 0.4
+	#A legend's damage to you when it's three or more ranks above your armor.
+	#Default: 1.5
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	threeRanksDamageTaken = 1.5
+	#Extra damage to a legend for each rank your weapon stands above him (0.2 = +20% a rank).
+	#Default: 0.2
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	damageBonusPerRankAbove = 0.2
+	#Most extra damage that outranking a legend can give (1.0 = +100%).
+	#Default: 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	damageBonusMax = 1.0
+	#Less damage from a legend for each rank your armor stands above him (0.2 = -20% a rank).
+	#Default: 0.2
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	damageReductionPerRankAbove = 0.2
+	#Most damage reduction that outranking a legend can give (0.8 = -80%; 1.0 would make you immune).
+	#Default: 0.8
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	damageReductionMax = 0.8

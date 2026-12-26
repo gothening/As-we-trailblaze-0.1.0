@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:firework_star"
+    },
+    "title": {
+      "text": "阿哈？阿哈！"
+    },
+    "description": {
+      "text": "阿哈觉得很有乐子，给你了这个成就。"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "aha": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

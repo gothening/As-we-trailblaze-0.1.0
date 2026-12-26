@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "minecraft:villager",
+          "nbt": "{VillagerData:{profession:\"ae2:fluix_researcher\"}}"
+        },
+        "item": {
+          "items": "ae2:fluix_pearl",
+          "count": 1
+        }
+      }
+    }
+  }
+}

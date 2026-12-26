@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_glazed_terracottas_copy",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_glazed_terracottas_copy",
+    "fallback": "染色带釉陶瓦"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:yellow_glazed_terracotta",
+    "minecraft:purple_glazed_terracotta"
+  ],
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "tag": "c:glazed_terracottas"
+      },
+      {
+        "type": "item",
+        "namespace": "minecraft"
+      }
+    ]
+  }
+}

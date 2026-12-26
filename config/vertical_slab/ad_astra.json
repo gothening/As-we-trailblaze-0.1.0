@@ -1,0 +1,224 @@
+{
+  "venus_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/venus_stone_slab",
+    "topModel": "ad_astra:block/venus_stone_slab_top",
+    "doubleModel": "ad_astra:block/venus_stone"
+  },
+  "chiseled_mercury_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/chiseled_mercury_stone_slab",
+    "topModel": "ad_astra:block/chiseled_mercury_stone_slab_top",
+    "doubleModel": "ad_astra:block/chiseled_mercury_stone_bricks"
+  },
+  "venus_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/venus_stone_brick_slab",
+    "topModel": "ad_astra:block/venus_stone_brick_slab_top",
+    "doubleModel": "ad_astra:block/venus_stone_bricks"
+  },
+  "desh_plating_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/desh_plating_slab",
+    "topModel": "ad_astra:block/desh_plating_slab_top",
+    "doubleModel": "ad_astra:block/desh_plating"
+  },
+  "polished_glacio_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/polished_glacio_stone_slab",
+    "topModel": "ad_astra:block/polished_glacio_stone_slab_top",
+    "doubleModel": "ad_astra:block/polished_glacio_stone"
+  },
+  "glacian_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/glacian_slab",
+    "topModel": "ad_astra:block/glacian_slab_top",
+    "doubleModel": "ad_astra:block/glacian_planks"
+  },
+  "mercury_cobblestone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/mercury_cobblestone_slab",
+    "topModel": "ad_astra:block/mercury_cobblestone_slab_top",
+    "doubleModel": "ad_astra:block/mercury_cobblestone"
+  },
+  "chiseled_permafrost_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/chiseled_permafrost_brick_slab",
+    "topModel": "ad_astra:block/chiseled_permafrost_brick_slab_top",
+    "doubleModel": "ad_astra:block/chiseled_permafrost_bricks"
+  },
+  "iron_plating_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/iron_plating_slab",
+    "topModel": "ad_astra:block/iron_plating_slab_top",
+    "doubleModel": "ad_astra:block/iron_plating"
+  },
+  "mars_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/mars_stone_brick_slab",
+    "topModel": "ad_astra:block/mars_stone_brick_slab_top",
+    "doubleModel": "ad_astra:block/mars_stone_bricks"
+  },
+  "mars_cobblestone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/mars_cobblestone_slab",
+    "topModel": "ad_astra:block/mars_cobblestone_slab_top",
+    "doubleModel": "ad_astra:block/mars_cobblestone"
+  },
+  "chiseled_moon_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/chiseled_moon_stone_slab",
+    "topModel": "ad_astra:block/chiseled_moon_stone_slab_top",
+    "doubleModel": "ad_astra:block/chiseled_moon_stone_bricks"
+  },
+  "mercury_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/mercury_stone_slab",
+    "topModel": "ad_astra:block/mercury_stone_slab_top",
+    "doubleModel": "ad_astra:block/mercury_stone"
+  },
+  "glacio_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/glacio_stone_brick_slab",
+    "topModel": "ad_astra:block/glacio_stone_brick_slab_top",
+    "doubleModel": "ad_astra:block/glacio_stone_bricks"
+  },
+  "mercury_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/mercury_stone_brick_slab",
+    "topModel": "ad_astra:block/mercury_stone_brick_slab_top",
+    "doubleModel": "ad_astra:block/mercury_stone_bricks"
+  },
+  "chiseled_mars_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/chiseled_mars_stone_slab",
+    "topModel": "ad_astra:block/chiseled_mars_stone_slab_top",
+    "doubleModel": "ad_astra:block/chiseled_mars_stone_bricks"
+  },
+  "venus_sandstone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/venus_sandstone_brick_slab",
+    "topModel": "ad_astra:block/venus_sandstone_brick_slab_top",
+    "doubleModel": "ad_astra:block/venus_sandstone_bricks"
+  },
+  "permafrost_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/permafrost_brick_slab",
+    "topModel": "ad_astra:block/permafrost_brick_slab_top",
+    "doubleModel": "ad_astra:block/permafrost_bricks"
+  },
+  "glacio_cobblestone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/glacio_cobblestone_slab",
+    "topModel": "ad_astra:block/glacio_cobblestone_slab_top",
+    "doubleModel": "ad_astra:block/glacio_cobblestone"
+  },
+  "glacio_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/glacio_stone_slab",
+    "topModel": "ad_astra:block/glacio_stone_slab_top",
+    "doubleModel": "ad_astra:block/glacio_stone"
+  },
+  "moon_cobblestone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/moon_cobblestone_slab",
+    "topModel": "ad_astra:block/moon_cobblestone_slab_top",
+    "doubleModel": "ad_astra:block/moon_cobblestone"
+  },
+  "polished_permafrost_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/polished_permafrost_slab",
+    "topModel": "ad_astra:block/polished_permafrost_slab_top",
+    "doubleModel": "ad_astra:block/polished_permafrost"
+  },
+  "aeronos_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/aeronos_slab",
+    "topModel": "ad_astra:block/aeronos_slab_top",
+    "doubleModel": "ad_astra:block/aeronos_planks"
+  },
+  "moon_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/moon_stone_brick_slab",
+    "topModel": "ad_astra:block/moon_stone_brick_slab_top",
+    "doubleModel": "ad_astra:block/moon_stone_bricks"
+  },
+  "polished_mercury_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/polished_mercury_stone_slab",
+    "topModel": "ad_astra:block/polished_mercury_stone_slab_top",
+    "doubleModel": "ad_astra:block/polished_mercury_stone"
+  },
+  "calorite_plating_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/calorite_plating_slab",
+    "topModel": "ad_astra:block/calorite_plating_slab_top",
+    "doubleModel": "ad_astra:block/calorite_plating"
+  },
+  "strophar_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/strophar_slab",
+    "topModel": "ad_astra:block/strophar_slab_top",
+    "doubleModel": "ad_astra:block/strophar_planks"
+  },
+  "steel_plating_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/steel_plating_slab",
+    "topModel": "ad_astra:block/steel_plating_slab_top",
+    "doubleModel": "ad_astra:block/steel_plating"
+  },
+  "chiseled_glacio_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/chiseled_glacio_stone_slab",
+    "topModel": "ad_astra:block/chiseled_glacio_stone_slab_top",
+    "doubleModel": "ad_astra:block/chiseled_glacio_stone_bricks"
+  },
+  "moon_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/moon_stone_slab",
+    "topModel": "ad_astra:block/moon_stone_slab_top",
+    "doubleModel": "ad_astra:block/moon_stone"
+  },
+  "polished_moon_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/polished_moon_stone_slab",
+    "topModel": "ad_astra:block/polished_moon_stone_slab_top",
+    "doubleModel": "ad_astra:block/polished_moon_stone"
+  },
+  "mars_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/mars_stone_slab",
+    "topModel": "ad_astra:block/mars_stone_slab_top",
+    "doubleModel": "ad_astra:block/mars_stone"
+  },
+  "ostrum_plating_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/ostrum_plating_slab",
+    "topModel": "ad_astra:block/ostrum_plating_slab_top",
+    "doubleModel": "ad_astra:block/ostrum_plating"
+  },
+  "venus_cobblestone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/venus_cobblestone_slab",
+    "topModel": "ad_astra:block/venus_cobblestone_slab_top",
+    "doubleModel": "ad_astra:block/venus_cobblestone"
+  },
+  "polished_mars_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/polished_mars_stone_slab",
+    "topModel": "ad_astra:block/polished_mars_stone_slab_top",
+    "doubleModel": "ad_astra:block/polished_mars_stone"
+  },
+  "chiseled_venus_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/chiseled_venus_stone_slab",
+    "topModel": "ad_astra:block/chiseled_venus_stone_slab_top",
+    "doubleModel": "ad_astra:block/chiseled_venus_stone_bricks"
+  },
+  "polished_venus_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ad_astra:block/polished_venus_stone_slab",
+    "topModel": "ad_astra:block/polished_venus_stone_slab_top",
+    "doubleModel": "ad_astra:block/polished_venus_stone"
+  }
+}

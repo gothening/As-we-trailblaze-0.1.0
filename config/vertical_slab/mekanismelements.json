@@ -1,0 +1,116 @@
+{
+  "dark_red_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/dark_red_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/dark_red_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/dark_red_high_quality_concrete"
+  },
+  "pink_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/pink_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/pink_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/pink_high_quality_concrete"
+  },
+  "high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/high_quality_concrete"
+  },
+  "black_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/black_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/black_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/black_high_quality_concrete"
+  },
+  "blue_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/blue_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/blue_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/blue_high_quality_concrete"
+  },
+  "lime_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/lime_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/lime_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/lime_high_quality_concrete"
+  },
+  "light_gray_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/light_gray_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/light_gray_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/light_gray_high_quality_concrete"
+  },
+  "yellow_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/yellow_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/yellow_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/yellow_high_quality_concrete"
+  },
+  "purple_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/purple_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/purple_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/purple_high_quality_concrete"
+  },
+  "aqua_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/aqua_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/aqua_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/aqua_high_quality_concrete"
+  },
+  "gray_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/gray_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/gray_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/gray_high_quality_concrete"
+  },
+  "orange_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/orange_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/orange_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/orange_high_quality_concrete"
+  },
+  "magenta_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/magenta_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/magenta_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/magenta_high_quality_concrete"
+  },
+  "cyan_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/cyan_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/cyan_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/cyan_high_quality_concrete"
+  },
+  "red_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/red_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/red_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/red_high_quality_concrete"
+  },
+  "brown_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/brown_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/brown_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/brown_high_quality_concrete"
+  },
+  "light_blue_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/light_blue_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/light_blue_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/light_blue_high_quality_concrete"
+  },
+  "white_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/white_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/white_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/white_high_quality_concrete"
+  },
+  "green_high_quality_concrete_slab": {
+    "hasModels": true,
+    "bottomModel": "mekanismelements:block/green_high_quality_concrete_slab",
+    "topModel": "mekanismelements:block/green_high_quality_concrete_slab_top",
+    "doubleModel": "mekanismelements:block/green_high_quality_concrete"
+  }
+}

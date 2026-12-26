@@ -1,0 +1,32 @@
+{
+  "orchard_heartwood_slab": {
+    "hasModels": true,
+    "bottomModel": "flavor_immersed_daily:block/orchard_heartwood_slab",
+    "topModel": "flavor_immersed_daily:block/orchard_heartwood_slab_top",
+    "doubleModel": "flavor_immersed_daily:block/orchard_heartwood_planks"
+  },
+  "stonebark_slab": {
+    "hasModels": true,
+    "bottomModel": "flavor_immersed_daily:block/stonebark_slab",
+    "topModel": "flavor_immersed_daily:block/stonebark_slab_top",
+    "doubleModel": "flavor_immersed_daily:block/stonebark_planks"
+  },
+  "verdant_grace_slab": {
+    "hasModels": true,
+    "bottomModel": "flavor_immersed_daily:block/verdant_grace_slab",
+    "topModel": "flavor_immersed_daily:block/verdant_grace_slab_top",
+    "doubleModel": "flavor_immersed_daily:block/verdant_grace_planks"
+  },
+  "vineheart_timber_slab": {
+    "hasModels": true,
+    "bottomModel": "flavor_immersed_daily:block/vineheart_timber_slab",
+    "topModel": "flavor_immersed_daily:block/vineheart_timber_slab_top",
+    "doubleModel": "flavor_immersed_daily:block/vineheart_timber_planks"
+  },
+  "solarwood_slab": {
+    "hasModels": true,
+    "bottomModel": "flavor_immersed_daily:block/solarwood_slab",
+    "topModel": "flavor_immersed_daily:block/solarwood_slab_top",
+    "doubleModel": "flavor_immersed_daily:block/solarwood_planks"
+  }
+}

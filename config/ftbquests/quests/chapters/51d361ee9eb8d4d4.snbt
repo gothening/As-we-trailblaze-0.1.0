@@ -1,0 +1,361 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "awt_diamond"
+	filename: "51d361ee9eb8d4d4"
+	group: "374F9CF3808ED22B"
+	icon: {
+		id: "minecraft:oak_log"
+	}
+	id: "51D361EE9EB8D4D4"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1E1F83DDCEB714B5"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:oak_log"
+			}
+			id: "7FAA4AA67EEAEA0C"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0903F8FA26D775F9"
+					table_id: 342224790532069426L
+					type: "loot"
+				}
+				{
+					id: "0E690A392EDE93E5"
+					item: {
+						count: 1
+						id: "minecraft:stone_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "34DC9A1AC69AD46E"
+					item: {
+						count: 1
+						id: "minecraft:stone_axe"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "07A0F7E1FB89E4E1"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "7AE6F61276BFB5CD"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07443A3474907A5A"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "ftbchunks:textures/waypoint_home.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1E1F83DDCEB714B5"
+			preset: "normal"
+			rewards: [
+				{
+					id: "2EDAAD1A60CA5B38"
+					item: {
+						count: 1
+						id: "philiaamulet:philia_amulet"
+					}
+					type: "item"
+				}
+				{
+					auto: "invisible"
+					id: "75D4C6DDA11B8DA1"
+					stage: "1"
+					type: "gamestage"
+				}
+				{
+					description: ""
+					id: "569604C6E6F80EED"
+					type: "toast"
+				}
+				{
+					id: "6EF06F4346694170"
+					item: {
+						count: 1
+						id: "minecraft:white_bed"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "08A8496561EBDA3C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7FAA4AA67EEAEA0C"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:iron_ingot"
+			}
+			id: "31320B9CE61A7177"
+			rewards: [{
+				count: 32
+				id: "677885DCE329A904"
+				item: {
+					count: 1
+					id: "minecraft:iron_ore"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity_vis_idle_mode: "USE_GLOBAL"
+					entity_vis_offset_x: 0.0f
+					entity_vis_offset_y: 0.0f
+					entity_vis_rotation: 0.0f
+					entity_vis_silhouette_mode: "NONE"
+					entity_vis_size: 1.0f
+					entity_vis_spin_mode: "USE_GLOBAL"
+					entity_vis_use_as_quest_icon: false
+					entity_vis_walk_mode: "USE_GLOBAL"
+					icon: {
+						components: {
+							"ftbquests:icon": "minecraft:block/iron_ore"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "19E2A394DAB07D3D"
+					observation_type: "block"
+					observe_type: 0
+					optional_task: true
+					timer: 0L
+					to_observe: "minecraft:iron_ore"
+					type: "observation"
+				}
+				{
+					id: "78B10F1FA98A5D25"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["31320B9CE61A7177"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "1F3414BD8C65AEBF"
+			optional: true
+			preset: "goal"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41698E91E3F8C358"
+				table_id: 342224790532069426L
+				type: "choice"
+			}]
+			tasks: [
+				{
+					id: "5467754DEFAED893"
+					item: { count: 1, id: "minecraft:iron_helmet" }
+					type: "item"
+				}
+				{
+					id: "78A25439FDBCF71D"
+					item: { count: 1, id: "minecraft:iron_chestplate" }
+					type: "item"
+				}
+				{
+					id: "1DA2D63831090F48"
+					item: { count: 1, id: "minecraft:shield" }
+					type: "item"
+				}
+				{
+					id: "4148DD5E44351B65"
+					item: { count: 1, id: "minecraft:iron_leggings" }
+					type: "item"
+				}
+				{
+					id: "3CEA7BA04FCA6A0C"
+					item: { count: 1, id: "minecraft:iron_boots" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["31320B9CE61A7177"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "22F1F5F59DD38D29"
+			preset: "goal"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "064D260A57F654D3"
+				table_id: 342224790532069426L
+				type: "choice"
+			}]
+			tasks: [
+				{
+					id: "4C79BC16850BA636"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:seeds)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "2F5FE4C424BDF560"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:raw_meats)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "34230B828E5A59B5"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:foods/fruit)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "01E93003516F53BE"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:crops)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "6AAA21CD6A25C6A0"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(minecraft:fishes)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["31320B9CE61A7177"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "7641C28434802B50"
+			preset: "goal"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F74FB2A182FEBCD"
+				table_id: 342224790532069426L
+				type: "choice"
+			}]
+			tasks: [
+				{
+					id: "39937F9D5F32CEA9"
+					item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(c:wools)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+				{
+					id: "4B2C0F5A24ACEC32"
+					item: { count: 1, id: "explorerscompass:explorerscompass" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "34A3A0C06BAE7B7C"
+					item: { count: 1, id: "travelerscompass:travelerscompass" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7FAA4AA67EEAEA0C"]
+			entity_vis_size: 1.0f
+			id: "5F0AE7F3663765F9"
+			preset: "normal"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5556E115E8DC2EF9"
+				table_id: 342224790532069426L
+				type: "loot"
+			}]
+			tasks: [{
+				count: 4L
+				id: "34B6F057213A8A21"
+				item: { count: 1, id: "minecraft:torch" }
+				optional_task: true
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["31320B9CE61A7177"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "welt_tech:redstone_generator"
+			}
+			id: "5860698E84B0568B"
+			preset: "goal"
+			require_sequential_tasks: false
+			rewards: [{
+				id: "391A547AA38EECA0"
+				item: {
+					count: 1
+					id: "mekanism:basic_energy_cube"
+				}
+				type: "item"
+			}]
+			size: 1.0d
+			tasks: [
+				{
+					id: "43C4EB1926BEA752"
+					item: { count: 1, id: "welt_tech:redstone_generator" }
+					type: "item"
+				}
+				{
+					id: "5187934ED63859AF"
+					item: { count: 1, id: "mekanism:basic_universal_cable" }
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7FAA4AA67EEAEA0C"]
+			entity_vis_size: 1.0f
+			id: "7B8122159BBE25D6"
+			preset: "normal"
+			rewards: [{
+				count: 5
+				id: "0F9150B032C997B7"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3A223AB6038FF005"
+				item: { count: 1, id: "primogemcraft:take_the_journey" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+	]
+}

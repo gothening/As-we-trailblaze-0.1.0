@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "id": "group_b22ojf",
+  "name": {
+    "translate": "collapsible_groups.group.group_b22ojf",
+    "fallback": "去皮木材"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:stripped_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_oak_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_spruce_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_spruce_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_birch_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_birch_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_jungle_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_jungle_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_acacia_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_acacia_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_dark_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_dark_oak_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_mangrove_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_mangrove_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_cherry_log"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_cherry_wood"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_bamboo_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_crimson_hyphae"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_warped_stem"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_warped_hyphae"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stripped_crimson_stem"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_twilight_oak_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_twilight_oak_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_canopy_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_canopy_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_mangrove_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_mangrove_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_baobab_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_achony_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_achony_log"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:stripped_blooming_stem"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:stripped_echo_wood"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:stripped_echo_log"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:stripped_palm_wood"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:stripped_palm_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_blossom_wood"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_blossom_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_azalea_wood"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_azalea_log"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_ancient_wood"
+      },
+      {
+        "type": "item",
+        "id": "quark:stripped_ancient_log"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:stripped_soul_log"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:stripped_demonic_log"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:stripped_ancient_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_sorting_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_sorting_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_mining_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_mining_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_transformation_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_transformation_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_time_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_time_log"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_dark_wood"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:stripped_dark_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_baobab_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_blood_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_blood_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_churry_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_churry_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_creep_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_creep_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_dawn_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_dawn_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_eyeball_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_eyeball_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_haunted_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_haunted_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_haunted_eye_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_haunted_eye_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_haunted_eyes_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_haunted_eyes_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_haunted_flashing_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_haunted_flashing_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_haunted_purpling_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_haunted_purpling_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_iro_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_iro_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_lucalus_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_lucalus_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_lunide_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_lunide_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_toxic_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_toxic_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_stranglewood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_stranglewood_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_shyre_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_shyre_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_shadow_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_shadow_log"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_runic_wood"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stripped_runic_log"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:stripped_glacian_log"
+      },
+      {
+        "type": "item",
+        "id": "spawn:stripped_date_log"
+      },
+      {
+        "type": "item",
+        "id": "spawn:stripped_rotten_log"
+      },
+      {
+        "type": "item",
+        "id": "spawn:stripped_rotten_wood"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_pine_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_pine_wood"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_maple_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_maple_wood"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_walnut_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_willow_log"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_willow_wood"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:stripped_walnut_wood"
+      }
+    ]
+  }
+}

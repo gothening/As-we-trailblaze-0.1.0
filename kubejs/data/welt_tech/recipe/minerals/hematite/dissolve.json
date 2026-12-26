@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:dissolution",
+  "item_input": {
+    "item": "ultramarine:raw_hematite",
+    "count": 1
+  },
+  "chemical_input": {
+    "chemical": "mekanism:sulfuric_acid",
+    "amount": 100
+  },
+  "output": {
+    "id": "mekanism:dirty_iron",
+    "amount": 1000
+  },
+  "per_tick_usage": false
+}

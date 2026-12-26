@@ -1,0 +1,15 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "item": "elementarium:raw_vanadinite"
+    }
+  ],
+  "results": [
+    {
+      "id": "welt_tech:vanadinite_dust",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

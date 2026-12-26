@@ -1,0 +1,18 @@
+{
+  "advancement.dungeons_arise.find_kisegi_sanctuary.desc": "找到基塞吉圣所",
+  "advancement.dungeons_arise.find_kisegi_sanctuary.title": "为魔鬼感到同情",
+  "advancement.dungeons_arise.find_mining_complex.desc": "找到采矿综合设施",
+  "advancement.dungeons_arise.find_mining_complex.title": "喂饱机器",
+  "advancement.dungeons_arise.find_heavenly_rider.desc": "找到一艘天际驰骋者战舰",
+  "filled_map.dungeons_arise:heavenly_rider": "天际驰骋者战舰·探险家地图",
+  "enchantment.dungeons_arise.discharge": "放电",
+  "enchantment.dungeons_arise.discharge.desc": "攻击敌人会积攒速度，但高速会在猛烈爆炸中释放，同时伤害受害者和攻击者。",
+  "enchantment.dungeons_arise.ensnaring": "缠绕",
+  "enchantment.dungeons_arise.ensnaring.desc": "伤害敌人时有一定概率造成更强的缓慢，并召唤尖牙攻击周围所有怪物。",
+  "enchantment.dungeons_arise.lolths_curse": "罗丝之咒",
+  "enchantment.dungeons_arise.lolths_curse.desc": "攻击敌人时有一定概率恢复生命值，但蜘蛛可能会从它们身上冒出。伤害节肢动物会将伤害反射给使用者。",
+  "enchantment.dungeons_arise.purification": "净化",
+  "enchantment.dungeons_arise.purification.desc": "有一定概率抵消所有中毒和凋零效果，并释放能量冲击伤害附近敌人。",
+  "enchantment.dungeons_arise.voltaic_shot": "伏特射击",
+  "enchantment.dungeons_arise.voltaic_shot.desc": "为箭矢充入电能，使其直线飞行并引发爆炸。"
+}

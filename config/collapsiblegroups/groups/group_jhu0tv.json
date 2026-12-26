@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "id": "group_jhu0tv",
+  "name": {
+    "translate": "collapsible_groups.group.group_jhu0tv",
+    "fallback": "音乐唱片"
+  },
+  "enabled": true,
+  "priority": 5,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_13"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_cat"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_blocks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_chirp"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_far"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_mall"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_mellohi"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_stal"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_strad"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_ward"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_11"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_creator_music_box"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_wait"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_creator"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_precipice"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_otherside"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_relic"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_5"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:music_disc_pigstep"
+      },
+      {
+        "type": "item",
+        "id": "create_connected:music_disc_elevator"
+      },
+      {
+        "type": "item",
+        "id": "create_connected:music_disc_interlude"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:music_disc_thread"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:music_disc_findings"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:music_disc_radiance"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:music_disc_steps"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:music_disc_motion"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:music_disc_wayfarer"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:music_disc_home"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:music_disc_maker"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:music_disc_superstitious"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:music_disc_glare"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:music_disc_decay"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:music_disc_bliss"
+      },
+      {
+        "type": "item",
+        "id": "quark:music_disc_drips"
+      },
+      {
+        "type": "item",
+        "id": "quark:music_disc_ocean"
+      },
+      {
+        "type": "item",
+        "id": "quark:music_disc_rain"
+      },
+      {
+        "type": "item",
+        "id": "quark:music_disc_wind"
+      },
+      {
+        "type": "item",
+        "id": "quark:music_disc_fire"
+      },
+      {
+        "type": "item",
+        "id": "quark:music_disc_clock"
+      },
+      {
+        "type": "item",
+        "id": "quark:music_disc_crickets"
+      },
+      {
+        "type": "item",
+        "id": "quark:music_disc_chatter"
+      },
+      {
+        "type": "item",
+        "id": "quark:music_disc_endermosh"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:gongzhuxinghua"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:xiwangdeyitian_011"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:bbuzainianqingdeqincezhuang_012"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:sshenhudezhufu_013"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:ccangruimilinjian_014"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fengdandaibiao"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:taikongmanbuchangpian"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:yyanziyueliangchangpian"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:tashanglvtuchangpian"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:zhapiandingzhengshi"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:surpriseboxforgoodorbad"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:music_disc_wild_ones"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:music_disc_death_by_hogs"
+      },
+      {
+        "type": "item",
+        "id": "happy_ghast_legacy:music_disc_tears"
+      },
+      {
+        "type": "item",
+        "id": "spawn:music_disc_rain"
+      },
+      {
+        "type": "item",
+        "id": "spawn:music_disc_rot"
+      },
+      {
+        "type": "item",
+        "id": "spawn:music_disc_water_horse"
+      },
+      {
+        "type": "item",
+        "id": "spawn:music_disc_barbaric"
+      },
+      {
+        "type": "item",
+        "id": "spawn:music_disc_jammed"
+      },
+      {
+        "type": "item",
+        "id": "spawn:music_disc_dally"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:a_day_of_hope"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:the_village_no_longer_young"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:hakushins_lullaby"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:village_surrounded_by_green"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:ballad_of_many_waters"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:space_walk"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:salty_moon"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:take_the_journey"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:netherite_ingot"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:chasing_starlight_with_you"
+      }
+    ]
+  }
+}

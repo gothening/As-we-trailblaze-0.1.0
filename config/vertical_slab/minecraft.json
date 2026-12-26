@@ -1,0 +1,362 @@
+{
+  "polished_blackstone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/polished_blackstone_brick_slab",
+    "topModel": "minecraft:block/polished_blackstone_brick_slab_top",
+    "doubleModel": "minecraft:block/polished_blackstone_bricks"
+  },
+  "red_nether_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/red_nether_brick_slab",
+    "topModel": "minecraft:block/red_nether_brick_slab_top",
+    "doubleModel": "minecraft:block/red_nether_bricks"
+  },
+  "purpur_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/purpur_slab",
+    "topModel": "minecraft:block/purpur_slab_top",
+    "doubleModel": "minecraft:block/purpur_block"
+  },
+  "waxed_cut_copper_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/cut_copper_slab",
+    "topModel": "minecraft:block/cut_copper_slab_top",
+    "doubleModel": "minecraft:block/cut_copper"
+  },
+  "stone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/stone_slab",
+    "topModel": "minecraft:block/stone_slab_top",
+    "doubleModel": "minecraft:block/stone"
+  },
+  "acacia_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/acacia_slab",
+    "topModel": "minecraft:block/acacia_slab_top",
+    "doubleModel": "minecraft:block/acacia_planks"
+  },
+  "polished_tuff_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/polished_tuff_slab",
+    "topModel": "minecraft:block/polished_tuff_slab_top",
+    "doubleModel": "minecraft:block/polished_tuff"
+  },
+  "mossy_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/mossy_stone_brick_slab",
+    "topModel": "minecraft:block/mossy_stone_brick_slab_top",
+    "doubleModel": "minecraft:block/mossy_stone_bricks"
+  },
+  "andesite_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/andesite_slab",
+    "topModel": "minecraft:block/andesite_slab_top",
+    "doubleModel": "minecraft:block/andesite"
+  },
+  "dark_prismarine_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/dark_prismarine_slab",
+    "topModel": "minecraft:block/dark_prismarine_slab_top",
+    "doubleModel": "minecraft:block/dark_prismarine"
+  },
+  "exposed_cut_copper_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/exposed_cut_copper_slab",
+    "topModel": "minecraft:block/exposed_cut_copper_slab_top",
+    "doubleModel": "minecraft:block/exposed_cut_copper"
+  },
+  "deepslate_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/deepslate_tile_slab",
+    "topModel": "minecraft:block/deepslate_tile_slab_top",
+    "doubleModel": "minecraft:block/deepslate_tiles"
+  },
+  "cut_sandstone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/cut_sandstone_slab",
+    "topModel": "minecraft:block/cut_sandstone_slab_top",
+    "doubleModel": "minecraft:block/cut_sandstone"
+  },
+  "waxed_oxidized_cut_copper_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/oxidized_cut_copper_slab",
+    "topModel": "minecraft:block/oxidized_cut_copper_slab_top",
+    "doubleModel": "minecraft:block/oxidized_cut_copper"
+  },
+  "smooth_red_sandstone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/smooth_red_sandstone_slab",
+    "topModel": "minecraft:block/smooth_red_sandstone_slab_top",
+    "doubleModel": "minecraft:block/smooth_red_sandstone"
+  },
+  "weathered_cut_copper_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/weathered_cut_copper_slab",
+    "topModel": "minecraft:block/weathered_cut_copper_slab_top",
+    "doubleModel": "minecraft:block/weathered_cut_copper"
+  },
+  "polished_granite_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/polished_granite_slab",
+    "topModel": "minecraft:block/polished_granite_slab_top",
+    "doubleModel": "minecraft:block/polished_granite"
+  },
+  "polished_andesite_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/polished_andesite_slab",
+    "topModel": "minecraft:block/polished_andesite_slab_top",
+    "doubleModel": "minecraft:block/polished_andesite"
+  },
+  "blackstone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/blackstone_slab",
+    "topModel": "minecraft:block/blackstone_slab_top",
+    "doubleModel": "minecraft:block/blackstone"
+  },
+  "bamboo_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/bamboo_slab",
+    "topModel": "minecraft:block/bamboo_slab_top",
+    "doubleModel": "minecraft:block/bamboo_planks"
+  },
+  "stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/stone_brick_slab",
+    "topModel": "minecraft:block/stone_brick_slab_top",
+    "doubleModel": "minecraft:block/stone_bricks"
+  },
+  "polished_blackstone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/polished_blackstone_slab",
+    "topModel": "minecraft:block/polished_blackstone_slab_top",
+    "doubleModel": "minecraft:block/polished_blackstone"
+  },
+  "polished_deepslate_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/polished_deepslate_slab",
+    "topModel": "minecraft:block/polished_deepslate_slab_top",
+    "doubleModel": "minecraft:block/polished_deepslate"
+  },
+  "cut_copper_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/cut_copper_slab",
+    "topModel": "minecraft:block/cut_copper_slab_top",
+    "doubleModel": "minecraft:block/cut_copper"
+  },
+  "cherry_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/cherry_slab",
+    "topModel": "minecraft:block/cherry_slab_top",
+    "doubleModel": "minecraft:block/cherry_planks"
+  },
+  "prismarine_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/prismarine_brick_slab",
+    "topModel": "minecraft:block/prismarine_brick_slab_top",
+    "doubleModel": "minecraft:block/prismarine_bricks"
+  },
+  "smooth_quartz_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/smooth_quartz_slab",
+    "topModel": "minecraft:block/smooth_quartz_slab_top",
+    "doubleModel": "minecraft:block/smooth_quartz"
+  },
+  "oxidized_cut_copper_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/oxidized_cut_copper_slab",
+    "topModel": "minecraft:block/oxidized_cut_copper_slab_top",
+    "doubleModel": "minecraft:block/oxidized_cut_copper"
+  },
+  "petrified_oak_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/petrified_oak_slab",
+    "topModel": "minecraft:block/petrified_oak_slab_top",
+    "doubleModel": "minecraft:block/oak_planks"
+  },
+  "oak_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/oak_slab",
+    "topModel": "minecraft:block/oak_slab_top",
+    "doubleModel": "minecraft:block/oak_planks"
+  },
+  "jungle_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/jungle_slab",
+    "topModel": "minecraft:block/jungle_slab_top",
+    "doubleModel": "minecraft:block/jungle_planks"
+  },
+  "warped_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/warped_slab",
+    "topModel": "minecraft:block/warped_slab_top",
+    "doubleModel": "minecraft:block/warped_planks"
+  },
+  "smooth_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/smooth_stone_slab",
+    "topModel": "minecraft:block/smooth_stone_slab_top",
+    "doubleModel": "minecraft:block/smooth_stone_slab_double"
+  },
+  "brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/brick_slab",
+    "topModel": "minecraft:block/brick_slab_top",
+    "doubleModel": "minecraft:block/bricks"
+  },
+  "mossy_cobblestone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/mossy_cobblestone_slab",
+    "topModel": "minecraft:block/mossy_cobblestone_slab_top",
+    "doubleModel": "minecraft:block/mossy_cobblestone"
+  },
+  "red_sandstone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/red_sandstone_slab",
+    "topModel": "minecraft:block/red_sandstone_slab_top",
+    "doubleModel": "minecraft:block/red_sandstone"
+  },
+  "granite_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/granite_slab",
+    "topModel": "minecraft:block/granite_slab_top",
+    "doubleModel": "minecraft:block/granite"
+  },
+  "bamboo_mosaic_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/bamboo_mosaic_slab",
+    "topModel": "minecraft:block/bamboo_mosaic_slab_top",
+    "doubleModel": "minecraft:block/bamboo_mosaic"
+  },
+  "mangrove_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/mangrove_slab",
+    "topModel": "minecraft:block/mangrove_slab_top",
+    "doubleModel": "minecraft:block/mangrove_planks"
+  },
+  "diorite_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/diorite_slab",
+    "topModel": "minecraft:block/diorite_slab_top",
+    "doubleModel": "minecraft:block/diorite"
+  },
+  "deepslate_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/deepslate_brick_slab",
+    "topModel": "minecraft:block/deepslate_brick_slab_top",
+    "doubleModel": "minecraft:block/deepslate_bricks"
+  },
+  "end_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/end_stone_brick_slab",
+    "topModel": "minecraft:block/end_stone_brick_slab_top",
+    "doubleModel": "minecraft:block/end_stone_bricks"
+  },
+  "sandstone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/sandstone_slab",
+    "topModel": "minecraft:block/sandstone_slab_top",
+    "doubleModel": "minecraft:block/sandstone"
+  },
+  "tuff_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/tuff_slab",
+    "topModel": "minecraft:block/tuff_slab_top",
+    "doubleModel": "minecraft:block/tuff"
+  },
+  "cobblestone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/cobblestone_slab",
+    "topModel": "minecraft:block/cobblestone_slab_top",
+    "doubleModel": "minecraft:block/cobblestone"
+  },
+  "birch_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/birch_slab",
+    "topModel": "minecraft:block/birch_slab_top",
+    "doubleModel": "minecraft:block/birch_planks"
+  },
+  "spruce_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/spruce_slab",
+    "topModel": "minecraft:block/spruce_slab_top",
+    "doubleModel": "minecraft:block/spruce_planks"
+  },
+  "smooth_sandstone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/smooth_sandstone_slab",
+    "topModel": "minecraft:block/smooth_sandstone_slab_top",
+    "doubleModel": "minecraft:block/smooth_sandstone"
+  },
+  "prismarine_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/prismarine_slab",
+    "topModel": "minecraft:block/prismarine_slab_top",
+    "doubleModel": "minecraft:block/prismarine"
+  },
+  "waxed_exposed_cut_copper_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/exposed_cut_copper_slab",
+    "topModel": "minecraft:block/exposed_cut_copper_slab_top",
+    "doubleModel": "minecraft:block/exposed_cut_copper"
+  },
+  "cobbled_deepslate_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/cobbled_deepslate_slab",
+    "topModel": "minecraft:block/cobbled_deepslate_slab_top",
+    "doubleModel": "minecraft:block/cobbled_deepslate"
+  },
+  "waxed_weathered_cut_copper_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/weathered_cut_copper_slab",
+    "topModel": "minecraft:block/weathered_cut_copper_slab_top",
+    "doubleModel": "minecraft:block/weathered_cut_copper"
+  },
+  "mud_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/mud_brick_slab",
+    "topModel": "minecraft:block/mud_brick_slab_top",
+    "doubleModel": "minecraft:block/mud_bricks"
+  },
+  "polished_diorite_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/polished_diorite_slab",
+    "topModel": "minecraft:block/polished_diorite_slab_top",
+    "doubleModel": "minecraft:block/polished_diorite"
+  },
+  "tuff_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/tuff_brick_slab",
+    "topModel": "minecraft:block/tuff_brick_slab_top",
+    "doubleModel": "minecraft:block/tuff_bricks"
+  },
+  "quartz_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/quartz_slab",
+    "topModel": "minecraft:block/quartz_slab_top",
+    "doubleModel": "minecraft:block/quartz_block"
+  },
+  "crimson_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/crimson_slab",
+    "topModel": "minecraft:block/crimson_slab_top",
+    "doubleModel": "minecraft:block/crimson_planks"
+  },
+  "nether_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/nether_brick_slab",
+    "topModel": "minecraft:block/nether_brick_slab_top",
+    "doubleModel": "minecraft:block/nether_bricks"
+  },
+  "dark_oak_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/dark_oak_slab",
+    "topModel": "minecraft:block/dark_oak_slab_top",
+    "doubleModel": "minecraft:block/dark_oak_planks"
+  },
+  "cut_red_sandstone_slab": {
+    "hasModels": true,
+    "bottomModel": "minecraft:block/cut_red_sandstone_slab",
+    "topModel": "minecraft:block/cut_red_sandstone_slab_top",
+    "doubleModel": "minecraft:block/cut_red_sandstone"
+  }
+}

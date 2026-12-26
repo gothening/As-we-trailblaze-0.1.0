@@ -1,0 +1,17 @@
+# KubeJS
+
+[速度升级](@excessive_utilities:speed_upgrades)消耗多少 [GP]($players/grid_power) 的算法是：
+
+```kt
+stackSize * (122 + 4 * stackSize) / 126.0
+```
+
+虽然有一个服务器配置选项可以简单地把它乘以一个数字，但你也可以使用 KubeJS 完全重写公式，如果你需要的话。
+
+```js
+const $SpeedUpgradeItem = Java.loadClass('dev.aaronhowser.mods.excessive_utilities.item.SpeedUpgradeItem')
+
+$SpeedUpgradeItem.setGpCostCalculator(stackSize => stackSize * 10)
+```
+
+这个例子让堆叠中的每个速度升级在应用服务器配置乘数之前，简单地消耗 10 GP。

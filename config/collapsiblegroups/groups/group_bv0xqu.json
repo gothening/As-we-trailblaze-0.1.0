@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "group_bv0xqu",
+  "name": {
+    "translate": "collapsible_groups.group.group_bv0xqu",
+    "fallback": "污浊矿物粉"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:dirty_dust_iron"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:dirty_dust_gold"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:dirty_dust_osmium"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:dirty_dust_copper"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:dirty_dust_tin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:dirty_dust_lead"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:dirty_dust_uranium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_aluminum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_amethyst"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_antimony"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_apatite"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_azure_silver"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_bismuth"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_boron"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_bort"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_cinnabar"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_cobalt"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_crimson_iron"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_desh"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_dilithium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_draconium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_electrotine"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_green_sapphire"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_iridium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_lithium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_magnesium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_palladium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_zinc"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_thorium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_tungsten"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_titanium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_sulfur"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_silver"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_calorite"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_ostrum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_sapphire"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_platinum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_peridot"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_niter"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_nickel"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:dirty_allthemodium_dust"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:dirty_vibranium_dust"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:dirty_unobtainium_dust"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:dirty_dust_silver"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:dirty_dust_naquadah"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:dirty_dust_ruby"
+      }
+    ]
+  }
+}

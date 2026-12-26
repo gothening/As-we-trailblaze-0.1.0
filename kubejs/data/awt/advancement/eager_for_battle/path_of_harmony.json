@@ -1,0 +1,22 @@
+{
+  "parent": "awt:eager_for_battle/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:beacon"
+    },
+    "title": {
+      "text": "同谐之音"
+    },
+    "description": {
+      "text": "buff 拉满"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "harmony": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

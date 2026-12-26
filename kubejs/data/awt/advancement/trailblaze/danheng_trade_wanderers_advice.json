@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "minecraft:villager",
+          "nbt": "{VillagerData:{profession:\"minecraft:librarian\"}}"
+        },
+        "item": {
+          "items": "primogemcraft:wanderers_advice",
+          "count": 2
+        }
+      }
+    }
+  }
+}

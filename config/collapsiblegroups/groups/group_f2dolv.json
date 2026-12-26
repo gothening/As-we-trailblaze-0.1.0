@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "group_f2dolv",
+  "name": {
+    "translate": "collapsible_groups.group.group_f2dolv",
+    "fallback": "猫脚浴缸"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:bathtub_white"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:clawfoot_tub_white_water"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:clawfoot_tub_black"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:clawfoot_tub_black_water"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:clawfoot_tub_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:clawfoot_tub_blue_water"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:clawfoot_tub_pink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:clawfoot_tub_pink_water"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:clawfoot_tub_green"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:clawfoot_tub_green_water"
+      }
+    ]
+  }
+}

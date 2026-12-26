@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "id": "group_cighh",
+  "name": {
+    "translate": "collapsible_groups.group.group_cighh",
+    "fallback": "元素粒"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "elementarium:lithium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:beryllium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:sodium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:aluminum_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:scandium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:titanium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:chromium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:manganese_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cobalt_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nickel_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:copper_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:zinc_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:gallium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rubidium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:strontium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:yttrium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:zirconium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:niobium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:molybdenum_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:technetium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:ruthenium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rhodium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:palladium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:osmium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tungsten_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:ytterbium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:dysprosium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:promethium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:praseodymium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lanthanum_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cesium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tin_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:indium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cadmium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:silver_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:calcium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:vanadium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:potassium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:magnesium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:barium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:americium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:californium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:mendelevium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rutherfordium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:dubnium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:seaborgium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:bohrium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:hassium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:erbium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:gadolinium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:neodymium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cerium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:samarium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lutetium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:hafnium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:terbium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:iridium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rhenium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:einsteinium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:berkelium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:plutonium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:uranium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:protactinium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thorium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:europium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thulium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:fermium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:neptunium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:holmium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:curium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nobelium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tantalum_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lawrencium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:actinium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:radium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:polonium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:bismuth_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lead_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thallium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:platinum_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:meitnerium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:darmstadtium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:moscovium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nihonium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:copernicium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:flerovium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:roentgenium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:livermorium_nugget"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:francium_nugget"
+      }
+    ]
+  }
+}

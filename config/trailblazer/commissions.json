@@ -1,0 +1,687 @@
+{
+  "max_accepted": 4,
+  "commissions": [
+    {
+      "id": "sr_extinguished_core",
+      "enabled": true,
+      "sort_order": 10,
+      "tier": 2,
+      "title": "九十亿个名字",
+      "description": "「九十亿个名字」的残留物还留在原地。去回收熄灭原核，带回营地。",
+      "icon": "trailblazer:extinguished_core",
+      "rewards": [
+        {
+          "item": "trailblazer:extinguished_core",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「九十亿个名字」的残留区域",
+        "把熄灭原核带回营地"
+      ]
+    },
+    {
+      "id": "sr_thiefs_instinct",
+      "enabled": true,
+      "sort_order": 11,
+      "tier": 2,
+      "title": "毁灭者的覆灭",
+      "description": "「毁灭者的覆灭」的残留物还留在原地。去回收掠夺的本能，带回营地。",
+      "icon": "trailblazer:thiefs_instinct",
+      "rewards": [
+        {
+          "item": "trailblazer:thiefs_instinct",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「毁灭者的覆灭」的残留区域",
+        "把掠夺的本能带回营地"
+      ]
+    },
+    {
+      "id": "sr_silvermane_badge",
+      "enabled": true,
+      "sort_order": 12,
+      "tier": 2,
+      "title": "寒冬的战士们",
+      "description": "「寒冬的战士们」的残留物还留在原地。去回收铁卫扣饰，带回营地。",
+      "icon": "trailblazer:silvermane_badge",
+      "rewards": [
+        {
+          "item": "trailblazer:silvermane_badge",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「寒冬的战士们」的残留区域",
+        "把铁卫扣饰带回营地"
+      ]
+    },
+    {
+      "id": "sr_ancient_part",
+      "enabled": true,
+      "sort_order": 13,
+      "tier": 2,
+      "title": "生而服从",
+      "description": "「生而服从」的残留物还留在原地。去回收古代零件，带回营地。",
+      "icon": "trailblazer:ancient_part",
+      "rewards": [
+        {
+          "item": "trailblazer:ancient_part",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「生而服从」的残留区域",
+        "把古代零件带回营地"
+      ]
+    },
+    {
+      "id": "sr_immortal_scionette",
+      "enabled": true,
+      "sort_order": 14,
+      "tier": 2,
+      "title": "根除恶孽",
+      "description": "「根除恶孽」的残留物还留在原地。去回收永寿幼芽，带回营地。",
+      "icon": "trailblazer:immortal_scionette",
+      "rewards": [
+        {
+          "item": "trailblazer:immortal_scionette",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「根除恶孽」的残留区域",
+        "把永寿幼芽带回营地"
+      ]
+    },
+    {
+      "id": "sr_artifexs_module",
+      "enabled": true,
+      "sort_order": 15,
+      "tier": 2,
+      "title": "火帝动炉销剑戟",
+      "description": "「火帝动炉销剑戟」的残留物还留在原地。去回收工造机杼，带回营地。",
+      "icon": "trailblazer:artifexs_module",
+      "rewards": [
+        {
+          "item": "trailblazer:artifexs_module",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「火帝动炉销剑戟」的残留区域",
+        "把工造机杼带回营地"
+      ]
+    },
+    {
+      "id": "sr_dream_collection_component",
+      "enabled": true,
+      "sort_order": 16,
+      "tier": 2,
+      "title": "劫梦惊魂",
+      "description": "「劫梦惊魂」的残留物还留在原地。去回收蓄梦元件，带回营地。",
+      "icon": "trailblazer:dream_collection_component",
+      "rewards": [
+        {
+          "item": "trailblazer:dream_collection_component",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「劫梦惊魂」的残留区域",
+        "把蓄梦元件带回营地"
+      ]
+    },
+    {
+      "id": "sr_tatters_of_thought",
+      "enabled": true,
+      "sort_order": 17,
+      "tier": 2,
+      "title": "离垢清净",
+      "description": "「离垢清净」的残留物还留在原地。去回收思绪末屑，带回营地。",
+      "icon": "trailblazer:tatters_of_thought",
+      "rewards": [
+        {
+          "item": "trailblazer:tatters_of_thought",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「离垢清净」的残留区域",
+        "把思绪末屑带回营地"
+      ]
+    },
+    {
+      "id": "sr_fear_stomped_flesh",
+      "enabled": true,
+      "sort_order": 18,
+      "tier": 2,
+      "title": "远征记",
+      "description": "「远征记」的残留物还留在原地。去回收恐惧踏碎血肉，带回营地。",
+      "icon": "trailblazer:fear_stomped_flesh",
+      "rewards": [
+        {
+          "item": "trailblazer:fear_stomped_flesh",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「远征记」的残留区域",
+        "把恐惧踏碎血肉带回营地"
+      ]
+    },
+    {
+      "id": "sr_ethereal_omen",
+      "enabled": true,
+      "sort_order": 19,
+      "tier": 2,
+      "title": "造物论及其他",
+      "description": "「造物论及其他」的残留物还留在原地。去回收预兆似有若无，带回营地。",
+      "icon": "trailblazer:ethereal_omen",
+      "rewards": [
+        {
+          "item": "trailblazer:ethereal_omen",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「造物论及其他」的残留区域",
+        "把预兆似有若无带回营地"
+      ]
+    },
+    {
+      "id": "sr_whimsy_wax",
+      "enabled": true,
+      "sort_order": 20,
+      "tier": 2,
+      "title": "形象的叛逆",
+      "description": "「形象的叛逆」的残留物还留在原地。去回收童真蜡笔，带回营地。",
+      "icon": "trailblazer:whimsy_wax",
+      "rewards": [
+        {
+          "item": "trailblazer:whimsy_wax",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「形象的叛逆」的残留区域",
+        "把童真蜡笔带回营地"
+      ]
+    },
+    {
+      "id": "sr_travel_encounters",
+      "enabled": true,
+      "sort_order": 30,
+      "tier": 1,
+      "title": "无名之地，无名之人",
+      "description": "「无名之地，无名之人」的残留物还留在原地。去回收旅情见闻，带回营地。",
+      "icon": "minecraft:experience_bottle",
+      "rewards": [
+        {
+          "item": "minecraft:experience_bottle",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「无名之地，无名之人」的残留区域",
+        "把旅情见闻带回营地"
+      ]
+    },
+    {
+      "id": "sr_phlogiston_metal",
+      "enabled": true,
+      "sort_order": 40,
+      "tier": 1,
+      "title": "被废弃与损害的",
+      "description": "「被废弃与损害的」的残留物还留在原地。去回收燃素和金属，带回营地。",
+      "icon": "oneiricconcept:phlogiston",
+      "rewards": [
+        {
+          "item": "oneiricconcept:phlogiston",
+          "per_hour": 2
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「被废弃与损害的」的残留区域",
+        "把燃素和金属带回营地"
+      ]
+    },
+    {
+      "id": "sr_virtual_particle",
+      "enabled": true,
+      "sort_order": 41,
+      "tier": 1,
+      "title": "生命之泉",
+      "description": "「生命之泉」的残留物还留在原地。去回收虚粒子和固态净水，带回营地。",
+      "icon": "oneiricconcept:virtual_particle",
+      "rewards": [
+        {
+          "item": "oneiricconcept:virtual_particle",
+          "per_hour": 1
+        },
+        {
+          "item": "oneiricconcept:solid_water",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「生命之泉」的残留区域",
+        "把虚粒子和固态净水带回营地"
+      ]
+    },
+    {
+      "id": "sr_protein_rice",
+      "enabled": true,
+      "sort_order": 42,
+      "tier": 1,
+      "title": "黄金大地",
+      "description": "「黄金大地」的残留物还留在原地。去回收蛋白米和基本食材，带回营地。",
+      "icon": "minecraft:wheat",
+      "rewards": [
+        {
+          "item": "minecraft:wheat",
+          "per_hour": 1
+        },
+        {
+          "item": "minecraft:egg",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「黄金大地」的残留区域",
+        "把蛋白米和基本食材带回营地"
+      ]
+    },
+    {
+      "id": "sr_gaseous_fluid",
+      "enabled": true,
+      "sort_order": 43,
+      "tier": 1,
+      "title": "风暴中怒放的花",
+      "description": "「风暴中怒放的花」的残留物还留在原地。去回收气态流体和种子，带回营地。",
+      "icon": "minecraft:powder_snow_bucket",
+      "rewards": [
+        {
+          "item": "minecraft:powder_snow_bucket",
+          "per_hour": 2
+        },
+        {
+          "item": "minecraft:wheat_seeds",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「风暴中怒放的花」的残留区域",
+        "把气态流体和种子带回营地"
+      ]
+    },
+    {
+      "id": "sr_jade_abacus_unit",
+      "enabled": true,
+      "sort_order": 44,
+      "tier": 1,
+      "title": "偃师传说",
+      "description": "「偃师传说」的残留物还留在原地。去回收玉兆单元和废弃机巧零件，带回营地。",
+      "icon": "trailblazer:jade_abacus_unit",
+      "rewards": [
+        {
+          "item": "trailblazer:jade_abacus_unit",
+          "per_hour": 1
+        },
+        {
+          "item": "trailblazer:discarded_ingenium_parts",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「偃师传说」的残留区域",
+        "把玉兆单元和废弃机巧零件带回营地"
+      ]
+    },
+    {
+      "id": "sr_extract_of_medicinal_herbs",
+      "enabled": true,
+      "sort_order": 45,
+      "tier": 1,
+      "title": "赡养人类",
+      "description": "「赡养人类」的残留物还留在原地。去回收药草提取物和一人嘉禾，带回营地。",
+      "icon": "trailblazer:extract_of_medicinal_herbs",
+      "rewards": [
+        {
+          "item": "trailblazer:extract_of_medicinal_herbs",
+          "per_hour": 1
+        },
+        {
+          "item": "oneiricconcept:human_height_auspicious_crops",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「赡养人类」的残留区域",
+        "把药草提取物和一人嘉禾带回营地"
+      ]
+    },
+    {
+      "id": "sr_tranquility",
+      "enabled": true,
+      "sort_order": 46,
+      "tier": 1,
+      "title": "幻梦的残片",
+      "description": "「幻梦的残片」的残留物还留在原地。去回收安逸和碎梦，带回营地。",
+      "icon": "trailblazer:tranquility",
+      "rewards": [
+        {
+          "item": "trailblazer:tranquility",
+          "per_hour": 2
+        },
+        {
+          "item": "trailblazer:broken_dreams",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「幻梦的残片」的残留区域",
+        "把安逸和碎梦带回营地"
+      ]
+    },
+    {
+      "id": "sr_old_molar",
+      "enabled": true,
+      "sort_order": 47,
+      "tier": 1,
+      "title": "手术刀与螺丝刀",
+      "description": "「手术刀与螺丝刀」的残留物还留在原地。去回收老旧臼齿和锈迹齿轮，带回营地。",
+      "icon": "trailblazer:old_molar",
+      "rewards": [
+        {
+          "item": "trailblazer:old_molar",
+          "per_hour": 1
+        },
+        {
+          "item": "trailblazer:rusty_gear",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「手术刀与螺丝刀」的残留区域",
+        "把老旧臼齿和锈迹齿轮带回营地"
+      ]
+    },
+    {
+      "id": "sr_bough_of_thought",
+      "enabled": true,
+      "sort_order": 48,
+      "tier": 1,
+      "title": "工作与时日",
+      "description": "「工作与时日」的残留物还留在原地。去回收思维枝椁和醒目残翎，带回营地。",
+      "icon": "trailblazer:bough_of_thought",
+      "rewards": [
+        {
+          "item": "trailblazer:bough_of_thought",
+          "per_hour": 1
+        },
+        {
+          "item": "trailblazer:distinctive_tattered_feather",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "前往「工作与时日」的残留区域",
+        "把思维枝椁和醒目残翎带回营地"
+      ]
+    },
+    {
+      "id": "sr_strange_matter_of_destruction",
+      "enabled": true,
+      "sort_order": 109,
+      "tier": 1,
+      "title": "毁灭异质",
+      "description": "虚卒·掠夺者的残骸里能翻出毁灭异质，去清理现场并把材料带回来。",
+      "icon": "trailblazer:strange_matter_of_destruction",
+      "rewards": [
+        {
+          "item": "trailblazer:strange_matter_of_destruction",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理虚卒·掠夺者的残骸",
+        "带回毁灭异质"
+      ]
+    },
+    {
+      "id": "sr_hard_chip_of_nihility",
+      "enabled": true,
+      "sort_order": 110,
+      "tier": 1,
+      "title": "虚无硬片",
+      "description": "虚数织叶者的残骸里能翻出虚无硬片，去清理现场并把材料带回来。",
+      "icon": "trailblazer:hard_chip_of_nihility",
+      "rewards": [
+        {
+          "item": "trailblazer:hard_chip_of_nihility",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理虚数织叶者的残骸",
+        "带回虚无硬片"
+      ]
+    },
+    {
+      "id": "sr_slime_of_harmony",
+      "enabled": true,
+      "sort_order": 111,
+      "tier": 1,
+      "title": "同谐黏液",
+      "description": "率从狻猊的残骸里能翻出同谐黏液，去清理现场并把材料带回来。",
+      "icon": "trailblazer:slime_of_harmony",
+      "rewards": [
+        {
+          "item": "trailblazer:slime_of_harmony",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理率从狻猊的残骸",
+        "带回同谐黏液"
+      ]
+    },
+    {
+      "id": "sr_the_sound_and_the_fury",
+      "enabled": true,
+      "sort_order": 112,
+      "tier": 1,
+      "title": "喧哗与骚动",
+      "description": "忆域迷因的残骸里能翻出喧哗与骚动，去清理现场并把材料带回来。",
+      "icon": "trailblazer:the_sound_and_the_fury",
+      "rewards": [
+        {
+          "item": "trailblazer:the_sound_and_the_fury",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理忆域迷因的残骸",
+        "带回喧哗与骚动"
+      ]
+    },
+    {
+      "id": "sr_thermal_gel",
+      "enabled": true,
+      "sort_order": 113,
+      "tier": 1,
+      "title": "散热凝胶",
+      "description": "惊梦剧团的残骸里能翻出散热凝胶，去清理现场并把材料带回来。",
+      "icon": "trailblazer:thermal_gel",
+      "rewards": [
+        {
+          "item": "trailblazer:thermal_gel",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理惊梦剧团的残骸",
+        "带回散热凝胶"
+      ]
+    },
+    {
+      "id": "sr_silk_spindle",
+      "enabled": true,
+      "sort_order": 114,
+      "tier": 1,
+      "title": "络缦纺锤",
+      "description": "天谴斗士的残骸里能翻出络缦纺锤，去清理现场并把材料带回来。",
+      "icon": "trailblazer:silk_spindle",
+      "rewards": [
+        {
+          "item": "trailblazer:silk_spindle",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理天谴斗士的残骸",
+        "带回络缦纺锤"
+      ]
+    },
+    {
+      "id": "sr_interdimensional_leaf",
+      "enabled": true,
+      "sort_order": 115,
+      "tier": 1,
+      "title": "换境树叶",
+      "description": "魔阴身士卒的残骸里能翻出换境树叶，去清理现场并把材料带回来。",
+      "icon": "trailblazer:interdimensional_leaf",
+      "rewards": [
+        {
+          "item": "trailblazer:interdimensional_leaf",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理魔阴身士卒的残骸",
+        "带回换境树叶"
+      ]
+    },
+    {
+      "id": "sr_phase_flame",
+      "enabled": true,
+      "sort_order": 116,
+      "tier": 1,
+      "title": "相位灵火",
+      "description": "自动机兵的残骸里能翻出相位灵火，去清理现场并把材料带回来。",
+      "icon": "trailblazer:phase_flame",
+      "rewards": [
+        {
+          "item": "trailblazer:phase_flame",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理自动机兵的残骸",
+        "带回相位灵火"
+      ]
+    },
+    {
+      "id": "sr_tear_crystal_of_glorious_death",
+      "enabled": true,
+      "sort_order": 117,
+      "tier": 1,
+      "title": "哀荣泣石",
+      "description": "永冬灾影的残骸里能翻出哀荣泣石，去清理现场并把材料带回来。",
+      "icon": "trailblazer:tear_crystal_of_glorious_death",
+      "rewards": [
+        {
+          "item": "trailblazer:tear_crystal_of_glorious_death",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理永冬灾影的残骸",
+        "带回哀荣泣石"
+      ]
+    },
+    {
+      "id": "sr_mythus_knots",
+      "enabled": true,
+      "sort_order": 118,
+      "tier": 1,
+      "title": "迷思绳结",
+      "description": "虚数织叶者的残骸里能翻出迷思绳结，去清理现场并把材料带回来。",
+      "icon": "trailblazer:mythus_knots",
+      "rewards": [
+        {
+          "item": "trailblazer:mythus_knots",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理虚数织叶者的残骸",
+        "带回迷思绳结"
+      ]
+    },
+    {
+      "id": "sr_weary",
+      "enabled": true,
+      "sort_order": 119,
+      "tier": 1,
+      "title": "厌倦",
+      "description": "忆域迷因的残骸里能翻出厌倦，去清理现场并把材料带回来。",
+      "icon": "trailblazer:weary",
+      "rewards": [
+        {
+          "item": "trailblazer:weary",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理忆域迷因的残骸",
+        "带回厌倦"
+      ]
+    },
+    {
+      "id": "sr_fresh_seed_of_dawn",
+      "enabled": true,
+      "sort_order": 120,
+      "tier": 1,
+      "title": "黎明新籽",
+      "description": "翁法罗斯荒野的残骸里能翻出黎明新籽，去清理现场并把材料带回来。",
+      "icon": "trailblazer:fresh_seed_of_dawn",
+      "rewards": [
+        {
+          "item": "trailblazer:fresh_seed_of_dawn",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理翁法罗斯荒野的残骸",
+        "带回黎明新籽"
+      ]
+    },
+    {
+      "id": "sr_confounding",
+      "enabled": true,
+      "sort_order": 121,
+      "tier": 1,
+      "title": "迷茫",
+      "description": "匹诺康尼可破坏物的残骸里能翻出迷茫，去清理现场并把材料带回来。",
+      "icon": "trailblazer:confounding",
+      "rewards": [
+        {
+          "item": "trailblazer:confounding",
+          "per_hour": 2
+        }
+      ],
+      "conditions": [
+        "清理匹诺康尼可破坏物的残骸",
+        "带回迷茫"
+      ]
+    }
+  ]
+}

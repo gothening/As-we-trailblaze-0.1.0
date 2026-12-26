@@ -1,0 +1,16 @@
+{
+  "type": "oritech:refinery",
+  "fluidInput": {
+    "fluid": "welt_tech:lithium_concentrate_slurry",
+    "amount": 250
+  },
+  "ingredients": [],
+  "results": [
+    {
+      "id": "chemlib:lithium_carbonate_dust",
+      "count": 1
+    }
+  ],
+  "fluidOutputs": [],
+  "time": 120
+}

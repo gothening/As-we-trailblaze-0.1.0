@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "group_ia9etf",
+  "name": {
+    "translate": "collapsible_groups.group.group_ia9etf",
+    "fallback": "资源节点"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "oritech:resource_node_uranium"
+      },
+      {
+        "type": "item",
+        "id": "oritech:resource_node_platinum"
+      },
+      {
+        "type": "item",
+        "id": "oritech:resource_node_nickel"
+      },
+      {
+        "type": "item",
+        "id": "oritech:resource_node_copper"
+      },
+      {
+        "type": "item",
+        "id": "oritech:resource_node_diamond"
+      },
+      {
+        "type": "item",
+        "id": "oritech:resource_node_emerald"
+      },
+      {
+        "type": "item",
+        "id": "oritech:resource_node_gold"
+      },
+      {
+        "type": "item",
+        "id": "oritech:resource_node_coal"
+      },
+      {
+        "type": "item",
+        "id": "oritech:resource_node_iron"
+      },
+      {
+        "type": "item",
+        "id": "oritech:resource_node_lapis"
+      },
+      {
+        "type": "item",
+        "id": "oritech:resource_node_redstone"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_wools_copy",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_wools_copy",
+    "fallback": "羊毛"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:yellow_wool",
+    "minecraft:purple_wool"
+  ],
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "tag": "minecraft:wool"
+      },
+      {
+        "type": "item",
+        "namespace": "minecraft"
+      }
+    ]
+  }
+}

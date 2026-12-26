@@ -1,0 +1,23 @@
+{
+  "resource": "tomato",
+  "canonical": "flavor_immersed_daily:tomato",
+  "loot_tables": [
+    {
+      "table": "kaleidoscope_cookery:blocks/tomato_crop",
+      "file": "kubejs/data/kaleidoscope_cookery/loot_table/blocks/tomato_crop.json",
+      "replace": {
+        "kaleidoscope_cookery:tomato": "flavor_immersed_daily:tomato"
+      },
+      "status": "OVERRIDDEN"
+    },
+    {
+      "table": "kaleidoscope_cookery:chest/village_chest",
+      "file": "kubejs/data/kaleidoscope_cookery/loot_table/chest/village_chest.json",
+      "replace": {
+        "kaleidoscope_cookery:tomato": "flavor_immersed_daily:tomato"
+      },
+      "status": "OVERRIDDEN"
+    }
+  ],
+  "notes": "flavor_immersed_daily:tomatoblock harvests through block code and spawns an ItemEntity; runtime item conversion handles it."
+}

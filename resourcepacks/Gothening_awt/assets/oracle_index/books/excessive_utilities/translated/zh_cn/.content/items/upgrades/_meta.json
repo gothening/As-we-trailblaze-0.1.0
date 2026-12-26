@@ -1,0 +1,10 @@
+{
+	"speed_upgrades.mdx": "速度升级",
+	"stack_upgrade.mdx": "堆叠升级",
+	"pseudo_round_robin_upgrade.mdx": "伪循环模式升级",
+	"depth_first_search_upgrade.mdx": "深度优先搜索升级",
+	"breadth_first_search_upgrade.mdx": "宽度优先搜索升级",
+	"world_interaction_upgrade.mdx": "世界交互升级",
+	"ender_transmitter_and_receiver.mdx": "末影发信与收信",
+	"creative_upgrade.mdx": "创造升级"
+}

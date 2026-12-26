@@ -1,0 +1,242 @@
+{
+  "showDamage": true,
+  "showClientDowngradeWarning": true,
+  "reduceAnimations": true,
+  "hudMaxFps": 60,
+  "indicatorMaxFps": 0,
+  "hideOnF1": true,
+  "hudInertiaMode": "de_only",
+  "hudInertiaStrength": 100,
+  "numberSeparator": true,
+  "abbreviateNumbers": false,
+  "showDamageOverflow": true,
+  "showDamageDisplay": true,
+  "alignMode": "right",
+  "decimalPlaces": 1,
+  "normalColor": -1,
+  "critColor": 16766720,
+  "resetEnabled": true,
+  "resetTime": 3.0,
+  "showProgressBar": true,
+  "progressBarColor": -1,
+  "showCombo": false,
+  "comboColor": 16755200,
+  "showDamageHistory": true,
+  "recordOtherPlayers": false,
+  "shareDamage": true,
+  "historyDisappearanceTime": 3.0,
+  "historyLimit": 20,
+  "historyDecimalPlaces": 1,
+  "showDamageIndicator": true,
+  "indicatorMerge": false,
+  "indicatorTrackMode": "off",
+  "indicatorTrackEntity": true,
+  "indicatorDecimalPlaces": 1,
+  "indicatorMode": "enhanced",
+  "indicatorCharClips": "",
+  "indicatorTextProps": "",
+  "indicatorBold": false,
+  "indicatorMaxCount": 0,
+  "showHealIndicator": true,
+  "healIndicatorColor": -5117246,
+  "indicatorPrefixSign": false,
+  "showGlobalDamageIndicator": false,
+  "globalIndicatorMaxDistance": 128.0,
+  "globalIndicatorSmartHide": false,
+  "globalEntityBlockMode": false,
+  "globalEntityRules": [
+    {
+      "registryName": "All",
+      "distance": 0.0
+    }
+  ],
+  "killText": "Kill!",
+  "killTexts": [
+    {
+      "text": "Kill!",
+      "weight": 1.0,
+      "color": -424323
+    }
+  ],
+  "killTextColor": -424323,
+  "showKillIndicator": true,
+  "damageIndicatorNormalColor": -1,
+  "damageIndicatorCritColor": 16766720,
+  "damageIndicatorKillColor": -227202,
+  "showInfo": false,
+  "infoTrackTime": 5.0,
+  "entityRenderEnabled": false,
+  "entityRenderRotation": "custom",
+  "entityRenderRotationAngle": 30,
+  "crosshairEntityInfo": false,
+  "infoNoRoundedBorder": false,
+  "infoBackgroundColor": -16777216,
+  "infoBackgroundOpacity": 25,
+  "infoBarColor": -5117246,
+  "infoBarHealColor": -5117246,
+  "infoBarDamageColor": -424323,
+  "showRating": false,
+  "showRatingScore": true,
+  "showRatingScoreSource": true,
+  "ratingScoreMaxGains": 5,
+  "ratingScoreColor": -5117246,
+  "ratingResetTime": 20.0,
+  "comboResetTime": 10.0,
+  "bonusRules": [
+    {
+      "id": "combo",
+      "name": "",
+      "expression": "{combo,time:combo_time} * 0.2",
+      "enabled": true,
+      "builtin": true,
+      "continuous": true
+    },
+    {
+      "id": "killstreak",
+      "name": "",
+      "expression": "{killstreak,time:20000} * 10",
+      "enabled": true,
+      "builtin": true,
+      "continuous": true
+    },
+    {
+      "id": "crit",
+      "name": "",
+      "expression": "{crit:5}",
+      "enabled": true,
+      "builtin": true,
+      "continuous": false
+    },
+    {
+      "id": "damage",
+      "name": "",
+      "expression": "{damage:1}",
+      "enabled": true,
+      "builtin": true,
+      "continuous": true
+    },
+    {
+      "id": "kill",
+      "name": "",
+      "expression": "{kill:25}",
+      "enabled": true,
+      "builtin": true,
+      "continuous": false
+    },
+    {
+      "id": "unseen",
+      "name": "",
+      "expression": "{unseen:20}",
+      "enabled": true,
+      "builtin": true,
+      "continuous": false
+    },
+    {
+      "id": "distance",
+      "name": "",
+      "expression": "{kill_meter} \u003e 5 ? {kill_meter} * 2 : 0",
+      "enabled": true,
+      "builtin": true,
+      "continuous": false
+    }
+  ],
+  "ratingUseImages": false,
+  "ratingGrades": [
+    {
+      "minScore": 1000.0,
+      "text": "S",
+      "color": 16766720,
+      "index": 1,
+      "imagePath": ""
+    },
+    {
+      "minScore": 500.0,
+      "text": "A",
+      "color": 16737095,
+      "index": 2,
+      "imagePath": ""
+    },
+    {
+      "minScore": 250.0,
+      "text": "B",
+      "color": 49151,
+      "index": 3,
+      "imagePath": ""
+    },
+    {
+      "minScore": 100.0,
+      "text": "C",
+      "color": 3329330,
+      "index": 4,
+      "imagePath": ""
+    },
+    {
+      "minScore": 20.0,
+      "text": "D",
+      "color": 10526880,
+      "index": 5,
+      "imagePath": ""
+    }
+  ],
+  "debugMode": false,
+  "debugShowDamageInfo": false,
+  "debugShowPerformance": false,
+  "previewEnabled": false,
+  "hasShownWelcomeMessage": true,
+  "totalDamageConfig": {
+    "x": 0.8171875,
+    "y": 0.38462415,
+    "scale": 0.95652175,
+    "enabled": true
+  },
+  "comboConfig": {
+    "x": 0.8828125,
+    "y": 0.2611276,
+    "scale": 0.95652175,
+    "enabled": true
+  },
+  "historyConfig": {
+    "x": 0.9359375,
+    "y": 0.3305973,
+    "scale": 0.95652175,
+    "enabled": true
+  },
+  "infoConfig": {
+    "x": 0.6359375,
+    "y": 0.38017642,
+    "scale": 0.5539445,
+    "enabled": true
+  },
+  "ratingConfig": {
+    "x": 0.7867187,
+    "y": 0.31508327,
+    "scale": 1.4066461,
+    "enabled": true
+  },
+  "ratingScoreConfig": {
+    "x": 0.5953125,
+    "y": 0.43195266,
+    "scale": 1.0,
+    "enabled": true
+  },
+  "hudLayoutBaseWidth": 0.0,
+  "hudLayoutBaseHeight": 0.0,
+  "damageThresholds": [
+    {
+      "threshold": 0.0,
+      "color": -1
+    },
+    {
+      "threshold": 25.0,
+      "color": 4172272
+    },
+    {
+      "threshold": 50.0,
+      "color": 16536828
+    },
+    {
+      "threshold": 100.0,
+      "color": 16766720
+    }
+  ]
+}

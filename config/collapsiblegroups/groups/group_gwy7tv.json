@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_gwy7tv",
+  "name": {
+    "translate": "collapsible_groups.group.group_gwy7tv",
+    "fallback": "花朵台灯"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:flower_lamp_black"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:flower_lamp_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:flower_lamp_green"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:flower_lamp_pink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:flower_lamp_white"
+      }
+    ]
+  }
+}

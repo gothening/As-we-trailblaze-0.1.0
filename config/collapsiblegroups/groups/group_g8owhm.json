@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_g8owhm",
+  "name": {
+    "translate": "collapsible_groups.group.group_g8owhm",
+    "fallback": "紫水晶簇"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:small_amethyst_bud"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:medium_amethyst_bud"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:large_amethyst_bud"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:amethyst_cluster"
+      }
+    ]
+  }
+}

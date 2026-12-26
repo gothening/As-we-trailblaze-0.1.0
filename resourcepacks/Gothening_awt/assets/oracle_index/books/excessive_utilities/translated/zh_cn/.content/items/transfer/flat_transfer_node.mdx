@@ -1,0 +1,26 @@
+---
+title: 平面传输节点
+id: excessive_utilities:flat_transfer_nodes
+related_items: [excessive_utilities:flat_transfer_node_items, excessive_utilities:flat_transfer_node_fluids]
+icon: excessive_utilities:flat_transfer_node_items
+type: item
+---
+**平面传输节点**有两种变体：一种用于物品，一种用于流体。它们的功能与普通[传输节点](@excessive_utilities:transfer_nodes)相似，但在相邻方块之间传输。
+
+对着一个方块右键平面传输节点即可放置它。物品/流体会从你放置它的方块中传出，进入节点朝向的相邻方块。
+
+<Callout>
+已放置的平面传输节点实际上是实体（不是方块实体！），请记住这一点。
+	</Callout>
+
+用带有 `#excessive_utilities:interact_with_flat_transfer_nodes` 物品标签的物品右键已放置的平面传输节点（更准确地说，是点击它所在的*方块和面*），会打开它的 GUI，你可以在其中插入[物品过滤器](@excessive_utilities:item_filter)或[流体过滤器](@excessive_utilities:fluid_filter)。左键则会把这个传输节点从方块上弹出。
+
+如果它附着的方块被破坏，传输节点也会掉落。
+
+## 配置
+
+该物品标签默认包含：
+- `#c:tools/wrench`
+- `excessive_utilities:pipe_wrench`，
+- `excessive_utilities:flat_transfer_node_items`
+- `excessive_utilities:flat_transfer_node_fluids`

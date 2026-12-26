@@ -1,0 +1,27 @@
+---
+title: 传输节点
+id: excessive_utilities:transfer_nodes
+related_items: [excessive_utilities:item_transfer_node, excessive_utilities:fluid_transfer_node, excessive_utilities:energy_transfer_node]
+icon: excessive_utilities:item_transfer_node
+type: block
+---
+**传输节点**用于将物品、流体和能量从一个地方移动到另一个地方。把传输节点放在你要提取的方块上，然后放置一条通往目的地的[传输管道](@excessive_utilities:transfer_pipe)线路。
+
+传输节点不像其他管道那样工作。物品等实际上根本不会在传输管道中移动。相反，传输节点分几个阶段工作：
+
+- 从它所放置的方块中提取，把物品/流体/能量储存在内部缓冲区。
+- 沿着相连的传输管道搜索任何有效目的地。这被称为“扫描”（Ping）。
+- 如果缓冲区里什么都没有，重置扫描并等待下一个 tick。
+- 尝试把缓冲区的内容排入扫描点周围的方块。
+- 如果没有东西被移动，就移动扫描点并等待下一个 tick。
+- 如果有东西被移动，扫描点就留在原地等待下一个 tick。这样传输节点就能持续填满同一个目的地，而不是每次都从头开始。
+
+## 升级
+
+可以在相应的传输节点中安装[物品过滤器](@excessive_utilities:item_filter)或[流体过滤器](@excessive_utilities:fluid_filter)，以限制允许进入缓冲区的物品。
+
+[速度升级](@excessive_utilities:speed_upgrades)会增加传输节点每 tick 的工作次数。
+
+[堆叠升级](@excessive_utilities:stack_upgrade)会增加插入缓冲区的数量。
+
+可以在物品和流体传输节点中安装[世界交互升级](@excessive_utilities:world_interaction_upgrade)，让它们能做某些事情。

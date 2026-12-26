@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "id": "group_dwk0",
+  "name": {
+    "translate": "collapsible_groups.group.group_dwk0",
+    "fallback": "书架"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:chiseled_canopy_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:demonic_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:cherry_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:bamboo_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:mangrove_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:warped_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:crimson_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:dark_oak_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:acacia_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:jungle_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:birch_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:spruce_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:warped_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:crimson_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:bamboo_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:cherry_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:mangrove_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:dark_oak_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:acacia_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:jungle_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:birch_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:spruce_bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:bookshelf"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:bookshelf_variant"
+      }
+    ]
+  }
+}

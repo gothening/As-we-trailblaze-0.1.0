@@ -1,0 +1,17 @@
+---
+title: 节点升级：伪循环模式
+id: excessive_utilities:pseudo_round_robin_upgrade
+related_items: [excessive_utilities:pseudo_round_robin_upgrade]
+type: item
+---
+**伪循环模式升级**可以放入[传输节点和回收节点](@excessive_utilities:transfer_nodes)，让它们的工作分布在传输管道网络中。
+
+通常情况下，只要目的地接受物品、流体或能量，节点就会把扫描停留在这个目的地。它也会在缓冲区清空时把扫描重置回节点。
+
+安装此升级后，扫描会在每次成功传输后继续前进，即使目的地还能接受更多。它会像[深度优先搜索升级](@excessive_utilities:depth_first_search_upgrade)一样记住路线，在死胡同时回溯到之前的分叉处，而不是重置。
+
+清空缓冲区不会重置搜索。如果源头干涸，传输节点会停留在搜索的当前位置，并在有更多资源可用时从那里继续。只有当整个可达管道网络都被搜索过后，扫描才会回到节点。
+
+节点仍会在每个目的地尽可能多地传输缓冲区内容。因此，分配并不保证完全均匀。它最适合不可堆叠物品、来自[堆叠升级](@excessive_utilities:stack_upgrade)的大小一致的批次，或者目的地以相等距离布局的网络。
+
+<PrefabObtaining/>

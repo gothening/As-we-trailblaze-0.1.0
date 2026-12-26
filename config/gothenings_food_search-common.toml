@@ -1,0 +1,38 @@
+#Food item IDs that will never be eaten automatically, e.g. minecraft:rotten_flesh
+food_blacklist = ["oneiricconcept:s_2tuffing", "oneiricconcept:s_2ausage", "oneiricconcept:s_2moke_sausage"]
+
+#Key binding settings
+[key]
+	#Whether the one-key eat key is enabled
+	enabled = true
+	#GLFW key code. Default is V (86)
+	# Default: 86
+	# Range: 0 ~ 65535
+	code = 86
+
+#Provider toggles
+[providers]
+	#Allow eating from the player inventory
+	enable_player_inventory = true
+	#Allow eating from nearby vanilla containers
+	enable_vanilla_containers = true
+	#Allow eating from Refined Storage
+	enable_refined_storage = true
+	#Allow eating from Applied Energistics 2
+	enable_ae2 = true
+	#Allow eating from Sophisticated Backpacks
+	enable_sophisticated_backpacks = true
+	#Allow eating from Sophisticated Storage
+	enable_sophisticated_storage = true
+	#Allow eating from Endless Inventory
+	enable_endless_inventory = true
+
+#Spice of Life integration
+[spice_of_life]
+	#Whether uneaten food preference from Spice of Life is used
+	enabled = true
+
+#Food restrictions
+[restrictions]
+	#Refuse to eat foods that apply status effects (e.g. golden apples). Defaults to true.
+	block_effect_foods = true

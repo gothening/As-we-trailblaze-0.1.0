@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_j4tg",
+  "name": {
+    "translate": "collapsible_groups.group.group_j4tg",
+    "fallback": "浴帘"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:shower_curtain_white"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:shower_curtain_black"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:shower_curtain_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:shower_curtain_pink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:shower_curtain_green"
+      }
+    ]
+  }
+}

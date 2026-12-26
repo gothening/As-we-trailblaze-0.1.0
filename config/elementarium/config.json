@@ -1,0 +1,60 @@
+{
+  "disabledMaterials": [],
+  "disabledForms": [
+    "small_dust",
+    "tiny_dust",
+    "plate",
+    "double_plate",
+    "rod",
+    "gear",
+    "wire",
+    "molten",
+    "nugget"
+  ],
+  "materials": {},
+  "unify": {
+    "enabled": false
+  },
+  "ores": {
+    "enabled": true,
+    "namingMode": "real",
+    "renameVanilla": true,
+    "recipes": true,
+    "worldgen": {
+      "enabled": true
+    },
+    "disabledMinerals": [
+      "native_sulfur",
+      "stibnite",
+      "realgar",
+      "bismuthinite",
+      "molybdenite",
+      "greenockite",
+      "cobaltite",
+      "calaverite",
+      "clausthalite",
+      "lorandite",
+      "germanite",
+      "gallite",
+      "indite",
+      "rheniite",
+      "wolframite",
+      "tantalite",
+      "columbite",
+      "zircon",
+      "hafnon",
+      "thortveitite",
+      "xenotime",
+      "bastnasite",
+      "monazite",
+      "aeschynite",
+      "samarskite",
+      "gadolinite",
+      "keiviite",
+      "laurite",
+      "hollingworthite",
+      "vysotskite"
+    ],
+    "minerals": {}
+  }
+}

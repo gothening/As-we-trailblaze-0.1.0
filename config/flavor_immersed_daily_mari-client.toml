@@ -1,0 +1,22 @@
+#Render waves locally.
+waves = true
+#Show large tides.
+largeTides = true
+#Use simplified waves.
+simpleWaves = false
+#Wave rendering range in blocks.
+# Default: 32
+# Range: 8 ~ 80
+waveDistance = 32
+#Particle budget per tick.
+# Default: 32
+# Range: 0 ~ 128
+particlesPerTick = 32
+#Tide duration in ticks.
+# Default: 600
+# Range: 60 ~ 3000
+tideTicks = 600
+#Wave density multiplier.
+# Default: 1.0
+# Range: 0.0 ~ 2.0
+waveDensity = 1.0

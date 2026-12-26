@@ -1,0 +1,17 @@
+{
+  "max_damage": 9001,
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "slot": "mainhand",
+      "amount": 21.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "slot": "mainhand",
+      "amount": -0.6,
+      "operation": "add_value"
+    }
+  ]
+}

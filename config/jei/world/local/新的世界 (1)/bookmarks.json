@@ -1,0 +1,6 @@
+[
+  {"version":2},
+  {"recipe":"twilightforest:tannin","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"moremekanismprocessing:processing/tungsten/dust/from_dirty_dust","recipeType":"mekanism:enriching","bookmarkType":"RECIPE"},
+  {"recipe":"mekanismelements:powder_high_quality_concrete","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"}
+]

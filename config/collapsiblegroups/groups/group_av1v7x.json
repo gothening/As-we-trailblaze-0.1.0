@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "id": "group_av1v7x",
+  "name": {
+    "translate": "collapsible_groups.group.group_av1v7x",
+    "fallback": "化学元素单质"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ultramarine:jungle_rafter"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hydrogen"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:helium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:boron"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:carbon"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nitrogen"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:oxygen"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:fluorine"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:neon"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:silicon"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:phosphorus"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sulfur"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chlorine"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:argon"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:scandium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:titanium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:vanadium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chromium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gallium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:germanium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:arsenic"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:selenium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:bromine"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:krypton"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:yttrium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zirconium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:niobium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:molybdenum"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:technetium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ruthenium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhodium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:palladium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:silver"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:indium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tin"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:antimony"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tellurium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iodine"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:xenon"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lanthanum"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cerium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:neodymium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:europium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:terbium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:dysprosium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:holmium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:promethium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:samarium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:praseodymium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gadolinium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:erbium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thulium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ytterbium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lutetium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hafnium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tantalum"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tungsten"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rhenium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:osmium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iridium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:platinum"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:gold"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:mercury"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thallium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:bismuth"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:polonium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:astatine"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:radon"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:francium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:radium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:thorium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:protactinium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:uranium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:neptunium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:plutonium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:actinium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:americium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:curium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:berkelium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:californium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:einsteinium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:fermium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:mendelevium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nobelium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lawrencium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rutherfordium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:dubnium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:seaborgium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:bohrium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hassium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:meitnerium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:darmstadtium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:roentgenium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copernicium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:flerovium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:moscovium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:livermorium"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tennessine"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:oganesson"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nihonium"
+      }
+    ]
+  }
+}

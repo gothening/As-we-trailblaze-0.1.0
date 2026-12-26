@@ -1,0 +1,18 @@
+{
+  "type": "oritech:foundry",
+  "ingredients": [
+    {
+      "item": "moremekanismprocessing:dust_aluminum"
+    },
+    {
+      "item": "moremekanismprocessing:dust_aluminum"
+    }
+  ],
+  "results": [
+    {
+      "id": "moremekanismprocessing:aluminum_ingot",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

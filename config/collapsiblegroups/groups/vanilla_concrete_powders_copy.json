@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_concrete_powders_copy",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_concrete_powders_copy",
+    "fallback": "染色混凝土粉末"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:yellow_concrete_powder",
+    "minecraft:purple_concrete_powder"
+  ],
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "tag": "c:concrete_powders"
+      },
+      {
+        "type": "item",
+        "namespace": "minecraft"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"welt_tech:lead_concentrate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"welt_tech:vanadium_concentrate_slurry"},"type":"fluid_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"kubejs:heat_generator_redstone_block","recipeType":"minecraft:crafting","bookmarkType":"RECIPE"},
+  {"recipe":"mekanism:processing/steel/enriched_iron_to_dust","recipeType":"mekanism:metallurgic_infusing","bookmarkType":"RECIPE"},
+  {"ingredient":{"id":"flavor_immersed_daily:saltpiece"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"elementarium:raw_halite"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:glowstone_dust"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"recipe":"moremekanismprocessing:processing/apatite/dust/from_dirty_dust","recipeType":"mekanism:enriching","bookmarkType":"RECIPE"}
+]

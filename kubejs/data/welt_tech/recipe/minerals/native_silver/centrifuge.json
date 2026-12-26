@@ -1,0 +1,15 @@
+{
+  "type": "oritech:centrifuge",
+  "ingredients": [
+    {
+      "item": "elementarium:raw_native_silver"
+    }
+  ],
+  "results": [
+    {
+      "id": "moremekanismprocessing:dust_silver",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

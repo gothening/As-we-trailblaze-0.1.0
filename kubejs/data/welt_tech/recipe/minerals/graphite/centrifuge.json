@@ -1,0 +1,15 @@
+{
+  "type": "oritech:centrifuge",
+  "ingredients": [
+    {
+      "item": "elementarium:raw_graphite"
+    }
+  ],
+  "results": [
+    {
+      "id": "chemlib:graphite_dust",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

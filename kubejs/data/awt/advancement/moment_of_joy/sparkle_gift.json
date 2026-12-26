@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "primogemcraft:unidentified_doll"
+    },
+    "title": {
+      "text": "艺术就是爆炸"
+    },
+    "description": {
+      "text": "引爆花火玩偶"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "sparkle_gift": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:carved_pumpkin"
+    },
+    "title": {
+      "text": "雪傀儡不会摘下它的面具！"
+    },
+    "description": {
+      "text": "想办法摘下雪傀儡的头"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "shear": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

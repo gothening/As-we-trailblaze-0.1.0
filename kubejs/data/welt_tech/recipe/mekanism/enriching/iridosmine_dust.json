@@ -1,0 +1,5 @@
+{
+  "type": "mekanism:enriching",
+  "input": { "count": 1, "item": "elementarium:raw_iridosmine" },
+  "output": { "count": 1, "id": "welt_tech:iridosmine_dust" }
+}

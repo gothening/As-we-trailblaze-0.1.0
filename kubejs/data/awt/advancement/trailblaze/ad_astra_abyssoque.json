@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:firework_rocket"
+    },
+    "title": {
+      "text": "向着星..."
+    },
+    "description": {
+      "text": "感谢你..."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "extreme_y": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_gwy8g9",
+  "name": {
+    "translate": "collapsible_groups.group.group_gwy8g9",
+    "fallback": "花朵吊灯"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hanging_flower_pendant_black"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hanging_flower_pendant_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hanging_flower_green"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hanging_flower_pendant_pink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hanging_flower_pendant_white"
+      }
+    ]
+  }
+}

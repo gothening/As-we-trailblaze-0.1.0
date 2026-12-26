@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": "dark_forest",
+  "entity_types": "chicken_roost:c_darkoak"
+}

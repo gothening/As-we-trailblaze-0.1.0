@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:snow_block"
+    },
+    "title": {
+      "text": "雪原上的伙伴"
+    },
+    "description": {
+      "text": "傀儡有情..."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "snow_golem_walk": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

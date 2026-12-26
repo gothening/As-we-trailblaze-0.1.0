@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "id": "group_iolq",
+  "name": {
+    "translate": "collapsible_groups.group.group_iolq",
+    "fallback": "椽身"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ultramarine:oak_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:spruce_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:birch_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:acacia_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:dark_oak_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:warped_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:mangrove_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cherry_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:gilded_dark_oak_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_tiger_eye_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_carved_tiger_eye_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_tiger_eye_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_wanzi_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_carved_wanzi_rafter"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:crimson_rafter"
+      }
+    ]
+  }
+}

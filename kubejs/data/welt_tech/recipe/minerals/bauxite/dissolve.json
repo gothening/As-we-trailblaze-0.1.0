@@ -1,0 +1,16 @@
+{
+  "type": "mekanism:dissolution",
+  "item_input": {
+    "item": "chemlib:aluminum_oxide_dust",
+    "count": 1
+  },
+  "chemical_input": {
+    "chemical": "mekanism:sulfuric_acid",
+    "amount": 100
+  },
+  "output": {
+    "id": "moremekanismprocessing:dirty_aluminum",
+    "amount": 1000
+  },
+  "per_tick_usage": false
+}

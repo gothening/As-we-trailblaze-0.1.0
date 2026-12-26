@@ -1,0 +1,14 @@
+{
+	"structures": [
+		{
+			"structure": "nova_structures:underground_house",
+			"weight": 1
+		}
+	],
+	"placement": {
+		"spacing": 16,
+		"separation": 9,
+		"salt": 23094,
+		"type": "minecraft:random_spread"
+	}
+}

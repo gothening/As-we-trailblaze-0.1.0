@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "id": "group_fn0b4t",
+  "name": {
+    "translate": "collapsible_groups.group.group_fn0b4t",
+    "fallback": "矿石碎块"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:clump_iron"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:clump_gold"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:clump_osmium"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:clump_copper"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:clump_tin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:clump_lead"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:clump_uranium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_aluminum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_amethyst"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_antimony"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_apatite"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_azure_silver"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_bismuth"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_boron"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_bort"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_cinnabar"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_cobalt"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_crimson_iron"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_desh"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_dilithium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_draconium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_electrotine"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_green_sapphire"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_iridium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_lithium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_magnesium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_nickel"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:unobtainium_clump"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:vibranium_clump"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:allthemodium_clump"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_palladium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_zinc"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_thorium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_tungsten"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_titanium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_sulfur"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_calorite"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_ostrum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_silver"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_platinum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_peridot"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_ruby"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_sapphire"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:clump_niter"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:shard_silver"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:clump_naquadah"
+      },
+      {
+        "type": "item",
+        "id": "oritech:nickel_clump"
+      },
+      {
+        "type": "item",
+        "id": "oritech:platinum_clump"
+      },
+      {
+        "type": "item",
+        "id": "oritech:copper_clump"
+      },
+      {
+        "type": "item",
+        "id": "oritech:gold_clump"
+      },
+      {
+        "type": "item",
+        "id": "oritech:iron_clump"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "item": "elementarium:raw_beryl"
+    }
+  ],
+  "results": [
+    {
+      "id": "chemlib:beryl_dust",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

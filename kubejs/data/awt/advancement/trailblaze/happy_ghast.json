@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "happy_ghast_legacy:happy_ghast_spawn_egg"
+    },
+    "title": {
+      "text": "又是类魂...？"
+    },
+    "description": {
+      "text": "抚养一只乐魂长大"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "discoveries": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

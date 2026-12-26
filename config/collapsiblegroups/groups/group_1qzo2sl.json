@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "id": "group_1qzo2sl",
+  "name": {
+    "translate": "collapsible_groups.group.group_1qzo2sl",
+    "fallback": "龙之进化装备模块"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_aoe"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_damage"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_energy"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_energy_link"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_flight"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_jump"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_large_shield_capacity"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_proj_accuracy"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_proj_damage"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_proj_grav_comp"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_proj_penetration"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_proj_velocity"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_shield_capacity"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_shield_control"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_shield_recovery"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_speed"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_tree_harvest"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_chaotic_undying"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_aoe"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_auto_feed"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_damage"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_ender_collection"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_energy"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_energy_link"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_flight"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_energy"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_ender_collection"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_damage"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_auto_fire"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_auto_feed"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_aqua_adapt"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_aoe"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconium_speed"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconium_jump"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconium_energy"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconium_damage"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconium_auto_feed"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconium_aoe"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_undying"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_tree_harvest"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_speed"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_shield_recovery"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_shield_control"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_shield_capacity"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_proj_velocity"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_proj_penetration"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_proj_grav_comp"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_proj_damage"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_proj_anti_immune"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_proj_accuracy"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_large_shield_capacity"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_draconic_jump"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_energy_link"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_flight"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_hill_step"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_jump"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_junk_filter"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_large_shield_capacity"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_mining_stability"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_night_vision"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_proj_accuracy"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_proj_damage"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_proj_grav_comp"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_proj_penetration"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_proj_velocity"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_shield_capacity"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_shield_control"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_shield_recovery"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_speed"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_tree_harvest"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:item_wyvern_undying"
+      }
+    ]
+  }
+}

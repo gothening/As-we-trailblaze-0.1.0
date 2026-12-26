@@ -1,0 +1,14 @@
+{
+  "palm_slab": {
+    "hasModels": true,
+    "bottomModel": "crabbersdelight:block/palm_slab",
+    "topModel": "crabbersdelight:block/palm_slab_top",
+    "doubleModel": "crabbersdelight:block/palm_planks"
+  },
+  "sea_pickle_crate": {
+    "hasModels": true,
+    "bottomModel": "crabbersdelight:block/sea_pickle_crate_bottom",
+    "topModel": "crabbersdelight:block/sea_pickle_crate_top",
+    "doubleModel": "crabbersdelight:block/sea_pickle_crate"
+  }
+}

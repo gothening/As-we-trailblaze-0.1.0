@@ -1,0 +1,1 @@
+[{"type":"ITEM","radius":3,"source_item":"minecraft:emerald","target_item":"minecraft:diamond"},{"type":"BLOCK","radius":1,"source_block":"minecraft:sand","target_block":"minecraft:glass"},{"type":"ITEM","radius":1,"source_item":"minecraft:dirt","target_item":"minecraft:coarse_dirt"},{"type":"ITEM","radius":3,"source_item":"minecraft:stone","target_item":"minecraft:netherrack"}]

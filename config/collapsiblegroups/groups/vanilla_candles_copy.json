@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_candles_copy",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_candles_copy",
+    "fallback": "蜡烛"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:yellow_candle",
+    "minecraft:purple_candle"
+  ],
+  "filter": {
+    "any": [
+      {
+        "all": [
+          {
+            "type": "item",
+            "tag": "minecraft:candles"
+          },
+          {
+            "type": "item",
+            "namespace": "minecraft"
+          }
+        ]
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_candle"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:vanilla_candle_set"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:noon_candle_set"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:sunset_candle_set"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:midnight_candle_set"
+      }
+    ]
+  }
+}

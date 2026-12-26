@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "group_het35g",
+  "name": {
+    "translate": "collapsible_groups.group.group_het35g",
+    "fallback": "药水（流体）"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "fluid",
+    "id": "create:potion"
+  }
+}

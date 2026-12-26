@@ -1,0 +1,16 @@
+{
+  "resource": "tomato",
+  "canonical": "flavor_immersed_daily:tomato",
+  "items": {
+    "kaleidoscope_cookery:tomato": {
+      "removal_risk": "REDIRECTABLE",
+      "safe_to_remove": false,
+      "reason": "Still referenced by crop/chest data and recipes; runtime redirection is active, registry object must stay in phase 1."
+    },
+    "flavor_immersed_daily:tomato": {
+      "removal_risk": "REDIRECTABLE",
+      "safe_to_remove": false,
+      "reason": "Harvested by trellis block code; runtime item conversion is active, registry object must stay in phase 1."
+    }
+  }
+}

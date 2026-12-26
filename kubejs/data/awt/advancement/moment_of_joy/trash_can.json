@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "kaleidoscope_cookery:trash_can"
+    },
+    "title": {
+      "text": "回家的诱惑"
+    },
+    "description": {
+      "text": "跳进一只垃圾桶。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "trash": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

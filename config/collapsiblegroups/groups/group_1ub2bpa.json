@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "id": "group_1ub2bpa",
+  "name": {
+    "translate": "collapsible_groups.group.group_1ub2bpa",
+    "fallback": "固体化合物"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chemlib:acetylsalicylic_acid"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:amide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ammonium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:antimony_trioxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:antimony_trisulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:arsenic_sulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_sulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryl"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beta_carotene"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_sulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:caffeine"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_sulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chitin"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chromium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_aluminate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_i_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_i_sulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_ii_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_ii_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cucurbitacin"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:diammonium_phosphate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:graphite"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:han_purple"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hydroxylapatite"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_disulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_ii_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_ii_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_iii_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:kaolinite"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:keratin"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_iodide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_sulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:mercury_sulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:mullite"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_sulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:phosphate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:phosphoric_acid"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:polyvinyl_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_cyanide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_dichromate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_ethyl_xanthate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_permanganate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:protein"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:silicon_dioxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_bisulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:starch"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_chloride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sucrose"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tin_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tin_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:titanium_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:triglyceride"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:urea"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_carbonate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_hydroxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_nitrate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_oxide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_sulfide"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_sulfate"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cellulose"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_nitrate"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "oritech:refinery",
+  "fluidInput": {
+    "fluid": "minecraft:water",
+    "amount": 250
+  },
+  "ingredients": [
+    {
+      "item": "welt_tech:rutile_dust"
+    }
+  ],
+  "results": [],
+  "fluidOutputs": [
+    {
+      "fluid": "welt_tech:titanium_tetrachloride",
+      "amount": 250
+    }
+  ],
+  "time": 120
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "group_qlvg",
+  "name": {
+    "translate": "collapsible_groups.group.group_qlvg",
+    "fallback": "餐桌"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_oak"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_spruce"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_acacia"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_bamboo"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_birch"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_cherry"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_crimson"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_jungle"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_warped"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:table_dark_oak"
+      }
+    ]
+  }
+}

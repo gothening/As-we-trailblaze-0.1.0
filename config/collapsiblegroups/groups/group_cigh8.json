@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "id": "group_cigh8",
+  "name": {
+    "translate": "collapsible_groups.group.group_cigh8",
+    "fallback": "元素粉"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "elementarium:lithium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:beryllium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:carbon_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:magnesium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:phosphorus_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:calcium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:titanium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:chromium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:iron_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cobalt_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nickel_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:copper_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:zinc_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:gallium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:germanium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:arsenic_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:selenium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rubidium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:strontium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:yttrium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:zirconium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:boron_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:molybdenum_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:technetium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rhodium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:silver_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:protactinium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:uranium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:actinium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:astatine_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:bismuth_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:antimony_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:indium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:palladium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:ruthenium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cadmium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tellurium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cesium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:iodine_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:niobium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tin_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:sodium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:silicon_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:vanadium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:manganese_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:barium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:sulfur_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:scandium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:potassium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:aluminum_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lanthanum_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:neodymium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:samarium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:europium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:praseodymium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thulium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:platinum_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:polonium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thorium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:plutonium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:francium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lead_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lutetium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:erbium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:holmium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lawrencium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:dubnium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:seaborgium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nobelium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:fermium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:californium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:berkelium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:mendelevium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:dysprosium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:americium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:curium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:einsteinium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:hafnium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:ytterbium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rutherfordium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tantalum_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tungsten_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rhenium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:iridium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:darmstadtium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:roentgenium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:meitnerium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:bohrium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:gold_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thallium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:osmium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:hassium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nihonium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:moscovium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:livermorium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tennessine_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:radium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:copernicium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:flerovium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:promethium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cerium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:neptunium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:gadolinium_dust"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:terbium_dust"
+      }
+    ]
+  }
+}

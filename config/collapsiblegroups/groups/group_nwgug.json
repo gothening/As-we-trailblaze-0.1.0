@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "group_nwgug",
+  "name": {
+    "translate": "collapsible_groups.group.group_nwgug",
+    "fallback": "鸡饲料"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:chicken_food_tier_1"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:chicken_food_tier_2"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:chicken_food_tier_3"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:chicken_food_tier_4"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:chicken_food_tier_5"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:chicken_food_tier_7"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:chicken_food_tier_8"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:chicken_food_tier_9"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:chicken_food_tier_6"
+      }
+    ]
+  }
+}

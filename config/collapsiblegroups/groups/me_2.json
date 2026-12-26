@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "me_2",
+  "name": {
+    "translate": "collapsible_groups.group.me_2",
+    "fallback": " ME 组件"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:spatial_cell_component_2"
+      },
+      {
+        "type": "item",
+        "id": "ae2:spatial_cell_component_16"
+      },
+      {
+        "type": "item",
+        "id": "ae2:spatial_cell_component_128"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cell_component_1k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cell_component_4k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cell_component_16k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cell_component_64k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:cell_component_256k"
+      },
+      {
+        "type": "item",
+        "id": "advanced_ae:quantum_storage_component"
+      },
+      {
+        "type": "item",
+        "id": "avaritia_integration:infinity_me_storage_component"
+      },
+      {
+        "type": "item",
+        "id": "appflux:core_1k"
+      },
+      {
+        "type": "item",
+        "id": "appflux:core_4k"
+      },
+      {
+        "type": "item",
+        "id": "appflux:core_16k"
+      },
+      {
+        "type": "item",
+        "id": "appflux:core_64k"
+      },
+      {
+        "type": "item",
+        "id": "appflux:core_256k"
+      },
+      {
+        "type": "item",
+        "id": "appflux:core_1m"
+      },
+      {
+        "type": "item",
+        "id": "appflux:core_4m"
+      },
+      {
+        "type": "item",
+        "id": "appflux:core_16m"
+      },
+      {
+        "type": "item",
+        "id": "appflux:core_256m"
+      },
+      {
+        "type": "item",
+        "id": "appflux:core_64m"
+      }
+    ]
+  }
+}

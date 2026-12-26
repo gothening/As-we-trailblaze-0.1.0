@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "id": "group_hnt1",
+  "name": {
+    "translate": "collapsible_groups.group.group_hnt1",
+    "fallback": "按钮"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_button"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_button"
+      },
+      {
+        "type": "item",
+        "id": "oritech:tech_button"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_button"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_button"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:calorite_plating_button"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:ostrum_plating_button"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:desh_plating_button"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:steel_plating_button"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:iron_plating_button"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:d_17"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:yishijiemuban_button"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:caomu_36"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:caomu_26"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:ceshi_mucaibao_button"
+      },
+      {
+        "type": "item",
+        "id": "quark:iron_button"
+      },
+      {
+        "type": "item",
+        "id": "quark:gold_button"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_button"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_button"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_button"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_button"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:vineheart_timber_button"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:stonebark_button"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orchard_heartwood_button"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:solarwood_button"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_kurodite_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stone_button"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_blackstone_button"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_button"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_button"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_button"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_button"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_button"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_button"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_button"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_button"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_button"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_button"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_button"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_end_stone_button"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_veradite_button"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_mirestone_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_stone_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irostone_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hellstone_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dense_stone_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:darkened_rock_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baron_stone_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:toxicwood_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyre_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shadow_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunide_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irowood_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hauntedwood_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dawnwood_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:churry_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bloodwood_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_button"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:achony_button"
+      }
+    ]
+  }
+}

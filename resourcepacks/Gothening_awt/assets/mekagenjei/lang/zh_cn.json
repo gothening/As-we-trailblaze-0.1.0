@@ -1,0 +1,12 @@
+{
+  "mekagenjei.jei.bio_fuel": "生物燃料发电机燃料",
+  "mekagenjei.jei.fusion_fuels": "聚变反应堆燃料",
+  "mekagenjei.jei.gas_burning": "燃气燃料",
+  "mekagenjei.jei.pump_output": "泵产出",
+  "mekagenjei.jei.radioactive_gas": "放射性气体",
+  "mekagenjei.jei.rate": "FE 产能",
+  "mekagenjei.jei.time": "持续时间",
+  "mekagenjei.jei.total": "FE 总产量",
+  "mekagenjei.jei.turbine_steam": "多方块涡轮机燃料",
+  "mekagenjei.waste.decay": "可衰变"
+}

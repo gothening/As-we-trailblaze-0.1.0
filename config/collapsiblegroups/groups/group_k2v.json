@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "id": "group_k2v",
+  "name": {
+    "translate": "collapsible_groups.group.group_k2v",
+    "fallback": "斧"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:wooden_axe"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stone_axe"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:iron_axe"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:golden_axe"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:diamond_axe"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:netherite_axe"
+      },
+      {
+        "type": "item",
+        "id": "avaritia:infinity_axe"
+      },
+      {
+        "type": "item",
+        "id": "avaritia:crystal_axe"
+      },
+      {
+        "type": "item",
+        "id": "avaritia:blaze_axe"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "twilightforest:ironwood_axe",
+            "components": {
+              "minecraft:enchantments": {
+                "levels": {
+                  "minecraft:fortune": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "twilightforest:steeleaf_axe",
+            "components": {
+              "minecraft:enchantments": {
+                "levels": {
+                  "minecraft:efficiency": 2
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:knightmetal_axe"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:gold_minotaur_axe"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:diamond_minotaur_axe"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:allthemodium_axe"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:vibranium_axe"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:unobtainium_axe"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:healing_axe"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "flavor_immersed_daily:wugang_axe",
+            "components": {
+              "minecraft:enchantments": {
+                "levels": {
+                  "flavor_immersed_daily:infinite_logging": 3
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "l2complements:totemic_gold_axe"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:poseidite_axe"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:shulkerate_axe"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:sculkium_axe"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:eternium_axe"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_and_white_porcelain_axe"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:chaotic_axe"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:draconic_axe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:shivada_jade_axe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:agnidus_agate_axe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:varunada_lazurite_axe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:nagadus_emerald_axe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:vajrada_amethyst_axe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:prithiva_topaz_axe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:vayuda_turquoise_axe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:primogem_axe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:mora_axe"
+      },
+      {
+        "type": "item",
+        "id": "thetitansneo:optima_axe"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:aureliae_axe"
+      },
+      {
+        "type": "item",
+        "id": "oritech:promethium_axe"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "draconicevolution:wyvern_axe",
+            "components": {
+              "draconicevolution:module_entities": [],
+              "draconicevolution:config_properties": [
+                [
+                  "DECIMAL",
+                  {
+                    "value": 1.0,
+                    "min": 0.0,
+                    "max": 1.0,
+                    "formatter": "percent_1",
+                    "name": "mining_speed",
+                    "show_on_hud": true
+                  }
+                ]
+              ],
+              "draconicevolution:provider_identity": [
+                417536814,
+                997608147,
+                -1456067222,
+                831498098
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

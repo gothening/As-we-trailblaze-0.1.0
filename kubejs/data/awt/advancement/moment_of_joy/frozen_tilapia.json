@@ -1,0 +1,29 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "flavor_immersed_daily_mari:frozen_tilapia"
+    },
+    "title": {
+      "text": "冰冻罗非鱼警告"
+    },
+    "description": {
+      "text": "获得冰冻罗非鱼"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "fish": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "flavor_immersed_daily_mari:frozen_tilapia"
+          }
+        ]
+      }
+    }
+  }
+}

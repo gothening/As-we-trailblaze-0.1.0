@@ -1,0 +1,10 @@
+{
+  "name": "红石",
+  "stars": 3,
+  "base": 0.04,
+  "step": 0.02,
+  "effect": "redstone_mining_speed",
+  "params": {
+    "mining_speed_multiplier": 1.15
+  }
+}

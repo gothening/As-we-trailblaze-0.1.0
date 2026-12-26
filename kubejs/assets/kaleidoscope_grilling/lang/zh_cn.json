@@ -1,0 +1,6 @@
+{
+  "effect.kaleidoscope_grilling.dragon_blood.description": "获得火焰免疫与攻击强化，触发攻击后进入短冷却。",
+  "effect.kaleidoscope_grilling.heavy_metal.description": "特定食物带来的重金属状态，可与重金属中毒相互转化。",
+  "effect.kaleidoscope_grilling.heavy_metal_poisoning.description": "重金属积累引发的中毒，造成持续伤害，常规治愈手段难以清除。",
+  "effect.kaleidoscope_grilling.invincible.description": "在持续期间免疫伤害。"
+}

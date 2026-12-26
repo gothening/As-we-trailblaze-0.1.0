@@ -1,0 +1,22 @@
+{
+  "parent": "awt:eager_for_battle/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:music_disc_cat"
+    },
+    "title": {
+      "text": "渔翁得利"
+    },
+    "description": {
+      "text": "让骷髅杀死苦力怕，并拾取掉落的唱片。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "skeleton_disc": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

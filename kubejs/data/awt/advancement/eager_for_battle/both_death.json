@@ -1,0 +1,22 @@
+{
+  "parent": "awt:eager_for_battle/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:skeleton_skull"
+    },
+    "title": {
+      "text": "极限一换一"
+    },
+    "description": {
+      "text": "重生之我可以无限次重生"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "both_death": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

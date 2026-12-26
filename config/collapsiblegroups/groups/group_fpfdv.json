@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "group_fpfdv",
+  "name": {
+    "translate": "collapsible_groups.group.group_fpfdv",
+    "fallback": "染料粉"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ultramarine:white_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:orange_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:magenta_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:light_blue_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:yellow_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:lime_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:pink_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:gray_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:light_gray_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:purple_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:brown_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:gold_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:black_dye_powder"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_dye_powder"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": "#minecraft:is_end",
+  "entity_types": [
+    "chicken_roost:c_oakwood",
+    "chicken_roost:c_birchwood",
+    "chicken_roost:c_junglewood",
+    "chicken_roost:c_sprucewood",
+    "chicken_roost:c_darkoak",
+    "chicken_roost:c_acaciawood",
+    "chicken_roost:c_crimstonstem",
+    "chicken_roost:c_warpedstem"
+  ]
+}

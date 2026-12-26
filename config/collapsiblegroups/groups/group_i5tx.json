@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "id": "group_i5tx",
+  "name": {
+    "translate": "collapsible_groups.group.group_i5tx",
+    "fallback": "树叶"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_leaves"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_leaves"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_leaves"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_leaves"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_leaves"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_leaves"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_leaves"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_leaves"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:azalea_leaves"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:flowering_azalea_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:rainbow_oak_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:beanstalk_leaves"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:thorn_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:solarwood_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orchard_heartwood_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:stonebark_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:vineheart_timber_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_fruiting_leaves_apricot"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_fruiting_leaves_cherry"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_fruiting_leaves_greenplum"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_fruiting_leaves_hawthorn"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_fruiting_leaves_loquat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_fruiting_leaves_pomegranate"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:carambolaleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:durianleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lemonleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lycheeleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangoleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pawpawleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:tangerineleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orangeleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:appleleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:honeypeachleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:nectarineleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pearleaves_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetmelonleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pistachionutleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:reddateleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:walnutleaves_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:winterjujubeleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:kiwifruitsleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangosteenleave_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mulberryleaves_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_leaves"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_blossom_leaves"
+      },
+      {
+        "type": "item",
+        "id": "quark:lavender_blossom_leaves"
+      },
+      {
+        "type": "item",
+        "id": "quark:orange_blossom_leaves"
+      },
+      {
+        "type": "item",
+        "id": "quark:yellow_blossom_leaves"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_blossom_leaves"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_leaves"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_leaves"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:apple_tree_leaves"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:olive_tree_leaves"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:pistachio_tree_leaves"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:achony_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blood_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blue_celevus_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:green_celevus_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:purple_celevus_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:red_celevus_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:white_celevus_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_celevus_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:churry_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dawn_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_eyes_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blue_haven_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:pink_haven_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:purple_haven_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:red_haven_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:turquoise_haven_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_haven_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irodust_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irogold_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lelyetian_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunicia_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunosso_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shadowblood_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shadow_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bright_shyre_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyre_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_leaves"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:vein_leaves"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:autumnal_oak_leaves"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_leaves"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:frosted_leaves"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:yellow_birch_leaves"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_leaves"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:red_maple_leaves"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_leaves"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_leaves"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pale_cherry_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:pomelo_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:chestnut_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:guava_fruiting_leaves"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:the_another_world_leave"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:ambrosial_arbor_leave"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:dawnleaves"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:pepper_leaves"
+      },
+      {
+        "type": "item",
+        "id": "spawn:date_leaves"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_leaves"
+      }
+    ]
+  }
+}

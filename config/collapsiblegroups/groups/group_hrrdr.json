@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "group_hrrdr",
+  "name": {
+    "translate": "collapsible_groups.group.group_hrrdr",
+    "fallback": "百叶窗"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "beautify:iron_blinds"
+      },
+      {
+        "type": "item",
+        "id": "beautify:mangrove_blinds"
+      },
+      {
+        "type": "item",
+        "id": "beautify:crimson_blinds"
+      },
+      {
+        "type": "item",
+        "id": "beautify:dark_oak_blinds"
+      },
+      {
+        "type": "item",
+        "id": "beautify:jungle_blinds"
+      },
+      {
+        "type": "item",
+        "id": "beautify:birch_blinds"
+      },
+      {
+        "type": "item",
+        "id": "beautify:spruce_blinds"
+      },
+      {
+        "type": "item",
+        "id": "beautify:oak_blinds"
+      },
+      {
+        "type": "item",
+        "id": "beautify:warped_blinds"
+      },
+      {
+        "type": "item",
+        "id": "beautify:acacia_blinds"
+      }
+    ]
+  }
+}

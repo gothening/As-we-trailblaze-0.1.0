@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "group_14cblap",
+  "name": {
+    "translate": "collapsible_groups.group.group_14cblap",
+    "fallback": "染色石座石碑"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "waystones:black_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:red_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:green_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:brown_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:blue_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:purple_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:cyan_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:light_gray_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:gray_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:pink_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:lime_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:yellow_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:light_blue_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:magenta_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:orange_sharestone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:orange_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:magenta_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:light_blue_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:yellow_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:lime_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:pink_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:gray_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:light_gray_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:cyan_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:black_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:red_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:green_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:brown_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:blue_portstone"
+      },
+      {
+        "type": "item",
+        "id": "waystones:purple_portstone"
+      }
+    ]
+  }
+}

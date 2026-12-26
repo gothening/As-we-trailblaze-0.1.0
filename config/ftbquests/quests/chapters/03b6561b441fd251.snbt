@@ -1,0 +1,772 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "awt_diamond"
+	filename: "03b6561b441fd251"
+	group: "7E18D2B281281CE2"
+	icon: {
+		components: {
+			"ftbquests:icon": "l2tabs:textures/gui/sprites/curios.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "03B6561B441FD251"
+	images: [
+		{
+			click_action: "none:"
+			height: 1.5d
+			id: "6AC2221000000052"
+			image: "awt:textures/atlas/rail.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000053"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000054"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 3.0d
+			y: -0.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000058"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000059"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 4.0d
+			y: -0.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC222100000005D"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC222100000005E"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 5.0d
+			y: -0.48d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font头饰"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "3FD309A4B36F1693"
+			image: ""
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font项链"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "61152E87429CA57D"
+			image: ""
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font手饰"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "5868C645700C0D9B"
+			image: ""
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font腰带"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "65CD606543058456"
+			image: ""
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.5d
+			y: 7.0d
+		}
+		{
+			click_action: "none:quest_enhance:text_v3:2.0:37:kaleidoscope_chinesefood:couplet_font脚饰"
+			color: 16777045
+			height: 0.4583333333333333d
+			id: "48DFDB6A7844C7AE"
+			image: ""
+			rotation: 0.0d
+			width: 0.75d
+			x: -1.5d
+			y: 8.0d
+		}
+	]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			id: "652344E48A354C3D"
+			tags: ["atlas"]
+			tasks: [{
+				id: "68333AD6122E553B"
+				item: { count: 1, id: "artifacts:night_vision_goggles" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5FD1108CE1C19A42"
+			tags: ["atlas"]
+			tasks: [{
+				id: "49C27063E4F12363"
+				item: { count: 1, id: "artifacts:plastic_drinking_hat" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "07CE37B81E065CE3"
+			tags: ["atlas"]
+			tasks: [{
+				id: "106812B66134AE67"
+				item: { count: 1, id: "artifacts:vampiric_glove" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "388207A7C31A423D"
+			tags: ["atlas"]
+			tasks: [{
+				id: "22692BDE5DB1478C"
+				item: { count: 1, id: "artifacts:cross_necklace" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "21DD6C74885F208B"
+			tags: ["atlas"]
+			tasks: [{
+				id: "56D73DD49BD10F4B"
+				item: { count: 1, id: "artifacts:withered_bracelet" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5D574410D94E0430"
+			tags: ["atlas"]
+			tasks: [{
+				id: "32C7F29BB647D039"
+				item: { count: 1, id: "artifacts:warp_drive" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "791824ABCF50266E"
+			tags: ["atlas"]
+			tasks: [{
+				id: "5910999A0C6F265D"
+				item: { count: 1, id: "artifacts:cloud_in_a_bottle" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7F40B87991D617D3"
+			tags: ["atlas"]
+			tasks: [{
+				id: "29F9BE3EF5DDA794"
+				item: { count: 1, id: "artifacts:charm_of_sinking" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "10AC6E47776D620E"
+			tags: ["atlas"]
+			tasks: [{
+				id: "17F11CF67B8FF5D8"
+				item: { count: 1, id: "artifacts:thorn_pendant" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1F66450DAF66C7AA"
+			tags: ["atlas"]
+			tasks: [{
+				id: "122D539801619153"
+				item: { count: 1, id: "artifacts:kitty_slippers" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0409877D9CAB80B3"
+			tags: ["atlas"]
+			tasks: [{
+				id: "320333451965DAA9"
+				item: { count: 1, id: "artifacts:feral_claws" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "615497B57A0025A1"
+			tags: ["atlas"]
+			tasks: [{
+				id: "34665F30D4CEB850"
+				item: { count: 1, id: "artifacts:flame_pendant" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "42F0C8DFB87F24FF"
+			tags: ["atlas"]
+			tasks: [{
+				id: "5326C61752100F97"
+				item: { count: 1, id: "artifacts:cowboy_hat" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "545D9BB7BA2B5FA7"
+			tags: ["atlas"]
+			tasks: [{
+				id: "5918D1101293A7CD"
+				item: { count: 1, id: "artifacts:crystal_heart" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1E93A3C3F1FC43D6"
+			tags: ["atlas"]
+			tasks: [{
+				id: "4AA5308187D5C14C"
+				item: { count: 1, id: "artifacts:rooted_boots" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5F21DFDE350D0609"
+			tags: ["atlas"]
+			tasks: [{
+				id: "2204AE2D648A8BA4"
+				item: { count: 1, id: "artifacts:chorus_totem" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "4BDED5DD22C1B251"
+			tags: ["atlas"]
+			tasks: [{
+				id: "03D29525B55F8464"
+				item: { count: 1, id: "artifacts:charm_of_shrinking" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6E3FF760ACC22D44"
+			tags: ["atlas"]
+			tasks: [{
+				id: "11C8FAB86B7F8DE0"
+				item: { count: 1, id: "artifacts:flippers" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3ADB73CCADD6756D"
+			tags: ["atlas"]
+			tasks: [{
+				id: "17ADABC7480E63AB"
+				item: { count: 1, id: "artifacts:fire_gauntlet" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "44875A076DE603A2"
+			tags: ["atlas"]
+			tasks: [{
+				id: "386F2B9672658A72"
+				item: { count: 1, id: "artifacts:strider_shoes" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "44076FBA323B4E91"
+			tags: ["atlas"]
+			tasks: [{
+				id: "14DC19FD29860F51"
+				item: { count: 1, id: "artifacts:onion_ring" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "558CED8F96A84799"
+			tags: ["atlas"]
+			tasks: [{
+				id: "2BA33532B6132B31"
+				item: { count: 1, id: "artifacts:aqua_dashers" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "7AAE06E214E50906"
+			tags: ["atlas"]
+			tasks: [{
+				id: "30E7158E4B13D0CB"
+				item: { count: 1, id: "artifacts:helium_flamingo" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "76FAC882A4C632A8"
+			tags: ["atlas"]
+			tasks: [{
+				id: "1AC1865F7D6213AB"
+				item: { count: 1, id: "artifacts:villager_hat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "13F454D7468EB144"
+			tags: ["atlas"]
+			tasks: [{
+				id: "48650BB6AB540862"
+				item: { count: 1, id: "artifacts:novelty_drinking_hat" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5DF5C274F8B69A10"
+			tags: ["atlas"]
+			tasks: [{
+				id: "0A79507D936BBE84"
+				item: { count: 1, id: "artifacts:digging_claws" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "103942AEF9B86FFB"
+			tags: ["atlas"]
+			tasks: [{
+				id: "69B4A56C78930B34"
+				item: { count: 1, id: "artifacts:panic_necklace" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "15B2923646D9BCAC"
+			tags: ["atlas"]
+			tasks: [{
+				id: "1CAC02533217F3C9"
+				item: { count: 1, id: "artifacts:pickaxe_heater" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "75C6D025F941A3C6"
+			tags: ["atlas"]
+			tasks: [{
+				id: "32682A68F95772CB"
+				item: { count: 1, id: "artifacts:universal_attractor" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "40124C8B697787DE"
+			tags: ["atlas"]
+			tasks: [{
+				id: "0D9E29BD0A332524"
+				item: { count: 1, id: "artifacts:power_glove" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "0B891B18D9897711"
+			tags: ["atlas"]
+			tasks: [{
+				id: "45E4A09993AF2669"
+				item: { count: 1, id: "artifacts:lucky_scarf" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5D37B08B550942F0"
+			tags: ["atlas"]
+			tasks: [{
+				id: "31A0FD8769167DC4"
+				item: { count: 1, id: "artifacts:scarf_of_invisibility" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1F68C6A5E3F70387"
+			tags: ["atlas"]
+			tasks: [{
+				id: "2244E0D4D1E9858A"
+				item: { count: 1, id: "artifacts:golden_hook" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3F9BB13D7CEB8D93"
+			tags: ["atlas"]
+			tasks: [{
+				id: "1CFF139A80AEB5A5"
+				item: { count: 1, id: "artifacts:superstitious_hat" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "770DF8C042B1D34D"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6739FD907C7DA1A8"
+				item: { count: 1, id: "artifacts:running_shoes" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6F2E49CD08854D03"
+			tags: ["atlas"]
+			tasks: [{
+				id: "6ECCCAA86E05FE6A"
+				item: { count: 1, id: "artifacts:bunny_hoppers" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "5E2AE9EFEB721498"
+			tags: ["atlas"]
+			tasks: [{
+				id: "1457DFF8F0EC21F8"
+				item: { count: 1, id: "artifacts:antidote_vessel" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "6B4DFFF874489124"
+			tags: ["atlas"]
+			tasks: [{
+				id: "0F83E85FAA62DA86"
+				item: { count: 1, id: "artifacts:pocket_piston" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "45F90188F494A504"
+			tags: ["atlas"]
+			tasks: [{
+				id: "4B43F2456F252456"
+				item: { count: 1, id: "artifacts:steadfast_spikes" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "366A5E56B6D1DEB5"
+			tags: ["atlas"]
+			tasks: [{
+				id: "0B8A68DD0FACCCFD"
+				item: { count: 1, id: "artifacts:obsidian_skull" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "2E6A5ACFA59B2C7B"
+			tags: ["atlas"]
+			tasks: [{
+				id: "2C1D95309D7C50CE"
+				item: { count: 1, id: "artifacts:snorkel" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "58EA753FBAC2F18D"
+			tags: ["atlas"]
+			tasks: [{
+				id: "410A98E612B3A817"
+				item: { count: 1, id: "artifacts:anglers_hat" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "023D40706E0F0322"
+			tags: ["atlas"]
+			tasks: [{
+				id: "292CDBCB00F89760"
+				item: { count: 1, id: "artifacts:shock_pendant" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "1B4AE3311BB05407"
+			tags: ["atlas"]
+			tasks: [{
+				id: "5D6F6A88DF63B509"
+				item: { count: 1, id: "artifacts:snowshoes" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:curio_synthesis_reagent"
+			}
+			id: "3F69006D3356F4E1"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: true
+				id: "7A3481E34A153238"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(artifacts:artifacts)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank1.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000055"
+			optional: true
+			rewards: [{
+				count: 5
+				id: "6AC2221000000057"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000056"
+				target: 10
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank2.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC222100000005A"
+			optional: true
+			rewards: [{
+				count: 10
+				id: "6AC222100000005C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC222100000005B"
+				target: 20
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank3.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC222100000005F"
+			optional: true
+			rewards: [{
+				count: 20
+				id: "6AC2221000000061"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000060"
+				target: 45
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+	]
+}

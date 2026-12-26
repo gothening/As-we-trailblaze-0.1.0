@@ -1,0 +1,206 @@
+{
+  "path_sandstone_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/path_sandstone_slab",
+    "topModel": "millenaire:block/path_sandstone_slab_top",
+    "doubleModel": "millenaire:block/path_sandstone"
+  },
+  "japanese_tiles_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/japanese_tiles_slab",
+    "topModel": "millenaire:block/japanese_tiles_slab_top",
+    "doubleModel": "millenaire:block/japanese_tiles"
+  },
+  "painted_brick_magenta_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_magenta_slab",
+    "topModel": "millenaire:block/painted_brick_magenta_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_magenta"
+  },
+  "mud_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/mud_brick_slab",
+    "topModel": "millenaire:block/mud_brick_slab_top",
+    "doubleModel": "millenaire:block/mud_brick"
+  },
+  "thatch_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/thatch_slab",
+    "topModel": "millenaire:block/thatch_slab_top",
+    "doubleModel": "millenaire:block/thatch"
+  },
+  "path_dirt_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/path_dirt_slab",
+    "topModel": "millenaire:block/path_dirt_slab_top",
+    "doubleModel": "millenaire:block/path_dirt"
+  },
+  "red_tiles_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/red_tiles_slab",
+    "topModel": "millenaire:block/red_tiles_slab_top",
+    "doubleModel": "millenaire:block/red_tiles"
+  },
+  "path_snow_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/path_snow_slab",
+    "topModel": "millenaire:block/path_snow_slab_top",
+    "doubleModel": "millenaire:block/path_snow"
+  },
+  "path_gravel_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/path_gravel_slab",
+    "topModel": "millenaire:block/path_gravel_slab_top",
+    "doubleModel": "millenaire:block/path_gravel"
+  },
+  "green_tiles_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/green_tiles_slab",
+    "topModel": "millenaire:block/green_tiles_slab_top",
+    "doubleModel": "millenaire:block/green_tiles"
+  },
+  "painted_brick_lime_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_lime_slab",
+    "topModel": "millenaire:block/painted_brick_lime_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_lime"
+  },
+  "painted_brick_red_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_red_slab",
+    "topModel": "millenaire:block/painted_brick_red_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_red"
+  },
+  "painted_brick_pink_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_pink_slab",
+    "topModel": "millenaire:block/painted_brick_pink_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_pink"
+  },
+  "path_slabs_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/path_slabs_slab",
+    "topModel": "millenaire:block/path_slabs_slab_top",
+    "doubleModel": "millenaire:block/path_slabs"
+  },
+  "path_ochre_tiles_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/path_ochre_tiles_slab",
+    "topModel": "millenaire:block/path_ochre_tiles_slab_top",
+    "doubleModel": "millenaire:block/path_ochre_tiles"
+  },
+  "painted_brick_blue_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_blue_slab",
+    "topModel": "millenaire:block/painted_brick_blue_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_blue"
+  },
+  "painted_brick_gray_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_gray_slab",
+    "topModel": "millenaire:block/painted_brick_gray_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_gray"
+  },
+  "path_gravel_slabs_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/path_gravel_slabs_slab",
+    "topModel": "millenaire:block/path_gravel_slabs_slab_top",
+    "doubleModel": "millenaire:block/path_gravel_slabs"
+  },
+  "byzantine_tiles_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/byzantine_tiles_slab",
+    "topModel": "millenaire:block/byzantine_tiles_slab_top",
+    "doubleModel": "millenaire:block/byzantine_tiles"
+  },
+  "timber_frame_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/timber_frame_slab",
+    "topModel": "millenaire:block/timber_frame_slab_top",
+    "doubleModel": "millenaire:block/timber_frame_plain"
+  },
+  "painted_brick_green_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_green_slab",
+    "topModel": "millenaire:block/painted_brick_green_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_green"
+  },
+  "painted_brick_yellow_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_yellow_slab",
+    "topModel": "millenaire:block/painted_brick_yellow_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_yellow"
+  },
+  "painted_brick_orange_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_orange_slab",
+    "topModel": "millenaire:block/painted_brick_orange_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_orange"
+  },
+  "painted_brick_white_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_white_slab",
+    "topModel": "millenaire:block/painted_brick_white_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_white"
+  },
+  "painted_brick_purple_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_purple_slab",
+    "topModel": "millenaire:block/painted_brick_purple_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_purple"
+  },
+  "ochre_sandstone_carved_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/ochre_sandstone_carved_slab",
+    "topModel": "millenaire:block/ochre_sandstone_carved_slab_top",
+    "doubleModel": "millenaire:block/ochre_sandstone_carved"
+  },
+  "painted_brick_cyan_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_cyan_slab",
+    "topModel": "millenaire:block/painted_brick_cyan_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_cyan"
+  },
+  "sandstone_carved_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/sandstone_carved_slab",
+    "topModel": "millenaire:block/sandstone_carved_slab_top",
+    "doubleModel": "millenaire:block/sandstone_carved"
+  },
+  "painted_brick_light_blue_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_light_blue_slab",
+    "topModel": "millenaire:block/painted_brick_light_blue_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_light_blue"
+  },
+  "red_sandstone_carved_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/red_sandstone_carved_slab",
+    "topModel": "millenaire:block/red_sandstone_carved_slab_top",
+    "doubleModel": "millenaire:block/red_sandstone_carved"
+  },
+  "painted_brick_brown_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_brown_slab",
+    "topModel": "millenaire:block/painted_brick_brown_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_brown"
+  },
+  "gray_tiles_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/gray_tiles_slab",
+    "topModel": "millenaire:block/gray_tiles_slab_top",
+    "doubleModel": "millenaire:block/gray_tiles"
+  },
+  "painted_brick_black_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_black_slab",
+    "topModel": "millenaire:block/painted_brick_black_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_black"
+  },
+  "painted_brick_light_gray_slab": {
+    "hasModels": true,
+    "bottomModel": "millenaire:block/painted_brick_light_gray_slab",
+    "topModel": "millenaire:block/painted_brick_light_gray_slab_top",
+    "doubleModel": "millenaire:block/painted_brick_light_gray"
+  }
+}

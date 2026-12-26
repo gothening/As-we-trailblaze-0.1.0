@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": [
+    "thetitansneo:the_void",
+    "thetitansneo:the_nowhere"
+  ],
+  "entity_types": [
+    "thetitansneo:witherzilla_minion",
+    "thetitansneo:wither_minion",
+    "thetitansneo:dragon_minion"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "primogemcraft:trash_can"
+    },
+    "title": {
+      "text": "开拓的馈赠"
+    },
+    "description": {
+      "text": "打开 10 个野外的垃圾桶。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "open_trash": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

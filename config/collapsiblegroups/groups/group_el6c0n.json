@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "id": "group_el6c0n",
+  "name": {
+    "translate": "collapsible_groups.group.group_el6c0n",
+    "fallback": "烤制海鲜"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_bighead_carp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_pleco"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_black_carp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_redfin"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_goby"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_catfish"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_loach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_tilapia"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_bass"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_silver_carp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_chinese_carp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_crucian_carp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_rectum"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_black_fish"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_mandarin_fish"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_tench"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_grass_carp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_abalone"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_sardine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_grouper"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_pacific_saury"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_mud_crab"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_mantis_shrimp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_jellyfish"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_japanese_halfbeak"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_hairy_crab"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_mud_shrimp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_oyster"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_crayfish"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_clam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_razor_clam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_river_snail"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_scallop"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_sea_cucumber"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_sea_snail"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_sea_urchin"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_silvery_pomfret"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_spoon_worm"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:roast_swimming_crab"
+      }
+    ]
+  }
+}

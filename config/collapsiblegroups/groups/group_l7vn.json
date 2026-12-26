@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "id": "group_l7vn",
+  "name": {
+    "translate": "collapsible_groups.group.group_l7vn",
+    "fallback": "种子"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:wheat_seeds"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cocoa_beans"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:pumpkin_seeds"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:melon_seeds"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:beetroot_seeds"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:torchflower_seeds"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:pitcher_pod"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:nether_wart"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:carrot"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:potato"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:onion"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:rice"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:cabbage_seeds"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:magic_beans"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:chineseleavesseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:white_mushroom_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pleurotusseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:tremellaseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:fragrantseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:blueberryseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:radishseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:blackfungsseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:enokimushroomseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:dragonfruitseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greentealeavesseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:hamimelonseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pineappleseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:red_tea_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lotusrootseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:glutinousseeds"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:paddyseeds"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:broccoilseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:buckwheatseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cassavaseeds"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:chinesechivesseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:chineseyamseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:coffeebeanseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cornseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cuminseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:fennelseedstates"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:garlicseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:gumboseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:millet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mungbeanplant"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:nutmegseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mustrad_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greenpepperseeds"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:ginger_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:kao_liang_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:strawberryseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:oatseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:oilrapeseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:onionseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:peaseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:puplesweetpotatoseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sesameseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:soy_bean_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetgreenpepperseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:zucchiniseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:spinach_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cauliflower_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:scallion_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:aniseed_0"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:celeryseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cabbageseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lilac_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:red_bean_block"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:red_pepper_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweet_potato_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:si_chuan_pepper_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pea_nut_seed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:grapeseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cucumberseeds"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:wax_gourd_seed_block"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:kidneybeanseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:aubergineseedblock"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:tomatoseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cowpeabeanseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greengrapeseed"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:loofahseed"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:rosidon_seeds"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:luna_globe_seeds"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunalon_seeds"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunacrike_seeds"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:heart_fruit_seeds"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:green_manure_seeds"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:floracle_seeds"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bubble_berry_seeds"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:flax_seeds"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:lettuce_seed"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chili_seed"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:tomato_seed"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:wild_rice"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:rice"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_chinesefood:eggplant_seed"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:thorny_plant_seeds"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:trilliad_seeds"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pomegranate_seed"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:tea_seeds"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:goldicap_seeds"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:chilli_seeds"
+      }
+    ]
+  }
+}

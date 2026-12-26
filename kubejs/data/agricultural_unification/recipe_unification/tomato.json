@@ -1,0 +1,50 @@
+{
+  "resource": "tomato",
+  "canonical": "flavor_immersed_daily:tomato",
+  "remove": [
+    "kaleidoscope_cookery:tomato_platter",
+    "kaleidoscope_cookery:tomato_seed",
+    "flavor_immersed_daily:tomatoto_0",
+    "flavor_immersed_daily:fdtofids",
+    "flavor_immersed_daily:kaistofid",
+    "flavor_immersed_daily:fidtokai",
+    "flavor_immersed_daily:fidtobakery",
+    "flavor_immersed_daily:bakeriestofid",
+    "gan_delight_reborn:msftae",
+    "gan_delight_reborn:msftae_2"
+  ],
+  "add": [
+    {
+      "id": "kubejs:aru/tomato_platter",
+      "type": "shapeless",
+      "category": "misc",
+      "output": "kaleidoscope_cookery:tomato_platter",
+      "ingredients": [
+        "#c:crops/tomato",
+        "#c:crops/tomato",
+        "#c:crops/tomato",
+        "#c:crops/tomato",
+        "#c:crops/tomato",
+        "minecraft:bowl"
+      ]
+    },
+    {
+      "id": "kubejs:aru/kaleidoscope_tomato_seed",
+      "type": "shapeless",
+      "category": "misc",
+      "output": "kaleidoscope_cookery:tomato_seed",
+      "ingredients": [
+        "#c:crops/tomato"
+      ]
+    },
+    {
+      "id": "kubejs:aru/flavor_tomato_seed",
+      "type": "shapeless",
+      "category": "misc",
+      "output": "2x flavor_immersed_daily:tomatoseed",
+      "ingredients": [
+        "#c:crops/tomato"
+      ]
+    }
+  ]
+}

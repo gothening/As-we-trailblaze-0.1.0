@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "id": "group_ptd",
+  "name": {
+    "translate": "collapsible_groups.group.group_ptd",
+    "fallback": "花"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:dandelion"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:poppy"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:blue_orchid"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:allium"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:azure_bluet"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:red_tulip"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:orange_tulip"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:white_tulip"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:pink_tulip"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxeye_daisy"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cornflower"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:lily_of_the_valley"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:torchflower"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:wither_rose"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:pink_petals"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spore_blossom"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:sunflower"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:lilac"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:rose_bush"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:peony"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:pitcher_plant"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chorus_flower"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:lily_flower"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:glowing_flowers"
+      },
+      {
+        "type": "item",
+        "id": "overweight_farming:allium_bush"
+      },
+      {
+        "type": "item",
+        "id": "alexsmobs:acacia_blossom"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:thorn_rose"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:wild_rice"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:wild_beetroots"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:bulb_flower"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:wild_flax"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:wild_cabbages"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:wild_onions"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:wild_tomatoes"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:wild_carrots"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:wild_potatoes"
+      }
+    ]
+  }
+}

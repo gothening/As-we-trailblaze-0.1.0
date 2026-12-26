@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "group_fn0ggd",
+  "name": {
+    "translate": "collapsible_groups.group.group_fn0ggd",
+    "fallback": "矿石碎片"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:shard_iron"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:shard_gold"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:shard_osmium"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:shard_copper"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:shard_tin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:shard_lead"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:shard_uranium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_aluminum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_amethyst"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_antimony"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_apatite"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_azure_silver"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_bismuth"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_boron"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_bort"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_cinnabar"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_cobalt"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_crimson_iron"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_desh"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_dilithium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_draconium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_electrotine"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_green_sapphire"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_iridium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_lithium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_magnesium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_nickel"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_niter"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_peridot"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_platinum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_ruby"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_sapphire"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_ostrum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_calorite"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_silver"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_sulfur"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_titanium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_tungsten"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_thorium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_zinc"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:shard_palladium"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:allthemodium_shard"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:vibranium_shard"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:unobtainium_shard"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:clump_silver"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:shard_naquadah"
+      }
+    ]
+  }
+}

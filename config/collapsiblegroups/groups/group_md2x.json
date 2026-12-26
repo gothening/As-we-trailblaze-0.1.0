@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "group_md2x",
+  "name": {
+    "translate": "collapsible_groups.group.group_md2x",
+    "fallback": "背包"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "sophisticatedbackpacks:backpack"
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "matchItems": ["elementarium:uranium_ingot"],
+    "resultItems": "mekanism:ingot_uranium",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  }
+]

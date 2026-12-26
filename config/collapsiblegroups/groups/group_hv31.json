@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "id": "group_hv31",
+  "name": {
+    "translate": "collapsible_groups.group.group_hv31",
+    "fallback": "矿石晶体"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:crystal_iron"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:crystal_gold"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:crystal_osmium"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:crystal_copper"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:crystal_tin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:crystal_lead"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:crystal_uranium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_aluminum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_amethyst"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_antimony"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_apatite"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_azure_silver"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_bismuth"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_boron"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_bort"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_cinnabar"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_cobalt"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_crimson_iron"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_desh"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_dilithium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_draconium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_electrotine"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_green_sapphire"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_iridium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_lithium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_magnesium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_nickel"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_niter"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_peridot"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_platinum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_ruby"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_sapphire"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_ostrum"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_calorite"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_silver"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_sulfur"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_titanium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_tungsten"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_thorium"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_zinc"
+      },
+      {
+        "type": "item",
+        "id": "moremekanismprocessing:crystal_palladium"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:allthemodium_crystal"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:vibranium_crystal"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:unobtainium_crystal"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:crystal_silver"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:crystal_naquadah"
+      }
+    ]
+  }
+}

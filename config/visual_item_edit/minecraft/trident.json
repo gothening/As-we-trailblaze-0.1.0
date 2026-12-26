@@ -1,0 +1,29 @@
+{
+  "max_damage": 250,
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "slot": "mainhand",
+      "amount": 16.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "slot": "mainhand",
+      "amount": -2.6,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.oxygen_bonus",
+      "slot": "mainhand",
+      "amount": 10.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "l2damagetracker:bow_strength",
+      "slot": "mainhand",
+      "amount": 4.0,
+      "operation": "add_value"
+    }
+  ]
+}

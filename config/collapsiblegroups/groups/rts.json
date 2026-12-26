@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "rts",
+  "name": {
+    "translate": "collapsible_groups.group.rts",
+    "fallback": "RTS工具"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "rtsbuilding:rts_control_core"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:remote_control_plugin"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:storage_integration_plugin"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:craft_terminal_plugin"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:chain_break_plugin"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:area_destroy_plugin"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:blueprint_plugin"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:range_culling_plugin"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:cross_dimension_storage_plugin"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:range_extension_i"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:range_extension_ii"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:range_extension_iii"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:range_extension_max"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:harvest_tier_stone"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:harvest_tier_iron"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:harvest_tier_diamond"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:harvest_tier_unlimited"
+      },
+      {
+        "type": "item",
+        "id": "rtsbuilding:field_deployment_plugin"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "group_epwry5",
+  "name": {
+    "translate": "collapsible_groups.group.group_epwry5",
+    "fallback": "线缆伪装板"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "ae2:facade"
+  }
+}

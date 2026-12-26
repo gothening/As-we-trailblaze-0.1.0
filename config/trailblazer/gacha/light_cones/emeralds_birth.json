@@ -1,0 +1,12 @@
+{
+  "name": "绿红不分",
+  "stars": 4,
+  "base": 0.06,
+  "step": 0.03,
+  "effect": "emerald_heart",
+  "params": {
+    "emerald_step": 2.0,
+    "emerald_max": 10.0,
+    "emeralds_per_health": 10.0
+  }
+}

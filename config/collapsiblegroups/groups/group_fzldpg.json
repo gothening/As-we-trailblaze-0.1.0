@@ -1,0 +1,465 @@
+{
+  "schema_version": 1,
+  "id": "group_fzldpg",
+  "name": {
+    "translate": "collapsible_groups.group.group_fzldpg",
+    "fallback": "竖直台阶"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "quark:oak_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:spruce_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:birch_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:jungle_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:acacia_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:dark_oak_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:mangrove_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cherry_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_planks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_planks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_planks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:bamboo_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:bamboo_mosaic_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:crimson_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:warped_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:stone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cobblestone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cobblestone_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:mossy_cobblestone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:mossy_cobblestone_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:smooth_stone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:calcite_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:calcite_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:permafrost_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:permafrost_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_myalite_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:myalite_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:myalite_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_shale_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:shale_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:shale_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_jasper_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:jasper_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:jasper_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_limestone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:limestone_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:limestone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_andesite_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:andesite_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:andesite_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_diorite_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:diorite_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:diorite_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_granite_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:granite_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:granite_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:mossy_stone_brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:stone_brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_calcite_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:dripstone_block_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:dripstone_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_dripstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cobbled_deepslate_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_deepslate_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:deepslate_brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:deepslate_tile_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:tuff_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_tuff_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:tuff_brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:dirt_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:mud_brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:sandstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:smooth_sandstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cut_sandstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:sandstone_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_sandstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:smooth_red_sandstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cut_red_sandstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_sandstone_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:soul_sandstone_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:soul_sandstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cut_soul_sandstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:smooth_soul_sandstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:prismarine_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:brown_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:black_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:gray_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:light_gray_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:white_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:thatch_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:quartz_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_gold_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:rusty_iron_plate_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:iron_plate_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_iron_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:duskbound_block_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:midori_block_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:purpur_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:end_stone_brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:blackstone_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_blackstone_brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_blackstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:blackstone_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_nether_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_nether_brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:nether_brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:netherrack_bricks_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:dark_prismarine_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:prismarine_brick_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:orange_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:yellow_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:lime_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:green_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:cyan_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:light_blue_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:purple_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:magenta_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:pink_shingles_vertical_slab"
+      },
+      {
+        "type": "item",
+        "id": "quark:smooth_quartz_vertical_slab"
+      }
+    ]
+  }
+}

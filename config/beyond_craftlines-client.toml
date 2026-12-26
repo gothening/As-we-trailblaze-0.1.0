@@ -1,0 +1,21 @@
+[binding]
+	#Show the black-and-blue Beyond Dimensions frame around machines bound to a Craftlines network.
+	showBoundMachineFrames = true
+	#Maximum distance in blocks for bound-machine frames. Nearby bindings are indexed by chunk.
+	# Default: 96
+	# Range: 16 ~ 512
+	boundMachineFrameRenderDistance = 96
+	#Show the bound target item's 8x8 dynamic material on Craftline Provisioner side faces.
+	showProvisionerTargetMaterial = true
+
+[planning]
+	#Maximum recipes processed per client tick in each of the two recipe indexing stages.
+	# Default: 256
+	# Range: 16 ~ 65536
+	recipeIndexMaxPerTick = 256
+	#Show only the occurrence closest to the root for an identical component-aware resource in the recipe tree; later occurrences become clickable jump references.
+	collapseDuplicateTreeResources = true
+
+[jei]
+	#Show the Craftlines order button in JEI from every screen. When disabled, it is only available while a Beyond Dimensions network menu is open.
+	showOrderButtonEverywhere = true

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_e43l22",
+  "name": {
+    "translate": "collapsible_groups.group.group_e43l22",
+    "fallback": "流体储罐"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_fluid_tank"
+      }
+    ]
+  }
+}

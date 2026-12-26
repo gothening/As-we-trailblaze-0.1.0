@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:splashing",
+ "ingredients": [
+  {
+   "tag": "c:dusts/nickel"
+  }
+ ],
+ "results": [
+  {
+   "id": "oritech:nickel_nugget",
+   "count": 9
+  },
+  {
+   "chance": 0.25,
+   "id": "minecraft:flint"
+  }
+ ]
+}

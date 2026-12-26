@@ -1,0 +1,20 @@
+#义乌风情 0.1.0 — 交易数量与订单奖励
+[yiwu]
+	#货郎一次拿出的交易条数上限（数据包里有多少条，实际会取较小值）
+	# Default: 18
+	# Range: 4 ~ 20
+	maxTradeOffers = 18
+	#每条交易的默认库存次数
+	# Default: 12
+	# Range: 1 ~ 64
+	tradeMaxUses = 12
+	#村民线上订单奖励数量倍数（1=数据包原值）
+	# Default: 1
+	# Range: 1 ~ 8
+	orderRewardMultiplier = 1
+	#完成一单村民线上订单给的经验
+	# Default: 4
+	# Range: 0 ~ 40
+	orderXpReward = 4
+	#货郎走路时是否偶尔吆喝
+	playPeddlerCalls = true

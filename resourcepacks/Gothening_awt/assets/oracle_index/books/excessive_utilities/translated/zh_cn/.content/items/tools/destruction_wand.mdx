@@ -1,0 +1,19 @@
+---
+title: 毁灭之杖
+id: excessive_utilities:destruction_wand
+related_items: excessive_utilities:destruction_wand
+type: item
+---
+**毁灭之杖**在任一手中持有时，能让你一次破坏多个方块。它会用你主手的物品来破坏，所以最好放在副手，主手持一把真正的工具。
+
+它只会破坏与你注视方块同类型的方块。除非你在潜行，否则它只会沿你注视的同一面搜索。
+
+手持毁灭之杖时，它会渲染所有即将被破坏的其他方块的线框。
+
+它一次最多能破坏 9 个方块，取决于离你注视方块最近的方块。
+
+## 配置
+
+最大破坏方块数通过物品的 `excessive_utilities:amount_blocks` 数据组件设置，而非配置选项。
+
+例如，`/give @s excessive_utilities:destruction_wand[excessive_utilities:amount_blocks=9999]` 会给你一把一次能破坏最多 9999 个方块的毁灭之杖。

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "group_jf851f",
+  "name": {
+    "translate": "collapsible_groups.group.group_jf851f",
+    "fallback": "锻造模板"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:netherite_upgrade_smithing_template"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:allthemodium_upgrade_smithing_template"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:vibranium_upgrade_smithing_template"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:unobtainium_upgrade_smithing_template"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:material_swap_smithing_template"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:eternal_upgrade_smithing_template"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:frost_upgrade_smithing_template"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:flame_upgrade_smithing_template"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_and_white_porcelain_upgrade_smithing_template"
+      }
+    ]
+  }
+}

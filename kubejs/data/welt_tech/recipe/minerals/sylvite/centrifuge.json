@@ -1,0 +1,15 @@
+{
+  "type": "oritech:centrifuge",
+  "ingredients": [
+    {
+      "item": "elementarium:raw_sylvite"
+    }
+  ],
+  "results": [
+    {
+      "id": "chemlib:potassium_chloride",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "id": "group_rloo",
+  "name": {
+    "translate": "collapsible_groups.group.group_rloo",
+    "fallback": "鸡肉"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenblood"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenhead"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenneck"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenpiecepiece"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenbreast"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenpiece"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenwing"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenwingtip"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenfeet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenlegwithleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenlean"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenfork"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenass"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenheart"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickenliver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawchickengizzard"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:chickenwithoutfeather"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:chickenwithoutblood"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawhalfofchickenleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickendiced"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenpiecepiece"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenhead"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenneck"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenwing"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenwingtip"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenfeet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenlegwithleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenpiece"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenfork"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenass"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenheart"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenliver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:roastchickenfork"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickengizzard"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenbreast"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedchickenlean"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedhalfofchcikenleg"
+      }
+    ]
+  }
+}

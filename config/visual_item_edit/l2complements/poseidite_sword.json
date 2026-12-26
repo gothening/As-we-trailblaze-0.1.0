@@ -1,0 +1,23 @@
+{
+  "max_damage": 1500,
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "slot": "mainhand",
+      "amount": 11.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "slot": "mainhand",
+      "amount": -2.4,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.water_movement_efficiency",
+      "slot": "mainhand",
+      "amount": 10.0,
+      "operation": "add_value"
+    }
+  ]
+}

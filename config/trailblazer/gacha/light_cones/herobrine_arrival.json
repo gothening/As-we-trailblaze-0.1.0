@@ -1,0 +1,11 @@
+{
+  "name": "传说中的敌人",
+  "stars": 5,
+  "base": 0.1,
+  "step": 0.05,
+  "effect": "flight",
+  "params": {
+    "flight_damage": 0.3,
+    "crit_multiplier": 2.0
+  }
+}

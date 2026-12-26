@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": "jungle",
+  "entity_types": "chicken_roost:c_junglewood"
+}

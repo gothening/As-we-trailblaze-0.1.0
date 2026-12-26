@@ -1,0 +1,15 @@
+{
+  "type": "mekanismelements:adsorption",
+  "fluid_input": {
+    "amount": 10,
+    "fluid": "mekanism:brine"
+  },
+  "item_input": {
+    "count": 1,
+    "item": "mekanismelements:high_performance_adsorbent"
+  },
+  "output": {
+    "amount": 1,
+    "id": "mekanism:lithium"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_colored_glass_panes_copy",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_colored_glass_panes_copy",
+    "fallback": "装饰玻璃板"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:yellow_stained_glass_pane",
+    "minecraft:purple_stained_glass_pane"
+  ],
+  "filter": {
+    "any": [
+      {
+        "all": [
+          {
+            "type": "item",
+            "tag": "c:glass_panes"
+          },
+          {
+            "type": "item",
+            "tag": "c:dyed"
+          },
+          {
+            "type": "item",
+            "namespace": "minecraft"
+          }
+        ]
+      },
+      {
+        "type": "item",
+        "id": "create:tiled_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "create:framed_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "create:horizontal_framed_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "create:vertical_framed_glass_pane"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:azure_froglass_pane"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:verdant_froglass_pane"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:crimson_froglass_pane"
+      },
+      {
+        "type": "item",
+        "id": "quark:framed_glass_pane"
+      }
+    ]
+  }
+}

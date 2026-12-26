@@ -1,0 +1,22 @@
+{
+  "parent": "awt:eager_for_battle/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:wither_rose"
+    },
+    "title": {
+      "text": "虚无之隙"
+    },
+    "description": {
+      "text": "打上debuff"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "nihility": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

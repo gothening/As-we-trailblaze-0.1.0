@@ -1,0 +1,31 @@
+{
+  "resource": "tomato",
+  "canonical": "flavor_immersed_daily:tomato",
+  "aliases": [
+    "kaleidoscope_cookery:tomato"
+  ],
+  "seeds": {
+    "kaleidoscope_cookery:tomato_seed": {
+      "crop": "kaleidoscope_cookery:tomato_crop"
+    },
+    "flavor_immersed_daily:tomatoseed": {
+      "crop": "flavor_immersed_daily:tomatoblock",
+      "canonical_seed": true
+    }
+  },
+  "tags": [
+    "c:crops/tomato",
+    "c:foods/tomato",
+    "c:vegetables/tomato",
+    "c:seeds/tomato"
+  ],
+  "display": {
+    "hide_aliases_from_jei": true,
+    "hide_aliases_from_creative": true
+  },
+  "runtime_conversion": {
+    "item_entity": true,
+    "inventory": true
+  },
+  "notes": "flavor_immersed_daily is canonical: highest direct recipe usage, mature crop/tag integration, and the central food ecosystem."
+}

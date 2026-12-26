@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_beds_copy",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_beds_copy",
+    "fallback": "染色床"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:yellow_bed",
+    "minecraft:purple_bed"
+  ],
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "tag": "minecraft:beds"
+      },
+      {
+        "type": "item",
+        "namespace": "minecraft"
+      }
+    ]
+  }
+}

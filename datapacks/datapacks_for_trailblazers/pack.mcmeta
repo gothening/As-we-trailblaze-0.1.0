@@ -1,0 +1,38 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "As We Trailblaze 自制数据包合集：worldgen structure_set 覆写 / 禁用模组成就 / l2complements 附魔限制 / 禁用 Boom Blossoms / 禁用发光地衣 / 禁用 Spawn 苍蝇 / TheTitansNeo 矿石与泰坦刷怪限制"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "ad_astra",
+        "path": "advancement/.*"
+      },
+      {
+        "namespace": "create_connected",
+        "path": "advancement/.*"
+      },
+      {
+        "namespace": "excessive_utilities",
+        "path": "advancement/.*"
+      },
+      {
+        "namespace": "thetitansneo",
+        "path": "advancement/.*"
+      },
+      {
+        "namespace": "lootr",
+        "path": "advancement/.*"
+      },
+      {
+        "namespace": "avaritia",
+        "path": "advancement/.*"
+      },
+      {
+        "namespace": "projecte",
+        "path": "advancement/.*"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:red_bed"
+    },
+    "title": {
+      "text": "匹诺康尼之梦"
+    },
+    "description": {
+      "text": "在音乐里入睡"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "dream": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

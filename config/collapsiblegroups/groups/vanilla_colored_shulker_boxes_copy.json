@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_colored_shulker_boxes_copy",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_colored_shulker_boxes_copy",
+    "fallback": "染色潜影盒"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:yellow_shulker_box",
+    "minecraft:purple_shulker_box"
+  ],
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "tag": "c:shulker_boxes"
+      },
+      {
+        "type": "item",
+        "tag": "c:dyed"
+      },
+      {
+        "type": "item",
+        "namespace": "minecraft"
+      }
+    ]
+  }
+}

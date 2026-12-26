@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "id": "group_ff7j",
+  "name": {
+    "translate": "collapsible_groups.group.group_ff7j",
+    "fallback": "地毯"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "aoa3:lunar_carpet"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:iro_carpet"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:gardencian_carpet"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:borean_carpet"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baron_carpet"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_carved_carpet"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:red_carved_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_blossom_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:yellow_blossom_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:orange_blossom_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:lavender_blossom_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_blossom_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:flowering_azalea_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:cherry_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:mangrove_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:dark_oak_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:acacia_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:jungle_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:birch_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:spruce_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "quark:oak_leaf_carpet"
+      },
+      {
+        "type": "item",
+        "id": "alexsmobs:bison_carpet"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:coronation_carpet"
+      }
+    ]
+  }
+}

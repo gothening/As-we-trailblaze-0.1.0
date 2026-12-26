@@ -1,0 +1,17 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "#c:is_nether",
+  "features": [
+    "minecraft:ore_quartz_nether",
+    "minecraft:ore_quartz_deltas",
+    "ultramarine:nether_cobalt_ore_placed",
+    "draconicevolution:nether_draconium_ore",
+    "thetitansneo:nether_coal_ore",
+    "thetitansneo:nether_diamond_ore",
+    "thetitansneo:nether_stone_ore"
+  ],
+  "steps": [
+    "underground_ores",
+    "underground_decoration"
+  ]
+}

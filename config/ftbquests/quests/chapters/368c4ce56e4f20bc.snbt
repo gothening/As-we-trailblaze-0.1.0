@@ -1,0 +1,264 @@
+{
+	autofocus_id: "07443A3474907A5A"
+	default_hide_dependency_lines: false
+	default_quest_shape: "none"
+	filename: "368c4ce56e4f20bc"
+	group: ""
+	icon: {
+		id: "ftbquests:book"
+	}
+	id: "368C4CE56E4F20BC"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:stellar_jade"
+			}
+			id: "07443A3474907A5A"
+			rewards: [
+				{
+					auto: "enabled"
+					exclude_from_claim_all: true
+					icon: {
+						components: {
+							"ftbquests:icon": "ftbteams:textures/accept.png"
+						}
+						id: "ftbquests:custom_icon"
+					}
+					id: "107BB0CF20BD6E88"
+					table_id: 511758800198425150L
+					type: "all_table"
+				}
+				{
+					id: "2F650C94CC4787EF"
+					item: {
+						count: 1
+						id: "trailblazer:express_special_blend_rustic_infusion"
+					}
+					type: "item"
+				}
+			]
+			shape: "none"
+			size: 4.0d
+			tasks: [{
+				id: "776EB75E5DFF9AFC"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["07443A3474907A5A"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"!ftbquests:icon": { }
+					"ftbquests:entity_face": "minecraft:armor_stand"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4B029A2373BB8A55"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7394655BA26A1B22"
+				table_id: 706484464498758894L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "50D0E766708B8083"
+				type: "checkmark"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07443A3474907A5A"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "resourcefulconfig:textures/gui/sprites/clipboard.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2413E32ABE8CE689"
+			rewards: [
+				{
+					auto: "enabled"
+					command: "/scoreboard objectives add death deathCount"
+					id: "2C345F8E6E463C67"
+					type: "command"
+				}
+				{
+					auto: "enabled"
+					command: "/scoreboard objectives setdisplay sidebar death"
+					id: "7F2D01A36F433BD8"
+					type: "command"
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:story/root"
+					criterion: ""
+					id: "39CD48F69623703D"
+					type: "advancement"
+				}
+				{
+					id: "64EC933221DE2542"
+					type: "checkmark"
+				}
+			]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "ftblibrary:textures/faces/minecraft/phantom.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1763F5AB4D647A7D"
+			rewards: [{
+				command: "/gamerule doInsomnia false"
+				icon: {
+					components: {
+						"ftbquests:icon": "better_beacons:textures/mob_effect/phantom_bane.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "4EB69189DFF04046"
+				type: "command"
+			}]
+			tasks: [{
+				id: "042597B561F3F7FB"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/gui/sprites/container/creative_inventory/tab_bottom_selected_1.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "53126FABD2445FDA"
+			tasks: [{
+				ftbquestsentityvis_icon: {
+					enabled: 0b
+					entity: "minecraft:pig"
+					idle_mode: "USE_GLOBAL"
+					offset_x: 0.0f
+					offset_y: 0.0f
+					rotation: 0.0f
+					silhouette_mode: "NONE"
+					size: 1.0f
+					spin_mode: "USE_GLOBAL"
+					use_as_quest_icon: 0b
+					walk_mode: "USE_GLOBAL"
+				}
+				icon: {
+					components: {
+						"ftbquests:icon": "resourcefulconfig:cross"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "76837F3FCD1F94DB"
+				type: "custom"
+			}]
+			x: -7.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ftbquests:book"
+			}
+			id: "2397677C570579A2"
+			rewards: [{
+				count: 4
+				id: "7717747E621C7778"
+				item: {
+					count: 1
+					id: "ftbquests:screen_1"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "46CF43030785A08B"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/gui/sprites/toast/movement_keys.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2D90808CB71A7044"
+			tasks: [{
+				id: "7C6D01AAC0ED8525"
+				type: "checkmark"
+			}]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:block/furnace_front"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "34F1BC8478F12914"
+			tasks: [{
+				id: "16AF6640A6D14585"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			can_repeat: true
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "ftblibrary:icons/player_gray"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5BA541DB8FCC93A9"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				command: "/kill @p"
+				icon: {
+					components: {
+						"ftbquests:icon": "ftbchunks:textures/waypoint_death.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "7E920EA2F64ACD2A"
+				type: "command"
+			}]
+			tasks: [{
+				id: "37082B3B0F62509F"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+	]
+}

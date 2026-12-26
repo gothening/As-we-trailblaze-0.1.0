@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "minecraft:villager",
+          "nbt": "{VillagerData:{profession:\"minecraft:toolsmith\"}}"
+        },
+        "item": {
+          "items": "oritech:hand_drill",
+          "count": 1
+        }
+      }
+    }
+  }
+}

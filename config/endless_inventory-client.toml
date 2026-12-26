@@ -1,0 +1,149 @@
+#Enable endinv's screen to attach by other menus.
+DoAttach = false
+#Enable screen debug mode.
+ScreenDebug = false
+#Enable auto pick mode.
+AutoPick = false
+#Show terminal transfer controls.
+BatchControls = true
+#Show and edit personal batch locks.
+LockControls = true
+#Use the dark terminal when Trailblazer is loaded.
+StarTheme = false
+
+[specifiedMenuAttachability]
+	#
+	#The list holds menu attachability configs
+	#The format is "namespace:id:"
+	#Such as "endless_inventory:endinv_menu:false" (Meanwhile endinv_menu will never be attached)
+	#Use "inventory:true(false)" for inventory menu.
+	container2attachable = []
+
+[AttachedMenuOptions]
+	#The attached screen (endinv beside main menu) options
+	#
+	#The basic layout of attached screen.
+	#Allowed Values: LEFT, RIGHT, MERGE_JEI, FULL_CUSTOMIZE
+	BasicLayout = "LEFT"
+	#The left position of attached screen.
+	# Default: 20
+	# Range: > -2147483648
+	LeftPos = 20
+	#The top position of attached screen.
+	# Default: 20
+	# Range: > -2147483648
+	TopPos = 20
+	#The pages will not have a tab in the page switch bar to be switched to
+	HidePages = []
+	#Controls the texture of Screen's widgets. Values:
+	#FROM_RESOURCE: The menu will be rigged up with Minecraft's other gui textures
+	#TRANSPARENT: A simple transparent view.
+	#DEDICATED_LOCATION: Can customize the texture of menu, mod's assets has shown the file path.
+	#Allowed Values: FROM_RESOURCE, TRANSPARENT, DEDICATED_LOCATION
+	TextureMode = "TRANSPARENT"
+	#The rectangle of page and is active when TextureMode is Transparent
+	#Takes 4 integers in index 0,1,2,3
+	#corresponding to x,y,width,height of rectangle
+	PageRectangleParam = [0, 0, 178, 299]
+	#The search box parameters
+	#Takes 4 integers in index 0,1,2,3
+	#corresponding to x,y,width,height of rectangle
+	SearchBoxParam = [0, 299, 178, 20]
+	#The sort box parameters
+	#Takes 4 integers in index 0,1,2,3
+	#corresponding to x,y,width,height of rectangle
+	SortBoxParam = [6, 5, 77, 12]
+	#The reverse sort button parameters
+	#Takes 4 integers in index 0,1,2,3
+	#corresponding to x,y,width,height of rectangle
+	ReverseSortButtonParam = [85, 5, 12, 12]
+	#The config button parameters
+	#Takes 4 integers in index 0,1,2,3
+	#corresponding to x,y,width,height of rectangle
+	ConfigButtonParam = [-20, -20, 20, 20]
+
+	[AttachedMenuOptions.PageBasicLayout]
+		#The basic layout of page.
+		#
+		#The default rows of page, if auto suit rows, it's the max row count.
+		# Default: 15
+		# Range: 0 ~ 255
+		rows = 15
+		#The default columns of page, if auto suit columns, it's the max column count.
+		# Default: 9
+		# Range: 0 ~ 255
+		columns = 9
+		#Auto suit row count based on the GuiSize in case the page exceeded the gui screen.
+		auto_rows = true
+		#Auto suit column count based on the GuiSize in case the page covered the menu or exceeded the gui screen.
+		auto_columns = true
+
+	[AttachedMenuOptions.PageSwitchBar]
+		#PageSwitchBar Options
+		#
+		#Maximum number of page tabs shown (-1 for auto)
+		# Default: 255
+		# Range: > -1
+		maxBars = 255
+		#Page tab button parameters
+		#Takes 4 integers in index 0,1,2,3
+		#corresponding to x,y,width,height of rectangle
+		tabParam = [-32, 0, 32, 28]
+		#True for vertical layout, false for horizontal layout
+		direction = true
+		#Decrease button parameters
+		#Takes 4 integers in index 0,1,2,3
+		#corresponding to x,y,width,height of rectangle
+		buttonDec = [-20, -20, 20, 14]
+		#Increase button parameters
+		#Takes 4 integers in index 0,1,2,3
+		#corresponding to x,y,width,height of rectangle
+		buttonInc = [-20, -20, 20, 14]
+
+[EIMOptions]
+	#The endinv's main screen options
+	#
+	#The default rows of page, if auto suit rows, it's the max row count.
+	# Default: 9
+	# Range: 0 ~ 255
+	rows = 12
+	#The pages will not have a tab in the page switch bar to be switched to
+	HidePages = []
+	#The search box parameters
+	#Takes 4 integers in index 0,1,2,3
+	#corresponding to x,y,width,height of rectangle
+	SearchBoxParam = [89, 5, 80, 12]
+	#The sort box parameters
+	#Takes 4 integers in index 0,1,2,3
+	#corresponding to x,y,width,height of rectangle
+	SortBoxParam = [8, 5, 60, 12]
+	#The reverse sort button parameters
+	#Takes 4 integers in index 0,1,2,3
+	#corresponding to x,y,width,height of rectangle
+	ReverseSortButtonParam = [70, 5, 12, 12]
+	#The config button parameters
+	#Takes 4 integers in index 0,1,2,3
+	#corresponding to x,y,width,height of rectangle
+	ConfigButtonParam = [0, -20, 18, 18]
+
+	[EIMOptions.PageSwitchBar]
+		#PageSwitchBar Options
+		#
+		#Maximum number of page tabs shown (-1 for auto)
+		# Default: 255
+		# Range: > -1
+		maxBars = 255
+		#Page tab button parameters
+		#Takes 4 integers in index 0,1,2,3
+		#corresponding to x,y,width,height of rectangle
+		tabParam = [-32, 0, 32, 28]
+		#True for vertical layout, false for horizontal layout
+		direction = true
+		#Decrease button parameters
+		#Takes 4 integers in index 0,1,2,3
+		#corresponding to x,y,width,height of rectangle
+		buttonDec = [-20, -20, 20, 14]
+		#Increase button parameters
+		#Takes 4 integers in index 0,1,2,3
+		#corresponding to x,y,width,height of rectangle
+		buttonInc = [-20, -20, 20, 14]

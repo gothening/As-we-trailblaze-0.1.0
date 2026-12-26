@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "group_d2cat",
+  "name": {
+    "translate": "collapsible_groups.group.group_d2cat",
+    "fallback": "吸附网"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanismelements:high_performance_adsorbent"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:high_performance_adsorbent_beryllium"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:high_performance_adsorbent_copper"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:high_performance_adsorbent_gold"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:high_performance_adsorbent_iron"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:high_performance_adsorbent_lead"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:high_performance_adsorbent_uranium"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:high_performance_adsorbent_tin"
+      },
+      {
+        "type": "item",
+        "id": "mekanismelements:high_performance_adsorbent_osmium"
+      }
+    ]
+  }
+}

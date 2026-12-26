@@ -1,0 +1,437 @@
+{
+  "schema_version": 1,
+  "id": "group_if3a",
+  "name": {
+    "translate": "collapsible_groups.group.group_if3a",
+    "fallback": "树苗"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_propagule"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_sapling"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:azalea"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:flowering_azalea"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_sapling"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_sapling"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_sapling"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:darkwood_sapling"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_sapling"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_sapling"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_sapling"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_sapling"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hollow_oak_sapling"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:rainbow_oak_sapling"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_sapling"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_sapling"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:demonic_sapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:apricotsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cherrysapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greenplumsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:hawthornsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:loquatleavesapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pomegranatesapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:carambolasapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:duriansapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lemonsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lycheesapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangosapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pawpawsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:tangerinesapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orangesapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:applesapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:honeypeachsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:nectarinesapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pearsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetmelonsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pistachionutsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:reddatesapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:walnutsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:winterjujubesapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:kiwifruitsleavesapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangosteensapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mulberrysapling"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_sapling"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_blossom_sapling"
+      },
+      {
+        "type": "item",
+        "id": "quark:lavender_blossom_sapling"
+      },
+      {
+        "type": "item",
+        "id": "quark:orange_blossom_sapling"
+      },
+      {
+        "type": "item",
+        "id": "quark:yellow_blossom_sapling"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_blossom_sapling"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_sapling"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:apple_tree_sapling"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:olive_tree_sapling"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:pistachio_tree_sapling"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:achony_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bloodtwister_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blue_celevus_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:green_celevus_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:purple_celevus_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:red_celevus_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_celevus_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:churry_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dawnwood_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:eyebush_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:eye_hanger_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blue_haven_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:pink_haven_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:purple_haven_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:red_haven_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:turquoise_haven_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_haven_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irodust_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irogold_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunicia_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunosso_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shadow_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bright_shyre_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyre_sapling"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_sapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:coconutsapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cinnamon_sapling"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_sapling"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:plumsapling"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:the_another_world_sapling"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:ambrosial_arbor_sapling"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:chenyu_adeptea_seedling"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_grilling:pepper_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:autumnal_oak_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:yellow_birch_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:red_maple_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_sapling"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pale_cherry_sapling"
+      }
+    ]
+  }
+}

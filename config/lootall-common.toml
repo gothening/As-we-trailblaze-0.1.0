@@ -1,0 +1,55 @@
+#Radius in blocks to search for loot containers
+# Default: 20
+# Range: 1 ~ 5000
+range = 4
+#Loot nearby minecarts that have a loot table
+includeMinecarts = true
+#Show an action bar message after looting
+feedbackMessage = true
+#Play a pickup sound after looting
+playSound = true
+#Exclude blocked containers: skip chests that cannot be opened (A block on top)
+excludeBlockedContainers = false
+#Automatically loot nearby containers on a timer, without pressing the key
+autoLooting = false
+#How often auto looting runs, in seconds
+# Default: 20
+# Range: 1 ~ 3600
+autoLootingTimer = 20
+#Enable the loot transfer system.
+enableLootingTransfer = true
+#Maximum distance in blocks to a transfer target; 0 = unlimited. Only applies when the target is in the same dimension as the player.
+# Default: 0
+# Range: 0 ~ 100000
+maxLootTransferDistance = 0
+#Require the transfer target to be in the same dimension as the player
+transferRequireSameDimension = false
+#Require the transfer target's chunk to already be loaded. If false, the chunk is briefly loaded to receive items.
+transferRequireLoadedChunk = false
+
+#Filter which items get looted. Skipped items are left in the container.
+["Item Filters"]
+	#Items the skipList filter works from (see skipListMode).
+	#Formats: 'modid:item', '#modid:tag', '@modid'
+	skipList = []
+	#How the skipList is used:
+	#  BLACKLIST = loot everything EXCEPT what is listed.
+	#  WHITELIST = loot ONLY what is listed.
+	#An empty skipList disables this filter in either mode.
+	#Allowed Values: BLACKLIST, WHITELIST
+	skipListMode = "BLACKLIST"
+	#Skip all armor, tools, and weapons.
+	skipArmorAndTools = false
+	#Skip all items that only stack to 1.
+	skipNonStackable = false
+	#Skip armor, tools, and weapons UNLESS they are enchanted.
+	skipUnenchantedGear = false
+	#Rarity filter mode:
+	#  OFF  = no rarity filtering.
+	#  ONLY = loot ONLY the tiers listed in rarityList.
+	#  SKIP = loot everything EXCEPT the tiers listed in rarityList.
+	#Allowed Values: OFF, ONLY, SKIP
+	rarityFilterMode = "OFF"
+	#Rarity tiers for the filter. Vanilla: COMMON, UNCOMMON, RARE, EPIC.
+	#Note: enchanting an item raises its rarity in vanilla.
+	rarityList = []

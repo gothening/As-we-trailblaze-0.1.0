@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:goat_horn"
+    },
+    "title": {
+      "text": "你礼貌吗？"
+    },
+    "description": {
+      "text": "山羊有自己的想法"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "goat_ram": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

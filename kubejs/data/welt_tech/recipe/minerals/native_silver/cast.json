@@ -1,0 +1,18 @@
+{
+  "type": "oritech:foundry",
+  "ingredients": [
+    {
+      "item": "moremekanismprocessing:dust_silver"
+    },
+    {
+      "item": "moremekanismprocessing:dust_silver"
+    }
+  ],
+  "results": [
+    {
+      "id": "moremekanismprocessing:silver_ingot",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

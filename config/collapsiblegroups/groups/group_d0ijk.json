@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_d0ijk",
+  "name": {
+    "translate": "collapsible_groups.group.group_d0ijk",
+    "fallback": "合金炉"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "enderio_evolution:stellar_alloy_smelter"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:melodic_alloy_smelter"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:crystalline_alloy_smelter"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:vivid_alloy_smelter"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:basic_alloy_smelter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:alloy_smelter"
+      }
+    ]
+  }
+}

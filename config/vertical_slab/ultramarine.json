@@ -1,0 +1,206 @@
+{
+  "red_carved_architrave": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/red_carved_architrave",
+    "topModel": "ultramarine:block/red_carved_architrave_top",
+    "doubleModel": "ultramarine:block/red_carved_architravedouble"
+  },
+  "gilded_dark_oak_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/gilded_dark_oak_slab",
+    "topModel": "ultramarine:block/gilded_dark_oak_slab_top",
+    "doubleModel": "ultramarine:block/gilded_dark_oak"
+  },
+  "weathered_red_stone_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/weathered_red_stone_tile_slab",
+    "topModel": "ultramarine:block/weathered_red_stone_tile_slab_top",
+    "doubleModel": "ultramarine:block/weathered_red_stone_tile"
+  },
+  "cyan_carved_wooden_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/cyan_carved_wooden_slab",
+    "topModel": "ultramarine:block/cyan_carved_wooden_slab_top",
+    "doubleModel": "ultramarine:block/cyan_carved_wood"
+  },
+  "red_and_cyan_carved_architrave_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/red_and_cyan_carved_architrave_slab",
+    "topModel": "ultramarine:block/red_and_cyan_carved_architrave_slab_top",
+    "doubleModel": "ultramarine:block/red_and_cyan_carved_architrave_slabdouble"
+  },
+  "yellow_roof_ridge_upper_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/yellow_roof_ridge_upper_slab",
+    "topModel": "ultramarine:block/yellow_roof_ridge_upper_slab_top",
+    "doubleModel": "ultramarine:block/yellow_roof_ridge_upper_slabdouble"
+  },
+  "black_roof_ridge_upper_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/black_roof_ridge_upper_slab",
+    "topModel": "ultramarine:block/black_roof_ridge_upper_slab_top",
+    "doubleModel": "ultramarine:block/black_roof_ridge_upper_slabdouble"
+  },
+  "variegated_rock_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/variegated_rock_slab",
+    "topModel": "ultramarine:block/variegated_rock_slab_top",
+    "doubleModel": "ultramarine:block/variegated_rocks"
+  },
+  "white_and_red_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/white_and_red_slab",
+    "topModel": "ultramarine:block/white_and_red_slab_top",
+    "doubleModel": "ultramarine:block/white_and_red_slabdouble"
+  },
+  "green_weathered_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/green_weathered_brick_slab",
+    "topModel": "ultramarine:block/green_weathered_brick_slab_top",
+    "doubleModel": "ultramarine:block/green_weathered_bricks"
+  },
+  "white_and_pink_mixed_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/white_and_pink_mixed_brick_slab",
+    "topModel": "ultramarine:block/white_and_pink_mixed_brick_slab_top",
+    "doubleModel": "ultramarine:block/white_and_pink_mixed_bricks"
+  },
+  "black_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/black_brick_slab",
+    "topModel": "ultramarine:block/black_brick_slab_top",
+    "doubleModel": "ultramarine:block/black_bricks"
+  },
+  "green_carved_wooden_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/green_carved_wooden_slab",
+    "topModel": "ultramarine:block/green_carved_wooden_slab_top",
+    "doubleModel": "ultramarine:block/green_carved_wood"
+  },
+  "green_glazed_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/green_glazed_tile_slab",
+    "topModel": "ultramarine:block/green_glazed_tile_slab_top",
+    "doubleModel": "ultramarine:block/green_glazed_tiles"
+  },
+  "cyan_floor_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/cyan_floor_tile_slab",
+    "topModel": "ultramarine:block/cyan_floor_tile_slab_top",
+    "doubleModel": "ultramarine:block/cyan_floor_tile"
+  },
+  "black_main_roof_ridge_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  },
+  "empty_tuanhua_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/empty_tuanhua_slab",
+    "topModel": "ultramarine:block/empty_tuanhua_slab_top",
+    "doubleModel": "ultramarine:block/empty_tuanhua_slabdouble"
+  },
+  "rosewood_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/rosewood_slab",
+    "topModel": "ultramarine:block/rosewood_slab_top",
+    "doubleModel": "ultramarine:block/rosewood_planks"
+  },
+  "blue_carved_wooden_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/blue_carved_wooden_slab",
+    "topModel": "ultramarine:block/blue_carved_wooden_slab_top",
+    "doubleModel": "ultramarine:block/blue_carved_wood"
+  },
+  "bamboo_mat_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/bamboo_mat_slab",
+    "topModel": "ultramarine:block/bamboo_mat_slab_top",
+    "doubleModel": "ultramarine:block/bamboo_mat"
+  },
+  "pale_yellow_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/pale_yellow_stone_slab",
+    "topModel": "ultramarine:block/pale_yellow_stone_slab_top",
+    "doubleModel": "ultramarine:block/pale_yellow_stone"
+  },
+  "full_tuanhua_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/full_tuanhua_slab",
+    "topModel": "ultramarine:block/full_tuanhua_slab_top",
+    "doubleModel": "ultramarine:block/full_tuanhua_slabdouble"
+  },
+  "weathered_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/weathered_stone_slab",
+    "topModel": "ultramarine:block/weathered_stone_slab_top",
+    "doubleModel": "ultramarine:block/weathered_stone"
+  },
+  "brownish_red_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/brownish_red_stone_brick_slab",
+    "topModel": "ultramarine:block/brownish_red_stone_brick_slab_top",
+    "doubleModel": "ultramarine:block/brownish_red_stone_bricks"
+  },
+  "cyan_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/cyan_brick_slab",
+    "topModel": "ultramarine:block/cyan_brick_slab_top",
+    "doubleModel": "ultramarine:block/cyan_bricks"
+  },
+  "red_and_blue_carved_architrave_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/red_and_blue_carved_architrave_slab",
+    "topModel": "ultramarine:block/red_and_blue_carved_architrave_slab_top",
+    "doubleModel": "ultramarine:block/red_and_blue_carved_architrave_slabdouble"
+  },
+  "yellow_main_roof_ridge_slab": {
+    "hasModels": false,
+    "bottomModel": "",
+    "topModel": "",
+    "doubleModel": ""
+  },
+  "light_cyan_floor_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/light_cyan_floor_tile_slab",
+    "topModel": "ultramarine:block/light_cyan_floor_tile_slab_top",
+    "doubleModel": "ultramarine:block/light_cyan_floor_tile"
+  },
+  "dark_cyan_floor_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/dark_cyan_floor_tile_slab",
+    "topModel": "ultramarine:block/dark_cyan_floor_tile_slab_top",
+    "doubleModel": "ultramarine:block/dark_cyan_floor_tile"
+  },
+  "red_floor_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/red_floor_tile_slab",
+    "topModel": "ultramarine:block/red_floor_tile_slab_top",
+    "doubleModel": "ultramarine:block/red_floor_tile"
+  },
+  "red_and_cyan_tuanhua_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/red_and_cyan_tuanhua_slab",
+    "topModel": "ultramarine:block/red_and_cyan_tuanhua_slab_top",
+    "doubleModel": "ultramarine:block/red_and_cyan_tuanhua_slabdouble"
+  },
+  "red_carved_wooden_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/red_carved_wooden_slab",
+    "topModel": "ultramarine:block/red_carved_wooden_slab_top",
+    "doubleModel": "ultramarine:block/red_carved_wood"
+  },
+  "blue_and_black_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/blue_and_black_tile_slab",
+    "topModel": "ultramarine:block/blue_and_black_tile_slab_top",
+    "doubleModel": "ultramarine:block/blue_and_black_tile"
+  },
+  "polished_weathered_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ultramarine:block/polished_weathered_stone_slab",
+    "topModel": "ultramarine:block/polished_weathered_stone_slab_top",
+    "doubleModel": "ultramarine:block/polished_weathered_stone"
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "id": "group_gie9w",
+  "name": {
+    "translate": "collapsible_groups.group.group_gie9w",
+    "fallback": "活板门"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:iron_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "create:train_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "create:framed_glass_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_trap_door"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:demonic_trap_door"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:soul_trap_door"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:gold_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:steel_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:aeronos_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:strophar_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_trapdoor_bottom"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:netherite_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:crude_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "spawn:date_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_trapdoor"
+      }
+    ]
+  }
+}

@@ -1,0 +1,749 @@
+{
+  "schema_version": 1,
+  "id": "group_npy",
+  "name": {
+    "translate": "collapsible_groups.group.group_npy",
+    "fallback": "砖"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cracked_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mossy_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cracked_deepslate_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:tuff_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_tuff_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mud_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:prismarine_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:nether_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cracked_nether_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_nether_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:red_nether_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_blackstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cracked_polished_blackstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:end_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:quartz_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:infested_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:infested_mossy_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:infested_cracked_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:infested_chiseled_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ae2:quartz_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_granite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_granite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_diorite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_diorite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_andesite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_andesite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_calcite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_calcite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_dripstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_dripstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_deepslate_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_deepslate_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_tuff_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_tuff_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_asurine_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_asurine_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_crimsite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_crimsite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_limestone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_limestone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_ochrum_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_ochrum_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_scoria_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_scoria_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_scorchia_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_scorchia_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:cut_veridium_bricks"
+      },
+      {
+        "type": "item",
+        "id": "create:small_veridium_bricks"
+      },
+      {
+        "type": "item",
+        "id": "prefab:block_quartz_crete_bricks"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:spiral_bricks"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_chiseled_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_cracked_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veradite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:mirestone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:kurodite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_bricks"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_bricks"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:edged_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:glass_bricks"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:gravel_bricks"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_yellow"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_stone_bricks_black"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_white"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_orange"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_magenta"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_yellow"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_lime"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_pink"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_light_gray"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_cyan"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_purple"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_blue"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_brown"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_green"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_red"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:colored_bricks_black"
+      },
+      {
+        "type": "item",
+        "id": "quark:cobblestone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:mossy_cobblestone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:chiseled_granite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:granite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:chiseled_diorite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:diorite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:chiseled_andesite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:andesite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:chiseled_limestone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:limestone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:chiseled_jasper_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:jasper_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:chiseled_shale_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:shale_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:chiseled_myalite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:myalite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:permafrost_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:chiseled_calcite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:calcite_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:chiseled_dripstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:dripstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:dirt_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:carved_mud_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:sandstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_sandstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:soul_sandstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:netherrack_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_nether_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:blackstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_iron_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_gold_bricks"
+      },
+      {
+        "type": "item",
+        "id": "quark:raw_copper_bricks"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:gravel_bricks"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:ash_bricks"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:lapis_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:cyan_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:black_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:brownish_red_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:white_and_pink_mixed_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:green_weathered_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:moon_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:cracked_moon_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_moon_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mars_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:cracked_mars_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_mars_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_sandstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:cracked_venus_sandstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:cracked_venus_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_venus_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mercury_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:cracked_mercury_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_mercury_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacio_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:cracked_glacio_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_glacio_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:permafrost_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:cracked_permafrost_bricks"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:chiseled_permafrost_bricks"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_grime_bricks"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:gloomslate_bricks"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:enriched_gloomslate_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:precasian_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:cracked_precasian_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:chiseled_precasian_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baron_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:cracked_baron_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:chiseled_baron_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hellstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:cracked_hellstone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creeponia_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:crystevia_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dark_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:gardencia_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:greckon_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:haunted_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:iro_dotted_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:iro_striped_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lelyetian_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunar_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:rosidian_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:chiseled_runic_stone_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:white_shyre_bricks"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_shyre_bricks"
+      }
+    ]
+  }
+}

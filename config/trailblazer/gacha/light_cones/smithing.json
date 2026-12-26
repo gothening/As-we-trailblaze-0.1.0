@@ -1,0 +1,10 @@
+{
+  "name": "锻造",
+  "stars": 3,
+  "base": 0.04,
+  "step": 0.02,
+  "effect": "smithing_luck",
+  "params": {
+    "template_refund_chance": 0.1
+  }
+}

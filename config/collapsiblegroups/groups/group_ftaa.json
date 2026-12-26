@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "id": "group_ftaa",
+  "name": {
+    "translate": "collapsible_groups.group.group_ftaa",
+    "fallback": "奇物"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "primogemcraft:true_galaxy_lotto"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:shining_trapezohedron_die"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fictional_three_eight_die"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:casket_of_inaccuracy"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:gold_coin_of_discord"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:split_split_crack_crack_coin_coin"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:splintered_galactic_mega_coin"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fictional_gold_coin"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:silver_coin_of_discord"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:casket_of_myriad_impermanence"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:entropic_die"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:void_candle_die"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:omniscient_capsule"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:flame_of_omniscience"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:omniscient_cheese"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:enigmata_magnet_bag"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:punklorde_mentality"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:whimsical_fancies_machinery_crew"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:absolute_failure_prescription_zero"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:absolute_failure_prescription_one"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:absolute_failure_prescription_two"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:cosmic_big_lotto"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:interastral_big_lotto"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:quantum_big_lotto"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:typical_genius_society_gossip"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:thalan_toxi_flame"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:magnetic_fruit"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:thalan_toxi_fruit"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:scented_dried_fruit"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:evil_fruit_of_the_alien_tree"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:omniscient_fruit"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:void_candle_fruit"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fruit_of_the_alien_tree"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:integrated_code"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:slightly_odd_code"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:uncommented_code"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:precise_elegant_code"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:conventional_code"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:infinitely_recursive_code"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:messy_code"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:radiant_gold_coin_of_discord"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:empty_candle_flame"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:magnetic_flame"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:enigmata_magnetism"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:written_in_water"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:celesticomet_alloy_type_iii"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:celesticomet_alloy"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fortune_glue"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:mystery_lottery"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:diamond_lottery"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fictional_mega_lotto"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:rupert_empire_mechanical_gear"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:robe_of_the_beauty"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:cavity_system_model"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:invalid_thought_code_machine"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:comic_book"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:insect_fruit"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:worm_infested_cheese"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:the_parchment_that_always_eats"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fictional_mech"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:perpetual_cuckoo_clock"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:bug_net"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:ambergris_cheese"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:corporate_cuckoo_clock"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:black_forest_cuckoo_clock"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:society_ticket"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:beacon_coloring_paste"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:space_time_prism"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:space_time_triangle"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:space_time_coin"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:faith_bond"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:club_faith_voucher"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:club_flame"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fools_mask"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fools_gel"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:void_wick_trimmer"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:obliteration_wick_trimmer"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:omniscient_wick_trimmer"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:eternal_wax_seal"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:compassion_wax_seal"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:justice_wax_seal"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:contract_wax_seal"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:freedom_wax_seal"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:war_wax_seal"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:robe_of_harmony"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:charmony_festival"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:void_wick_net"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:chaos_reishi"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:triangular_drum_roll_device"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:jubilant_drum_roll_device"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fission_cuckoo_clock_i"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fission_cuckoo_clock"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:family_ties"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:charmony_lost_property"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:unknown_lost_property"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:void_cheese"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:galaxy_gel"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:charmony_big_lotto"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:joy_big_lotto"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:fruit_of_inaccuracy"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:cocoon_of_ten_thousand_worms"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:abundance_fruit_die"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:omniscient_entropic_die"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:omniscient_box"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:wick_trimmer_system_model"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:wisdom_wax_seal"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:damaged_casket_of_inaccuracy"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:damaged_cosmic_big_lotto"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:damaged_interastral_big_lotto"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:damaged_fortune_glue"
+      }
+    ]
+  }
+}

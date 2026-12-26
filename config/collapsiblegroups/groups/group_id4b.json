@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "group_id4b",
+  "name": {
+    "translate": "collapsible_groups.group.group_id4b",
+    "fallback": "椅子"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orchardchair"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:vineheartchair"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdantgracechair"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_oak"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_spruce"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_acacia"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_bamboo"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_birch"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_cherry"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_crimson"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_dark_oak"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_jungle"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_mangrove"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_cookery:chair_warped"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:ebony_chair"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:chair_with_yellow_cushion"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:painted_chair"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "touhou_little_maid:chair",
+            "components": {
+              "touhou_little_maid:model_id": "touhou_little_maid:bowl",
+              "touhou_little_maid:mounted_height": -0.0625,
+              "touhou_little_maid:tameable_can_ride": true,
+              "touhou_little_maid:is_no_gravity": false
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:rose_chair"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:garden_chair"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blueberry_lemon_chair"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:star_chair"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:seaglass_chair"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "recipes": {},
+  "ingredients": {
+    "minecraft:piston#0": "minecraft:oak_planks",
+    "minecraft:piston#1": "minecraft:oak_planks",
+    "minecraft:piston#2": "minecraft:oak_planks"
+  }
+}

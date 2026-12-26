@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "dimension": "minecraft:overworld",
+  "centerX": -650,
+  "centerZ": -640,
+  "radius": 512,
+  "shape": "square",
+  "pattern": "concentric"
+}

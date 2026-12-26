@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "oneiricconcept:smoke_sausage"
+    },
+    "title": {
+      "text": "熏肠的复仇"
+    },
+    "description": {
+      "text": "食用熏肠后中毒致死"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "death": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

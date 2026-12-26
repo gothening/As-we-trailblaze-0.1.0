@@ -1,0 +1,27 @@
+{
+  "overrides": {
+    "__default_ae2_colored_covered_cables": false,
+    "__default_ae2_colored_covered_dense_cables": false,
+    "__default_ae2_colored_glass_cables": false,
+    "__default_ae2_colored_smart_cables": false,
+    "__default_ae2_colored_smart_dense_cables": false,
+    "__default_ae2_lumen_paint_balls": true,
+    "__default_ae2_paint_balls": true,
+    "__default_mcw_trapdoors_paper_trapdoors": true,
+    "__default_mcw_trapdoors_ranch_trapdoors": true,
+    "__default_mcw_trapdoors_swamp_trapdoors": true,
+    "__default_mcw_trapdoors_tropical_trapdoors": true,
+    "__default_vanilla_banners": false,
+    "__default_vanilla_beds": false,
+    "__default_vanilla_candles": false,
+    "__default_vanilla_carpets": false,
+    "__default_vanilla_colored_glass_blocks": false,
+    "__default_vanilla_colored_glass_panes": false,
+    "__default_vanilla_colored_shulker_boxes": false,
+    "__default_vanilla_concrete_powders": false,
+    "__default_vanilla_concretes": false,
+    "__default_vanilla_glazed_terracottas": false,
+    "__default_vanilla_terracottas": false,
+    "__default_vanilla_wools": false
+  }
+}

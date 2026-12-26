@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "group_feek",
+  "name": {
+    "translate": "collapsible_groups.group.group_feek",
+    "fallback": "地柜"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:roses_floor_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:garden_floor_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stars_floor_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blueberry_lemon_floor_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:seaglass_floor_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:roses_floor_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:garden_floor_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blueberry_lemon_floor_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stars_floor_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:seaglass_floor_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_green_floor_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_green_floor_cabinet_corner"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_orange_floor_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_orange_floor_cabinet_corner"
+      }
+    ]
+  }
+}

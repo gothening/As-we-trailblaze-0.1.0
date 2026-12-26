@@ -1,0 +1,26 @@
+{
+  "glowstone_slab": {
+    "hasModels": true,
+    "bottomModel": "mcwlights:block/glowstone_slab",
+    "topModel": "mcwlights:block/glowstone_slab_top",
+    "doubleModel": "minecraft:block/glowstone"
+  },
+  "redstone_lamp_slab": {
+    "hasModels": true,
+    "bottomModel": "mcwlights:block/redstone_lamp_slab",
+    "topModel": "mcwlights:block/redstone_lamp_slab_top",
+    "doubleModel": "minecraft:block/redstone_lamp_on"
+  },
+  "shroomlight_slab": {
+    "hasModels": true,
+    "bottomModel": "mcwlights:block/shroomlight_slab",
+    "topModel": "mcwlights:block/shroomlight_slab_top",
+    "doubleModel": "minecraft:block/shroomlight"
+  },
+  "sea_lantern_slab": {
+    "hasModels": true,
+    "bottomModel": "mcwlights:block/sea_lantern_slab",
+    "topModel": "mcwlights:block/sea_lantern_slab_top",
+    "doubleModel": "minecraft:block/sea_lantern"
+  }
+}

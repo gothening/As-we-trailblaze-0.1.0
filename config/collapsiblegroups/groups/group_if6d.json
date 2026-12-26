@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "group_if6d",
+  "name": {
+    "translate": "collapsible_groups.group.group_if6d",
+    "fallback": "果酱"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pineapplejam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:strawberryjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orangejam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:winterjujubejam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:hamimelonjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:dragonfruitjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:tangerinejam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:blueberryjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pearjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lycheejam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:plumjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:durianjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangojam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:kiwifruitjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pawpawjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lemonjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:loquatjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:applejam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:grapejam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greemplumjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greengrapejam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mulberryjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:hawthornjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangosteenjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pomegranatejam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:honeypeachjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetmelonjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetberryjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:watermelonjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:bananajam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:apricotjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:carambolajam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:coconutjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cherryjam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:nectarinejam"
+      }
+    ]
+  }
+}

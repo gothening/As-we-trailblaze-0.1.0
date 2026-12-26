@@ -1,0 +1,14 @@
+{
+  "name": "方块人的向往",
+  "stars": 5,
+  "base": 0.1,
+  "step": 0.05,
+  "effect": "sneak_rush",
+  "params": {
+    "attack_speed": 0.2,
+    "knockback_resistance": 0.5,
+    "duration_ticks": 100.0,
+    "cooldown_ticks": 200.0,
+    "regeneration_amplifier": 4.0
+  }
+}

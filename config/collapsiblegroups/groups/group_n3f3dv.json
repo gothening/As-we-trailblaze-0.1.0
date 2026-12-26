@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_n3f3dv",
+  "name": {
+    "translate": "collapsible_groups.group.group_n3f3dv",
+    "fallback": "加压管道（化学品）"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_pressurized_tube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_pressurized_tube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_pressurized_tube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_pressurized_tube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_pressurized_tube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_pressurized_tube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_pressurized_tube"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_pressurized_tube"
+      }
+    ]
+  }
+}

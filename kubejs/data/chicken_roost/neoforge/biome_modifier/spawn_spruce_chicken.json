@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:remove_spawns",
+  "biomes": "old_growth_spruce_taiga",
+  "entity_types": "chicken_roost:c_sprucewood"
+}

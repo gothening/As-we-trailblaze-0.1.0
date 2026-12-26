@@ -1,0 +1,568 @@
+{
+	autofocus_id: "455C8C96BABC5C20"
+	default_hide_dependency_lines: false
+	default_quest_shape: "awt_diamond"
+	filename: "1f80769a0daa75f3"
+	group: "7E18D2B281281CE2"
+	icon: {
+		components: {
+			"ftbquests:icon": "excessive_utilities:block/depths_portal"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "1F80769A0DAA75F3"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			can_repeat: true
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "455C8C96BABC5C20"
+			repeat_cooldown: 360
+			rewards: [{
+				id: "6FF388CBA3CA326F"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_1"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "6D550536BEADA6D1"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010001"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "3245FB5708D691D3"
+			repeat_cooldown: 360
+			rewards: [{
+				id: "1B6FF50F7F52F7E5"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_2"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "15E58F2A878D3245"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010002"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "54248C2D9AD34021"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "053F1AB228916FC6"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_3"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "06CBDAC52EE90D0A"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010003"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "57A78720D6E38661"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "4FD1AB12471B58DF"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_4"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "05B78119DB1D452F"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010004"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "4565513E95B38D80"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "589004259F1738EC"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_5"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "7A2AA300831F3876"
+				type: "checkmark"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010005"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "4E50EB4856316573"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "01C4181AE07593D9"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_6"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "142F679E6F5732F9"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010006"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "2973AC47552E1655"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "1BE3D19C58E33B6A"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_7"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "73710C95ABEA4537"
+				type: "checkmark"
+			}]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010007"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "1899E937D6C7319A"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "0A9B9EEC18F7114A"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_8"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "188AD64C99413627"
+				type: "checkmark"
+			}]
+			x: 26.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010008"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "6F48414C4C030009"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "6F48414C4C040009"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_9"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "6F48414C4C050009"
+				type: "checkmark"
+			}]
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C010009"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "6F48414C4C03000A"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "6F48414C4C04000A"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_10"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "6F48414C4C05000A"
+				type: "checkmark"
+			}]
+			x: 34.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C01000A"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "6F48414C4C03000B"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "6F48414C4C04000B"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_11"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "6F48414C4C05000B"
+				type: "checkmark"
+			}]
+			x: 38.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["6F48414C4C01000B"]
+			entity_vis_size: 1.0f
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			icon: {
+				components: {
+					"gateways:gateway": "trailblazer:forgotten_hall_1"
+				}
+				id: "gateways:gate_pearl"
+			}
+			id: "6F48414C4C03000C"
+			invisible: true
+			repeat_cooldown: 360
+			rewards: [{
+				id: "6F48414C4C04000C"
+				item: {
+					components: {
+						"gateways:gateway": "trailblazer:forgotten_hall_12"
+					}
+					count: 1
+					id: "gateways:gate_pearl"
+				}
+				type: "item"
+			}]
+			size: 4.0d
+			tasks: [{
+				id: "6F48414C4C05000C"
+				type: "checkmark"
+			}]
+			x: 42.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C010001"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C020001"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C010002"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C020002"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C010003"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C020003"
+				type: "custom"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C010004"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C020004"
+				type: "custom"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C010005"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C020005"
+				type: "custom"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C010006"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C020006"
+				type: "custom"
+			}]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C010007"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C020007"
+				type: "custom"
+			}]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C010008"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C020008"
+				type: "custom"
+			}]
+			x: 26.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C010009"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C020009"
+				type: "custom"
+			}]
+			x: 30.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C01000A"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C02000A"
+				type: "custom"
+			}]
+			x: 34.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C01000B"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C02000B"
+				type: "custom"
+			}]
+			x: 38.0d
+			y: 0.0d
+		}
+		{
+			can_repeat: false
+			entity_vis_size: 1.0f
+			id: "6F48414C4C01000C"
+			invisible: true
+			tasks: [{
+				id: "6F48414C4C02000C"
+				type: "custom"
+			}]
+			x: 42.0d
+			y: 0.0d
+		}
+	]
+}

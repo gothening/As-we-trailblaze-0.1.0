@@ -1,0 +1,22 @@
+{
+  "parent": "awt:eager_for_battle/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_sword"
+    },
+    "title": {
+      "text": "摧枯拉朽其二"
+    },
+    "description": {
+      "text": "单次攻击造成 100 点以上伤害。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "punish": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

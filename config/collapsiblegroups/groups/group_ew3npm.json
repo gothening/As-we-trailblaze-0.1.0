@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_ew3npm",
+  "name": {
+    "translate": "collapsible_groups.group.group_ew3npm",
+    "fallback": "物流管道"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_logistical_transporter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_logistical_transporter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_logistical_transporter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_logistical_transporter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_logistical_transporter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_logistical_transporter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_logistical_transporter"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_logistical_transporter"
+      }
+    ]
+  }
+}

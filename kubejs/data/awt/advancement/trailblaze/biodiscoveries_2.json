@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:writable_book"
+    },
+    "title": {
+      "text": "生生不息其二"
+    },
+    "description": {
+      "text": "生物辞典记录 40 种不同的生物"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "discoveries": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "effect.xaerominimap.no_cave_maps.description": "洞穴地图显示被禁用。",
+  "effect.xaerominimap.no_cave_maps_harmful.description": "洞穴地图显示被禁用。",
+  "effect.xaerominimap.no_entity_radar.description": "实体雷达显示被禁用。",
+  "effect.xaerominimap.no_entity_radar_harmful.description": "实体雷达显示被禁用。",
+  "effect.xaerominimap.no_minimap.description": "小地图显示被禁用。",
+  "effect.xaerominimap.no_minimap_harmful.description": "小地图显示被禁用。",
+  "effect.xaerominimap.no_waypoints.description": "路径点显示被禁用。",
+  "effect.xaerominimap.no_waypoints_harmful.description": "路径点显示被禁用。"
+}

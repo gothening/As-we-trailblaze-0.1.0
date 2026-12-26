@@ -1,0 +1,9 @@
+{
+  "type": "oritech:centrifuge",
+  "ingredients": [{ "item": "welt_tech:iridosmine_dust" }],
+  "results": [
+    { "count": 1, "id": "welt_tech:small_iridium_dust" },
+    { "count": 1, "id": "mekanism:clump_osmium" }
+  ],
+  "time": 100
+}

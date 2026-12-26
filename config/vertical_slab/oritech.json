@@ -1,0 +1,26 @@
+{
+  "nickel_plating_slab": {
+    "hasModels": true,
+    "bottomModel": "oritech:block/nickel_plating_slab",
+    "topModel": "oritech:block/nickel_plating_slab_top",
+    "doubleModel": "oritech:block/nickel_plating_block"
+  },
+  "carbon_plating_slab": {
+    "hasModels": true,
+    "bottomModel": "oritech:block/carbon_plating_slab",
+    "topModel": "oritech:block/carbon_plating_slab_top",
+    "doubleModel": "oritech:block/carbon_plating_block"
+  },
+  "machine_plating_slab": {
+    "hasModels": true,
+    "bottomModel": "oritech:block/machine_plating_slab",
+    "topModel": "oritech:block/machine_plating_slab_top",
+    "doubleModel": "oritech:block/machine_plating_block"
+  },
+  "iron_plating_slab": {
+    "hasModels": true,
+    "bottomModel": "oritech:block/iron_plating_slab",
+    "topModel": "oritech:block/iron_plating_slab_top",
+    "doubleModel": "oritech:block/iron_plating_block"
+  }
+}

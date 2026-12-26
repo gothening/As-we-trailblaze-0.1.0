@@ -1,0 +1,5 @@
+{
+  "config.jade.plugin_item-descriptions": "物品描述",
+  "config.jade.plugin_item-descriptions.block_descriptions": "显示方块描述",
+  "config.jade.plugin_item-descriptions.entity_descriptions": "显示实体描述"
+}

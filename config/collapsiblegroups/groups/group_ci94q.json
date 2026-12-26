@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "id": "group_ci94q",
+  "name": {
+    "translate": "collapsible_groups.group.group_ci94q",
+    "fallback": "元素块"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "elementarium:lithium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:beryllium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:carbon_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:aluminum_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:silicon_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:phosphorus_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:sulfur_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:potassium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:scandium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:titanium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:vanadium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:manganese_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nickel_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:zinc_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:germanium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:arsenic_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:boron_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:sodium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:chromium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cobalt_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:calcium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:magnesium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cerium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lanthanum_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tungsten_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:ytterbium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thulium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:iridium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:polonium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:protactinium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:moscovium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:darmstadtium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lawrencium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:californium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:einsteinium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nobelium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:hassium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:flerovium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tennessine_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:copernicium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:erbium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thorium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:uranium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:actinium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:bismuth_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rhenium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:hafnium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lutetium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tantalum_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:thallium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:astatine_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lead_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:radium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:zirconium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:niobium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:silver_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tellurium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:praseodymium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:iodine_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:molybdenum_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:palladium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cesium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:technetium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:antimony_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:neodymium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:promethium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:ruthenium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rhodium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:indium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:tin_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:barium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:osmium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:seaborgium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:mendelevium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:bohrium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rutherfordium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:fermium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:meitnerium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:dubnium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:roentgenium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:livermorium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cadmium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:nihonium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:francium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:neptunium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:americium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:plutonium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:curium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:samarium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:europium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:dysprosium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:holmium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rubidium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:yttrium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:gallium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:selenium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:strontium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:terbium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:berkelium_block"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:gadolinium_block"
+      }
+    ]
+  }
+}

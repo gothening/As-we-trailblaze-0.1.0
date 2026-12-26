@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:rabbit_foot"
+    },
+    "title": {
+      "text": "早安，开拓者！"
+    },
+    "description": {
+      "text": "早晨收到一只被驯服的猫送的礼物"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "cat_gift": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

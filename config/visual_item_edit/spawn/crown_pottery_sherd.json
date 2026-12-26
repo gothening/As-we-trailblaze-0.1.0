@@ -1,0 +1,10 @@
+{
+  "attributes": [
+    {
+      "attribute": "artifacts:generic.drinking_speed",
+      "slot": "mainhand",
+      "amount": 1.0,
+      "operation": "add_value"
+    }
+  ]
+}

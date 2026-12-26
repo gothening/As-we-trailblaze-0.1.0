@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "group_gm67gw",
+  "name": {
+    "translate": "collapsible_groups.group.group_gm67gw",
+    "fallback": "织雷升级"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2lt:energy_module_t1"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:energy_module_t2"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:energy_module_t3"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_night_vision"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_water_breathing"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_saturation"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_reach_extension"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_matrix_shield"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_phase_shield"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_reflect"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_undying"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_multidimensional_protection"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_purification"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_radiation_protection"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_laser_protection"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_phase_lock"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_creative_flight"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_phase_flight"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_dash"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:module_movement_assist"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:railgun_module_core"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:railgun_module_compute"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:railgun_module_acceleration"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:railgun_module_range"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:railgun_module_overload_execution"
+      },
+      {
+        "type": "item",
+        "id": "ae2lt:railgun_module_multidimensional_execution"
+      }
+    ]
+  }
+}

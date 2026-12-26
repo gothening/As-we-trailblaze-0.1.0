@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "group_h0en27",
+  "name": {
+    "translate": "collapsible_groups.group.group_h0en27",
+    "fallback": "创造流体储罐"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "mekanism:creative_fluid_tank"
+  }
+}

@@ -1,0 +1,1 @@
+[{"type":"FLUID_FLUID","fluid_a":"mekanism:hydrogen","fluid_a_source":false,"fluid_b":"mekanism:flowing_oxygen","fluid_b_source":false,"result_block":"minecraft:water"},{"type":"FLUID_BLOCK","fluid_a":"minecraft:flowing_lava","fluid_a_source":true,"fluid_b_source":false,"target_block":"allthemodium:vibranium_block","result_block":"allthemodium:soul_lava"}]

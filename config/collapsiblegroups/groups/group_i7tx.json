@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "group_i7tx",
+  "name": {
+    "translate": "collapsible_groups.group.group_i7tx",
+    "fallback": "果汁"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:hamimelonjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:hawthornjuive"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:dragonfruiejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:carambolajuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:winterjujubejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pomegranatejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetberryjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:durianjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lemonjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:blueberryjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:sweetmelonjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greengrapejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:tangerinejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangosteenjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cherryjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:strawberryjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orangejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:greenplumjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:applejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:honeypeachjuive"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:bananajuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:lycheejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:apricotjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:grapejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mulberryjuive"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pkumjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:mangojuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pawpawjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pearjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:kiwifruitjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:loquatjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:pineapplejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:nectarinejuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:watermelonjuice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:guava_juice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:pomelo_juice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:coconutjuice"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+[
+  {"version":2},
+  {"ingredient":{"id":"moonlight:spawn_box"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"primogemcraft:stellar_jade"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "group_dn6l0a",
+  "name": {
+    "translate": "collapsible_groups.group.group_dn6l0a",
+    "fallback": "红石过滤器"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "enderio:redstone_filter_base"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_not_filter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_or_filter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_and_filter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_nor_filter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_nand_filter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_xor_filter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_xnor_filter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_toggle_filter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_counting_filter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_sensor_filter"
+      },
+      {
+        "type": "item",
+        "id": "enderio:redstone_timer_filter"
+      }
+    ]
+  }
+}

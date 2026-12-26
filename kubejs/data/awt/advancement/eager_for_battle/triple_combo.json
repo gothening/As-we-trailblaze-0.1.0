@@ -1,0 +1,22 @@
+{
+  "parent": "awt:eager_for_battle/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:crossbow"
+    },
+    "title": {
+      "text": "一键三连"
+    },
+    "description": {
+      "text": "关注【沉冥 Gothening】喵"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "triple_combo": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

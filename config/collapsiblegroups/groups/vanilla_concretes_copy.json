@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_concretes_copy",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_concretes_copy",
+    "fallback": "染色混凝土"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:yellow_concrete",
+    "minecraft:purple_concrete"
+  ],
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "tag": "c:concretes"
+      },
+      {
+        "type": "item",
+        "namespace": "minecraft"
+      }
+    ]
+  }
+}

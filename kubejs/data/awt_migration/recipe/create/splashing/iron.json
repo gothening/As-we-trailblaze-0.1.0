@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:splashing",
+ "ingredients": [
+  {
+   "tag": "c:dusts/iron"
+  }
+ ],
+ "results": [
+  {
+   "id": "minecraft:iron_nugget",
+   "count": 9
+  },
+  {
+   "chance": 0.75,
+   "id": "minecraft:redstone"
+  }
+ ]
+}

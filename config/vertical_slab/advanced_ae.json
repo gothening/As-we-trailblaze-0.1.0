@@ -1,0 +1,8 @@
+{
+  "quantum_alloy_slab": {
+    "hasModels": true,
+    "bottomModel": "advanced_ae:block/quantum_alloy_slab",
+    "topModel": "advanced_ae:block/quantum_alloy_slab_top",
+    "doubleModel": "advanced_ae:block/quantum_alloy_block"
+  }
+}

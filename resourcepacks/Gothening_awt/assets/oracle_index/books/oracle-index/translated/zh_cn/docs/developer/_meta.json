@@ -1,0 +1,11 @@
+{
+  "setup.mdx": {
+    "name": "游戏内模组视图配置"
+  },
+  "gradle_task.mdx": {
+    "name": "（可选）Gradle 自动同步 Wiki"
+  },
+  "content_unlocks.mdx": {
+    "name": "内容解锁进度系统"
+  }
+}

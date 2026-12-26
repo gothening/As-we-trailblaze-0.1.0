@@ -1,0 +1,6 @@
+#Multiplier applied to the AE2 meteorite crater radius.
+#1.0 restores vanilla behavior.
+#0.6 shrinks the crater while leaving the meteorite body unchanged.
+# Default: 0.6
+# Range: 0.05 ~ 1.0
+craterMultiplier = 0.2

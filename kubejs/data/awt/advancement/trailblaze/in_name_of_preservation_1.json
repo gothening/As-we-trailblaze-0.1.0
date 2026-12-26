@@ -1,0 +1,22 @@
+{
+  "parent": "awt:eager_for_battle/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:shield"
+    },
+    "title": {
+      "text": "以存护之名其一"
+    },
+    "description": {
+      "text": "使用盾牌单次格挡伤害超过 20 点。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "preserve": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

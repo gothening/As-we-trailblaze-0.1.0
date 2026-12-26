@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_d4809o",
+  "name": {
+    "translate": "collapsible_groups.group.group_d4809o",
+    "fallback": "提纯工厂"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_purifying_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_purifying_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_purifying_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_purifying_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_purifying_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_purifying_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_purifying_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_purifying_factory"
+      }
+    ]
+  }
+}

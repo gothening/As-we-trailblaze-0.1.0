@@ -1,0 +1,27 @@
+[achievement]
+	#成就界面每个成就达成领取后奖励的经验数量（默认 100）
+	# Default: 100
+	# Range: 0 ~ 1000000
+	achRewardXp = 0
+	#成就奖励物品模式：开启后领取成就不再发放经验，改为发放物品（默认关闭）
+	achItemMode = true
+	#成就奖励物品模式下的物品 ID（默认 minecraft:diamond）
+	achItemId = "primogemcraft:stellar_jade"
+	#成就奖励物品模式下每次领取发放的物品数量（1 ~ 64，默认 1）
+	# Default: 1
+	# Range: 1 ~ 64
+	achItemCount = 5
+
+[character]
+	#待机超过一分钟自动进入角色界面（无按键/鼠标/移动操作时视为待机，默认关闭）
+	idleAutoOpenCharacter = true
+
+[config_ui]
+	#配置界面主题（evernight/sakura/emerald/abyss/ember/paper/obsidian/frost）
+	configTheme = "evernight"
+	#配置界面背景动画（渐变漂移/光晕/上升微粒；关闭时为静态渐变背景，默认关闭）
+	configBgAnimation = false
+
+[changelog]
+	#最近一次已知晓的更新日志版本号（版本更新后首次进入主菜单自动弹出更新日志，勾选「当前版本不再弹出」并点击「我已知晓」后写入）
+	lastAcknowledgedVersion = "0.2.6"

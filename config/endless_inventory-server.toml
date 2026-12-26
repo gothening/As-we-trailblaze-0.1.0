@@ -1,0 +1,107 @@
+#The default behavior of creating an end inventory when a player without endinv opens a container. Values: 
+#CREATE_PER_PLAYER : create for every individual player
+#USE_GLOBAL_SHARED : create only once and all players use that endinv
+#NONE : don't create an endinv. You can customize endinv obtain condition to improve challenge.
+#Allowed Values: CREATE_PER_PLAYER, USE_GLOBAL_SHARED, NONE
+EndinvCreationMode = "CREATE_PER_PLAYER"
+#Whether the endless inventory's display pages view is attached by default
+DefaultAttach = true
+#Convert itemstack with empty tag {} to null tag.
+ConvertEmptyTag = true
+
+[defaultEndinvBehavior]
+	#Default behavior of Endless Inventory
+	#
+	#when item count reaches max stack count, this item will be served as infinity
+	EnableInfinity = false
+	#Max stack size(count) of one item, default to 2147483647
+	# Default: 2147483647
+	# Range: > -2147483648
+	MaxStackSize = 2147483647
+	#Controls how server Endless Inventory transfer contents to client
+	#Receive: ALL, PART
+	#Allowed Values: ALL, PART
+	ContentTransferMode = "ALL"
+	#Controls how players can access Endless Inventory, options:
+	#PUBLIC : all players can access
+	#RESTRICTED : only owner and allowed can access
+	#PRIVATE : only owner can access
+	#Allowed Values: PUBLIC, RESTRICTED, PRIVATE
+	Accessibility = "PUBLIC"
+
+[specifiedMenuAttachability]
+	#
+	#The list holds menu attachability configs
+	#The format is "namespace:id:"
+	#Such as "endless_inventory:endinv_menu:false" (Meanwhile endinv_menu will never be attached)
+	#Use "inventory:true(false)" for inventory menu.
+	container2attachable = []
+
+	#Options to handle dropped item and exp.
+	#
+	[pickup_helper.item_drops_config]
+		#
+		#Give drops invulnerability from being destroyed by fire, explosion...
+		protect_drops = true
+		#Let drops fly towards breaker's direction instead of random direction initial speed.
+		#values: = 0: off;
+		#        values < 0: TP to player directly;
+		#        values > 1: multiply velocity with 1b/tick * distance, recommend 3.
+		# Default: 0
+		# Range: > -2147483648
+		directed_distribute = 0
+		#Directly simulate player touch to send drops to inventory.
+		#This will not block drops direction or protection if inventory is full.
+		send_to_inventory = false
+		#Directly send items to endinv,
+		#It is the legacy auto pick option
+		directly_send_to_endinv = false
+		#Send items to endinv after sending to inventory,
+		#it works in player vanilla picking item session.
+		#Also need to enable 'send_to_inventory'.
+		#This is to avoid possible mod conflictions
+		send_to_endinv_after_touch = true
+		#Let all item in vanilla picking item session to endinv.
+		#This equals to 'send_to_endinv_after_touch' with send picked on ground items to endinv.
+		pick_to_endinv = false
+
+	[pickup_helper.exp_drops_config]
+		#
+		#Give orbs invulnerability from being destroyed by fire, explosion...
+		protect_drops = true
+		#Let orbs fly towards the NEAREST player's in 16 blocks direction instead of an initial speed with random direction.
+		#values: = 0: off;
+		#        values < 0: TP to player directly;
+		#        values > 1: multiply velocity with 1b/tick * distance, recommend 3.
+		# Default: -1
+		# Range: > -2147483648
+		directed_distribute = -1
+		#Let the exp be touched by the NEAREST player in 16 blocks
+		touch_directly = false
+		#Directly give the looter the dropped exp.
+		#This jump out summon and touch of exp orbs, 
+		#so bugs may arise as confliction with mods relevant to exp motivations, e.g. pufferfish's skills
+		give_directly = false
+
+[external]
+	enabled = false
+	ae2 = true
+	refinedstorage = true
+	beyonddimensions = true
+	insert = true
+	extract = true
+
+[wireless]
+	enabled = false
+	crossDimension = false
+	take = true
+	put = true
+	# Default: 3
+	# Range: 1 ~ 100
+	intervalTicks = 3
+	# Default: 64
+	# Range: 1 ~ 4096
+	range = 64
+	# Default: 8
+	# Range: 1 ~ 32
+	maxLinks = 8

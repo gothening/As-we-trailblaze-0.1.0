@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_g44k",
+  "name": {
+    "translate": "collapsible_groups.group.group_g44k",
+    "fallback": "尖刺"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "excessive_utilities:wooden_spike"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:iron_spike"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:diamond_spike"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:netherite_spike"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:stone_spike"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:golden_spike"
+      }
+    ]
+  }
+}

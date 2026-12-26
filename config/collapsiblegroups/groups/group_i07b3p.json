@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "group_i07b3p",
+  "name": {
+    "translate": "collapsible_groups.group.group_i07b3p",
+    "fallback": "谜之炖菜"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "minecraft:suspicious_stew"
+  }
+}

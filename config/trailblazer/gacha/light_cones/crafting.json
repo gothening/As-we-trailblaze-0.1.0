@@ -1,0 +1,10 @@
+{
+  "name": "合成",
+  "stars": 3,
+  "base": 0.04,
+  "step": 0.02,
+  "effect": "crafting_bonus",
+  "params": {
+    "extra_output_chance": 0.05
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "id": "group_frjz",
+  "name": {
+    "translate": "collapsible_groups.group.group_frjz",
+    "fallback": "墙纸"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:yagasuri_orange"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:yagasuri_green"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:yagasuri_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:yagasuri_cyan"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:yagasuri_pink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:yagasuri_black"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:red_wave"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beige_wave"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:coral_wave"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:green_wave"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blue_wave"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:cyan_wave"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pink_wave"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:black_wave"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blueberry_windowpane"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:grape_windowpane"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:lemon_windowpane"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:lime_windowpane"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:orange_window_pane"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fancy_red"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:orange_wave"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fancy_lime"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fancy_green"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:kelly_green_wave"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fancy_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fancy_light_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fancy_cyan"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fancy_pink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fancy_purple"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:little_flowers_on_pink_gingham"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:little_flowers_on_blue_gingham"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:little_flowers_on_green_gingham"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:little_flowers_on_yellow_gingham"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stars_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blueberry_lemon_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:roses_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fish_blues"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fish_steel_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fish_cyan"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fish_seafoam"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:bubbles_seafoam"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hibiscus_white"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hibiscus_red"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hibiscus_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hibiscus_mixed"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hibiscus_orange"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hibiscus_pink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stripes_lemon"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stripes_mustard"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stripes_pistachio"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stripes_keylime"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stripes_overcast_blue"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stripes_seafoam"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stripes_blue_charcoal"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stripes_teal"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stripes_navy"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_green_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_orange_wallpaper"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:red_plaid"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:orange_plaid"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:yellow_plaid"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:lime_plaid"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:green_plaid"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:cyan_plaid"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blue_plaid"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:light_blue_plaid"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:purple_plaid"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pink_plaid"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:red_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:orange_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:yellow_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:lime_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:green_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blue_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:light_blue_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:cyan_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:magenta_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:purple_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pink_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:sunflower_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:cabin_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pumpkin_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:brown_patch_quilt"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:fruit_stripes"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:dinosaur_stripes"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:kid_clouds"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pool_water"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blue_rose_lattice"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:pink_roses_lattice"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:chocolate_brick"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:white_chocolate_brick"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:strawberry_chocolate_brick"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:mixed_chocolate_brick"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:cherry_pie"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:chocolate_pie"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:checker_short_bread"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:yagasuri_yellow"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:hygge_butcher_block"
+      }
+    ]
+  }
+}

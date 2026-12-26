@@ -1,0 +1,56 @@
+{
+  "holystone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "aether:block/holystone_brick_slab",
+    "topModel": "aether:block/holystone_brick_slab_top",
+    "doubleModel": "aether:block/holystone_bricks"
+  },
+  "skyroot_slab": {
+    "hasModels": true,
+    "bottomModel": "aether:block/skyroot_slab",
+    "topModel": "aether:block/skyroot_slab_top",
+    "doubleModel": "aether:block/skyroot_planks"
+  },
+  "hellfire_slab": {
+    "hasModels": true,
+    "bottomModel": "aether:block/hellfire_slab",
+    "topModel": "aether:block/hellfire_slab_top",
+    "doubleModel": "aether:block/hellfire_stone"
+  },
+  "holystone_slab": {
+    "hasModels": true,
+    "bottomModel": "aether:block/holystone_slab",
+    "topModel": "aether:block/holystone_slab_top",
+    "doubleModel": "aether:block/holystone"
+  },
+  "icestone_slab": {
+    "hasModels": true,
+    "bottomModel": "aether:block/icestone_slab",
+    "topModel": "aether:block/icestone_slab_top",
+    "doubleModel": "aether:block/icestone"
+  },
+  "angelic_slab": {
+    "hasModels": true,
+    "bottomModel": "aether:block/angelic_slab",
+    "topModel": "aether:block/angelic_slab_top",
+    "doubleModel": "aether:block/angelic_stone"
+  },
+  "aerogel_slab": {
+    "hasModels": true,
+    "bottomModel": "aether:block/aerogel_slab",
+    "topModel": "aether:block/aerogel_slab_top",
+    "doubleModel": "aether:block/aerogel"
+  },
+  "mossy_holystone_slab": {
+    "hasModels": true,
+    "bottomModel": "aether:block/mossy_holystone_slab",
+    "topModel": "aether:block/mossy_holystone_slab_top",
+    "doubleModel": "aether:block/mossy_holystone"
+  },
+  "carved_slab": {
+    "hasModels": true,
+    "bottomModel": "aether:block/carved_slab",
+    "topModel": "aether:block/carved_slab_top",
+    "doubleModel": "aether:block/carved_stone"
+  }
+}

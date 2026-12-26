@@ -1,0 +1,25 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:filling",
+ "ingredients": [
+  {
+   "tag": "c:raw_materials/copper"
+  },
+  {
+   "type": "fluid_tag",
+   "amount": 150,
+   "fluid_tag": "c:hydrogen_chloride"
+  }
+ ],
+ "results": [
+  {
+   "id": "mekanism:shard_copper",
+   "count": 2
+  }
+ ]
+}

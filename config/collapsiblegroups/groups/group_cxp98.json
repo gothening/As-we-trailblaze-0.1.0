@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "id": "group_cxp98",
+  "name": {
+    "translate": "collapsible_groups.group.group_cxp98",
+    "fallback": "告示牌"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_sign"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_sign"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_sign"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_sign"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_sign"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_sign"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_sign"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_sign"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_sign"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_sign"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_sign"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:pink_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:white_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:light_gray_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:gray_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:black_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:brown_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:red_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:orange_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:yellow_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:lime_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:green_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:cyan_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:light_blue_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:blue_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:purple_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:magenta_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oak_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:white_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:magenta_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:purple_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:blue_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:light_blue_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:cyan_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:green_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:lime_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:yellow_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:orange_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:red_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:brown_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:black_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:gray_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:light_gray_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "farmersdelight:pink_hanging_canvas_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "spawn:date_sign"
+      },
+      {
+        "type": "item",
+        "id": "spawn:date_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_sign"
+      },
+      {
+        "type": "item",
+        "id": "spawn:rotten_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:willow_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:walnut_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:maple_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_hanging_sign"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:pine_sign"
+      }
+    ]
+  }
+}

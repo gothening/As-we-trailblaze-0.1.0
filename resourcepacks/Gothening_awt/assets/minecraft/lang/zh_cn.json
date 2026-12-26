@@ -1,0 +1,19 @@
+{
+  "block.minecraft.iron_ore": "磁铁矿",
+  "block.minecraft.deepslate_iron_ore": "深层磁铁矿",
+  "item.minecraft.raw_iron": "粗磁铁矿",
+  "block.minecraft.raw_iron_block": "粗磁铁矿块",
+  "block.minecraft.copper_ore": "孔雀石",
+  "block.minecraft.deepslate_copper_ore": "深层孔雀石",
+  "item.minecraft.raw_copper": "粗孔雀石",
+  "block.minecraft.raw_copper_block": "粗孔雀石块",
+  "block.minecraft.gold_ore": "金矿",
+  "block.minecraft.deepslate_gold_ore": "深层金矿",
+  "block.minecraft.nether_gold_ore": "下界金矿",
+  "item.minecraft.raw_gold": "粗金",
+  "block.minecraft.raw_gold_block": "粗金块",
+  "block.minecraft.coal_ore": "褐煤",
+  "block.minecraft.deepslate_coal_ore": "深层褐煤",
+  "block.minecraft.lapis_ore": "青金石",
+  "block.minecraft.deepslate_lapis_ore": "深层青金石"
+}

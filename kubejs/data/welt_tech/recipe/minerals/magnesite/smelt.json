@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "elementarium:raw_magnesite"
+  },
+  "result": {
+    "id": "chemlib:magnesium_oxide_dust",
+    "count": 1
+  },
+  "experience": 0.3,
+  "cookingtime": 200
+}

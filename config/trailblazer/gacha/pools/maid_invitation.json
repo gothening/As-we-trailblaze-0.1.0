@@ -1,0 +1,15 @@
+{
+  "display_name": "与你同行",
+  "probabilities": {
+    "blue": 0.926,
+    "purple": 0.066,
+    "gold": 0.008
+  },
+  "tables": {
+    "blue": "trailblazer:gacha/maid_invitation/blue",
+    "purple": "trailblazer:gacha/maid_invitation/purple",
+    "gold": "trailblazer:gacha/maid_invitation/gold"
+  },
+  "dependency": "touhou_little_maid",
+  "featured": "touhou_little_maid:hakurei_reimu"
+}

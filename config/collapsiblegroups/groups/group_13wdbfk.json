@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_13wdbfk",
+  "name": {
+    "translate": "collapsible_groups.group.group_13wdbfk",
+    "fallback": "染色玻璃碎片"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "quark:pink_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:magenta_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:purple_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:blue_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:light_blue_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:cyan_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:green_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:lime_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:yellow_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:orange_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:red_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:brown_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:black_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:gray_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:light_gray_shard"
+      },
+      {
+        "type": "item",
+        "id": "quark:white_shard"
+      }
+    ]
+  }
+}

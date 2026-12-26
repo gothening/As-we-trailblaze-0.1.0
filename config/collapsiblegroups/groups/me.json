@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "id": "me",
+  "name": {
+    "translate": "collapsible_groups.group.me",
+    "fallback": "ME元件"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:item_storage_cell_1k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:item_storage_cell_4k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:item_storage_cell_16k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:item_storage_cell_64k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:item_storage_cell_256k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_1k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_4k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_16k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_64k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_storage_cell_256k"
+      },
+      {
+        "type": "item",
+        "id": "ae2:spatial_storage_cell_2"
+      },
+      {
+        "type": "item",
+        "id": "ae2:spatial_storage_cell_16"
+      },
+      {
+        "type": "item",
+        "id": "ae2:spatial_storage_cell_128"
+      },
+      {
+        "type": "item",
+        "id": "ae2:item_cell_housing"
+      },
+      {
+        "type": "item",
+        "id": "ae2:fluid_cell_housing"
+      },
+      {
+        "type": "item",
+        "id": "ae2:creative_storage_cell"
+      },
+      {
+        "type": "item",
+        "id": "ae2:view_cell"
+      },
+      {
+        "type": "item",
+        "id": "avaritia_integration:infinity_me_storage_cell"
+      },
+      {
+        "type": "item",
+        "id": "avaritia_integration:infinity_me_storage_cell_big"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_cell_housing"
+      },
+      {
+        "type": "item",
+        "id": "appmek:chemical_storage_cell_256k"
+      },
+      {
+        "type": "item",
+        "id": "appmek:chemical_storage_cell_64k"
+      },
+      {
+        "type": "item",
+        "id": "appmek:chemical_storage_cell_16k"
+      },
+      {
+        "type": "item",
+        "id": "appmek:chemical_storage_cell_4k"
+      },
+      {
+        "type": "item",
+        "id": "appmek:chemical_storage_cell_1k"
+      },
+      {
+        "type": "item",
+        "id": "appmek:chemical_cell_housing"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:void_cell"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:infinity_cobblestone_cell"
+      },
+      {
+        "type": "item",
+        "id": "extendedae:infinity_water_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_256m_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_64m_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_16m_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_4m_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_1m_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_256k_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_64k_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_16k_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_4k_cell"
+      },
+      {
+        "type": "item",
+        "id": "appflux:fe_1k_cell"
+      }
+    ]
+  }
+}

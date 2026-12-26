@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "id": "group_kalb",
+  "name": {
+    "translate": "collapsible_groups.group.group_kalb",
+    "fallback": "猪肉"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigblood"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawdicedpigmeat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawdicedpigmeat_2"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpighead"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigear"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpignose"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigtail"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigskin"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigstreakypork"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigtenderloin"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigsparerib"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigfeet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigfat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigstomach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpiglung"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigliver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigkidney"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigheart"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigintestine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawpigcerebrum"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookeddicedpigmeat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigshreds"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigear"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpignose"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigtail"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigskin"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigstreakypork"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigtenderloin"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigsparerib"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigfeet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigfat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigstomach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpiglung"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigliver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigkidney"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigheart"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigcerebrum"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigintestine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedpigface"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:raw_pigoffal"
+      }
+    ]
+  }
+}

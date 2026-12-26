@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "id": "group_flm2rv",
+  "name": {
+    "translate": "collapsible_groups.group.group_flm2rv",
+    "fallback": "磨制石材"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:polished_granite"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_diorite"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_andesite"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_deepslate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_tuff"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_basalt"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_blackstone"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_granite"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_diorite"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_andesite"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_calcite"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_dripstone"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_deepslate"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_tuff"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_asurine"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_crimsite"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_limestone"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_ochrum"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_scoria"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_scorchia"
+      },
+      {
+        "type": "item",
+        "id": "create:polished_cut_veridium"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:underbrick_floor"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:ancient_polished_stone"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_end_stone"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_veradite"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_mirestone"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_kurodite"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:polished_stone"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_jasper"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_limestone"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_shale"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_myalite"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_calcite"
+      },
+      {
+        "type": "item",
+        "id": "quark:polished_dripstone"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:polished_weathered_stone"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_moon_stone"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_mars_stone"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_conglomerate"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_venus_stone"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_mercury_stone"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_glacio_stone"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:polished_permafrost"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:polished_sculk_stone"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:polished_gloomslate"
+      }
+    ]
+  }
+}

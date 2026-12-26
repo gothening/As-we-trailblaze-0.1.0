@@ -1,0 +1,18 @@
+{
+  "type": "oritech:foundry",
+  "ingredients": [
+    {
+      "item": "moremekanismprocessing:dust_titanium"
+    },
+    {
+      "item": "moremekanismprocessing:dust_titanium"
+    }
+  ],
+  "results": [
+    {
+      "id": "elementarium:titanium_ingot",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

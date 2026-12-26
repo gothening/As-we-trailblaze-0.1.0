@@ -1,0 +1,21 @@
+---
+title: 节点升级：深度优先搜索
+id: excessive_utilities:depth_first_search_upgrade
+related_items: [excessive_utilities:depth_first_search_upgrade]
+type: item
+---
+**深度优先搜索升级**可以放入[传输节点和回收节点](@excessive_utilities:transfer_nodes)，改变它们的扫描搜索分支传输管道网络的方式。
+
+通常情况下，扫描会在每个分叉处随机选择一条相连的路径。如果走到死胡同，它会回到节点重新开始搜索。
+
+安装此升级后，扫描会记住它走过的路径。在死胡同时，它会回到最近的分叉处，随机选择一条未探索的分支。这个过程持续到每个可达分支都被搜索过，之后扫描回到节点重新开始。
+
+当管道网络有许多分支时，深度优先搜索很有用，因为节点可以彻底搜索网络，而不会在死胡同反复丢失进度。
+
+传输节点清空缓冲区时，扫描也会重置。[伪循环模式升级](@excessive_utilities:pseudo_round_robin_upgrade)会阻止这种重置。
+
+该升级只改变管道的搜索顺序，不会提高传输速度或每次操作的移动量。
+
+一个节点中只能安装一个深度优先搜索升级，且不能与[宽度优先搜索升级](@excessive_utilities:breadth_first_search_upgrade)同时安装。
+
+<PrefabObtaining/>

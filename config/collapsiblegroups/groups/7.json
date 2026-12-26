@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "7",
+  "name": {
+    "translate": "collapsible_groups.group.7",
+    "fallback": "7级鸡"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:c_uranium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_pigiron"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_blizz"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_chargedcertus"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_fluixcrystal"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_allthemodium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_amethystshard"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_netherite"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_netherstar"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_tungstensteel"
+      }
+    ]
+  }
+}

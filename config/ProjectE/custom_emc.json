@@ -1,0 +1,349 @@
+{
+  "comment": "AWT vanilla-only EMC whitelist for Minecraft 1.21.1. Uses the entries array format verified in the AWT 0.0.5 instance. Only explicitly approved A/B items have positive EMC. All omitted items rely on the configured default EMC of 0.",
+  "entries": [
+    {
+      "id": "projecte:dark_matter",
+      "emc": 139264
+    },
+    {
+      "id": "minecraft:acacia_leaves",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:allium",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:azalea_leaves",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:azure_bluet",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:birch_leaves",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:black_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:blue_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:blue_orchid",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:brown_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:cherry_leaves",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:chiseled_red_sandstone",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:chiseled_sandstone",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:chiseled_stone_bricks",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:cornflower",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:cracked_stone_bricks",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:cyan_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:dandelion",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:dark_oak_leaves",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:deepslate_bricks",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:deepslate_tiles",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:flowering_azalea_leaves",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:gray_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:green_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:jungle_leaves",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:light_blue_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:light_gray_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:lily_of_the_valley",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:lime_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:magenta_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:mangrove_leaves",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:mossy_cobblestone",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:oak_leaves",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:orange_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:orange_tulip",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:oxeye_daisy",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:pink_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:pink_tulip",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:polished_andesite",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:polished_deepslate",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:polished_diorite",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:polished_granite",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:poppy",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:purple_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:red_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:red_sandstone",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:red_tulip",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:sandstone",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:smooth_red_sandstone",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:smooth_sandstone",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:spruce_leaves",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:stone_bricks",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:torchflower",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:torchflower_seeds",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:vine",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:white_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:white_tulip",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:yellow_glazed_terracotta",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:white_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:orange_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:magenta_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:light_blue_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:yellow_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:lime_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:pink_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:gray_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:light_gray_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:cyan_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:purple_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:blue_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:brown_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:green_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:red_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:black_concrete",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:dirt",
+      "emc": 1
+    },
+    {
+      "id": "minecraft:emerald",
+      "emc": 64
+    },
+    {
+      "tag": "c:music_discs",
+      "emc": 10
+    },
+    {
+      "tag": "minecraft:trim_templates",
+      "emc": 10
+    },
+    {
+      "tag": "minecraft:stone_bricks",
+      "emc": 1
+    },
+    {
+      "tag": "naturalist:shellstone",
+      "emc": 1
+    },
+    {
+      "tag": "reburbished_furniture:outdoors",
+      "emc": 8
+    },
+    {
+      "tag": "c:glass_blocks",
+      "emc": 1
+    },
+    {
+      "tag": "minecraft:nylium",
+      "emc": 1
+    },
+    {
+      "tag": "naturalist:butterflies_spawnable_on",
+      "emc": 1
+    },
+    {
+      "tag": "minecraft:logs",
+      "emc": 2
+    },
+    {
+      "tag": "minecraft:leaves",
+      "emc": 1
+    }
+  ]
+}

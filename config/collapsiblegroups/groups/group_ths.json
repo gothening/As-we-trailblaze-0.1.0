@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "id": "group_ths",
+  "name": {
+    "translate": "collapsible_groups.group.group_ths",
+    "fallback": "镐"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:wooden_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stone_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:iron_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:golden_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:diamond_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:netherite_pickaxe"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "avaritia:infinity_pickaxe",
+            "components": {
+              "minecraft:custom_data": {
+                "mode": {}
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "avaritia:crystal_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "avaritia:blaze_pickaxe"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "twilightforest:ironwood_pickaxe",
+            "components": {
+              "minecraft:enchantments": {
+                "levels": {
+                  "minecraft:efficiency": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "twilightforest:steeleaf_pickaxe",
+            "components": {
+              "minecraft:enchantments": {
+                "levels": {
+                  "minecraft:fortune": 2
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:knightmetal_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:fiery_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:giant_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:allthemodium_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:vibranium_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:unobtainium_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:alloy_paxel"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:destruction_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:totemic_gold_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:poseidite_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:shulkerate_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:sculkium_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:eternium_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:blue_and_white_porcelain_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:chaotic_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:draconic_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "legendarybosses:miners_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "legendarybosses:creation_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:varunada_lazurite_blossom_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:anomaly_shivada_jade_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:shivada_jade_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:agnidus_agate_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:varunada_lazurite_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:nagadus_emerald_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:vajrada_amethyst_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:prithiva_topaz_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:vayuda_turquoise_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:intertwined_fate_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:primogem_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:mora_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:aureliae_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "oritech:promethium_pickaxe"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:wyvern_pickaxe"
+      }
+    ]
+  }
+}

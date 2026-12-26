@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_kx5z",
+  "name": {
+    "translate": "collapsible_groups.group.group_kx5z",
+    "fallback": "砂岩"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:sandstone"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:smooth_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cut_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:red_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_red_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:smooth_red_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cut_red_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:sandstone_carved"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:red_sandstone_carved"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:ochre_sandstone_carved"
+      },
+      {
+        "type": "item",
+        "id": "quark:soul_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "quark:chiseled_soul_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "quark:cut_soul_sandstone"
+      },
+      {
+        "type": "item",
+        "id": "quark:smooth_soul_sandstone"
+      }
+    ]
+  }
+}

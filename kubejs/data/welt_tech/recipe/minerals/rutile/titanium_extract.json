@@ -1,0 +1,16 @@
+{
+  "type": "oritech:centrifuge_fluid",
+  "fluidInput": {
+    "fluid": "welt_tech:titanium_tetrachloride",
+    "amount": 250
+  },
+  "ingredients": [],
+  "results": [
+    {
+      "id": "moremekanismprocessing:dust_titanium",
+      "count": 1
+    }
+  ],
+  "fluidOutputs": [],
+  "time": 120
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "group_15m77ys",
+  "name": {
+    "translate": "collapsible_groups.group.group_15m77ys",
+    "fallback": "颜料化学品"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:black"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:blue"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:green"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:cyan"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:dark_red"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:purple"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:orange"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:light_gray"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:gray"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:light_blue"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:lime"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:aqua"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:red"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:magenta"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:yellow"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:white"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:brown"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:pink"
+      }
+    ]
+  }
+}

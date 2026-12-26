@@ -1,0 +1,13 @@
+{
+  "resource": "tomato",
+  "canonical": "flavor_immersed_daily:tomato",
+  "hideRecipeViewer": [
+    "kaleidoscope_cookery:tomato"
+  ],
+  "hideCreative": [
+    "kaleidoscope_cookery:tomato"
+  ],
+  "hideFromSearch": [
+    "kaleidoscope_cookery:tomato"
+  ]
+}

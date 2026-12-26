@@ -1,0 +1,16 @@
+{
+  "enchantment.deeperdarker.catalysis.description": "击杀后会把周围也带上点幽匿味。",
+  "enchantment.deeperdarker.reverberation.description": "音波传得更远，隔着点距离也照样招呼到。",
+  "enchantment.deeperdarker.sculk_smite.description": "专治幽匿一系，打这些东西更疼。",
+  "enchantment.deeperdarker.volume.description": "音波更够劲，一发下去更有回响。",
+  "tag.deeperdarker.bloom_stems.description": "这类茎干都算同一路料子，做木制配方时能互相认。",
+  "tag.deeperdarker.dampens_vibrations.description": "带这个标签的东西天生会收动静，和幽匿打交道时尤其好使。",
+  "tag.deeperdarker.echo_logs.description": "回响木原木一系都归这类，剥没剥皮都算自家人。",
+  "tag.deeperdarker.resonarium_armor.description": "回响金属护甲整套都在这里，凑齐了才有那味。",
+  "tag.deeperdarker.scutes.description": "凡是能算鳞甲外壳的材料，都往这边归。",
+  "tag.deeperdarker.sonic_weapon.description": "会打音波的家伙都算这一类，强化时认这个标签。",
+  "tag.deeperdarker.transmitter.description": "所有传导器都挂在这类下面，换颜色不换门路。",
+  "effect.deeperdarker.sculk_affinity.description": "与幽匿更合拍了，脚步轻些，动静也更难被它盯上。",
+  "effect.deeperdarker.sculk_affinity.desc": "与幽匿更合拍了，脚步轻些，动静也更难被它盯上。",
+  "effect.deeperdarker.sculk_omen.description": "不是什么好兆头。幽匿那边，多半已经记下你了。"
+}

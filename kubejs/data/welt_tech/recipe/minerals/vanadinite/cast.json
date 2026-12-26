@@ -1,0 +1,18 @@
+{
+  "type": "oritech:foundry",
+  "ingredients": [
+    {
+      "item": "elementarium:vanadium_dust"
+    },
+    {
+      "item": "elementarium:vanadium_dust"
+    }
+  ],
+  "results": [
+    {
+      "id": "elementarium:vanadium_ingot",
+      "count": 2
+    }
+  ],
+  "time": 100
+}

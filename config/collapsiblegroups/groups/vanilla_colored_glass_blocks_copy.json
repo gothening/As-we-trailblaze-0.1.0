@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "id": "vanilla_colored_glass_blocks_copy",
+  "name": {
+    "translate": "collapsible_groups.group.vanilla_colored_glass_blocks_copy",
+    "fallback": "装饰玻璃"
+  },
+  "enabled": true,
+  "icon": [
+    "minecraft:yellow_stained_glass",
+    "minecraft:purple_stained_glass"
+  ],
+  "filter": {
+    "any": [
+      {
+        "all": [
+          {
+            "type": "item",
+            "tag": "c:glass_blocks"
+          },
+          {
+            "type": "item",
+            "tag": "c:dyed"
+          },
+          {
+            "type": "item",
+            "namespace": "minecraft"
+          }
+        ]
+      },
+      {
+        "type": "item",
+        "id": "minecraft:tinted_glass"
+      },
+      {
+        "type": "item",
+        "id": "create:tiled_glass"
+      },
+      {
+        "type": "item",
+        "id": "create:framed_glass"
+      },
+      {
+        "type": "item",
+        "id": "create:horizontal_framed_glass"
+      },
+      {
+        "type": "item",
+        "id": "create:vertical_framed_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:edged_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:golden_edged_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:glowing_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:heart_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:obsidian_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:reinforced_dark_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:sandy_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:square_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:swirling_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:thickened_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:patterned_glass"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:redstone_glass"
+      },
+      {
+        "type": "item",
+        "id": "quark:framed_glass"
+      },
+      {
+        "type": "item",
+        "id": "kaleidoscope_tavern:glass_bar_cabinet"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:azure_froglass"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:verdant_froglass"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:crimson_froglass"
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "id": "group_padf_2",
+  "name": {
+    "translate": "collapsible_groups.group.group_padf_2",
+    "fallback": "邮箱"
+  },
+  "enabled": true,
+  "icon": [
+    "create:yellow_postbox",
+    "create:purple_postbox"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "create:white_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:orange_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:magenta_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:light_blue_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:yellow_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:lime_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:pink_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:gray_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:light_gray_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:cyan_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:purple_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:blue_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:brown_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:green_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:red_postbox"
+      },
+      {
+        "type": "item",
+        "id": "create:black_postbox"
+      }
+    ]
+  }
+}

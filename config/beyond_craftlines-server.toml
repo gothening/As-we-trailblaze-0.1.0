@@ -1,0 +1,33 @@
+[crafting]
+	#Ticks between simulated crafting batches. Stack-stable inputs are processed as one BD long-count batch; state-changing tools remain sequential.
+	# Default: 20
+	# Range: 1 ~ 72000
+	virtualCraftingNodeIntervalTicks = 20
+	#Maximum recursive recipe-tree depth per order.
+	# Default: 48
+	# Range: 1 ~ 256
+	maxPlanningDepth = 48
+	#Maximum candidate branches explored during automatic recipe planning. Fixed client proposals are validated directly and do not consume this budget.
+	# Default: 4096
+	# Range: 64 ~ 1000000
+	maxPlanningNodes = 4096
+	#Cooperative main-thread time budget in milliseconds for automatic candidate search. Fixed client proposals are validated directly and do not consume this budget.
+	# Default: 50
+	# Range: 1 ~ 10000
+	maxPlanningTimeMillis = 50
+	#Minimum ticks between order submissions by the same player; zero disables throttling.
+	# Default: 10
+	# Range: 0 ~ 1200
+	orderSubmitCooldownTicks = 10
+	#Maximum active Craftlines orders across the server.
+	# Default: 1024
+	# Range: 1 ~ 100000
+	maxActiveOrders = 1024
+	#Maximum active Craftlines orders owned by one player.
+	# Default: 64
+	# Range: 1 ~ 10000
+	maxActiveOrdersPerPlayer = 64
+	#Completed, cancelled, or failed orders retained in SavedData; zero retains none.
+	# Default: 200
+	# Range: 0 ~ 100000
+	terminalOrderHistoryLimit = 200

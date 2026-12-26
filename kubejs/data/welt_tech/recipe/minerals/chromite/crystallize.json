@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crystallizing",
+  "input": {
+    "chemical": "welt_tech:clean_chromium",
+    "amount": 200
+  },
+  "output": {
+    "id": "elementarium:chromium_dust",
+    "count": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "primogemcraft:mora"
+    },
+    "title": {
+      "text": "难道我真的是富翁"
+    },
+    "description": {
+      "text": "持有 100 枚摩拉"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "mora": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "primogemcraft:mora"
+            ],
+            "count": {
+              "min": 100
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "item.patchouli.guide_book": "指南书",
+  "patchouli.gui.lexicon.button.toggle_mock_header": "切换模拟标题",
+  "patchouli.networking.open_book.failed": "无法打开书本 %s",
+  "patchouli.networking.reload_contents.failed": "无法重新加载内容 %S"
+}

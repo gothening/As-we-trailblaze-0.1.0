@@ -1,0 +1,10 @@
+{
+  "name": "酿造",
+  "stars": 3,
+  "base": 0.04,
+  "step": 0.02,
+  "effect": "brewing_mastery",
+  "params": {
+    "beneficial_potion_duration_multiplier": 1.2
+  }
+}

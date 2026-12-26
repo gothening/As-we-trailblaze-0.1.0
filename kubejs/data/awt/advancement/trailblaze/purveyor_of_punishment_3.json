@@ -1,0 +1,22 @@
+{
+  "parent": "awt:eager_for_battle/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_sword"
+    },
+    "title": {
+      "text": "摧枯拉朽其三"
+    },
+    "description": {
+      "text": "单次攻击造成 500 点以上伤害。"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "punish": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

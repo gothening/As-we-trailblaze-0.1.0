@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:crushing",
+  "input": {
+    "item": "elementarium:raw_calcite",
+    "count": 1
+  },
+  "output": {
+    "id": "chemlib:calcium_carbonate_dust",
+    "count": 1
+  }
+}

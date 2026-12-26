@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_dnatc9",
+  "name": {
+    "translate": "collapsible_groups.group.group_dnatc9",
+    "fallback": "染色鸡蛋"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:red_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:blue_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:yellow_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:white_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:orange_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:magenta_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:light_blue_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:lime_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:pink_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:gray_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:light_gray_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:cyan_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:purple_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:brown_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:green_egg"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:black_egg"
+      }
+    ]
+  }
+}

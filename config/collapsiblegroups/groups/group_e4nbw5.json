@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "id": "group_e4nbw5",
+  "name": {
+    "translate": "collapsible_groups.group.group_e4nbw5",
+    "fallback": "污浊浆液"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "mekanism:chemical",
+        "id": "allthemodium:dirty_allthemodium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "allthemodium:dirty_vibranium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "allthemodium:dirty_unobtainium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_aluminum"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_amethyst"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_antimony"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_apatite"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_azure_silver"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_bismuth"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_boron"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_bort"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_cinnabar"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_cobalt"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_crimson_iron"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_redstone"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_diamond"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_lapis"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_coal"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_palladium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_zinc"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_thorium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_tungsten"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_titanium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_sulfur"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_silver"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_calorite"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_ostrum"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_sapphire"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_ruby"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_platinum"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_peridot"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_niter"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_nickel"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_magnesium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_lithium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_iridium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_green_sapphire"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_electrotine"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_draconium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_dilithium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_desh"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_emerald"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "moremekanismprocessing:dirty_quartz"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:dirty_iron"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:dirty_gold"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:dirty_osmium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:dirty_copper"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:dirty_tin"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:dirty_lead"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism:dirty_uranium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekmm:dirty_silver"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "mekanism_extras:dirty_naquadah"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "welt_tech:dirty_vanadium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "welt_tech:dirty_manganese"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "welt_tech:dirty_strontium"
+      },
+      {
+        "type": "mekanism:chemical",
+        "id": "welt_tech:dirty_chromium"
+      }
+    ]
+  }
+}

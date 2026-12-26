@@ -1,0 +1,638 @@
+#Legacy net allowlist for compatible upstream mobs assigned to the net. Tongs use the species definitions.
+netTargets = ["flavor_immersed_daily_argo:king_crab=flavor_immersed_daily_argo:raw_king_crab", "flavor_immersed_daily_argo:brown_crab=flavor_immersed_daily_argo:raw_brown_crab", "flavor_immersed_daily_argo:lobster=flavor_immersed_daily_argo:raw_lobster", "flavor_immersed_daily_argo:hairy_crab=flavor_immersed_daily_argo:raw_hairy_crab", "flavor_immersed_daily_argo:prawn=flavor_immersed_daily_argo:raw_prawn", "flavor_immersed_daily_argo:mud_crab=flavor_immersed_daily_argo:raw_mud_crab", "flavor_immersed_daily_argo:swimming_crab=flavor_immersed_daily_argo:raw_swimming_crab"]
+
+[replenishment]
+	#Enable periodic coastal population replenishment.
+	enabled = true
+	#Ticks between checks; zero disables replenishment.
+	# Default: 200
+	# Range: 0 ~ 72000
+	period = 200
+	#Spawn attempts per eligible player.
+	# Default: 1
+	# Range: 1 ~ 8
+	attemptsPerPlayer = 1
+	#Maximum attempts per dimension per tick.
+	# Default: 8
+	# Range: 1 ~ 64
+	maxAttemptsPerLevelTick = 8
+	#Ticks before a harvested site can replenish.
+	# Default: 200
+	# Range: 0 ~ 72000
+	harvestCooldownTicks = 200
+	#Overall spawn weight multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	totalMultiplier = 1.0
+	#Mobile species weight multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	activeMultiplier = 1.0
+	#Stationary species weight multiplier.
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	staticMultiplier = 1.0
+	#Local population cap per species.
+	# Default: 64
+	# Range: 0 ~ 64
+	maxPerSpeciesLocally = 64
+	#Local cap for stationary species.
+	# Default: 18
+	# Range: 0 ~ 128
+	maxStaticLocally = 18
+	#Local cap for mobile species.
+	# Default: 12
+	# Range: 0 ~ 128
+	maxMobileLocally = 12
+	#Local brown crab cap.
+	# Default: 3
+	# Range: 0 ~ 30
+	brownCrabLocalCap = 3
+	#Local Manila clam cap.
+	# Default: 5
+	# Range: 0 ~ 30
+	manilaClamLocalCap = 5
+
+	[replenishment.regions]
+		#Allow replenishment in this region.
+		sandy_shore = true
+		#Allow replenishment in this region.
+		rocky_shore = true
+		#Allow replenishment in this region.
+		warm_ocean = true
+		#Allow replenishment in this region.
+		cold_ocean = true
+		#Allow replenishment in this region.
+		mangrove_mudflat = true
+		#Allow replenishment in this region.
+		estuary = true
+
+[shore]
+	#Dry shoal sand coverage in percent.
+	# Default: 80
+	# Range: 0 ~ 100
+	shoalSand = 80
+	#Coverage under one block of water in percent.
+	# Default: 95
+	# Range: 0 ~ 100
+	oneDeep = 95
+	#Coverage under deeper water in percent.
+	# Default: 65
+	# Range: 0 ~ 100
+	twoDeep = 65
+	#Near-shore dry sand coverage in percent.
+	# Default: 55
+	# Range: 0 ~ 100
+	nearSand = 55
+	#Far-shore dry sand coverage in percent.
+	# Default: 15
+	# Range: 0 ~ 100
+	farSand = 15
+	#Base dry dirt coverage in percent before distance falloff.
+	# Default: 75
+	# Range: 0 ~ 100
+	dirt = 75
+	#Spawn rate in one-block-deep shoal water, percent of base.
+	# Default: 300
+	# Range: 0 ~ 400
+	shallowRate = 300
+	#Dry shoal spawn rate, percent of base.
+	# Default: 200
+	# Range: 0 ~ 400
+	dryRate = 200
+	#Deeper shoal spawn rate, percent of base.
+	# Default: 150
+	# Range: 0 ~ 400
+	twoRate = 150
+	#Coast spawn rate, percent of base.
+	# Default: 125
+	# Range: 0 ~ 400
+	coastRate = 125
+	#Wave height in hundredths of a block.
+	# Default: 65
+	# Range: 35 ~ 80
+	waveHeight = 65
+	#Wave width in blocks.
+	# Default: 5
+	# Range: 3 ~ 8
+	waveWidth = 5
+	#Wave travel distance in blocks.
+	# Default: 5
+	# Range: 3 ~ 8
+	waveTravel = 5
+	#Wave duration in ticks.
+	# Default: 70
+	# Range: 40 ~ 100
+	waveTicks = 70
+	#Ebb duration in ticks.
+	# Default: 600
+	# Range: 1 ~ 12000
+	ebbTicks = 600
+	#Wave wash cooldown in ticks.
+	# Default: 400
+	# Range: 100 ~ 24000
+	washCooldown = 400
+	#Disable fida_spawning.js before enabling argoSpawns.
+	argoSpawns = false
+	#Enable wave visuals and wave wash.
+	waves = true
+	#Allow seaweed dirt to replace dirt and grass.
+	replaceDirt = true
+	#Allow seaweed sand to replace sand.
+	replaceSand = true
+	#Allow newly generated seaweed sand to seed burrows.
+	initialBurrows = true
+	#Generate reef formations.
+	generateReefs = true
+	#Allow coastal replenishment on seaweed sand.
+	seaweedSandSpawns = true
+	#Percent chance to attempt a burrow on new seaweed sand.
+	# Default: 5
+	# Range: 0 ~ 100
+	initialBurrowPercent = 5
+	#One reef candidate per N eligible shoal positions on average.
+	# Default: 97
+	# Range: 1 ~ 100000
+	shoalReefOneIn = 97
+	#One reef candidate per N eligible coast positions on average.
+	# Default: 509
+	# Range: 1 ~ 100000
+	coastReefOneIn = 509
+	#Percent chance to refill an eligible vacant reef.
+	# Default: 80
+	# Range: 0 ~ 100
+	reefRefillPercent = 80
+	#Percent of replenishment attempts allowed on seaweed sand.
+	# Default: 100
+	# Range: 0 ~ 100
+	seaweedSandSpawnPercent = 100
+	#Sand replacement percent; -1 uses depth and location settings.
+	# Default: -1
+	# Range: -1 ~ 100
+	sandPercent = -1
+	#Dirt and grass replacement percent; -1 uses depth and distance settings.
+	# Default: -1
+	# Range: -1 ~ 100
+	dirtPercent = -1
+	#Gravel replacement percent.
+	# Default: 100
+	# Range: 0 ~ 100
+	gravelPercent = 100
+	#Stone replacement percent.
+	# Default: 100
+	# Range: 0 ~ 100
+	stonePercent = 100
+	#Maximum blocks to the coast or ocean biome boundary along a cardinal direction; -1 uses legacy limits, 0 disables coastal replacement.
+	# Default: -1
+	# Range: -1 ~ 64
+	maxCoastDistance = -1
+	#Maximum water blocks above the substrate for coastal replacement; 0 allows dry ground only.
+	# Default: 4
+	# Range: 0 ~ 32
+	maxWaterDepth = 4
+	#Give the coastal guide once per player on login when Patchouli is available.
+	giveCoastalGuide = true
+	#Fleeing crab base movement speed multiplier; 1 is normal, 2 doubles speed.
+	# Default: 2.0
+	# Range: 0.0 ~ 10.0
+	crabEscapeSpeed = 2.0
+
+[argoAquatic]
+	#Aquatic spawn attempt percent per player every 400 ticks when shore.argoSpawns is enabled.
+	# Default: 50
+	# Range: 0 ~ 100
+	fishSpawnPercent = 50
+	#Maximum Argo aquatic mobs in the target chunk. Zero stops aquatic spawning.
+	# Default: 4
+	# Range: 0 ~ 256
+	maxPerChunk = 4
+	#Maximum Argo aquatic mobs within 64 horizontal blocks. Zero stops aquatic spawning.
+	# Default: 24
+	# Range: 0 ~ 4096
+	maxWithin64Blocks = 24
+
+#Percent of selected natural spawns to keep. 100 preserves original weights, 0 disables this species.
+[speciesSpawnPercent]
+	#Natural spawn acceptance percent for acorn_barnacle.
+	# Default: 100
+	# Range: 0 ~ 100
+	acorn_barnacle = 100
+	#Natural spawn acceptance percent for anglerfish.
+	# Default: 100
+	# Range: 0 ~ 100
+	anglerfish = 100
+	#Natural spawn acceptance percent for arctic_surf_clam.
+	# Default: 100
+	# Range: 0 ~ 100
+	arctic_surf_clam = 100
+	#Natural spawn acceptance percent for asiatic_hard_clam.
+	# Default: 100
+	# Range: 0 ~ 100
+	asiatic_hard_clam = 100
+	#Natural spawn acceptance percent for bamboo_razor_clam.
+	# Default: 100
+	# Range: 0 ~ 100
+	bamboo_razor_clam = 100
+	#Natural spawn acceptance percent for bass.
+	# Default: 100
+	# Range: 0 ~ 100
+	bass = 100
+	#Natural spawn acceptance percent for bay_scallop.
+	# Default: 100
+	# Range: 0 ~ 100
+	bay_scallop = 100
+	#Natural spawn acceptance percent for beadlet_anemone.
+	# Default: 100
+	# Range: 0 ~ 100
+	beadlet_anemone = 100
+	#Natural spawn acceptance percent for bighead_carp.
+	# Default: 100
+	# Range: 0 ~ 100
+	bighead_carp = 100
+	#Natural spawn acceptance percent for black_carp.
+	# Default: 100
+	# Range: 0 ~ 100
+	black_carp = 100
+	#Natural spawn acceptance percent for black_fish.
+	# Default: 100
+	# Range: 0 ~ 100
+	black_fish = 100
+	#Natural spawn acceptance percent for blood_cockle.
+	# Default: 100
+	# Range: 0 ~ 100
+	blood_cockle = 100
+	#Natural spawn acceptance percent for blue_mussel.
+	# Default: 100
+	# Range: 0 ~ 100
+	blue_mussel = 100
+	#Natural spawn acceptance percent for blue_swimming_crab.
+	# Default: 100
+	# Range: 0 ~ 100
+	blue_swimming_crab = 100
+	#Natural spawn acceptance percent for brown_crab.
+	# Default: 100
+	# Range: 0 ~ 100
+	brown_crab = 100
+	#Natural spawn acceptance percent for catfish.
+	# Default: 100
+	# Range: 0 ~ 100
+	catfish = 100
+	#Natural spawn acceptance percent for chinese_carp.
+	# Default: 100
+	# Range: 0 ~ 100
+	chinese_carp = 100
+	#Natural spawn acceptance percent for chinese_mackerel.
+	# Default: 100
+	# Range: 0 ~ 100
+	chinese_mackerel = 100
+	#Natural spawn acceptance percent for chinese_razor_clam.
+	# Default: 100
+	# Range: 0 ~ 100
+	chinese_razor_clam = 100
+	#Natural spawn acceptance percent for coconut_crab.
+	# Default: 100
+	# Range: 0 ~ 100
+	coconut_crab = 100
+	#Natural spawn acceptance percent for common_starfish.
+	# Default: 100
+	# Range: 0 ~ 100
+	common_starfish = 100
+	#Natural spawn acceptance percent for crucian_carp.
+	# Default: 100
+	# Range: 0 ~ 100
+	crucian_carp = 100
+	#Natural spawn acceptance percent for eel.
+	# Default: 100
+	# Range: 0 ~ 100
+	eel = 100
+	#Natural spawn acceptance percent for fida_oyster.
+	# Default: 100
+	# Range: 0 ~ 100
+	fida_oyster = 100
+	#Natural spawn acceptance percent for fida_scallop.
+	# Default: 100
+	# Range: 0 ~ 100
+	fida_scallop = 100
+	#Natural spawn acceptance percent for fiddler_crab.
+	# Default: 100
+	# Range: 0 ~ 100
+	fiddler_crab = 100
+	#Natural spawn acceptance percent for geoduck.
+	# Default: 100
+	# Range: 0 ~ 100
+	geoduck = 100
+	#Natural spawn acceptance percent for giant_green_anemone.
+	# Default: 100
+	# Range: 0 ~ 100
+	giant_green_anemone = 100
+	#Natural spawn acceptance percent for giant_tiger_prawn.
+	# Default: 100
+	# Range: 0 ~ 100
+	giant_tiger_prawn = 100
+	#Natural spawn acceptance percent for glass_sea_squirt.
+	# Default: 100
+	# Range: 0 ~ 100
+	glass_sea_squirt = 100
+	#Natural spawn acceptance percent for goby.
+	# Default: 100
+	# Range: 0 ~ 100
+	goby = 100
+	#Natural spawn acceptance percent for grass_carp.
+	# Default: 100
+	# Range: 0 ~ 100
+	grass_carp = 100
+	#Natural spawn acceptance percent for grouper.
+	# Default: 100
+	# Range: 0 ~ 100
+	grouper = 100
+	#Natural spawn acceptance percent for hairtail.
+	# Default: 100
+	# Range: 0 ~ 100
+	hairtail = 100
+	#Natural spawn acceptance percent for hairy_crab.
+	# Default: 100
+	# Range: 0 ~ 100
+	hairy_crab = 100
+	#Natural spawn acceptance percent for hermit_crab.
+	# Default: 100
+	# Range: 0 ~ 100
+	hermit_crab = 100
+	#Natural spawn acceptance percent for horse_dung_urchin.
+	# Default: 100
+	# Range: 0 ~ 100
+	horse_dung_urchin = 100
+	#Natural spawn acceptance percent for japanese_halfbeak.
+	# Default: 100
+	# Range: 0 ~ 100
+	japanese_halfbeak = 100
+	#Natural spawn acceptance percent for japanese_mantis_shrimp.
+	# Default: 100
+	# Range: 0 ~ 100
+	japanese_mantis_shrimp = 100
+	#Natural spawn acceptance percent for japanese_sea_cucumber.
+	# Default: 100
+	# Range: 0 ~ 100
+	japanese_sea_cucumber = 100
+	#Natural spawn acceptance percent for japanese_spiny_lobster.
+	# Default: 100
+	# Range: 0 ~ 100
+	japanese_spiny_lobster = 100
+	#Natural spawn acceptance percent for king_crab.
+	# Default: 100
+	# Range: 0 ~ 100
+	king_crab = 100
+	#Natural spawn acceptance percent for kuruma_prawn.
+	# Default: 100
+	# Range: 0 ~ 100
+	kuruma_prawn = 100
+	#Natural spawn acceptance percent for loach.
+	# Default: 100
+	# Range: 0 ~ 100
+	loach = 100
+	#Natural spawn acceptance percent for lobster.
+	# Default: 100
+	# Range: 0 ~ 100
+	lobster = 100
+	#Natural spawn acceptance percent for long_spined_urchin.
+	# Default: 100
+	# Range: 0 ~ 100
+	long_spined_urchin = 100
+	#Natural spawn acceptance percent for mandarin_fish.
+	# Default: 100
+	# Range: 0 ~ 100
+	mandarin_fish = 100
+	#Natural spawn acceptance percent for manila_clam.
+	# Default: 100
+	# Range: 0 ~ 100
+	manila_clam = 100
+	#Natural spawn acceptance percent for mud_crab.
+	# Default: 100
+	# Range: 0 ~ 100
+	mud_crab = 100
+	#Natural spawn acceptance percent for northern_shrimp.
+	# Default: 100
+	# Range: 0 ~ 100
+	northern_shrimp = 100
+	#Natural spawn acceptance percent for ornate_spiny_lobster.
+	# Default: 100
+	# Range: 0 ~ 100
+	ornate_spiny_lobster = 100
+	#Natural spawn acceptance percent for pacific_abalone.
+	# Default: 100
+	# Range: 0 ~ 100
+	pacific_abalone = 100
+	#Natural spawn acceptance percent for pacific_oyster.
+	# Default: 100
+	# Range: 0 ~ 100
+	pacific_oyster = 100
+	#Natural spawn acceptance percent for pacific_saury.
+	# Default: 100
+	# Range: 0 ~ 100
+	pacific_saury = 100
+	#Natural spawn acceptance percent for peacock_mantis_shrimp.
+	# Default: 100
+	# Range: 0 ~ 100
+	peacock_mantis_shrimp = 100
+	#Natural spawn acceptance percent for pleco.
+	# Default: 100
+	# Range: 0 ~ 100
+	pleco = 100
+	#Natural spawn acceptance percent for plumose_anemone.
+	# Default: 100
+	# Range: 0 ~ 100
+	plumose_anemone = 100
+	#Natural spawn acceptance percent for prawn.
+	# Default: 100
+	# Range: 0 ~ 100
+	prawn = 100
+	#Natural spawn acceptance percent for purple_sea_urchin.
+	# Default: 100
+	# Range: 0 ~ 100
+	purple_sea_urchin = 100
+	#Natural spawn acceptance percent for rectum.
+	# Default: 100
+	# Range: 0 ~ 100
+	rectum = 100
+	#Natural spawn acceptance percent for red_sea_squirt.
+	# Default: 100
+	# Range: 0 ~ 100
+	red_sea_squirt = 100
+	#Natural spawn acceptance percent for red_sea_urchin.
+	# Default: 100
+	# Range: 0 ~ 100
+	red_sea_urchin = 100
+	#Natural spawn acceptance percent for redfin.
+	# Default: 100
+	# Range: 0 ~ 100
+	redfin = 100
+	#Natural spawn acceptance percent for sardine.
+	# Default: 100
+	# Range: 0 ~ 100
+	sardine = 100
+	#Natural spawn acceptance percent for sea_pineapple.
+	# Default: 100
+	# Range: 0 ~ 100
+	sea_pineapple = 100
+	#Natural spawn acceptance percent for sea_whelk.
+	# Default: 100
+	# Range: 0 ~ 100
+	sea_whelk = 100
+	#Natural spawn acceptance percent for silver_carp.
+	# Default: 100
+	# Range: 0 ~ 100
+	silver_carp = 100
+	#Natural spawn acceptance percent for silvery_pomfret.
+	# Default: 100
+	# Range: 0 ~ 100
+	silvery_pomfret = 100
+	#Natural spawn acceptance percent for slate_pencil_urchin.
+	# Default: 100
+	# Range: 0 ~ 100
+	slate_pencil_urchin = 100
+	#Natural spawn acceptance percent for slipper_lobster.
+	# Default: 100
+	# Range: 0 ~ 100
+	slipper_lobster = 100
+	#Natural spawn acceptance percent for snakelocks_anemone.
+	# Default: 100
+	# Range: 0 ~ 100
+	snakelocks_anemone = 100
+	#Natural spawn acceptance percent for snow_crab.
+	# Default: 100
+	# Range: 0 ~ 100
+	snow_crab = 100
+	#Natural spawn acceptance percent for stalked_sea_squirt.
+	# Default: 100
+	# Range: 0 ~ 100
+	stalked_sea_squirt = 100
+	#Natural spawn acceptance percent for strawberry_anemone.
+	# Default: 100
+	# Range: 0 ~ 100
+	strawberry_anemone = 100
+	#Natural spawn acceptance percent for swimming_crab.
+	# Default: 100
+	# Range: 0 ~ 100
+	swimming_crab = 100
+	#Natural spawn acceptance percent for swordfish.
+	# Default: 100
+	# Range: 0 ~ 100
+	swordfish = 100
+	#Natural spawn acceptance percent for tench.
+	# Default: 100
+	# Range: 0 ~ 100
+	tench = 100
+	#Natural spawn acceptance percent for tilapia.
+	# Default: 100
+	# Range: 0 ~ 100
+	tilapia = 100
+	#Natural spawn acceptance percent for tuna.
+	# Default: 100
+	# Range: 0 ~ 100
+	tuna = 100
+	#Natural spawn acceptance percent for turtle.
+	# Default: 100
+	# Range: 0 ~ 100
+	turtle = 100
+	#Natural spawn acceptance percent for variegated_abalone.
+	# Default: 100
+	# Range: 0 ~ 100
+	variegated_abalone = 100
+	#Natural spawn acceptance percent for white_hard_clam.
+	# Default: 100
+	# Range: 0 ~ 100
+	white_hard_clam = 100
+	#Natural spawn acceptance percent for whiteleg_shrimp.
+	# Default: 100
+	# Range: 0 ~ 100
+	whiteleg_shrimp = 100
+	#Natural spawn acceptance percent for yesso_scallop.
+	# Default: 100
+	# Range: 0 ~ 100
+	yesso_scallop = 100
+
+#Percent of selected natural spawns to keep. 100 preserves original weights, 0 disables this species.
+[plantSpawnPercent]
+	#Natural spawn acceptance percent for sea_spleenwort.
+	# Default: 100
+	# Range: 0 ~ 100
+	sea_spleenwort = 100
+	#Natural spawn acceptance percent for golden_leather_fern.
+	# Default: 100
+	# Range: 0 ~ 100
+	golden_leather_fern = 100
+	#Natural spawn acceptance percent for mangrove_fern.
+	# Default: 100
+	# Range: 0 ~ 100
+	mangrove_fern = 100
+	#Natural spawn acceptance percent for maritime_moss_block.
+	# Default: 100
+	# Range: 0 ~ 100
+	maritime_moss_block = 100
+	#Natural spawn acceptance percent for maritime_moss_carpet.
+	# Default: 100
+	# Range: 0 ~ 100
+	maritime_moss_carpet = 100
+	#Natural spawn acceptance percent for dune_moss_block.
+	# Default: 100
+	# Range: 0 ~ 100
+	dune_moss_block = 100
+	#Natural spawn acceptance percent for dune_moss_carpet.
+	# Default: 100
+	# Range: 0 ~ 100
+	dune_moss_carpet = 100
+	#Natural spawn acceptance percent for salt_marsh_moss_block.
+	# Default: 100
+	# Range: 0 ~ 100
+	salt_marsh_moss_block = 100
+	#Natural spawn acceptance percent for salt_marsh_moss_carpet.
+	# Default: 100
+	# Range: 0 ~ 100
+	salt_marsh_moss_carpet = 100
+	#Natural spawn acceptance percent for sea_lettuce.
+	# Default: 100
+	# Range: 0 ~ 100
+	sea_lettuce = 100
+	#Natural spawn acceptance percent for green_tide_algae.
+	# Default: 100
+	# Range: 0 ~ 100
+	green_tide_algae = 100
+	#Natural spawn acceptance percent for green_laver.
+	# Default: 100
+	# Range: 0 ~ 100
+	green_laver = 100
+	#Natural spawn acceptance percent for laver.
+	# Default: 100
+	# Range: 0 ~ 100
+	laver = 100
+	#Natural spawn acceptance percent for funori.
+	# Default: 100
+	# Range: 0 ~ 100
+	funori = 100
+	#Natural spawn acceptance percent for agar_seaweed.
+	# Default: 100
+	# Range: 0 ~ 100
+	agar_seaweed = 100
+	#Natural spawn acceptance percent for thunberg_sargassum.
+	# Default: 100
+	# Range: 0 ~ 100
+	thunberg_sargassum = 100
+	#Natural spawn acceptance percent for brown_bubble_algae.
+	# Default: 100
+	# Range: 0 ~ 100
+	brown_bubble_algae = 100
+	#Natural spawn acceptance percent for coralline_algae.
+	# Default: 100
+	# Range: 0 ~ 100
+	coralline_algae = 100
+	#Natural spawn acceptance percent for chondrus.
+	# Default: 100
+	# Range: 0 ~ 100
+	chondrus = 100
+	#Natural spawn acceptance percent for feather_algae.
+	# Default: 100
+	# Range: 0 ~ 100
+	feather_algae = 100
+	#Natural spawn acceptance percent for petalonia.
+	# Default: 100
+	# Range: 0 ~ 100
+	petalonia = 100

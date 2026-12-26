@@ -1,0 +1,19 @@
+{
+  "_help": "Example custom ore. To activate it, MOVE or COPY this file up one folder, into config/elementarium/minerals/, and restart. Field reference: 'composition' lists the real chemical make-up as element -> atom count, PRIMARY ELEMENT FIRST (that is the smelting target; the others feed the contains/ tags and the future processing phase). 'formula' is display-only. 'drop' is 'raw' (drops a tinted Raw item, silk touch drops the block) or 'self' (the ore drops itself and is what you smelt). 'variants' places the ore in: stone, deepslate, nether, end. 'oreStyle' picks the overlay template: dense, gems, gems2, gems3, lapis, lignite, normal, normal2, normal3, normal4, sandy. 'rawStyle': raw_1, raw_2, raw_3. 'miningTier': wood, stone, iron, diamond. 'worldgen' is consumed by the ore generation: veinSize, veinsPerChunk, minY, maxY, distribution ('triangle' peaks mid-range like vanilla iron, 'uniform' is flat). Everything can also be toggled per mineral in config/elementarium/config.json under 'ores'.",
+  "minerals": [
+    {
+      "name": "ilmenite",
+      "displayName": "Ilmenite",
+      "formula": "FeTiO₃",
+      "composition": { "titanium": 1, "iron": 1, "oxygen": 3 },
+      "oreStyle": "normal3",
+      "rawStyle": "raw_1",
+      "color": "#4A4E55",
+      "secondaryColor": "#22242A",
+      "variants": ["stone", "deepslate"],
+      "miningTier": "iron",
+      "drop": "raw",
+      "worldgen": { "veinSize": 9, "veinsPerChunk": 8, "minY": -64, "maxY": 112, "distribution": "triangle" }
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "id": "group_m7dpj",
+  "name": {
+    "translate": "collapsible_groups.group.group_m7dpj",
+    "fallback": "铜制品"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:copper_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:copper_grate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cut_copper_stairs"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cut_copper_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:copper_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:copper_bulb"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_chiseled_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_copper_grate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_cut_copper_stairs"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_cut_copper_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_copper_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:exposed_copper_bulb"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_chiseled_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_copper_grate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_cut_copper_stairs"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_cut_copper_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_copper_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:weathered_copper_bulb"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_chiseled_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_copper_grate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_cut_copper_stairs"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_cut_copper_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_copper_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:oxidized_copper_bulb"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_copper_block"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_chiseled_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_copper_grate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_cut_copper_stairs"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_cut_copper_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_copper_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_copper_bulb"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_chiseled_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_copper_grate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_cut_copper_stairs"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_cut_copper_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_copper_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_exposed_copper_bulb"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_chiseled_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_copper_grate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_cut_copper_stairs"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_cut_copper_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_copper_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_weathered_copper_bulb"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_chiseled_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_copper_grate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_cut_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_cut_copper_stairs"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_cut_copper_slab"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_copper_door"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_copper_trapdoor"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:waxed_oxidized_copper_bulb"
+      }
+    ]
+  }
+}

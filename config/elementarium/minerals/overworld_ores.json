@@ -1,0 +1,43 @@
+{
+  "minerals": [
+    {
+      "name": "cinnabar",
+      "displayName": "Cinnabar",
+      "formula": "HgS",
+      "composition": {"mercury": 1, "sulfur": 1},
+      "oreStyle": "gems3",
+      "rawStyle": "raw_3",
+      "color": "#C0392B",
+      "secondaryColor": "#5E1810",
+      "variants": ["stone"],
+      "miningTier": "iron",
+      "worldgen": {"veinSize": 6, "veinsPerChunk": 4, "minY": 10, "maxY": 90, "distribution": "uniform"}
+    },
+    {
+      "name": "osmiridium",
+      "displayName": "Osmiridium",
+      "formula": "Os₃Ir",
+      "composition": {"osmium": 3, "iridium": 1},
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#A8B4C0",
+      "secondaryColor": "#545C66",
+      "variants": ["stone", "end"],
+      "miningTier": "diamond",
+      "worldgen": {"veinSize": 3, "veinsPerChunk": 2, "minY": 16, "maxY": 72, "distribution": "uniform"}
+    },
+    {
+      "name": "iridosmine",
+      "displayName": "Iridosmine",
+      "formula": "Ir₃Os",
+      "composition": {"iridium": 3, "osmium": 1},
+      "oreStyle": "dense",
+      "rawStyle": "raw_1",
+      "color": "#D8DCE2",
+      "secondaryColor": "#808690",
+      "variants": ["stone", "end"],
+      "miningTier": "diamond",
+      "worldgen": {"veinSize": 3, "veinsPerChunk": 2, "minY": 16, "maxY": 72, "distribution": "uniform"}
+    }
+  ]
+}

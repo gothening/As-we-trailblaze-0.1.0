@@ -1,0 +1,20 @@
+{
+  "materials": [
+    {
+      "name": "bronze",
+      "displayName": "Bronze",
+      "symbol": "Bz",
+      "atomicNumber": 0,
+      "color": "#CD7F32",
+      "secondaryColor": "#8C5A2B",
+      "style": "metallic",
+      "state": "solid",
+      "forms": [
+        "ingot", "nugget", "block",
+        "dust", "small_dust", "tiny_dust",
+        "plate", "double_plate", "rod", "gear", "wire",
+        "molten"
+      ]
+    }
+  ]
+}

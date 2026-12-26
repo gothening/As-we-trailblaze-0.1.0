@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "group_ackfer",
+  "name": {
+    "translate": "collapsible_groups.group.group_ackfer",
+    "fallback": "不祥之瓶"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "minecraft:ominous_bottle"
+  }
+}

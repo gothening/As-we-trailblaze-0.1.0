@@ -1,0 +1,7 @@
+[mixin]
+	#Enable mixins that integrate vanilla Recipe Book transfer with Endless Inventory.
+	vanillaRecipeBookTransfer = true
+
+[experimental]
+	#Enable experimental JEI recipe transfer integration with attached Endless Inventory.
+	jeiAttachedRecipeTransfer = false

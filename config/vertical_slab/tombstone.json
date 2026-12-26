@@ -1,0 +1,32 @@
+{
+  "carmin_marble_slab": {
+    "hasModels": true,
+    "bottomModel": "tombstone:item/carmin_marble_slab",
+    "topModel": "tombstone:block/carmin_marble_slab_top",
+    "doubleModel": "tombstone:item/carmin_marble"
+  },
+  "green_marble_slab": {
+    "hasModels": true,
+    "bottomModel": "tombstone:item/green_marble_slab",
+    "topModel": "tombstone:block/green_marble_slab_top",
+    "doubleModel": "tombstone:item/green_marble"
+  },
+  "blue_marble_slab": {
+    "hasModels": true,
+    "bottomModel": "tombstone:item/blue_marble_slab",
+    "topModel": "tombstone:block/blue_marble_slab_top",
+    "doubleModel": "tombstone:item/blue_marble"
+  },
+  "dark_marble_slab": {
+    "hasModels": true,
+    "bottomModel": "tombstone:item/dark_marble_slab",
+    "topModel": "tombstone:block/dark_marble_slab_top",
+    "doubleModel": "tombstone:item/dark_marble"
+  },
+  "white_marble_slab": {
+    "hasModels": true,
+    "bottomModel": "tombstone:item/white_marble_slab",
+    "topModel": "tombstone:block/white_marble_slab_top",
+    "doubleModel": "tombstone:item/white_marble"
+  }
+}

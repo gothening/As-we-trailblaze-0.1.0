@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "id": "group_ayh1gd",
+  "name": {
+    "translate": "collapsible_groups.group.group_ayh1gd",
+    "fallback": "创造物品"
+  },
+  "enabled": true,
+  "priority": 3,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "ae2:creative_energy_cell"
+      },
+      {
+        "type": "item",
+        "id": "create:handheld_worldshaper"
+      },
+      {
+        "type": "item",
+        "id": "create:creative_motor"
+      },
+      {
+        "type": "item",
+        "id": "create:creative_fluid_tank"
+      },
+      {
+        "type": "item",
+        "id": "create:creative_crate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:creative_power"
+      },
+      {
+        "type": "item",
+        "id": "create:creative_blaze_cake"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:creative_builders_wand"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:creative_destruction_wand"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:creative_harvest"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:creative_mill"
+      },
+      {
+        "type": "item",
+        "id": "l2archery:void_arrow"
+      },
+      {
+        "type": "item",
+        "id": "l2complements:space_shard"
+      },
+      {
+        "type": "item",
+        "id": "l2archery:void_bow"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:creative_op_capacitor"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:creative_capacitor"
+      },
+      {
+        "type": "item",
+        "id": "oritech:creative_storage_block"
+      },
+      {
+        "type": "item",
+        "id": "oritech:creative_tank_block"
+      },
+      {
+        "type": "item",
+        "id": "create_connected:creative_fluid_vessel"
+      },
+      {
+        "type": "item",
+        "id": "adastra_starrail:train_component"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:creative_xiao_lantern_launcher"
+      },
+      {
+        "type": "item",
+        "id": "avaritia_tweak:recipe_generator_table"
+      },
+      {
+        "type": "item",
+        "id": "ae2:creative_storage_cell"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:creative_bin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:creative_energy_cube"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:creative_batch_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:creative_stack_upgrade"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:upgrade_creative"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:experience_bottle"
+    },
+    "title": {
+      "text": "星核之力，解放！"
+    },
+    "description": {
+      "text": "角色等级达到 80 级"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "level_80": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "variants": {
+    "vanilla_mode=false,type=double": {
+      "model": "ae2:block/smooth_quartz_block",
+      "uvlock": true
+    },
+    "vanilla_mode=true,type=double": {
+      "model": "ae2:block/smooth_quartz_block",
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=east,type=top": {
+      "model": "ae2:block/smooth_quartz_slab",
+      "x": 90,
+      "y": 270,
+      "uvlock": true
+    },
+    "vanilla_mode=true,type=bottom": {
+      "model": "ae2:block/smooth_quartz_slab",
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=west,type=top": {
+      "model": "ae2:block/smooth_quartz_slab",
+      "x": 90,
+      "y": 90,
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=north,type=top": {
+      "model": "ae2:block/smooth_quartz_slab",
+      "x": 90,
+      "y": 180,
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=south,type=top": {
+      "model": "ae2:block/smooth_quartz_slab",
+      "x": 90,
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=east,type=bottom": {
+      "model": "ae2:block/smooth_quartz_slab",
+      "x": 90,
+      "y": 270,
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=south,type=bottom": {
+      "model": "ae2:block/smooth_quartz_slab",
+      "x": 90,
+      "uvlock": true
+    },
+    "vanilla_mode=true,type=top": {
+      "model": "ae2:block/smooth_quartz_slab_top",
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=west,type=bottom": {
+      "model": "ae2:block/smooth_quartz_slab",
+      "x": 90,
+      "y": 90,
+      "uvlock": true
+    },
+    "vanilla_mode=false,place_direction=north,type=bottom": {
+      "model": "ae2:block/smooth_quartz_slab",
+      "x": 90,
+      "y": 180,
+      "uvlock": true
+    }
+  },
+  "is_mod_pack": true
+}

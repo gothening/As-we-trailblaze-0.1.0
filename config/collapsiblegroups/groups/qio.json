@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "qio",
+  "name": {
+    "translate": "collapsible_groups.group.qio",
+    "fallback": "QIO驱动器"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:qio_drive_base"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:qio_drive_hyper_dense"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:qio_drive_time_dilating"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:qio_drive_supermassive"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:qio_drive_collapse"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:qio_drive_gamma"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:qio_drive_black_hole"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:qio_drive_singularity"
+      }
+    ]
+  }
+}

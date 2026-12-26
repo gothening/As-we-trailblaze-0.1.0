@@ -1,0 +1,15 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "item": "elementarium:raw_pollucite"
+    }
+  ],
+  "results": [
+    {
+      "id": "welt_tech:pollucite_dust",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_gglki",
+  "name": {
+    "translate": "collapsible_groups.group.group_gglki",
+    "fallback": "洗手盆"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:stars_basin_sink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:roses_basin_sink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:blueberry_lemon_basin_sink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:garden_basin_sink"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:seaglass_basin_sink"
+      }
+    ]
+  }
+}

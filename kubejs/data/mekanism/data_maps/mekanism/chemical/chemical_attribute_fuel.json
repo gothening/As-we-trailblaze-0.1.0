@@ -1,0 +1,8 @@
+{
+  "values": {
+    "mekanismelements:methane": {
+      "burn_time": 10,
+      "energy": 40960
+    }
+  }
+}

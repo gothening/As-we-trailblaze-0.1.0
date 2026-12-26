@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "8",
+  "name": {
+    "translate": "collapsible_groups.group.8",
+    "fallback": "8级鸡"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:c_adamantium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_iridium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_vibranium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_draconium"
+      }
+    ]
+  }
+}

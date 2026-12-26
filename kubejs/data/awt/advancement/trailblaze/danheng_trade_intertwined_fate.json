@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "minecraft:villager",
+          "nbt": "{VillagerData:{profession:\"primogemcraft:primogem_scholar\"}}"
+        },
+        "item": {
+          "items": "primogemcraft:intertwined_fate",
+          "count": 2
+        }
+      }
+    }
+  }
+}

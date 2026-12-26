@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:anvil"
+    },
+    "title": {
+      "text": "压力测试"
+    },
+    "description": {
+      "text": "被铁砧砸中并存活"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "anvil_survive": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "oritech:pulverizer",
+  "ingredients": [
+    {
+      "item": "elementarium:raw_spodumene"
+    }
+  ],
+  "results": [
+    {
+      "id": "welt_tech:spodumene_dust",
+      "count": 1
+    }
+  ],
+  "time": 100
+}

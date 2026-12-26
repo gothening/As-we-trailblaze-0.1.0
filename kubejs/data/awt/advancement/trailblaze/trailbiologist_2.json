@@ -1,0 +1,22 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:map"
+    },
+    "title": {
+      "text": "银河生物学家其二"
+    },
+    "description": {
+      "text": "生物辞典记录 300 种不同的生物"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "discoveries": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

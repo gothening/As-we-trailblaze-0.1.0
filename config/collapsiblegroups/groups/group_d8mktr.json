@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "id": "group_d8mktr",
+  "name": {
+    "translate": "collapsible_groups.group.group_d8mktr",
+    "fallback": "旗帜图案"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:flower_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:creeper_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:skull_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mojang_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:globe_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:piglin_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:flow_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:guster_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:naga_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:lich_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:minoshroom_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:hydra_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:knight_phantom_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:ur_ghast_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:alpha_yeti_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:snow_queen_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:quest_ram_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "alexsmobs:banner_pattern_bear"
+      },
+      {
+        "type": "item",
+        "id": "alexsmobs:banner_pattern_australia_0"
+      },
+      {
+        "type": "item",
+        "id": "alexsmobs:banner_pattern_australia_1"
+      },
+      {
+        "type": "item",
+        "id": "alexsmobs:banner_pattern_new_mexico"
+      },
+      {
+        "type": "item",
+        "id": "alexsmobs:banner_pattern_brazil"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:crescent_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "supplementaries:dragon_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:norman_pattern"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:indian_pattern"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:indian_pattern_1"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:distortion_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:compass_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:inuit_pattern_4"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:inuit_pattern_3"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:inuit_pattern_2"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:inuit_pattern_1"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:inuit_pattern"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:seljuk_pattern_rel"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:seljuk_pattern_mil"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:seljuk_pattern"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:jappattern4"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:jappattern3"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:jappattern2"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:jappattern1"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:jappattern"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:byzantine_pattern_2"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:byzantine_pattern_1"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:byzantine_pattern"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:mayan_pattern_4"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:mayan_pattern_3"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:mayan_pattern_2"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:mayan_pattern_1"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:mayan_pattern"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:indian_pattern_5"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:indian_pattern_4"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:indian_pattern_3"
+      },
+      {
+        "type": "item",
+        "id": "millenaire:indian_pattern_2"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:energy_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:fire_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:kinetic_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:life_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunar_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:poison_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:power_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:storm_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:strike_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:water_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:wind_rune_banner_pattern"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:wither_rune_banner_pattern"
+      }
+    ]
+  }
+}

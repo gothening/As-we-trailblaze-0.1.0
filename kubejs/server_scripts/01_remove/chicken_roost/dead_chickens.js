@@ -1,0 +1,66 @@
+// 无产出的鸡：dropitem 所属模组未安装（refinedstorage/cyclic/gtceu/bloodmagic/techreborn/
+// tconstruct/silentgems/bigreactors/arsmagicalegacy），其配置项已从 crlib 移除。
+// 物品注册随之消失，这里把引用它们的配方一并清掉，避免出现空产出条目。
+ServerEvents.recipes(event => {
+    const deadRecipes = [
+        'chicken_roost:basic_breeding/nonparents/c_n_amber',
+        'chicken_roost:basic_breeding/parents/tier4/c_amber',
+        'chicken_roost:roost/tier4/roostv4_amber',
+        'chicken_roost:basic_breeding/parents/tier6/c_amethystbronze',
+        'chicken_roost:roost/tier6/roostv6_amethystbronze',
+        'chicken_roost:basic_breeding/nonparents/c_n_blood',
+        'chicken_roost:basic_breeding/nonparents/c_n_purpleslime',
+        'chicken_roost:basic_breeding/parents/tier5/c_blood',
+        'chicken_roost:roost/tier5/roostv5_blood',
+        'chicken_roost:basic_breeding/parents/tier7/c_blutonium',
+        'chicken_roost:basic_breeding/parents/tier8/c_blutonium',
+        'chicken_roost:roost/tier8/roostv8_blutonium',
+        'chicken_roost:roost/tier8/roostv8_blutonium_alt',
+        'chicken_roost:basic_breeding/nonparents/c_n_cobalt',
+        'chicken_roost:basic_breeding/nonparents/c_n_netherite',
+        'chicken_roost:basic_breeding/parents/tier6/c_cobalt',
+        'chicken_roost:basic_breeding/parents/tier7/c_cobald',
+        'chicken_roost:roost/tier6/roostv6_cobalt',
+        'chicken_roost:roost/tier7/roostv7_cobald',
+        'chicken_roost:basic_breeding/nonparents/c_n_cyanite',
+        'chicken_roost:basic_breeding/parents/tier7/c_cyanite',
+        'chicken_roost:roost/tier7/roostv7_cyanite_bg',
+        'chicken_roost:roost/tier7/roostv7_cyanite_er',
+        'chicken_roost:basic_breeding/parents/tier6/c_hepatizon',
+        'chicken_roost:roost/tier6/roostv6_hepatizon',
+        'chicken_roost:basic_breeding/nonparents/c_n_knightslime',
+        'chicken_roost:basic_breeding/parents/tier7/c_manyullyn',
+        'chicken_roost:roost/tier7/roostv7_manyullyn',
+        'chicken_roost:basic_breeding/nonparents/c_n_demonmetal',
+        'chicken_roost:basic_breeding/nonparents/c_n_moonstone',
+        'chicken_roost:basic_breeding/parents/tier9/c_moonstone',
+        'chicken_roost:roost/tier9/roostv9_moonstone',
+        'chicken_roost:basic_breeding/nonparents/c_n_draconium',
+        'chicken_roost:basic_breeding/nonparents/c_n_pigiron',
+        'chicken_roost:basic_breeding/parents/tier7/c_pigiron',
+        'chicken_roost:roost/tier7/roostv7_pigiron',
+        'chicken_roost:basic_breeding/parents/tier3/c_quartzenrichediron',
+        'chicken_roost:roost/tier3/roostv3_quartzenrichediron',
+        'chicken_roost:basic_breeding/parents/tier5/c_refinediron',
+        'chicken_roost:roost/tier5/roostv5_refinediron',
+        'chicken_roost:basic_breeding/parents/tier6/c_rosegold',
+        'chicken_roost:roost/tier6/roostv6_rosegold',
+        'chicken_roost:basic_breeding/nonparents/c_n_ruby',
+        'chicken_roost:basic_breeding/parents/tier6/c_ruby',
+        'chicken_roost:roost/tier6/roostv6_ruby',
+        'chicken_roost:basic_breeding/nonparents/c_n_saltpeter',
+        'chicken_roost:basic_breeding/parents/tier4/c_saltpeter',
+        'chicken_roost:roost/tier4/roostv4_saltpeter',
+        'chicken_roost:basic_breeding/nonparents/c_n_sapphire',
+        'chicken_roost:basic_breeding/parents/tier6/c_sapphire',
+        'chicken_roost:roost/tier6/roostv6_sapphire',
+        'chicken_roost:basic_breeding/parents/tier6/c_slimesteel',
+        'chicken_roost:roost/tier6/roostv6_slimesteel',
+        'chicken_roost:basic_breeding/parents/tier6/c_yellorium',
+        'chicken_roost:roost/tier6/roostv6_yellorium'
+    ]
+
+    for (const id of deadRecipes) {
+        event.remove({ id: id })
+    }
+})

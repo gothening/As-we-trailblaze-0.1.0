@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "6",
+  "name": {
+    "translate": "collapsible_groups.group.6",
+    "fallback": "6级鸡"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chicken_roost:c_enderium"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_brass"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_certusquartz"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_tungsten"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_cobald"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_prismarinecrystal"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_vibrantalloy"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_ardite"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_xp"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_pulsatingiron"
+      },
+      {
+        "type": "item",
+        "id": "chicken_roost:c_endereye"
+      }
+    ]
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "id": "group_lumg",
+  "name": {
+    "translate": "collapsible_groups.group.group_lumg",
+    "fallback": "粗矿"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:raw_iron"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:raw_copper"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:raw_gold"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:raw_osmium"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:raw_tin"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:raw_lead"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:raw_uranium"
+      },
+      {
+        "type": "item",
+        "id": "create:raw_zinc"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:raw_allthemodium"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:raw_vibranium"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:raw_unobtainium"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:raw_silver"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:raw_shadoline"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:raw_silver"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:raw_naquadah"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:raw_hematite"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:raw_cobalt"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:raw_desh"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:raw_ostrum"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:raw_calorite"
+      },
+      {
+        "type": "item",
+        "id": "oritech:raw_nickel"
+      },
+      {
+        "type": "item",
+        "id": "oritech:raw_platinum"
+      },
+      {
+        "type": "item",
+        "id": "oritech:raw_silicon"
+      },
+      {
+        "type": "item",
+        "id": "mekanismsun:raw_silver"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_spodumene"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_beryl"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_borax"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_graphite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_niter"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_fluorite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_halite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_magnesite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_bauxite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_quartz"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_apatite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_sylvite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_calcite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_rutile"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_vanadinite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_pyrolusite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_garnierite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_smithsonite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_celestine"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_barite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_cassiterite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_cerussite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_lepidolite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_pollucite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_chromite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_native_silver"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_sperrylite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_uraninite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_thorianite"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_cinnabar"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_osmiridium"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:raw_iridosmine"
+      }
+    ]
+  }
+}

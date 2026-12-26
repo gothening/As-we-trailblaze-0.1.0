@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "id": "group_r6uy",
+  "name": {
+    "translate": "collapsible_groups.group.group_r6uy",
+    "fallback": "鱼桶"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:cod_bucket"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:salmon_bucket"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:tropical_fish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:pufferfish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:axolotl_bucket"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:tadpole_bucket"
+      },
+      {
+        "type": "item",
+        "id": "quark:crab_bucket"
+      },
+      {
+        "type": "item",
+        "id": "spawn:bluefish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "spawn:herring_bucket"
+      },
+      {
+        "type": "item",
+        "id": "spawn:blenny_bucket"
+      },
+      {
+        "type": "item",
+        "id": "spawn:pilot_fish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "spawn:baby_sunfish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "spawn:tuna_egg_bucket"
+      },
+      {
+        "type": "item",
+        "id": "spawn:seahorse_bucket"
+      },
+      {
+        "type": "item",
+        "id": "spawn:coastal_crab_bucket"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spawn:baby_sea_cow_bucket",
+            "components": {
+              "minecraft:bucket_entity_data": {
+                "Age": -24000
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spawn:baby_flukeshroom_bucket",
+            "components": {
+              "minecraft:bucket_entity_data": {
+                "Age": -24000
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "spawn:baby_seal_bucket",
+            "components": {
+              "minecraft:bucket_entity_data": {
+                "Age": -24000,
+                "id": "spawn:seal"
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:turtle_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:prawn_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:hairy_crab_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:bighead_carp_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:pleco_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:black_carp_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:redfin_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:goby_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:catfish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:loach_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:tilapia_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:bass_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:silver_carp_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:chinese_carp_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:crucian_carp_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:rectum_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:black_fish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:mandarin_fish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:tench_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:grass_carp_bucket"
+      },
+      {
+        "type": "item",
+        "id": "nomansland:billhook_bass_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:japanese_halfbeak_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:grouper_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:sardine_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:pacific_saury_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:silvery_pomfret_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:swimming_crab_bucket"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_argo:mud_crab_bucket"
+      },
+      {
+        "type": "item",
+        "id": "spawn:angler_fish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:piranha_bucket"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:blobfish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:ray_bucket"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:jellyfish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:anglerfish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:giant_isopod_bucket"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:starfish_bucket"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:duck_bucket"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:bass_bucket"
+      },
+      {
+        "type": "item",
+        "id": "naturalist:catfish_bucket"
+      }
+    ]
+  }
+}

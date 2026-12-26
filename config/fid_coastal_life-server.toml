@@ -1,0 +1,49 @@
+#Legacy net allowlist for upstream mobs; the original default uses pack species data.
+netTargets = ["flavor_immersed_daily_argo:king_crab=flavor_immersed_daily_argo:raw_king_crab", "flavor_immersed_daily_argo:brown_crab=flavor_immersed_daily_argo:raw_brown_crab", "flavor_immersed_daily_argo:lobster=flavor_immersed_daily_argo:raw_lobster", "flavor_immersed_daily_argo:hairy_crab=flavor_immersed_daily_argo:raw_hairy_crab", "flavor_immersed_daily_argo:prawn=flavor_immersed_daily_argo:raw_prawn", "flavor_immersed_daily_argo:mud_crab=flavor_immersed_daily_argo:raw_mud_crab", "flavor_immersed_daily_argo:swimming_crab=flavor_immersed_daily_argo:raw_swimming_crab"]
+
+[replenishment]
+	enabled = true
+	# Default: 200
+	# Range: 0 ~ 72000
+	period = 200
+	# Default: 1
+	# Range: 1 ~ 8
+	attemptsPerPlayer = 1
+	# Default: 8
+	# Range: 1 ~ 64
+	maxAttemptsPerLevelTick = 8
+	# Default: 200
+	# Range: 0 ~ 72000
+	harvestCooldownTicks = 200
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	totalMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	activeMultiplier = 1.0
+	# Default: 1.0
+	# Range: 0.0 ~ 8.0
+	staticMultiplier = 1.0
+	# Default: 64
+	# Range: 0 ~ 64
+	maxPerSpeciesLocally = 64
+	# Default: 18
+	# Range: 0 ~ 128
+	maxStaticLocally = 18
+	# Default: 12
+	# Range: 0 ~ 128
+	maxMobileLocally = 12
+	# Default: 3
+	# Range: 0 ~ 30
+	brownCrabLocalCap = 3
+	# Default: 5
+	# Range: 0 ~ 30
+	manilaClamLocalCap = 5
+
+	[replenishment.regions]
+		sandy_shore = true
+		rocky_shore = true
+		warm_ocean = true
+		cold_ocean = true
+		mangrove_mudflat = true
+		estuary = true

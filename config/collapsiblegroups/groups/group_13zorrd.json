@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_13zorrd",
+  "name": {
+    "translate": "collapsible_groups.group.group_13zorrd",
+    "fallback": "风力发电机"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanismgenerators:wind_generator"
+      },
+      {
+        "type": "item",
+        "id": "mek_ex:basic_wind_generator"
+      },
+      {
+        "type": "item",
+        "id": "mek_ex:advanced_wind_generator"
+      },
+      {
+        "type": "item",
+        "id": "mek_ex:elite_wind_generator"
+      },
+      {
+        "type": "item",
+        "id": "mek_ex:ultimate_wind_generator"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "options.button.sodium": "钠视频设置",
+  "options.horizontalstretch": "水平拉伸",
+  "options.horizontalstretch.tooltip": "控制左右角能看到多少区块截面。0% 为完整圆形（原版），数值越高，角落区块截面越少渲染，从而提升性能。",
+  "options.verticalstretch": "垂直拉伸",
+  "options.verticalstretch.tooltip": "控制上下方向能看到多少区块截面。100% 为完整圆形，数值越高，角落区块截面越少渲染，从而提升性能。"
+}

@@ -1,0 +1,25 @@
+enabled = true
+loadingSound = true
+# Default: 0.8
+# Range: 0.0 ~ 1.0
+loadingSoundVolume = 0.8
+#Minimum position jump in blocks.
+# Default: 24
+# Range: 8 ~ 1024
+teleportDistance = 24
+#Nearby chunk radius; 2 waits for 5 x 5 chunks.
+# Default: 2
+# Range: 0 ~ 8
+chunkRadius = 2
+# Default: 600
+# Range: 0 ~ 10000
+minimumDisplayMs = 600
+# Default: 350
+# Range: 100 ~ 5000
+stableRenderMs = 350
+# Default: 800
+# Range: 100 ~ 5000
+fadeOutMs = 800
+# Default: 30000
+# Range: 3000 ~ 120000
+timeoutMs = 30000

@@ -1,0 +1,68 @@
+{
+  "chiseled_quartz_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/chiseled_quartz_slab",
+    "topModel": "ae2:block/chiseled_quartz_slab_top",
+    "doubleModel": "ae2:block/chiseled_quartz_block"
+  },
+  "sky_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/sky_stone_slab",
+    "topModel": "ae2:block/sky_stone_slab_top",
+    "doubleModel": "ae2:block/sky_stone_block"
+  },
+  "quartz_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/quartz_slab",
+    "topModel": "ae2:block/quartz_slab_top",
+    "doubleModel": "ae2:block/quartz_block"
+  },
+  "smooth_quartz_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/smooth_quartz_slab",
+    "topModel": "ae2:block/smooth_quartz_slab_top",
+    "doubleModel": "ae2:block/smooth_quartz_block"
+  },
+  "sky_stone_small_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/sky_stone_small_brick_slab",
+    "topModel": "ae2:block/sky_stone_small_brick_slab_top",
+    "doubleModel": "ae2:block/sky_stone_small_brick"
+  },
+  "quartz_pillar_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/quartz_pillar_slab",
+    "topModel": "ae2:block/quartz_pillar_slab_top",
+    "doubleModel": "ae2:block/quartz_pillar"
+  },
+  "smooth_sky_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/smooth_sky_stone_slab",
+    "topModel": "ae2:block/smooth_sky_stone_slab_top",
+    "doubleModel": "ae2:block/smooth_sky_stone_block"
+  },
+  "sky_stone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/sky_stone_brick_slab",
+    "topModel": "ae2:block/sky_stone_brick_slab_top",
+    "doubleModel": "ae2:block/sky_stone_brick"
+  },
+  "cut_quartz_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/cut_quartz_slab",
+    "topModel": "ae2:block/cut_quartz_slab_top",
+    "doubleModel": "ae2:block/cut_quartz_block"
+  },
+  "quartz_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/quartz_brick_slab",
+    "topModel": "ae2:block/quartz_brick_slab_top",
+    "doubleModel": "ae2:block/quartz_bricks"
+  },
+  "fluix_slab": {
+    "hasModels": true,
+    "bottomModel": "ae2:block/fluix_slab",
+    "topModel": "ae2:block/fluix_slab_top",
+    "doubleModel": "ae2:block/fluix_block"
+  }
+}

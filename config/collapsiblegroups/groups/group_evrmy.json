@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "group_evrmy",
+  "name": {
+    "translate": "collapsible_groups.group.group_evrmy",
+    "fallback": "护墙板"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_top_stars"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_middle_stars"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_bottom_stars"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_top_seaglass"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_middle_seaglass"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_bottom_seaglass"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_top_lemon_blueberry"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_middle_lemon_blueberry"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_bottom_lemon_blueberry"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_top_roses"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_middle_roses"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_bottom_roses"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_top_garden"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_middle_garden"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_bottom_garden"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_top_green"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_middle_green"
+      },
+      {
+        "type": "item",
+        "id": "friendly_furnishings:beadboard_bottom_green"
+      }
+    ]
+  }
+}

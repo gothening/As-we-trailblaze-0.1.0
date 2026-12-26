@@ -1,0 +1,250 @@
+[
+  {
+    "matchItems": ["elementarium:aluminum_ingot"],
+    "resultItems": "moremekanismprocessing:aluminum_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:antimony_ingot"],
+    "resultItems": "moremekanismprocessing:antimony_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:bismuth_ingot"],
+    "resultItems": "moremekanismprocessing:bismuth_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:boron_ingot"],
+    "resultItems": "moremekanismprocessing:boron_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:cobalt_ingot"],
+    "resultItems": "moremekanismprocessing:cobalt_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:iridium_ingot"],
+    "resultItems": "moremekanismprocessing:iridium_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:lithium_ingot"],
+    "resultItems": "moremekanismprocessing:lithium_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:magnesium_ingot"],
+    "resultItems": "moremekanismprocessing:magnesium_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:nickel_ingot"],
+    "resultItems": "moremekanismprocessing:nickel_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:palladium_ingot"],
+    "resultItems": "moremekanismprocessing:palladium_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:platinum_ingot"],
+    "resultItems": "moremekanismprocessing:platinum_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:silver_ingot"],
+    "resultItems": "moremekanismprocessing:silver_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:thorium_ingot"],
+    "resultItems": "moremekanismprocessing:thorium_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:titanium_ingot"],
+    "resultItems": "moremekanismprocessing:titanium_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:tungsten_ingot"],
+    "resultItems": "moremekanismprocessing:tungsten_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:zinc_ingot"],
+    "resultItems": "moremekanismprocessing:zinc_ingot",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:aluminum_dust"],
+    "resultItems": "moremekanismprocessing:dust_aluminum",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:antimony_dust"],
+    "resultItems": "moremekanismprocessing:dust_antimony",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:bismuth_dust"],
+    "resultItems": "moremekanismprocessing:dust_bismuth",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:boron_dust"],
+    "resultItems": "moremekanismprocessing:dust_boron",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:cobalt_dust"],
+    "resultItems": "moremekanismprocessing:dust_cobalt",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:iridium_dust"],
+    "resultItems": "moremekanismprocessing:dust_iridium",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:magnesium_dust"],
+    "resultItems": "moremekanismprocessing:dust_magnesium",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:nickel_dust"],
+    "resultItems": "moremekanismprocessing:dust_nickel",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:palladium_dust"],
+    "resultItems": "moremekanismprocessing:dust_palladium",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:platinum_dust"],
+    "resultItems": "moremekanismprocessing:dust_platinum",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:silver_dust"],
+    "resultItems": "moremekanismprocessing:dust_silver",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:thorium_dust"],
+    "resultItems": "moremekanismprocessing:dust_thorium",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:titanium_dust"],
+    "resultItems": "moremekanismprocessing:dust_titanium",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:tungsten_dust"],
+    "resultItems": "moremekanismprocessing:dust_tungsten",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  },
+  {
+    "matchItems": ["elementarium:zinc_dust"],
+    "resultItems": "moremekanismprocessing:dust_zinc",
+    "rules": {
+      "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
+      "tag": {"item": "replace"}
+    }
+  }
+]

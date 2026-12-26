@@ -1,0 +1,6 @@
+{
+  "effect.thetitansneo.advanced_wither.description": "无视无敌帧持续造成凋零伤害，强度随等级提高。",
+  "effect.thetitansneo.death.description": "持续造成致命伤害并触发死亡演出，随后强制死亡；部分高血量生物会伴随爆炸。",
+  "effect.thetitansneo.electric_judgment.description": "持续造成雷击伤害并引燃目标，下雨时还会降下真实闪电。",
+  "effect.thetitansneo.radiation.description": "持续造成辐射伤害，强度随等级提高。"
+}

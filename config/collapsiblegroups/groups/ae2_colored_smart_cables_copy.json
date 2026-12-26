@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "ae2_colored_smart_cables_copy",
+  "name": {
+    "translate": "collapsible_groups.group.ae2_colored_smart_cables_copy",
+    "fallback": "AE2：染色智能电缆"
+  },
+  "enabled": true,
+  "icon": [
+    "ae2:yellow_smart_cable",
+    "ae2:purple_smart_cable"
+  ],
+  "filter": {
+    "all": [
+      {
+        "type": "item",
+        "tag": "ae2:smart_cable"
+      },
+      {
+        "not": {
+          "type": "item",
+          "id": "ae2:fluix_smart_cable"
+        }
+      }
+    ]
+  }
+}

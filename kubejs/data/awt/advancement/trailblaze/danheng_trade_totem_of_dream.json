@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "minecraft:villager",
+          "nbt": "{VillagerData:{profession:\"minecraft:cleric\"}}"
+        },
+        "item": {
+          "items": "l2complements:totem_of_dream",
+          "count": 1
+        }
+      }
+    }
+  }
+}

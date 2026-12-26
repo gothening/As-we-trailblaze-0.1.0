@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_jjxc1u",
+  "name": {
+    "translate": "collapsible_groups.group.group_jjxc1u",
+    "fallback": "雕纹方块"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_deepslate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_tuff"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_polished_blackstone"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:chiseled_quartz_block"
+      },
+      {
+        "type": "item",
+        "id": "ae2:chiseled_quartz_block"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:cut_mazestone"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:chiseled_end_stone"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:chiseled_veradite"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:chiseled_mirestone"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:chiseled_kurodite"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:chiseled_purpur"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:chiseled_dusk_purpur"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:chiseled_shadoline"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:carved_glass"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:chiseled_sculk_stone"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:chiseled_gloomslate"
+      }
+    ]
+  }
+}

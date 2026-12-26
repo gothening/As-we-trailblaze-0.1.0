@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_gfbog0",
+  "name": {
+    "translate": "collapsible_groups.group.group_gfbog0",
+    "fallback": "结晶工厂"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekmm:basic_crystallizing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:advanced_crystallizing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:elite_crystallizing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:ultimate_crystallizing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_crystallizing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_crystallizing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_crystallizing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_crystallizing_factory"
+      }
+    ]
+  }
+}

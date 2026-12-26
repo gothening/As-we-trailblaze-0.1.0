@@ -1,0 +1,2610 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "awt_diamond"
+	filename: "360c7028a99b940f"
+	group: "7E18D2B281281CE2"
+	icon: {
+		components: {
+			"ftbquests:icon": "quark:textures/attribute/attack_speed.png"
+		}
+		id: "ftbquests:custom_icon"
+	}
+	id: "360C7028A99B940F"
+	images: [
+		{
+			click_action: "none:"
+			height: 1.5d
+			id: "6AC2221000000001"
+			image: "awt:textures/atlas/rail.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: 19.0d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000002"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 16.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000003"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 16.5d
+			y: -3.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000007"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 17.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000008"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 17.5d
+			y: -3.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC222100000000C"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 18.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC222100000000D"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 18.5d
+			y: -3.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000011"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 19.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000012"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 19.5d
+			y: -3.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000016"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 20.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000017"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 20.5d
+			y: -3.48d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC222100000001C"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: 21.5d
+			y: -2.5d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC222100000001D"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: 21.5d
+			y: -3.48d
+		}
+	]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ae2:matter_cannon"
+			}
+			id: "2E12464409DE70B4"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "356D0A378FAC1125"
+				item: { count: 1, id: "ae2:matter_cannon" }
+				type: "item"
+			}]
+			x: 30.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "allthemodium:allthemodium_axe"
+			}
+			id: "471C045D71B00290"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "09DAC082E30C1BC4"
+				item: { count: 1, id: "allthemodium:allthemodium_axe" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["622DA567CEE9F330"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "allthemodium:allthemodium_mace"
+			}
+			id: "3217DB92DA9CF4B1"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "3119C154B3863E2E"
+				item: { count: 1, id: "allthemodium:allthemodium_mace" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2DD3490F3B931067"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "allthemodium:allthemodium_sword"
+			}
+			id: "0E3FA93672CCA0F6"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "712F44E485409AAA"
+				item: { count: 1, id: "allthemodium:allthemodium_sword" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["73E864890A7F491C"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "allthemodium:unobtainium_axe"
+			}
+			id: "468174A75F6DA1C1"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "1A092DD2769C0D38"
+				item: { count: 1, id: "allthemodium:unobtainium_axe" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16D55AF64C97546F"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "allthemodium:unobtainium_mace"
+			}
+			id: "37F9CE013C13D420"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6EA53E2E4CF0FE09"
+				item: { count: 1, id: "allthemodium:unobtainium_mace" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["11027C313C6AF5E3"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "allthemodium:unobtainium_sword"
+			}
+			id: "56678B0D469912C5"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6CC7B849FF34F17E"
+				item: { count: 1, id: "allthemodium:unobtainium_sword" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["471C045D71B00290"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "allthemodium:vibranium_axe"
+			}
+			id: "73E864890A7F491C"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "4D4642A77BEFC469"
+				item: { count: 1, id: "allthemodium:vibranium_axe" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3217DB92DA9CF4B1"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "allthemodium:vibranium_mace"
+			}
+			id: "16D55AF64C97546F"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "3DAA6962177E8A0D"
+				item: { count: 1, id: "allthemodium:vibranium_mace" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0E3FA93672CCA0F6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "allthemodium:vibranium_sword"
+			}
+			id: "11027C313C6AF5E3"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "450B2BF31FA3582B"
+				item: { count: 1, id: "allthemodium:vibranium_sword" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:blaze_axe"
+			}
+			id: "76E2304A6B268AB5"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "3BA258243A42200A"
+				item: { count: 1, id: "avaritia:blaze_axe" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:blaze_bow"
+			}
+			id: "33086083E9A460A4"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "72896D173E1C5699"
+				item: { count: 1, id: "avaritia:blaze_bow" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 9.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:blaze_sword"
+			}
+			id: "21F6AF983CB5C4F6"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "7C2F77A89EDD4B76"
+				item: { count: 1, id: "avaritia:blaze_sword" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:crystal_axe"
+			}
+			id: "43D04C280F2BC40E"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6E1FA549B352E5AC"
+				item: { count: 1, id: "avaritia:crystal_axe" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:crystal_bow"
+			}
+			id: "61602604ECCFAE31"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "54A5F977E2260FC0"
+				item: { count: 1, id: "avaritia:crystal_bow" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 9.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:crystal_sword"
+			}
+			id: "6AFA6A9D307796CB"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "0D2132DF3BD6D657"
+				item: { count: 1, id: "avaritia:crystal_sword" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:infinity_bow"
+			}
+			id: "40C8AEEBA74C34B6"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "00845D1A0C3C08F8"
+				item: { count: 1, id: "avaritia:infinity_bow" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 9.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:infinity_crossbow"
+			}
+			id: "00EC073B088DB4DD"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "06553A0054264737"
+				item: { count: 1, id: "avaritia:infinity_crossbow" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:infinity_mace"
+			}
+			id: "29781E557CED6BA6"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "2512D74B9FF1E785"
+				item: { count: 1, id: "avaritia:infinity_mace" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:infinity_sword"
+			}
+			id: "69BB7B7CEB6A5461"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "0A2EF516A66B30D3"
+				item: { count: 1, id: "avaritia:infinity_sword" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "avaritia:infinity_trident"
+			}
+			id: "69D7827A11EB4161"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "2EC638B8D667DEDF"
+				item: { count: 1, id: "avaritia:infinity_trident" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:cardboard_sword"
+			}
+			id: "5E2C4223CA28EB87"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "74B085FFB0CC6CC2"
+				item: { count: 1, id: "create:cardboard_sword" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "create:potato_cannon"
+			}
+			id: "354320D2130FEA68"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "35FF974CB0D27467"
+				item: { count: 1, id: "create:potato_cannon" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["774045AD3A44C926"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						252405201
+						1509902058
+						-1505046944
+						1071605734
+					]
+				}
+				id: "draconicevolution:chaotic_bow"
+			}
+			id: "2292402B50BF2AAD"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "1B4D07CB498DD7BE"
+				item: { count: 1, id: "draconicevolution:chaotic_bow" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 10.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "draconicevolution:chaotic_staff"
+			}
+			id: "405508F724A1F2B5"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "601983C6F35A4A17"
+				item: { count: 1, id: "draconicevolution:chaotic_staff" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["14E87EF7B8117D0C"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						-1132800265
+						1533955054
+						-2023841750
+						-1396743374
+					]
+				}
+				id: "draconicevolution:chaotic_sword"
+			}
+			id: "209C989660E5713A"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "076199F1078BB17A"
+				item: { count: 1, id: "draconicevolution:chaotic_sword" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["29AD2E0E6DBD35BF"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						-2097904343
+						1074480726
+						-1257068442
+						-2027894242
+					]
+				}
+				id: "draconicevolution:draconic_bow"
+			}
+			id: "774045AD3A44C926"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "2BCE2348059398AD"
+				item: { count: 1, id: "draconicevolution:draconic_bow" }
+				type: "item"
+			}]
+			x: 23.0d
+			y: 10.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "draconicevolution:draconic_staff"
+			}
+			id: "2BA8D849F94E14B4"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "51AD0586ACFF510D"
+				item: { count: 1, id: "draconicevolution:draconic_staff" }
+				type: "item"
+			}]
+			x: 30.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["42AD1B71C43A8345"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						-1198051392
+						1063210198
+						-1473433646
+						727292645
+					]
+				}
+				id: "draconicevolution:draconic_sword"
+			}
+			id: "14E87EF7B8117D0C"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "14D1C41A6C061732"
+				item: { count: 1, id: "draconicevolution:draconic_sword" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "draconicevolution:wyvern_bow"
+			}
+			id: "29AD2E0E6DBD35BF"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "0098399B6B98E36B"
+				item: { count: 1, id: "draconicevolution:wyvern_bow" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0988F415B8AF2435"]
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"draconicevolution:config_properties": [ ]
+					"draconicevolution:module_entities": [ ]
+					"draconicevolution:provider_identity": [I;
+						-396071423
+						1074218344
+						-1495402714
+						-313452858
+					]
+				}
+				id: "draconicevolution:wyvern_sword"
+			}
+			id: "42AD1B71C43A8345"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "75BE4EE51625075C"
+				item: { count: 1, id: "draconicevolution:wyvern_sword" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "enderio:dark_steel_sword"
+			}
+			id: "5D9DD69C26A9F314"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6E66F15996757519"
+				item: { count: 1, id: "enderio:dark_steel_sword" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "enderio:staff_of_levity"
+			}
+			id: "60BE8097A291965B"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "31EEA0CB1E859D8C"
+				item: { count: 1, id: "enderio:staff_of_levity" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "excessive_utilities:etheric_sword"
+			}
+			id: "02089FC9E9D72E1C"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "2024AD1D0788DA68"
+				item: { count: 1, id: "excessive_utilities:etheric_sword" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "excessive_utilities:healing_axe"
+			}
+			id: "6E4E95F3B2E6A2DF"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6F053F7F1F2D08E6"
+				item: { count: 1, id: "excessive_utilities:healing_axe" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "excessive_utilities:magical_boomerang"
+			}
+			id: "7FB223264862335B"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "76DB589B661BF529"
+				item: { count: 1, id: "excessive_utilities:magical_boomerang" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "kaleidoscope_cookery:iron_kitchen_knife"
+			}
+			id: "652F82FEFA52FCA0"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "46ABDDE70C52C569"
+				item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(kaleidoscope_cookery:kitchen_knife)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6EF3D04FCAC16956"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:eagle_bow"
+			}
+			id: "446AC616ACF81092"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "23F6C93C04DB7AE4"
+				item: { count: 1, id: "l2archery:eagle_bow" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4C5ABBAF8CEA6CD9"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:earth_bow"
+			}
+			id: "7E3D7C52D795A175"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "230F71685BA1B389"
+				item: { count: 1, id: "l2archery:earth_bow" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["50317B5DC43E7BF3"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:ender_aim_bow"
+			}
+			id: "783D52BDC7A66636"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "1A43E9270EE0BF00"
+				item: { count: 1, id: "l2archery:ender_aim_bow" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["718EEB540E4F41FE"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:explosion_bow"
+			}
+			id: "574095E8A33B6B57"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "361EDEA9BE6CEECF"
+				item: { count: 1, id: "l2archery:explosion_bow" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5A5CDDBDCFE66507"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:flame_bow"
+			}
+			id: "718EEB540E4F41FE"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "4D6E29CCFA3499DD"
+				item: { count: 1, id: "l2archery:flame_bow" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5A5CDDBDCFE66507"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:froze_bow"
+			}
+			id: "5C88B77E782CB27E"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "66B14859B0A18D03"
+				item: { count: 1, id: "l2archery:froze_bow" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E3D7C52D795A175"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:gaia_bow"
+			}
+			id: "31BC9C22A6EFEC1E"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "73A35DCD56BA18AA"
+				item: { count: 1, id: "l2archery:gaia_bow" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4C7D72260C06A513"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:glow_aim_bow"
+			}
+			id: "50317B5DC43E7BF3"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "4083583486082959"
+				item: { count: 1, id: "l2archery:glow_aim_bow" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4C7D72260C06A513"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:iron_bow"
+			}
+			id: "6EF3D04FCAC16956"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "38F0D164338087BB"
+				item: { count: 1, id: "l2archery:iron_bow" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["50317B5DC43E7BF3"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:magnify_bow"
+			}
+			id: "3DEAF082CB4B9C6D"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "32B2F6247F204847"
+				item: { count: 1, id: "l2archery:magnify_bow" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4C7D72260C06A513"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:master_bow"
+			}
+			id: "5A5CDDBDCFE66507"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6456A252675D5D3B"
+				item: { count: 1, id: "l2archery:master_bow" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A5CDDBDCFE66507"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:slow_bow"
+			}
+			id: "4C5ABBAF8CEA6CD9"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "13E6037F57A79FD3"
+				item: { count: 1, id: "l2archery:slow_bow" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["15D872DA563F4705"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:starter_bow"
+			}
+			id: "4C7D72260C06A513"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6278AADD02F9F28F"
+				item: { count: 1, id: "l2archery:starter_bow" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5A5CDDBDCFE66507"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:storm_bow"
+			}
+			id: "24262FD6A2212FD6"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "483B87466E873DBF"
+				item: { count: 1, id: "l2archery:storm_bow" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6EF3D04FCAC16956"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:turtle_bow"
+			}
+			id: "22A131CDE50E728F"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "45829E380C791539"
+				item: { count: 1, id: "l2archery:turtle_bow" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["24262FD6A2212FD6"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:wind_bow"
+			}
+			id: "330D8A5BFC1776A7"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "5ADA00D5A91E71C3"
+				item: { count: 1, id: "l2archery:wind_bow" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5C88B77E782CB27E"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:winter_bow"
+			}
+			id: "4323AA3D5F68D2EC"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6FC60648658E3CA3"
+				item: { count: 1, id: "l2archery:winter_bow" }
+				type: "item"
+			}]
+			x: 25.5d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:eternium_sword"
+			}
+			id: "20C6C0E5A9F2F692"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "0710D3E3EAAE60BC"
+				item: { count: 1, id: "l2complements:eternium_sword" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:hellfire_wand"
+			}
+			id: "0E8D70347C078A34"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "31E96B187561FB58"
+				item: { count: 1, id: "l2complements:hellfire_wand" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:poseidite_sword"
+			}
+			id: "03810EB637E6019E"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "63C590CF6007B18C"
+				item: { count: 1, id: "l2complements:poseidite_sword" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:scepter_of_boreas"
+			}
+			id: "462C715A8FC126AB"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "1E0868FC683B5E7F"
+				item: { count: 1, id: "l2complements:scepter_of_boreas" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:scepter_of_helios"
+			}
+			id: "61D4FFA788CBF511"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "42EABE819A582160"
+				item: { count: 1, id: "l2complements:scepter_of_helios" }
+				type: "item"
+			}]
+			x: 30.5d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:sculkium_sword"
+			}
+			id: "47E5DE8D5FCEB414"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "246E51E8529FC6F9"
+				item: { count: 1, id: "l2complements:sculkium_sword" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:shulkerate_sword"
+			}
+			id: "030807EB34A817E6"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "582354ED2C51F947"
+				item: { count: 1, id: "l2complements:shulkerate_sword" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:sonic_shooter"
+			}
+			id: "6CF3B322D817C3D6"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "37DEE166C3677F2D"
+				item: { count: 1, id: "l2complements:sonic_shooter" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:totemic_gold_sword"
+			}
+			id: "71B96D16299C05EA"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "3511764EF9EFC3D4"
+				item: { count: 1, id: "l2complements:totemic_gold_sword" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2complements:winterstorm_wand"
+			}
+			id: "0D05CED8B428B954"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "5C4BF8804A806796"
+				item: { count: 1, id: "l2complements:winterstorm_wand" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "mekanism:electric_bow"
+			}
+			id: "38676AD776D6BB7D"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "77991EEDEDB190BA"
+				item: { count: 1, id: "mekanism:electric_bow" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 9.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "mekanism:flamethrower"
+			}
+			id: "16433E24BB0FD52C"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "256D67EFFDB6A181"
+				item: { count: 1, id: "mekanism:flamethrower" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:bow"
+			}
+			id: "15D872DA563F4705"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "3C80ECF1F0CD6998"
+				item: { count: 1, id: "minecraft:bow" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 4.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "038987890D6880E2"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "21008268DB95B524"
+				item: { count: 1, id: "minecraft:crossbow" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:diamond_axe"
+			}
+			id: "7C24DAFDD7EB5E5C"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "4615FEE797FCB89A"
+				item: { count: 1, id: "minecraft:diamond_axe" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "0988F415B8AF2435"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "322DFD3573112470"
+				item: { count: 1, id: "minecraft:diamond_sword" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 0.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:mace"
+			}
+			id: "622DA567CEE9F330"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "5F07799C557BC6C3"
+				item: { count: 1, id: "minecraft:mace" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"471C045D71B00290"
+				"7C24DAFDD7EB5E5C"
+			]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:netherite_axe"
+			}
+			id: "46AD08C9ED09D6D7"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "2236484F3BCC53C9"
+				item: { count: 1, id: "minecraft:netherite_axe" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0988F415B8AF2435"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "2DD3490F3B931067"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "1DDA84D87CBBA787"
+				item: { count: 1, id: "minecraft:netherite_sword" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "minecraft:trident"
+			}
+			id: "078CF4BB7D332F04"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "72BB90FA61543B1B"
+				item: { count: 1, id: "minecraft:trident" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oneiricconcept:aureliae_axe"
+			}
+			id: "0A8AE06B3A12EB04"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "526E20701003F4A1"
+				item: { count: 1, id: "oneiricconcept:aureliae_axe" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oneiricconcept:aureliae_sword"
+			}
+			id: "2C49C24127A3C315"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "4EEF966BF51FE3FB"
+				item: { count: 1, id: "oneiricconcept:aureliae_sword" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oneiricconcept:boss_stone_coin_gun"
+			}
+			id: "34E895A64C408124"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "5AB1FF8DB1D67BFC"
+				item: { count: 1, id: "oneiricconcept:boss_stone_coin_gun" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oneiricconcept:boss_stone_coin_gun_plus"
+			}
+			id: "0278B60108891DE1"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "26837B62FB5877B5"
+				item: { count: 1, id: "oneiricconcept:boss_stone_coin_gun_plus" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0BB9FB50581F61CD"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oneiricconcept:d_xuanyuan"
+			}
+			id: "567AE14EDCBDC261"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "50375FBA805C491A"
+				item: { count: 1, id: "oneiricconcept:d_xuanyuan" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oneiricconcept:mora_bow"
+			}
+			id: "5E1FFA39BAEBDC82"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "2D640951B896A059"
+				item: { count: 1, id: "oneiricconcept:mora_bow" }
+				type: "item"
+			}]
+			x: 22.0d
+			y: 9.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oneiricconcept:spirtbranchof_ture_law"
+			}
+			id: "6C5E83C22D4FA470"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "1DFA1B12BB3DC257"
+				item: { count: 1, id: "oneiricconcept:spirtbranchof_ture_law" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["62885B320C81A110"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oneiricconcept:sword_of_brilliant_valor"
+			}
+			id: "1BCF61491BD38EA7"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "341FBB7CB3D98DC7"
+				item: { count: 1, id: "oneiricconcept:sword_of_brilliant_valor" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["62885B320C81A110"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oneiricconcept:xuanyuan_sword"
+			}
+			id: "0BB9FB50581F61CD"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6D9CBB43DA6F56AF"
+				item: { count: 1, id: "oneiricconcept:xuanyuan_sword" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oritech:chainsaw"
+			}
+			id: "21BB6504C93ABBDE"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "243B45DF5A995347"
+				item: { count: 1, id: "oritech:chainsaw" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oritech:electric_mace"
+			}
+			id: "251AC9BDB02488FA"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6F6A2C668E982F80"
+				item: { count: 1, id: "oritech:electric_mace" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oritech:portable_laser"
+			}
+			id: "471D387751E81011"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "4F8E50F7E4ECC40D"
+				item: { count: 1, id: "oritech:portable_laser" }
+				type: "item"
+			}]
+			x: 30.5d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "oritech:promethium_axe"
+			}
+			id: "12B47F2FD20736F4"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "0450BFC59172A048"
+				item: { count: 1, id: "oritech:promethium_axe" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:the_flute"
+			}
+			id: "0B60B735D7A3BBBE"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "4C991C264CB8B652"
+				item: { count: 1, id: "primogemcraft:the_flute" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:philosophies_of_prosperity"
+			}
+			id: "4D13A8868BD0FD23"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6F4E3FBDA99BF5C2"
+				item: { count: 1, id: "primogemcraft:philosophies_of_prosperity" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:skyrider_sword"
+			}
+			id: "24BB6EF36168E4D9"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "55B4EB4F46B3E624"
+				item: { count: 1, id: "primogemcraft:skyrider_sword" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:the_black_sword"
+			}
+			id: "61C52A30BBF2728D"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "5AFAD676AE110EA2"
+				item: { count: 1, id: "primogemcraft:the_black_sword" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:black_tassel"
+			}
+			id: "5268F603A3495336"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "41DEE8C386708F77"
+				item: { count: 1, id: "primogemcraft:black_tassel" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:staff_of_homa"
+			}
+			id: "30BD64AA6497D41C"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "122682DB855436A6"
+				item: { count: 1, id: "primogemcraft:staff_of_homa" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:primordial_jade_winged_spear"
+			}
+			id: "5D07ADAD03340063"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "7DA8C8CA7C5E759D"
+				item: { count: 1, id: "primogemcraft:primordial_jade_winged_spear" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 8.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:deathmatch"
+			}
+			id: "32AA7C8F33660231"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "66492B78C184E2E6"
+				item: { count: 1, id: "primogemcraft:deathmatch" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:harbinger_of_dawn"
+			}
+			id: "2B4AB2E4421E4BDD"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "59B25BE91D1714F9"
+				item: { count: 1, id: "primogemcraft:harbinger_of_dawn" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:mora_sword"
+			}
+			id: "6F17D459F206B1EE"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "694B856937DD3CB3"
+				item: { count: 1, id: "primogemcraft:mora_sword" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:strange_primogem_sword"
+			}
+			id: "4CFCB86A3DD6413D"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "2623B3D426CF10A0"
+				item: { count: 1, id: "primogemcraft:strange_primogem_sword" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:skyward_blade"
+			}
+			id: "4398E5EA3D49BB57"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "5BE6A03C179C34F5"
+				item: { count: 1, id: "primogemcraft:skyward_blade" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 10.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:dull_blade"
+			}
+			id: "62885B320C81A110"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "76385B5B790ADD9B"
+				item: { count: 1, id: "primogemcraft:dull_blade" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:favonius_lance"
+			}
+			id: "080ED9771E79B815"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "69B0DED2214076C0"
+				item: { count: 1, id: "primogemcraft:favonius_lance" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:beginners_protector"
+			}
+			id: "2FD7ED506ACDC409"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "4A2CB4D37A8B6E90"
+				item: { count: 1, id: "primogemcraft:beginners_protector" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:waster_greatsword"
+			}
+			id: "5C88A6CEA7361785"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "196FCF5973E9E232"
+				item: { count: 1, id: "primogemcraft:waster_greatsword" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 4.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:primogem_sword"
+			}
+			id: "4ECB1E5EBAF7B566"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "568219523B9CE61A"
+				item: { count: 1, id: "primogemcraft:primogem_sword" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4ECB1E5EBAF7B566"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "primogemcraft:hewn_edge_blade"
+			}
+			id: "187BBEE45D8BC236"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "0109914EF6B93166"
+				item: { count: 1, id: "primogemcraft:hewn_edge_blade" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 7.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "projecte:dm_sword"
+			}
+			id: "7157458C6B423674"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "0C5D3A8A276F7485"
+				item: { count: 1, id: "projecte:dm_sword" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7157458C6B423674"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "projecte:rm_katar"
+			}
+			id: "0243A686164F7B18"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "410B5B71BF88A1B2"
+				item: { count: 1, id: "projecte:rm_katar" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "quark:flamerang"
+			}
+			id: "299A72EFEB5A9D0B"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "55A342C711FEDE15"
+				item: { count: 1, id: "quark:flamerang" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "quark:pickarang"
+			}
+			id: "3457D658BAF457BA"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "62C08D05B68B2BB5"
+				item: { count: 1, id: "quark:pickarang" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:block_and_chain"
+			}
+			id: "2B24FF4847585C7C"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "645F879E38D24145"
+				item: { count: 1, id: "twilightforest:block_and_chain" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 5.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:diamond_minotaur_axe"
+			}
+			id: "5EB92057F77FD5CE"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "7186ADAE0F367032"
+				item: { count: 1, id: "twilightforest:diamond_minotaur_axe" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:ender_bow"
+			}
+			id: "2E2189CE819C7D9F"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "465ED58B168AB43A"
+				item: { count: 1, id: "twilightforest:ender_bow" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:fiery_sword"
+			}
+			id: "755913AF3CED142D"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "669F2ADBC20E76F6"
+				item: { count: 1, id: "twilightforest:fiery_sword" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:fortification_scepter"
+			}
+			id: "57252C5022B417CA"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "049096AD66B8E8D8"
+				item: { count: 1, id: "twilightforest:fortification_scepter" }
+				type: "item"
+			}]
+			x: 28.5d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:giant_sword"
+			}
+			id: "6BC84D09572BBDEB"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "7B3108A440271DA6"
+				item: { count: 1, id: "twilightforest:giant_sword" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:glass_sword"
+			}
+			id: "6F65C6CF11C41827"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "19C2A39B4F2A73AA"
+				item: { count: 1, id: "twilightforest:glass_sword" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:gold_minotaur_axe"
+			}
+			id: "77ED7CDDC15F8A33"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "043ED31B5DEF8672"
+				item: { count: 1, id: "twilightforest:gold_minotaur_axe" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:ice_bomb"
+			}
+			id: "25D4520931833F91"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "400FC6D265E97522"
+				item: { count: 1, id: "twilightforest:ice_bomb" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 0.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:ice_bow"
+			}
+			id: "1A1F2D03C221D2B7"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "63986B7A84976234"
+				item: { count: 1, id: "twilightforest:ice_bow" }
+				type: "item"
+			}]
+			x: 25.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:ice_sword"
+			}
+			id: "63E4B69DC804A9B9"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "25CE3DE3E7C934D9"
+				item: { count: 1, id: "twilightforest:ice_sword" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:ironwood_sword"
+			}
+			id: "10114F5FFC4B59FD"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "788A37F9A2A55B37"
+				item: { count: 1, id: "twilightforest:ironwood_sword" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:knightmetal_axe"
+			}
+			id: "480177CFC3A256DA"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "1C36405BE5FD8674"
+				item: { count: 1, id: "twilightforest:knightmetal_axe" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:knightmetal_sword"
+			}
+			id: "1F85EF9233ED4B22"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "3DACDAD7835196A5"
+				item: { count: 1, id: "twilightforest:knightmetal_sword" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 3.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:lifedrain_scepter"
+			}
+			id: "792FBA5CE471F189"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "0E2C3E1BD18ECA38"
+				item: { count: 1, id: "twilightforest:lifedrain_scepter" }
+				type: "item"
+			}]
+			x: 29.5d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:seeker_bow"
+			}
+			id: "0EA31BF9E1B11B44"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "70D85E82FF67F5B3"
+				item: { count: 1, id: "twilightforest:seeker_bow" }
+				type: "item"
+			}]
+			x: 24.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:steeleaf_sword"
+			}
+			id: "49CA69DC239C9535"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "4E6F143D13B6626A"
+				item: { count: 1, id: "twilightforest:steeleaf_sword" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 2.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:triple_bow"
+			}
+			id: "037650652BA8E43A"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "7D155BB690D2EA6C"
+				item: { count: 1, id: "twilightforest:triple_bow" }
+				type: "item"
+			}]
+			x: 27.0d
+			y: 8.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:twilight_scepter"
+			}
+			id: "795A5BC5D9E68027"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6F4A495092F38ADC"
+				item: { count: 1, id: "twilightforest:twilight_scepter" }
+				type: "item"
+			}]
+			x: 30.5d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "twilightforest:zombie_scepter"
+			}
+			id: "5E4F0776AED262C6"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "6FBE249DCBACBE12"
+				item: { count: 1, id: "twilightforest:zombie_scepter" }
+				type: "item"
+			}]
+			x: 31.5d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				id: "ultramarine:blue_and_white_porcelain_sword"
+			}
+			id: "555061B5B55B6B0B"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "32AD6D089C1166BB"
+				item: { count: 1, id: "ultramarine:blue_and_white_porcelain_sword" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["574095E8A33B6B57"]
+			entity_vis_size: 1.0f
+			icon: {
+				id: "l2archery:sun_bow"
+			}
+			id: "5AE0C24F2205644A"
+			tags: ["atlas"]
+			tasks: [{
+				consume_items: false
+				id: "7956B0550A30F050"
+				item: { count: 1, id: "l2archery:sun_bow" }
+				type: "item"
+			}]
+			x: 26.5d
+			y: 1.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "20EEB2DCB767C9D1"
+			tags: ["atlas"]
+			tasks: [{
+				id: "4C0EBF2DF305A079"
+				item: { count: 1, id: "flavor_immersed_daily:cowpea" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 9.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "3738284FAE49B20F"
+			tags: ["atlas"]
+			tasks: [{
+				id: "0FE48458D116FD93"
+				item: { count: 1, id: "twilightforest:stale_bread" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4ECB1E5EBAF7B566"]
+			entity_vis_size: 1.0f
+			id: "2BB0793374576AA2"
+			tags: ["atlas"]
+			tasks: [{
+				id: "69C24348A7722EAA"
+				item: { count: 1, id: "primogemcraft:primordial_jade_cutter" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4ECB1E5EBAF7B566"]
+			entity_vis_size: 1.0f
+			id: "3FEA1FEC39895B76"
+			tags: ["atlas"]
+			tasks: [{
+				id: "3C09E4F24533041D"
+				item: { count: 1, id: "primogemcraft:mistsplitter_reforged" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4ECB1E5EBAF7B566"]
+			entity_vis_size: 1.0f
+			id: "7A619D47C968FFA5"
+			tags: ["atlas"]
+			tasks: [{
+				id: "4A415BAE5989094E"
+				item: { count: 1, id: "primogemcraft:splendor_of_tranquil_waters" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 11.0d
+		}
+		{
+			entity_vis_size: 1.0f
+			id: "480136AF8A48CDE8"
+			tags: ["atlas"]
+			tasks: [{
+				id: "21FF31522FE1A373"
+				item: { count: 1, id: "flavor_immersed_daily_mari:frozen_tilapia" }
+				type: "item"
+			}]
+			x: 18.0d
+			y: 9.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank1.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000004"
+			optional: true
+			rewards: [{
+				count: 5
+				id: "6AC2221000000006"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000005"
+				target: 10
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 16.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank2.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000009"
+			optional: true
+			rewards: [{
+				count: 10
+				id: "6AC222100000000B"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC222100000000A"
+				target: 30
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 17.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank3.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC222100000000E"
+			optional: true
+			rewards: [{
+				count: 20
+				id: "6AC2221000000010"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC222100000000F"
+				target: 50
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 18.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank4.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000013"
+			optional: true
+			rewards: [{
+				count: 40
+				id: "6AC2221000000015"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000014"
+				target: 70
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 19.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank5.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000018"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC222100000001A"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6AC222100000001B"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AC2221000000019"
+				target: 100
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 20.5d
+			y: -2.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank6.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC222100000001E"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC2221000000020"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "6AC2221000000021"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6AC2221000000022"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AC222100000001F"
+				target: 120
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: 21.5d
+			y: -2.5d
+		}
+	]
+}

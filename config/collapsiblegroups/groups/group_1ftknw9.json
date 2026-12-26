@@ -1,0 +1,557 @@
+{
+  "schema_version": 1,
+  "id": "group_1ftknw9",
+  "name": {
+    "translate": "collapsible_groups.group.group_1ftknw9",
+    "fallback": "化合物粉末"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "chemlib:acetylsalicylic_acid_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:aluminum_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:amide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:ammonium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:antimony_trioxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:antimony_trisulfide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:barium_sulfide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryl_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_i_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_i_sulfide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beryllium_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:beta_carotene_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cadmium_sulfide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cucurbitacin_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_ii_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:copper_ii_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cobalt_aluminate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chromium_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:chitin_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cesium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:cellulose_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:calcium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:caffeine_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:diammonium_phosphate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:graphite_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_disulfide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_ii_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_ii_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_iii_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:iron_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:keratin_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lead_sulfide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:lithium_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:magnesium_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_ethyl_xanthate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_cyanide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:potassium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:polyvinyl_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:phosphoric_acid_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_sulfide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:phosphate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:nickel_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:mullite_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:mercury_sulfide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:manganese_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:rubidium_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_bisulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sodium_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:starch_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_chloride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:strontium_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:sucrose_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tin_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:tin_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:triglyceride_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:urea_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_carbonate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_hydroxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_nitrate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_oxide_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_sulfate_dust"
+      },
+      {
+        "type": "item",
+        "id": "chemlib:zinc_sulfide_dust"
+      }
+    ]
+  }
+}

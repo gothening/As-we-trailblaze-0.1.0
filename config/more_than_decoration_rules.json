@@ -1,0 +1,8 @@
+{
+  "allowBlockPlacementInProtectedHomes": true,
+  "blocks": {
+    "mcwlights:golden_chandelier": { "points": 10 },
+    "mcwlights:golden_small_chandelier": { "points": 10 }
+  },
+  "max_residence_span": 64
+}

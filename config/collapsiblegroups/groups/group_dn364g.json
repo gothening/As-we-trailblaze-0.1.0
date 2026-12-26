@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_dn364g",
+  "name": {
+    "translate": "collapsible_groups.group.group_dn364g",
+    "fallback": "颜料提取工厂"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekmm:basic_pigment_extracting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:advanced_pigment_extracting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:elite_pigment_extracting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:ultimate_pigment_extracting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_pigment_extracting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_pigment_extracting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_pigment_extracting_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_pigment_extracting_factory"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+	"type": "neoforge:add_spawns",
+	"biomes": "#allthemodium:other_biomes",
+	"spawners": [
+		{
+			"type": "thetitansneo:zombie_titan_minion",
+			"weight": 100,
+			"minCount": 1,
+			"maxCount": 4
+		},
+		{
+			"type": "thetitansneo:skeleton_titan_minion",
+			"weight": 100,
+			"minCount": 1,
+			"maxCount": 4
+		},
+		{
+			"type": "thetitansneo:spider_titan_minion",
+			"weight": 100,
+			"minCount": 1,
+			"maxCount": 4
+		}
+	]
+}

@@ -1,0 +1,47 @@
+{
+  "max_damage": 1024,
+  "attributes": [
+    {
+      "attribute": "minecraft:generic.attack_damage",
+      "slot": "mainhand",
+      "amount": 29.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:generic.attack_speed",
+      "slot": "mainhand",
+      "amount": -3.5,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:player.block_interaction_range",
+      "slot": "hand",
+      "amount": 2.5,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:player.entity_interaction_range",
+      "slot": "hand",
+      "amount": 2.5,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:player.entity_interaction_range",
+      "slot": "mainhand",
+      "amount": 0.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:player.entity_interaction_range",
+      "slot": "mainhand",
+      "amount": 0.0,
+      "operation": "add_value"
+    },
+    {
+      "attribute": "minecraft:player.entity_interaction_range",
+      "slot": "mainhand",
+      "amount": 0.0,
+      "operation": "add_value"
+    }
+  ]
+}

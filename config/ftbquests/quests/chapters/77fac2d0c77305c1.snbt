@@ -1,0 +1,2031 @@
+{
+	autofocus_id: "19B33C9F36CD9593"
+	default_hide_dependency_lines: false
+	default_quest_shape: "awt_diamond"
+	filename: "77fac2d0c77305c1"
+	group: "387494013EF92831"
+	hide_quest_until_deps_complete: true
+	icon: {
+		id: "minecraft:grass_block"
+	}
+	id: "77FAC2D0C77305C1"
+	images: [
+		{
+			click_action: "none:"
+			height: 1.5d
+			id: "6AC2221000000062"
+			image: "awt:textures/atlas/rail.png"
+			rotation: 0.0d
+			width: 8.0d
+			x: -4.5d
+			y: 12.98d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000063"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -6.5d
+			y: 12.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000064"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -6.5d
+			y: 12.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000068"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: 12.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000069"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -5.5d
+			y: 12.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC222100000006D"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -4.5d
+			y: 12.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC222100000006E"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -4.5d
+			y: 12.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000072"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: 12.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000073"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -3.5d
+			y: 12.0d
+		}
+		{
+			click_action: "none:"
+			height: 1.0d
+			id: "6AC2221000000077"
+			image: "awt:textures/atlas/frame.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: 12.98d
+		}
+		{
+			click_action: "none:"
+			height: 0.48d
+			id: "6AC2221000000078"
+			image: "awt:textures/atlas/number.png"
+			rotation: 0.0d
+			text_on_image: 1b
+			width: 0.96d
+			x: -2.5d
+			y: 12.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "29A9B2B99650831C"
+			image: "_trailblazer:textures/quests/danheng/decor/insignia/divider.png"
+			rotation: 0.0d
+			width: 20.0d
+			x: -5.0d
+			y: -2.0d
+		}
+		{
+			click_action: "none:"
+			height: 4.0d
+			id: "5FF33B750670B9EB"
+			image: "_trailblazer:textures/quests/danheng/decor/insignia/crest.png"
+			rotation: 0.0d
+			width: 4.0d
+			x: -5.0d
+			y: 5.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6132FFF68A490487"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/dark_forest.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "44D4711C7C280D36"
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:dark_forest"
+				id: "4E813936B9D3E2FC"
+				type: "biome"
+			}]
+			x: -9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"07443A3474907A5A"
+				"7641C28434802B50"
+				"444EBDC4D1EF627C"
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "trailblazer:item/adventurers_certificate"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "19B33C9F36CD9593"
+			rewards: [{
+				id: "5D6FE85A14DC1F84"
+				item: {
+					count: 1
+					id: "minecraft:map"
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 3.0d
+			tasks: [{
+				advancement: "minecraft:adventure/root"
+				criterion: ""
+				id: "78FCAE6D163EF416"
+				type: "advancement"
+			}]
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["14B976A7B483BB57"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:cherry_leaves"
+			}
+			id: "5F37F34D4F22B532"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:cherry_grove"
+				id: "6DFD8FE3B3CE98AD"
+				type: "biome"
+			}]
+			x: -8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"19B33C9F36CD9593"
+				"3EE44A2048BCB2FE"
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/lush_caves.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2BF07D80085A0A5B"
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:lush_caves"
+				id: "31E67B53759597B3"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"19B33C9F36CD9593"
+				"3EE44A2048BCB2FE"
+			]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:biome_icon/dripstone_caves"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "083D1432F8108494"
+			size: 1.0d
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:dripstone_caves"
+				id: "703067075686F679"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6132FFF68A490487"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "traverse:textures/immersiveoverlays/autumnal_forest.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7ECA1116F6749E27"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:autumnal_forest"
+				id: "61A75C1FAD2BA122"
+				type: "biome"
+			}]
+			x: -10.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["186D1F43F6B772E3"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "nomansland:textures/immersiveoverlays/boreal_forest.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2B2B1A8297A89736"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:boreal_forest"
+				id: "3C6C557BECAA3D2D"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6132FFF68A490487"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "autumnity:textures/immersiveoverlays/maple_forest.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3801FE15D01A9D48"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:maple_forest"
+				id: "0F464A1477205A96"
+				type: "biome"
+			}]
+			x: -11.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["186D1F43F6B772E3"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "nomansland:textures/immersiveoverlays/maple_grove.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "00574DBACEFF1FC1"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:maple_grove"
+				id: "28BA76FF16C5222F"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6132FFF68A490487"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "nomansland:textures/immersiveoverlays/old_growth_forest.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "28EA7EB21AA7842A"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:old_growth_forest"
+				id: "7073113766BC972C"
+				type: "biome"
+			}]
+			x: -10.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["42CFA25489F77543"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "nomansland:textures/immersiveoverlays/prairie.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0A83DDA9F45B5D64"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:prairie"
+				id: "53DD0A1991840FC2"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2AEF7DB8D485EDE6"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "nomansland:textures/immersiveoverlays/bayou.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6DB94E68378BEB9C"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:bayou"
+				id: "7CD708E1CA91955B"
+				type: "biome"
+			}]
+			x: -10.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["45747E0E6B52695D"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:mud"
+			}
+			id: "4AA2E392DAC42D37"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:blackwater_river"
+				id: "123569DA6AAC4D8D"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2AEF7DB8D485EDE6"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "clifftree:textures/immersiveoverlays/bog.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4FAF1B26E45C721F"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:bog"
+				id: "453F77665DFC4083"
+				type: "biome"
+			}]
+			x: -10.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["2AEF7DB8D485EDE6"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "nomansland:textures/immersiveoverlays/dark_swamp.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "39476F997A458582"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:dark_swamp"
+				id: "38AE74066F0E7B1C"
+				type: "biome"
+			}]
+			x: -9.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["45747E0E6B52695D"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:lily_pad"
+			}
+			id: "4BA103C1FB039709"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:lush_river"
+				id: "7570360F73C7DCEA"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3463F2AD31C2B2BA"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:sand"
+			}
+			id: "10E79D2402EE022E"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:desert_river"
+				id: "2CB5A2EC1DD6A390"
+				type: "biome"
+			}]
+			x: -8.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["45747E0E6B52695D"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:mud"
+			}
+			id: "0DA69869C1117437"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:mud_beach"
+				id: "1D8D87431FC3EC1D"
+				type: "biome"
+			}]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["45747E0E6B52695D"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "bloom:textures/immersiveoverlays/tropical_beach.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "577EE1F46DF75BB6"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:tropical_beach"
+				id: "5B18EC2359D4721F"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["42CFA25489F77543"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "nomansland:textures/immersiveoverlays/lavender_field.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "463CD49B0A0D6AF5"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:lavender_field"
+				id: "2FC0CEF68086113D"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3EE44A2048BCB2FE"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "clifftree:textures/immersiveoverlays/caves.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "73294696781B3D62"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:caves"
+				id: "6CDD57ABCC2ACC57"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3EE44A2048BCB2FE"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:deepslate"
+			}
+			id: "35F60D4FE154671C"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:cave_depths"
+				id: "0785E0AE1BF0D28E"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["186D1F43F6B772E3"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:snow_block"
+			}
+			id: "7ECF70AC6EDCEED1"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:frozen_shore"
+				id: "7E56EAA0B19F7BA8"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["186D1F43F6B772E3"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "nomansland:textures/immersiveoverlays/frozen_woods.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "585AD960E2220A6A"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:frozen_woods"
+				id: "37E1CA44057F969F"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3EE44A2048BCB2FE"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "minecraft:decorated_pot"
+			}
+			id: "6E2FB73BDEABBD74"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "nomansland:alchemist_ruins"
+				id: "3EF032F257BA3999"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["68021E264E47D288"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "spawn:textures/immersiveoverlays/ant_gardens.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "57897885D288EBCD"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "spawn:ant_gardens"
+				id: "1D8CD6BD6193B954"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["68021E264E47D288"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "spawn:textures/immersiveoverlays/cold_island.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2F218643FFDC35A2"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "spawn:cold_island"
+				id: "02B40D1D3EFC0006"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4DB307C10C0996F5"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "spawn:textures/immersiveoverlays/deep_warm_ocean.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6D575C4F5A8871E3"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "spawn:deep_warm_ocean"
+				id: "283D55DA61384C8F"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["68021E264E47D288"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "spawn:textures/immersiveoverlays/dodo_island.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7988A06E564E67A4"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "spawn:dodo_island"
+				id: "7D59B66C4D3C9712"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["45747E0E6B52695D"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "spawn:textures/immersiveoverlays/rocky_shore.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "65B0148EE28075D9"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "spawn:rocky_shore"
+				id: "2C0C128F49124C53"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["68021E264E47D288"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "spawn:textures/immersiveoverlays/sandy_island.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0ACA641DB4364A61"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "spawn:sandy_island"
+				id: "420C32E00133C02D"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4DB307C10C0996F5"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "spawn:textures/immersiveoverlays/seagrass_meadow.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "42361FDFD7710EA1"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "spawn:seagrass_meadow"
+				id: "473F6BBD29277798"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4DB307C10C0996F5"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "spawn:textures/immersiveoverlays/tide_pool.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7C08E941A4812D04"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "spawn:tide_pool"
+				id: "6C0CD4DBA93F03B0"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["68021E264E47D288"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "spawn:textures/immersiveoverlays/tropical_island.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "090785BABE36EAEC"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "spawn:tropical_island"
+				id: "7C4F113F76992005"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["68021E264E47D288"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "spawn:textures/immersiveoverlays/volcanic_island.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "495B90485F5C2526"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "spawn:volcanic_island"
+				id: "7EAF6EDC59C7DCF5"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["42CFA25489F77543"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "quark:textures/immersiveoverlays/glimmering_weald.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3A95267887FCE37F"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "quark:glimmering_weald"
+				id: "69B1E2FF488D1D67"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["45747E0E6B52695D"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/beach.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7F4BAA51F6E4BEE5"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:beach"
+				id: "718C76F0B4452D5B"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["45747E0E6B52695D"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/stony_shore.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "637AE17B49265A60"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:stony_shore"
+				id: "7E1E69A2FA80D965"
+				type: "biome"
+			}]
+			x: 2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["42CFA25489F77543"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/meadow.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5AFC49C4E04BE6D9"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:meadow"
+				id: "6D9EE918CA023EC4"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["14B976A7B483BB57"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/stony_peaks.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4B814A652DA294E5"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:stony_peaks"
+				id: "3A1C4D8DA65801A7"
+				type: "biome"
+			}]
+			x: -8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4DB307C10C0996F5"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/lukewarm_ocean.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "279C9FD4251BC4C0"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:lukewarm_ocean"
+				id: "14B7E50B17481EEB"
+				type: "biome"
+			}]
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4DB307C10C0996F5"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/cold_ocean.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6CD4D1EB7563B239"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:cold_ocean"
+				id: "5477517D80911012"
+				type: "biome"
+			}]
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4DB307C10C0996F5"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/frozen_ocean.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3703579EFEC31E8F"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:frozen_ocean"
+				id: "6ED0D3D9904D753D"
+				type: "biome"
+			}]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["45747E0E6B52695D"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/frozen_river.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5E5AB8CDDCF14998"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:frozen_river"
+				id: "2BA9F8036D3ECEDB"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6132FFF68A490487"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/flower_forest.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7C588147E5BF7CD1"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:flower_forest"
+				id: "60BA3DB7A911E39F"
+				type: "biome"
+			}]
+			x: -8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6132FFF68A490487"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/birch_forest.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5E7B4B255013D510"
+			tasks: [
+				{
+					biome: "minecraft:birch_forest"
+					id: "3356B8B51F31A10F"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:old_growth_birch_forest"
+					id: "5A6392BC57AAEF48"
+					type: "biome"
+				}
+			]
+			x: -8.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2AEF7DB8D485EDE6"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/mangrove_swamp.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0AE7D50B5DB78301"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:mangrove_swamp"
+				id: "202A7F2DA2CB5720"
+				type: "biome"
+			}]
+			x: -9.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["42CFA25489F77543"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/sunflower_plains.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5A872F3EFFB0EC16"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:sunflower_plains"
+				id: "25DE8F1D3C7CFAE6"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["42CFA25489F77543"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/snowy_plains.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "5B505F3C3DA8B93B"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:snowy_plains"
+				id: "505CE274D6CD9140"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["45747E0E6B52695D"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/snowy_beach.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "66370BE474C4572E"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:snowy_beach"
+				id: "44A096750E331F0C"
+				type: "biome"
+			}]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2FBD9AA411E30E00"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/savanna_plateau.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "1981228ABCEE154A"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:savanna_plateau"
+				id: "0B92A91DE73E99D9"
+				type: "biome"
+			}]
+			x: -9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2FBD9AA411E30E00"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/windswept_savanna.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7C87D7B8ADCA8151"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:windswept_savanna"
+				id: "43E9F8EBC1CDB236"
+				type: "biome"
+			}]
+			x: -9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4B083A0A5821D7AD"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/eroded_badlands.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4D656BA842D06F7F"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:eroded_badlands"
+				id: "5B16D347903BC70F"
+				type: "biome"
+			}]
+			x: -9.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4B083A0A5821D7AD"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/wooded_badlands.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "66C1E3A053555F9F"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:wooded_badlands"
+				id: "5CCA1AF6EAF31A2D"
+				type: "biome"
+			}]
+			x: -9.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["186D1F43F6B772E3"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:biome_icon/frozen_peaks"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "27E2BA637F6D914D"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:frozen_peaks"
+				id: "336C78F34C0A7C0B"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["14B976A7B483BB57"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/jagged_peaks.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2BA298CEACF63281"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:jagged_peaks"
+				id: "3A4660F8EFDF0662"
+				type: "biome"
+			}]
+			x: -10.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["14B976A7B483BB57"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/snowy_slopes.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "7B4440116FABD16C"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:snowy_slopes"
+				id: "7D561364BA4AA770"
+				type: "biome"
+			}]
+			x: -10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["186D1F43F6B772E3"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/grove.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "39A100F24E8A913D"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:grove"
+				id: "0C2ECFE638064C2A"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["14B976A7B483BB57"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/windswept_hills.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3D1F28956D5790B5"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:windswept_hills"
+				id: "715FE1E2CB9D5609"
+				type: "biome"
+			}]
+			x: -9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["6132FFF68A490487"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/windswept_forest.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6060F8B50889438D"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:windswept_forest"
+				id: "076BDFC8EAA41954"
+				type: "biome"
+			}]
+			x: -12.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["14B976A7B483BB57"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/windswept_gravelly_hills.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "40D4B1778DD62C79"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:windswept_gravelly_hills"
+				id: "2BF4EE3B22812480"
+				type: "biome"
+			}]
+			x: -9.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["3EE44A2048BCB2FE"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/deep_dark.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "199FC060D33DF31B"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:deep_dark"
+				id: "2B195622ACEC3188"
+				type: "biome"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/ocean.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4DB307C10C0996F5"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#minecraft:is_ocean"
+				id: "18C51E00A3BFE7AA"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/desert.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "3463F2AD31C2B2BA"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#c:is_desert"
+				id: "0EA3062142C57EF7"
+				type: "biome"
+			}]
+			x: -7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6132FFF68A490487"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/jungle.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "0EE8E7C436C2AD93"
+			size: 1.0d
+			tasks: [
+				{
+					biome: "minecraft:jungle"
+					id: "0530BEACB88DD0A1"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:bamboo_jungle"
+					id: "25046C83BF17559E"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:sparse_jungle"
+					id: "798EF2C7E703A7B0"
+					type: "biome"
+				}
+			]
+			x: -9.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6132FFF68A490487"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/old_growth_spruce_taiga.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "67ADB06469EFA7C5"
+			size: 1.0d
+			tasks: [
+				{
+					biome: "minecraft:taiga"
+					id: "48C8BC460F8291CC"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:snowy_taiga"
+					id: "6EFB82337B5F5641"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:old_growth_pine_taiga"
+					id: "20656E9BDAD24692"
+					type: "biome"
+				}
+				{
+					biome: "nomansland:dark_taiga"
+					id: "4FC0E4DFDA54E597"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:old_growth_spruce_taiga"
+					id: "55B43098CC1A2445"
+					type: "biome"
+				}
+			]
+			x: -11.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/old_growth_birch_forest.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6132FFF68A490487"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#c:is_forest"
+				id: "2BC96B33AE687785"
+				type: "biome"
+			}]
+			x: -7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/swamp.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2AEF7DB8D485EDE6"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#c:is_swamp"
+				id: "4557E7876E0E6D40"
+				type: "biome"
+			}]
+			x: -7.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/savanna.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2FBD9AA411E30E00"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#c:is_savanna"
+				id: "6BE6DED0C973DBB6"
+				type: "biome"
+			}]
+			x: -7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/windswept_gravelly_hills.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "14B976A7B483BB57"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#c:is_hill"
+				id: "26E4F3BB6102469B"
+				type: "biome"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/badlands.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "4B083A0A5821D7AD"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#c:is_badlands"
+				id: "44E18940433FED48"
+				type: "biome"
+			}]
+			x: -7.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "environmental:textures/immersiveoverlays/snowy_pine_barrens.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "186D1F43F6B772E3"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#c:is_snowy"
+				id: "507F6A4333A7A2EA"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/mushroom_fields.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "68021E264E47D288"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#c:is_mushroom"
+				id: "349204081A6538F9"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/river.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "45747E0E6B52695D"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#minecraft:is_river"
+				icon: {
+					components: {
+						"ftbquests:icon": "flavor_immersed_daily:block/woodbasinwater"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "16718E0B3F0CA919"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "3EE44A2048BCB2FE"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#c:is_cave"
+				icon: {
+					components: {
+						"ftbquests:icon": "clifftree:textures/immersiveoverlays/caves.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "4A91A45B33C18A1D"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["19B33C9F36CD9593"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "42CFA25489F77543"
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				biome: "#c:is_plains"
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/immersiveoverlays/plains.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "6589CDA39C5956D3"
+				type: "biome"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4DB307C10C0996F5"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/deep_ocean.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "2378409BEAFE442E"
+			tasks: [
+				{
+					biome: "minecraft:deep_ocean"
+					id: "62D83E7C4742D9F5"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:deep_lukewarm_ocean"
+					id: "0DDA762FF2D46E38"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:deep_cold_ocean"
+					id: "30A3A1938A715876"
+					type: "biome"
+				}
+				{
+					biome: "minecraft:deep_frozen_ocean"
+					id: "4E78181560589FFD"
+					type: "biome"
+				}
+			]
+			x: -1.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4DB307C10C0996F5"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/warm_ocean.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "69B6CFFCA11C613A"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:warm_ocean"
+				id: "08A74D2887114DAE"
+				type: "biome"
+			}]
+			x: -0.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["186D1F43F6B772E3"]
+			entity_vis_size: 1.0f
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:icon": "minecraft:textures/immersiveoverlays/ice_spikes.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "75085688EAE09A14"
+			tags: ["atlas"]
+			tasks: [{
+				biome: "minecraft:ice_spikes"
+				id: "3C3019FC211D2B2A"
+				type: "biome"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank1.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000065"
+			optional: true
+			rewards: [{
+				count: 5
+				id: "6AC2221000000067"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000066"
+				target: 10
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -6.5d
+			y: 12.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank2.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC222100000006A"
+			optional: true
+			rewards: [{
+				count: 10
+				id: "6AC222100000006C"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC222100000006B"
+				target: 20
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -5.5d
+			y: 12.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank3.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC222100000006F"
+			optional: true
+			rewards: [{
+				count: 20
+				id: "6AC2221000000071"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000070"
+				target: 30
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -4.5d
+			y: 12.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank4.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000074"
+			optional: true
+			rewards: [{
+				count: 40
+				id: "6AC2221000000076"
+				item: {
+					count: 1
+					id: "primogemcraft:stellar_jade"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6AC2221000000075"
+				target: 50
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -3.5d
+			y: 12.98d
+		}
+		{
+			entity_vis_size: 1.0f
+			icon: {
+				components: {
+					"ftbquests:icon": "awt:textures/atlas/rank5.png"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			id: "6AC2221000000079"
+			optional: true
+			rewards: [
+				{
+					count: 64
+					id: "6AC222100000007B"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6AC222100000007C"
+					item: {
+						count: 1
+						id: "primogemcraft:stellar_jade"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6AC222100000007A"
+				target: 60
+				type: "trailblazer:atlas_milestone"
+			}]
+			x: -2.5d
+			y: 12.98d
+		}
+	]
+}

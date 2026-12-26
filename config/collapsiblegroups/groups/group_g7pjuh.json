@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "group_g7pjuh",
+  "name": {
+    "translate": "collapsible_groups.group.group_g7pjuh",
+    "fallback": "粉碎矿石"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "create:crushed_raw_iron"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_gold"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_copper"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_zinc"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_osmium"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_platinum"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_silver"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_tin"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_lead"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_aluminum"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_uranium"
+      },
+      {
+        "type": "item",
+        "id": "create:crushed_raw_nickel"
+      },
+      {
+        "type": "item",
+        "id": "welt_tech:crushed_deepslate"
+      }
+    ]
+  }
+}

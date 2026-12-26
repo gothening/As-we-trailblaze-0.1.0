@@ -1,0 +1,5 @@
+{
+  "_help": "Free-text shown by the Mineral Analyzer for a given ore. Keys are block ids ('modid:block') or block tags ('#c:ores/tin'). Exact ids win over tags. Works for ANY mod's ore. Restart to apply.",
+  "_example": { "elementarium:cassiterite_ore": "The main tin ore.", "#minecraft:iron_ores": "Smelt it for iron." },
+  "descriptions": {}
+}

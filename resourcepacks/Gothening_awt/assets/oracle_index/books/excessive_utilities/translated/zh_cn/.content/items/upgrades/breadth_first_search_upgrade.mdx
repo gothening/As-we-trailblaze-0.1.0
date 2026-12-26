@@ -1,0 +1,21 @@
+---
+title: 节点升级：宽度优先搜索
+id: excessive_utilities:breadth_first_search_upgrade
+related_items: [excessive_utilities:breadth_first_search_upgrade]
+type: item
+---
+**宽度优先搜索升级**可以放入[传输节点和回收节点](@excessive_utilities:transfer_nodes)，让它们的扫描从近到远搜索传输管道网络。
+
+在每个分叉处，扫描会先沿每条有效分支搜索一根管道，再沿任意分支搜索两根管道。它一步一步地继续这个过程，实际上同时搜索所有分支。
+
+这确保了最近的有效容器、储罐或储能设备总是最先被找到。如果多个有效目的地与节点的距离相同，它们的搜索顺序是随机的。
+
+每访问一根管道仍算一次操作。因此，拥有许多分支和子分支的网络搜索起来会慢得多。宽度优先搜索最适合有大量短分支的网络，比如一排传输管道沿着一排容器铺设的情况。
+
+一旦某个分支被搜索过，节点在扫描重置前不会再搜索它。传输节点通常在缓冲区清空时重置扫描。[伪循环模式升级](@excessive_utilities:pseudo_round_robin_upgrade)会阻止这种重置。
+
+该升级只改变搜索顺序，不会提高传输速度或每次操作的移动量。
+
+一个节点中只能安装一个宽度优先搜索升级，且不能与[深度优先搜索升级](@excessive_utilities:depth_first_search_upgrade)同时安装。
+
+<PrefabObtaining/>

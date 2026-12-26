@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:jukebox"
+    },
+    "title": {
+      "text": "协乐齐奏"
+    },
+    "description": {
+      "text": "三只鸟儿的合唱。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "unison": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

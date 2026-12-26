@@ -1,0 +1,926 @@
+{
+  "schema_version": 1,
+  "id": "group_fphbb",
+  "name": {
+    "translate": "collapsible_groups.group.group_fphbb",
+    "fallback": "木箱子"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:chest"
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "acacia"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "birch"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "crimson"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "dark_oak"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "jungle"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "oak"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "spruce"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "warped"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "mangrove"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "cherry"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "bamboo"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "twilightforest:canopy"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:runic"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "enderscape:murublight"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "twilightforest:twilight_oak"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "twilightforest:sorting"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:shyre"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "enderscape:celestial"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:bloodwood"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:achony"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:creep"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:stranglewood"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "twilightforest:transformation"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:toxicwood"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "crabbersdelight:palm"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:shadow"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "bloom"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:churry"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "twilightforest:mining"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "twilightforest:time"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:lunide"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "twilightforest:mangrove"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:baobab"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:dawnwood"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "twilightforest:dark"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:hauntedwood"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:lucalus"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "echo"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "enderscape:veiled"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedstorage:wood_type": "aoa3:irowood"
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -393218,
+              "sophisticatedcore:accent_color": -393218
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -425955,
+              "sophisticatedcore:accent_color": -425955
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -3715395,
+              "sophisticatedcore:accent_color": -3715395
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -12930086,
+              "sophisticatedcore:accent_color": -12930086
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -75715,
+              "sophisticatedcore:accent_color": -75715
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -8337633,
+              "sophisticatedcore:accent_color": -8337633
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -816214,
+              "sophisticatedcore:accent_color": -816214
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -12103854,
+              "sophisticatedcore:accent_color": -12103854
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -6447721,
+              "sophisticatedcore:accent_color": -6447721
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -15295332,
+              "sophisticatedcore:accent_color": -15295332
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -7785800,
+              "sophisticatedcore:accent_color": -7785800
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -12827478,
+              "sophisticatedcore:accent_color": -12827478
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -8170446,
+              "sophisticatedcore:accent_color": -8170446
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -10585066,
+              "sophisticatedcore:accent_color": -10585066
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -5231066,
+              "sophisticatedcore:accent_color": -5231066
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -14869215,
+              "sophisticatedcore:accent_color": -14869215
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "stack": {
+          "data_format": "minecraft:item_components",
+          "data": {
+            "id": "sophisticatedstorage:chest",
+            "components": {
+              "sophisticatedcore:main_color": -75715,
+              "sophisticatedcore:accent_color": -8337633
+            }
+          }
+        }
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_trapped_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_trapped_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_trapped_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_trapped_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_trapped_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_trapped_chest"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:trapped_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_trapped_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_chest"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_trapped_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:acacia_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:mangrove_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:bamboo_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:spruce_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:crimson_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:birch_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:cherry_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:dark_oak_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:warped_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:nether_brick_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:jungle_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:prismarine_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:oak_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:purpur_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_acacia_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_mangrove_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_bamboo_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_spruce_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_crimson_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_birch_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_cherry_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_dark_oak_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_warped_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_nether_brick_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_blossom_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_ancient_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_jungle_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_prismarine_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_azalea_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_oak_chest"
+      },
+      {
+        "type": "item",
+        "id": "quark:trapped_purpur_chest"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:wooden_crate"
+      }
+    ]
+  }
+}

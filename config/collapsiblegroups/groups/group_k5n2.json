@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "id": "group_k5n2",
+  "name": {
+    "translate": "collapsible_groups.group.group_k5n2",
+    "fallback": "牛肉"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattleblood"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattleface"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattlejoint"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattlestomach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattlelung"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattleliver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattleintestine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattleheart"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattlefat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawdicedcattlemeat"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawsnowflakebeef"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattleleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattlefeet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:rawcattletendon"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:bullhorn"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:bovinebone"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedflakebeef"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattletendon"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattlefeet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattleleg"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattlemarbledbeef"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattleface"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookeddicedcattle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattleintestine"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattleliver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattlelung"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattlestomach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattlejoint"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:cookedcattleheart"
+      }
+    ]
+  }
+}

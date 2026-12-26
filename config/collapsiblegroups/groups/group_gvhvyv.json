@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "group_gvhvyv",
+  "name": {
+    "translate": "collapsible_groups.group.group_gvhvyv",
+    "fallback": "能量导管"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "enderio:conduit"
+  }
+}

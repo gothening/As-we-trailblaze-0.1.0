@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:blaze_powder"
+    },
+    "title": {
+      "text": "燃尽此身！"
+    },
+    "description": {
+      "text": "此即火种之怒。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "burn": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

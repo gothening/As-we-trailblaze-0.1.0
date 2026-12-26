@@ -1,0 +1,35 @@
+{
+  "title": "Welcome to the pack",
+  "chapter": "Getting started",
+  "entry": "hello",
+
+  "steps": [
+    {
+      "id": "hello",
+      "actor": { "character": "herald", "expression": "happy" },
+      "text": "Hey, listen! Rename this file, change this text, and you have made your first tutorial.",
+      "canvas": [ { "type": "dim", "alpha": 170 } ],
+      "complete_when": [ { "type": "next" } ],
+      "next": "hotbar"
+    },
+    {
+      "id": "hotbar",
+      "actor": { "character": "herald", "expression": "neutral" },
+      "text": "This is your hotbar. The hole in the darkening is glued to it, not painted at a pixel, so it stays correct at any GUI scale.",
+      "canvas": [
+        { "type": "dim", "alpha": 190 },
+        { "type": "cutout", "parent": { "type": "hud", "match": "hotbar" }, "pad": 3 }
+      ],
+      "complete_when": [ { "type": "next" } ],
+      "next": "goodbye"
+    },
+    {
+      "id": "goodbye",
+      "actor": { "character": "herald", "expression": "happy" },
+      "text": "That is the whole shape of it: say something, point at something, wait for the player to do it.",
+      "choices": [
+        { "id": "done", "text": "Got it." }
+      ]
+    }
+  ]
+}

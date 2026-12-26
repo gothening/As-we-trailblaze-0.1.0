@@ -1,0 +1,62 @@
+{
+  "ancient_smooth_stone_slabs": {
+    "hasModels": true,
+    "bottomModel": "allthemodium:block/ancient_smooth_stone_slabs",
+    "topModel": "allthemodium:block/ancient_smooth_stone_slabs_top",
+    "doubleModel": "allthemodium:block/ancient_smooth_stone"
+  },
+  "ancient_mossy_stone_slabs": {
+    "hasModels": true,
+    "bottomModel": "allthemodium:block/ancient_mossy_stone_slabs",
+    "topModel": "allthemodium:block/ancient_mossy_stone_slabs_top",
+    "doubleModel": "allthemodium:block/ancient_mossy_stone"
+  },
+  "ancient_chiseled_stone_brick_slabs": {
+    "hasModels": true,
+    "bottomModel": "allthemodium:block/ancient_chiseled_stone_brick_slabs",
+    "topModel": "allthemodium:block/ancient_chiseled_stone_brick_slabs_top",
+    "doubleModel": "allthemodium:block/ancient_chiseled_stone_bricks"
+  },
+  "soul_wooden_slabs": {
+    "hasModels": true,
+    "bottomModel": "allthemodium:block/soul_wooden_slabs",
+    "topModel": "allthemodium:block/soul_wooden_slabs_top",
+    "doubleModel": "allthemodium:block/soul_planks"
+  },
+  "ancient_wooden_slabs": {
+    "hasModels": true,
+    "bottomModel": "allthemodium:block/ancient_wooden_slabs",
+    "topModel": "allthemodium:block/ancient_wooden_slabs_top",
+    "doubleModel": "allthemodium:block/ancient_planks"
+  },
+  "ancient_polished_stone_slabs": {
+    "hasModels": true,
+    "bottomModel": "allthemodium:block/ancient_polished_stone_slabs",
+    "topModel": "allthemodium:block/ancient_polished_stone_slabs_top",
+    "doubleModel": "allthemodium:block/ancient_polished_stone"
+  },
+  "ancient_cracked_stone_brick_slabs": {
+    "hasModels": true,
+    "bottomModel": "allthemodium:block/ancient_cracked_stone_brick_slabs",
+    "topModel": "allthemodium:block/ancient_cracked_stone_brick_slabs_top",
+    "doubleModel": "allthemodium:block/ancient_cracked_stone_bricks"
+  },
+  "ancient_stone_brick_slabs": {
+    "hasModels": true,
+    "bottomModel": "allthemodium:block/ancient_stone_brick_slabs",
+    "topModel": "allthemodium:block/ancient_stone_brick_slabs_top",
+    "doubleModel": "allthemodium:block/ancient_stone_bricks"
+  },
+  "ancient_stone_slabs": {
+    "hasModels": true,
+    "bottomModel": "allthemodium:block/ancient_stone_slabs",
+    "topModel": "allthemodium:block/ancient_stone_slabs_top",
+    "doubleModel": "allthemodium:block/ancient_stone"
+  },
+  "demonic_wooden_slabs": {
+    "hasModels": true,
+    "bottomModel": "allthemodium:block/demonic_wooden_slabs",
+    "topModel": "allthemodium:block/demonic_wooden_slabs_top",
+    "doubleModel": "allthemodium:block/demonic_planks"
+  }
+}

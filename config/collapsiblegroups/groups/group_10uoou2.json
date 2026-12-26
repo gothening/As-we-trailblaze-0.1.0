@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "group_10uoou2",
+  "name": {
+    "translate": "collapsible_groups.group.group_10uoou2",
+    "fallback": "感应供应器"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_induction_provider"
+      },
+      {
+        "type": "item",
+        "id": "mekanismsun:supernova_induction_provider"
+      }
+    ]
+  }
+}

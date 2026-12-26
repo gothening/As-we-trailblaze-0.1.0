@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_1gmh7o9",
+  "name": {
+    "translate": "collapsible_groups.group.group_1gmh7o9",
+    "fallback": "化学品储罐"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:basic_mid_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:advanced_mid_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:ultimate_mid_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:basic_max_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:advanced_max_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:elite_max_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:ultimate_max_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:elite_mid_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_chemical_tank"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_chemical_tank"
+      }
+    ]
+  }
+}

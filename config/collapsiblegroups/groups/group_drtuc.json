@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "group_drtuc",
+  "name": {
+    "translate": "collapsible_groups.group.group_drtuc",
+    "fallback": "创造化学品储罐"
+  },
+  "enabled": true,
+  "filter": {
+    "type": "item",
+    "id": "mekanism:creative_chemical_tank"
+  }
+}

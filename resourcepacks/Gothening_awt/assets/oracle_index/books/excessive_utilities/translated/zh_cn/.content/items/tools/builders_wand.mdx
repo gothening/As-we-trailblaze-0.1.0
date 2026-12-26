@@ -1,0 +1,19 @@
+---
+title: 建筑之杖
+id: excessive_utilities:builders_wand
+related_items: excessive_utilities:builders_wand
+type: item
+---
+**建筑之杖**让你能一次放置多个方块。
+
+对着一个方块使用，会在你点击的方块上放置更多同种方块，包括相邻方块。自然，这会消耗你物品栏中的方块。
+
+手持建筑之杖时，它会在所有即将放置方块的位置渲染一个线框。
+
+它一次最多能放置 9 个方块，取决于离你注视方块最近的方块。
+
+## 配置
+
+最大破坏方块数通过物品的 `excessive_utilities:amount_blocks` 数据组件设置，而非配置选项。
+
+例如，`/give @s excessive_utilities:builders_wand[excessive_utilities:amount_blocks=9999]` 会给你一把一次能放置最多 9999 个方块的建筑之杖。

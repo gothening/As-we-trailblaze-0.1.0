@@ -1,0 +1,789 @@
+{
+  "schema_version": 1,
+  "id": "group_l2hg",
+  "name": {
+    "translate": "collapsible_groups.group.group_l2hg",
+    "fallback": "矿石"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:coal_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_coal_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:iron_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_iron_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:copper_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_copper_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:gold_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_gold_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:redstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_redstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:emerald_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_emerald_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:lapis_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_lapis_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:diamond_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:nether_gold_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:ancient_debris"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:tin_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:deepslate_tin_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:osmium_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:deepslate_osmium_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:uranium_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:deepslate_uranium_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:fluorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:deepslate_fluorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:deepslate_diamond_ore"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:nether_quartz_ore"
+      },
+      {
+        "type": "item",
+        "id": "create:deepslate_zinc_ore"
+      },
+      {
+        "type": "item",
+        "id": "create:zinc_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:deepslate_lead_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:lead_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:moon_desh_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:end_naquadah_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:naquadah_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:deepslate_silver_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekmm:silver_ore"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:unobtainium_ore"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:other_vibranium_ore"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:vibranium_ore"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:allthemodium_slate_ore"
+      },
+      {
+        "type": "item",
+        "id": "allthemodium:allthemodium_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:deepslate_desh_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:moon_ice_shard_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:deepslate_ice_shard_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mars_ostrum_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:deepslate_ostrum_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mars_ice_shard_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_coal_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_calorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:deepslate_calorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacio_ice_shard_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacio_coal_ore"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:overworld_draconium_ore"
+      },
+      {
+        "type": "item",
+        "id": "oritech:nickel_ore"
+      },
+      {
+        "type": "item",
+        "id": "oritech:deepslate_nickel_ore"
+      },
+      {
+        "type": "item",
+        "id": "oritech:endstone_platinum_ore"
+      },
+      {
+        "type": "item",
+        "id": "oritech:deepslate_platinum_ore"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_stone_coal_ore"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:sculk_stone_redstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:gloomslate_coal_ore"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:gloomslate_redstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanismsun:silver_ore"
+      },
+      {
+        "type": "item",
+        "id": "mekanismsun:deepslate_silver_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baronyte_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blazium_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runium_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ornamyte_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:mystite_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lyon_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:deepslate_limonite_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:limonite_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:jewelyte_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:deepslate_jade_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:jade_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ghoulish_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:ghastly_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:yellow_gemstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:white_gemstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:red_gemstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:purple_gemstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:green_gemstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:blue_gemstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:gemenyte_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:precasian_redstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:precasian_quartz_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:deepslate_bone_fragments_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bone_fragments_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:emberstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:elecanium_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:crystallite_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:charged_runium_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bloodstone_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:deepslate_runium_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:nether_runium_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyregem_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyrestone_ore"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:varsium_ore"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:mirestone_shadoline_ore"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:shadoline_ore"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:mirestone_nebulite_ore"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:nebulite_ore"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "excessive_utilities:deepslate_moon_stone_ore"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:jade_ore"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:deepslate_jade_ore"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:magnesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:deepslate_magnesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:hematite_ore"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:deepslate_hematite_ore"
+      },
+      {
+        "type": "item",
+        "id": "ultramarine:nether_cobalt_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:moon_cheese_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:moon_iron_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mars_iron_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mars_diamond_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:mercury_iron_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_diamond_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:venus_gold_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacio_copper_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacio_iron_ore"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacio_lapis_ore"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:deepslate_draconium_ore"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:end_draconium_ore"
+      },
+      {
+        "type": "item",
+        "id": "draconicevolution:nether_draconium_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:agnidus_agate_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:varunada_lazurite_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:vayuda_turquoise_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:vajrada_amethyst_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:nagadus_emerald_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:prithiva_topaz_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:elements_crystal_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:frostmoon_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:irismoon_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:evermoon_ore"
+      },
+      {
+        "type": "item",
+        "id": "thetitansneo:chromium_ore"
+      },
+      {
+        "type": "item",
+        "id": "thetitansneo:magnesium_ore"
+      },
+      {
+        "type": "item",
+        "id": "thetitansneo:harcadium_ore"
+      },
+      {
+        "type": "item",
+        "id": "thetitansneo:harcadium_ore_end_stone"
+      },
+      {
+        "type": "item",
+        "id": "thetitansneo:harcadium_ore_obsidian"
+      },
+      {
+        "type": "item",
+        "id": "thetitansneo:void_ore"
+      },
+      {
+        "type": "item",
+        "id": "thetitansneo:void_ore_end_stone"
+      },
+      {
+        "type": "item",
+        "id": "thetitansneo:void_ore_obsidian"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:primogem_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:vayuda_turquoise_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:prithiva_topaz_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:vajrada_amethyst_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:nagadus_emerald_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:varunada_lazurite_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:agnidus_agate_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:shivada_jade_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:deepslate_primogem_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:deepslate_prithiva_topaz_ore"
+      },
+      {
+        "type": "item",
+        "id": "oneiricconcept:shivada_jade_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:deepslate_otherworld_crystal_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:otherworld_crystal_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:deepslate_white_iron_ore_block"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:white_iron_ore_block"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:deepslate_elemental_crystal_ore"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:elemental_crystal_ore"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:silver_ore"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:deepslate_silver_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:spodumene_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:beryl_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:borax_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:graphite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:niter_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:fluorite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:halite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:magnesite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:bauxite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:quartz_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:deepslate_thorianite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:deepslate_uraninite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:deepslate_sperrylite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:deepslate_native_silver_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:deepslate_chromite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:pollucite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:lepidolite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cerussite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cassiterite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:barite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:celestine_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:smithsonite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:garnierite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:pyrolusite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:vanadinite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:rutile_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:calcite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:sylvite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:apatite_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:cinnabar_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:osmiridium_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:end_iridosmine_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:iridosmine_ore"
+      },
+      {
+        "type": "item",
+        "id": "elementarium:end_osmiridium_ore"
+      }
+    ]
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "id": "group_cn4zz",
+  "name": {
+    "translate": "collapsible_groups.group.group_cn4zz",
+    "fallback": "压力板"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "minecraft:oak_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:spruce_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:birch_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:acacia_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:dark_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:time_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mining_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:sorting_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:veiled_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:celestial_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:murublight_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_end_stone_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_mirestone_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_kurodite_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:solarwood_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_acacia_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_dark_oak_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_spruce_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_birch_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_jungle_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_crimson_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_oak_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_soularium_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_dark_steel_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:dark_steel_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:heavy_weighted_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:stone_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:crimson_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:bamboo_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:cherry_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:mangrove_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:dark_oak_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:jungle_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:warped_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:polished_blackstone_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "minecraft:light_weighted_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:soularium_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_warped_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "quark:blossom_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "quark:azalea_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "quark:ancient_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:verdant_grace_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:vineheart_timber_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:stonebark_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily:orchard_heartwood_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderscape:polished_veradite_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:transformation_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:mangrove_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:canopy_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "twilightforest:twilight_oak_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_light_weighted_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_heavy_weighted_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_polished_blackstone_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "enderio:silent_stone_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "quark:obsidian_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:ceshi_mucaibao_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:caomu_25"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:caomu_35"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:yishijiemuban_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "primogemcraft:d_16"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:iron_plating_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:steel_plating_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:desh_plating_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:ostrum_plating_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:calorite_plating_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "ad_astra:glacian_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "crabbersdelight:palm_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "oritech:machine_plating_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "oritech:iron_plating_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "oritech:carbon_plating_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "oritech:nickel_plating_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:echo_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "deeperdarker:bloom_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:achony_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:baobab_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:bloodwood_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:churry_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:creep_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:dawnwood_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:hauntedwood_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:irowood_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:toxicwood_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:stranglewood_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shyre_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:shadow_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:runic_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lunide_pressure_plate"
+      },
+      {
+        "type": "item",
+        "id": "aoa3:lucalus_pressure_plate"
+      }
+    ]
+  }
+}

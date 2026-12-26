@@ -1,0 +1,173 @@
+{
+  "namespaces": [
+    "displaydelight",
+    "chicken_roost",
+    "botanypots",
+    "fidworkblock",
+    "farmers_structures",
+    "kubejsdelight"
+  ],
+  "global": [
+    "kaleidoscope_cookery:oil_block",
+    "kaleidoscope_cookery:oil_pot",
+    "kaleidoscope_cookery:oil_in_millstone",
+    "kaleidoscope_cookery:pot_has_oil",
+    "kaleidoscope_cookery:pot_no_oil",
+    "kaleidoscope_cookery:kitchen_shovel_has_oil",
+    "kaleidoscope_cookery:kitchen_shovel_no_oil",
+    "kaleidoscope_cookery:oil_splashed_fish"
+  ],
+  "items": {
+    "flour": [
+      "alexscaves:gingerbread_crumbs",
+      "gan_delight_reborn:steamed_fat_sausage_with_bamboo_flour"
+    ],
+    "dough": [
+      "flavor_immersed_daily:flourskin",
+      "flavor_immersed_daily:oiledflourskin",
+      "flavor_immersed_daily:rawflourroll",
+      "flavor_immersed_daily:rawflourpancake",
+      "flavor_immersed_daily:rawglutinousriceflourpancake",
+      "kaleidoscope_cookery:dough_drop_soup",
+      "kaleidoscope_cookery:stuffed_dough_food",
+      "moderndelight:fried_dough_stick",
+      "rusticdelight:fried_dough"
+    ],
+    "breadcrumb": [],
+    "sugar": [
+      "chicken_roost:c_sugar"
+    ],
+    "syrup": [
+      "flavor_immersed_daily:eggnoodleswrappedinsyrup",
+      "flavor_immersed_daily:noodleswrappedinsyrup",
+      "rusticdelight:syrup_coffee",
+      "rusticdelight:syrup_cookie",
+      "rusticdelight:syrup_sandwich",
+      "rusticdelight:syrup_cheesecake",
+      "rusticdelight:syrup_cheesecake_slice"
+    ],
+    "salt": [
+      "chicken_roost:c_salt",
+      "mekanism:salt",
+      "kaleidoscope_chinesefood:salt_block",
+      "kaleidoscope_chinesefood:salt_bucket",
+      "flavor_immersed_daily:saltwater",
+      "flavor_immersed_daily:salteggyolk",
+      "flavor_immersed_daily:saltyegg",
+      "flavor_immersed_daily:pepperandsaltmass",
+      "gan_delight_reborn:salt_and_pepper",
+      "kaleidoscope_twilight:salt_baked_naga"
+    ],
+    "milk": [
+      "flavor_immersed_daily:frozenmilk",
+      "flavor_immersed_daily:driedmilk",
+      "flavor_immersed_daily:rawsoybeanmilk",
+      "flavor_immersed_daily:soyamilk",
+      "flavor_immersed_daily:wheatmilk",
+      "flavor_immersed_daily:healthpeanutmilk",
+      "flavor_immersed_daily:sweetmilk",
+      "flavor_immersed_daily:rawwrappedmilk",
+      "ends_delight:chorus_fruit_milk_tea",
+      "gan_delight_reborn:soya_milk",
+      "kaleidoscope_chinesefood:hk_milk_tea",
+      "moderndelight:fried_milk",
+      "moderndelight:fried_milk_wip",
+      "rusticdelight:milk_coffee"
+    ],
+    "cream": [
+      "culturaldelights:creamed_corn",
+      "flavor_immersed_daily:creamcornkernels",
+      "flavor_immersed_daily:creampopcorn",
+      "flavor_immersed_daily:bakedwhitemushroomswithcream",
+      "flavor_immersed_daily:healthloquatcream",
+      "moderndelight:cream_of_mushroom_soup",
+      "kaleidoscope_nether:magma_cream_pudding",
+      "kaleidoscope_nether:magma_cream_soup",
+      "kaleidoscope_nether:magma_cream_stir_fry",
+      "kaleidoscope_nether:magma_cream_stir_fry_rice",
+      "kaleidoscope_twilight:aurora_ice_cream",
+      "moderndelight:cream_mousse",
+      "moderndelight:ice_cream",
+      "moderndelight:ice_cream_cone",
+      "moderndelight:raw_ice_cream_cone"
+    ],
+    "butter": [
+      "moderndelight:butter_bread_slice",
+      "moderndelight:butterfly_crisp"
+    ],
+    "cheese": [
+      "farmersdelight:sweet_berry_cheesecake",
+      "farmersdelight:sweet_berry_cheesecake_slice",
+      "rusticdelight:cherry_blossom_cheesecake",
+      "rusticdelight:cherry_blossom_cheesecake_slice",
+      "rusticdelight:coffee_cheesecake",
+      "rusticdelight:coffee_cheesecake_slice",
+      "rusticdelight:syrup_cheesecake",
+      "rusticdelight:syrup_cheesecake_slice",
+      "moderndelight:cheese_burger",
+      "moderndelight:cheese_ball",
+      "moderndelight:cheese_baked_potato",
+      "moderndelight:cheese_rice_ball"
+    ],
+    "juice": [],
+    "coffee": [
+      "rusticdelight:coffee_cookie",
+      "rusticdelight:coffee_pancake",
+      "rusticdelight:coffee_pancakes",
+      "rusticdelight:coffee_braised_beef",
+      "rusticdelight:coffee_cheesecake",
+      "rusticdelight:coffee_cheesecake_slice",
+      "rusticdelight:coffee_food_ingredients",
+      "rusticdelight:coffee_ingredients",
+      "flavor_immersed_daily:coffeeicecream",
+      "flavor_immersed_daily:coffeepopsicle",
+      "rusticdelight:coffee_beans_bag",
+      "rusticdelight:roasted_coffee_beans_bag",
+      "rusticdelight:potted_wild_coffee",
+      "rusticdelight:wild_coffee"
+    ],
+    "tea": [
+      "kaleidoscope_twilight:tea_date",
+      "flavor_immersed_daily:greentealeaves",
+      "flavor_immersed_daily:redtealeaves",
+      "flavor_immersed_daily:greentealeavesseed",
+      "flavor_immersed_daily:red_tea_seed",
+      "flavor_immersed_daily:drygreentea",
+      "flavor_immersed_daily:dryredtea",
+      "flavor_immersed_daily:greenteapowder",
+      "flavor_immersed_daily:redteapowder"
+    ],
+    "oil": [
+      "kaleidoscope_cookery:oil_block",
+      "kaleidoscope_cookery:oil_pot",
+      "kaleidoscope_cookery:oil_in_millstone",
+      "kaleidoscope_cookery:pot_has_oil",
+      "kaleidoscope_cookery:pot_no_oil",
+      "kaleidoscope_cookery:kitchen_shovel_has_oil",
+      "kaleidoscope_cookery:kitchen_shovel_no_oil",
+      "kaleidoscope_cookery:oil_splashed_fish",
+      "gan_delight_reborn:chilli_oil",
+      "gan_delight_reborn:soy_chili_oil",
+      "flavor_immersed_daily:boiled_chickenwith_scallion_oil",
+      "flavor_immersed_daily:chickenwith_scallion_oil",
+      "flavor_immersed_daily:sliced_fishin_hot_chili_oil"
+    ],
+    "sauce": [
+      "kaleidoscope_twilight:sauced_snake_feast",
+      "flavor_immersed_daily:beanwithsesamesauce",
+      "flavor_immersed_daily:boiled_chickenwith_sauce",
+      "flavor_immersed_daily:friedshreddedporkwithsweetandsoursauce",
+      "flavor_immersed_daily:steamed_chickenwith_chili_sauce",
+      "flavor_immersed_daily:stewedporkwithbrownsauce",
+      "flavor_immersed_daily:stirfriedboiledporkslicesinhotsauce",
+      "ends_delight:dragon_leg_with_sauce",
+      "ends_delight:dragon_leg_with_sauce_block",
+      "moderndelight:sauce_mashed_potato"
+    ]
+  },
+  "notes": {
+    "namespaces": "These namespaces only provide display blocks, roost resources, or work block helpers, not interchangeable food resources.",
+    "global": "Block/display variants that must never be treated as food resources.",
+    "items": "Specific dishes or non-equivalent variants excluded from strict unification and candidate reports."
+  }
+}

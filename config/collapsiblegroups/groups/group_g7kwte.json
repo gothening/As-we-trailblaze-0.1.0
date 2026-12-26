@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_g7kwte",
+  "name": {
+    "translate": "collapsible_groups.group.group_g7kwte",
+    "fallback": "粉碎工厂"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "mekanism:basic_crushing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:advanced_crushing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:elite_crushing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism:ultimate_crushing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:absolute_crushing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:supreme_crushing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:cosmic_crushing_factory"
+      },
+      {
+        "type": "item",
+        "id": "mekanism_extras:infinite_crushing_factory"
+      }
+    ]
+  }
+}

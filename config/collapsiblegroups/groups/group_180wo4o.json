@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_180wo4o",
+  "name": {
+    "translate": "collapsible_groups.group.group_180wo4o",
+    "fallback": "电容器插件"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "oritechthings:addon_block_capacitor_tier_2"
+      },
+      {
+        "type": "item",
+        "id": "oritechthings:addon_block_capacitor_tier_3"
+      },
+      {
+        "type": "item",
+        "id": "oritechthings:addon_block_capacitor_tier_4"
+      },
+      {
+        "type": "item",
+        "id": "oritechthings:addon_block_capacitor_tier_5"
+      },
+      {
+        "type": "item",
+        "id": "oritechthings:addon_block_capacitor_tier_6"
+      },
+      {
+        "type": "item",
+        "id": "oritechthings:addon_block_capacitor_tier_7"
+      },
+      {
+        "type": "item",
+        "id": "oritechthings:addon_block_capacitor_tier_8"
+      },
+      {
+        "type": "item",
+        "id": "oritechthings:addon_block_capacitor_tier_9"
+      }
+    ]
+  }
+}

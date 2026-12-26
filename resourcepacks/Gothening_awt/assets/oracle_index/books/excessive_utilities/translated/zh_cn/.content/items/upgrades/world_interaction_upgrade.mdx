@@ -1,0 +1,31 @@
+---
+title: 节点升级：世界交互
+id: excessive_utilities:world_interaction_upgrade
+related_items: [excessive_utilities:world_interaction_upgrade]
+type: item
+---
+**世界交互升级**可以放入[物品和流体传输节点](@excessive_utilities:transfer_nodes)，让它们以各种方式与世界交互。
+
+## 物品传输节点
+
+如果节点没有放置在方块上，它会从地面拾取物品并储存在缓冲区中。
+
+有若干 `excessive_utilities:world_interaction_item` 配方，它们以以下内容作为“原料”：
+
+- 节点所放置的方块状态
+- 该方块周围的方块状态
+- 该方块后面的方块状态
+
+在毗邻岩浆和水源的圆石上，节点会生成圆石。
+
+在毗邻蓝冰和岩浆源的灵魂土上，节点会生成玄武岩。
+
+在毗邻岩浆源、后面有水的石头上，节点会生成石头。
+
+## 流体传输节点
+
+如果节点放置在至少还有两个相邻水源方块的水源方块上，传输节点会持续给自己装满水。
+
+这是唯一默认的 `excessive_utilities:world_interaction_fluid` 配方。
+
+<PrefabObtaining/>

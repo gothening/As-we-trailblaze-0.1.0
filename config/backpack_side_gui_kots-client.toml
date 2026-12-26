@@ -1,0 +1,7 @@
+["Backpack Side GUI"]
+	# Default: 94
+	# Range: -10000 ~ 10000
+	overlayX = 94
+	# Default: 0
+	# Range: -10000 ~ 10000
+	overlayY = 0

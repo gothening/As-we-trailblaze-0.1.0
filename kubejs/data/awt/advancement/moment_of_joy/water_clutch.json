@@ -1,0 +1,22 @@
+{
+  "parent": "awt:moment_of_joy/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:water_bucket"
+    },
+    "title": {
+      "text": "心跳水立方"
+    },
+    "description": {
+      "text": "有时候，落地也是一门艺术。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "water_clutch": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

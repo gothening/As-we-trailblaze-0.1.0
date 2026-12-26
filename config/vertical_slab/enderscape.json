@@ -1,0 +1,122 @@
+{
+  "kurodite_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/kurodite_slab",
+    "topModel": "enderscape:block/kurodite_slab_top",
+    "doubleModel": "enderscape:block/kurodite"
+  },
+  "celestial_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/celestial_slab",
+    "topModel": "enderscape:block/celestial_slab_top",
+    "doubleModel": "enderscape:block/celestial_planks"
+  },
+  "purpur_tile_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/purpur_tile_slab",
+    "topModel": "enderscape:block/purpur_tile_slab_top",
+    "doubleModel": "enderscape:block/purpur_tiles"
+  },
+  "cut_shadoline_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/cut_shadoline_slab",
+    "topModel": "enderscape:block/cut_shadoline_slab_top",
+    "doubleModel": "enderscape:block/cut_shadoline"
+  },
+  "shadoline_block_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/shadoline_block_slab",
+    "topModel": "enderscape:block/shadoline_block_slab_top",
+    "doubleModel": "enderscape:block/shadoline_block"
+  },
+  "veradite_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/veradite_slab",
+    "topModel": "enderscape:block/veradite_slab_top",
+    "doubleModel": "enderscape:block/veradite"
+  },
+  "dusk_purpur_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/dusk_purpur_slab",
+    "topModel": "enderscape:block/dusk_purpur_slab_top",
+    "doubleModel": "enderscape:block/dusk_purpur_block"
+  },
+  "veradite_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/veradite_brick_slab",
+    "topModel": "enderscape:block/veradite_brick_slab_top",
+    "doubleModel": "enderscape:block/veradite_bricks"
+  },
+  "end_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/end_stone_slab",
+    "topModel": "enderscape:block/end_stone_slab_top",
+    "doubleModel": "minecraft:block/end_stone"
+  },
+  "veiled_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/veiled_slab",
+    "topModel": "enderscape:block/veiled_slab_top",
+    "doubleModel": "enderscape:block/veiled_planks"
+  },
+  "polished_kurodite_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/polished_kurodite_slab",
+    "topModel": "enderscape:block/polished_kurodite_slab_top",
+    "doubleModel": "enderscape:block/polished_kurodite"
+  },
+  "polished_veradite_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/polished_veradite_slab",
+    "topModel": "enderscape:block/polished_veradite_slab_top",
+    "doubleModel": "enderscape:block/polished_veradite"
+  },
+  "kurodite_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/kurodite_brick_slab",
+    "topModel": "enderscape:block/kurodite_brick_slab_top",
+    "doubleModel": "enderscape:block/kurodite_bricks"
+  },
+  "murublight_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/murublight_brick_slab",
+    "topModel": "enderscape:block/murublight_brick_slab_top",
+    "doubleModel": "enderscape:block/murublight_bricks"
+  },
+  "polished_mirestone_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/polished_mirestone_slab",
+    "topModel": "enderscape:block/polished_mirestone_slab_top",
+    "doubleModel": "enderscape:block/polished_mirestone"
+  },
+  "mirestone_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/mirestone_slab",
+    "topModel": "enderscape:block/mirestone_slab_top",
+    "doubleModel": "enderscape:block/mirestone"
+  },
+  "celestial_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/celestial_brick_slab",
+    "topModel": "enderscape:block/celestial_brick_slab_top",
+    "doubleModel": "enderscape:block/celestial_bricks"
+  },
+  "murublight_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/murublight_slab",
+    "topModel": "enderscape:block/murublight_slab_top",
+    "doubleModel": "enderscape:block/murublight_planks"
+  },
+  "mirestone_brick_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/mirestone_brick_slab",
+    "topModel": "enderscape:block/mirestone_brick_slab_top",
+    "doubleModel": "enderscape:block/mirestone_bricks"
+  },
+  "polished_end_stone_slab": {
+    "hasModels": true,
+    "bottomModel": "enderscape:block/polished_end_stone_slab",
+    "topModel": "enderscape:block/polished_end_stone_slab_top",
+    "doubleModel": "enderscape:block/polished_end_stone"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "parent": "awt:trailblaze/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:potion"
+    },
+    "title": {
+      "text": "药王慈怀"
+    },
+    "description": {
+      "text": "酿造丰饶琼浆。"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "get_fengrao_potion": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:potion"
+            ],
+            "predicates": {
+              "minecraft:potion_contents": {
+                "potion": "primogemcraft:abundance_elixir"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

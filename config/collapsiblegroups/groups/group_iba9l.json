@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_iba9l",
+  "name": {
+    "translate": "collapsible_groups.group.group_iba9l",
+    "fallback": "磨粉机"
+  },
+  "enabled": true,
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "enderio_evolution:basic_sag_mill"
+      },
+      {
+        "type": "item",
+        "id": "enderio:sag_mill"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:vivid_alloy_sag_mill"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:crystalline_alloy_sag_mill"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:melodic_alloy_sag_mill"
+      },
+      {
+        "type": "item",
+        "id": "enderio_evolution:stellar_alloy_sag_mill"
+      }
+    ]
+  }
+}

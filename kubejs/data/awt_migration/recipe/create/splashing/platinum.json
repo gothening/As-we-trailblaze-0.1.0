@@ -1,0 +1,24 @@
+{
+ "neoforge:conditions": [
+  {
+   "type": "neoforge:mod_loaded",
+   "modid": "create"
+  }
+ ],
+ "type": "create:splashing",
+ "ingredients": [
+  {
+   "tag": "c:dusts/platinum"
+  }
+ ],
+ "results": [
+  {
+   "id": "oritech:platinum_nugget",
+   "count": 9
+  },
+  {
+   "chance": 0.25,
+   "id": "minecraft:lapis_lazuli"
+  }
+ ]
+}
