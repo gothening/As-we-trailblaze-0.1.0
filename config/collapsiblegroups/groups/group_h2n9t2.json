@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_h2n9t2",
+  "name": {
+    "translate": "collapsible_groups.group.group_h2n9t2",
+    "fallback": "茉莉冰奶"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:grape_jasmine_iced_milk",
+    "flavor_immersed_daily_potus:apple_jasmine_iced_milk"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:grape_jasmine_iced_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:apple_jasmine_iced_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:lemon_jasmine_iced_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pomelo_jasmine_iced_milk"
+      }
+    ]
+  }
+}

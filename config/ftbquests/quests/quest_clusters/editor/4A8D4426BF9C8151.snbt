@@ -2,4 +2,5 @@
 	version: 1
 	chapter: "4A8D4426BF9C8151"
 	prerequisites: ["5860698E84B0568B"]
+	box_select_excluded_images: ["0267D1D89257DF48"]
 }

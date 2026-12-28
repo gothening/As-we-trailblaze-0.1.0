@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_i8eexr",
+  "name": {
+    "translate": "collapsible_groups.group.group_i8eexr",
+    "fallback": "豆腐汤羹"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:shepherds_purse_and_tofu_soup",
+    "flavor_immersed_daily_cibi:napa_cabbage_and_tofu_soup"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:shepherds_purse_and_tofu_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:napa_cabbage_and_tofu_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:tomato_and_tofu_soup"
+      }
+    ]
+  }
+}

@@ -69,10 +69,10 @@ ServerEvents.recipes(event => {
         }
     }).id('kubejs:methane_from_bio_fuel')
 
-    // Chemical Oxidizer: 1x brineline sodium -> 1000 mB sodium (brine line).
+    // Chemical Oxidizer: 1x welt_tech sodium -> 1000 mB sodium (brine line).
     event.custom({
         type: 'mekanism:oxidizing',
-        input: { count: 1, item: 'brineline:sodium' },
-        output: { amount: 100, id: 'brineline:sodium_hydroxide' }
+        input: { count: 1, item: 'welt_tech:sodium' },
+        output: { amount: 100, id: 'welt_tech:sodium_hydroxide' }
     }).id('brineline:sodium_oxidizing')
 })

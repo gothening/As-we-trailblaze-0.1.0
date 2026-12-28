@@ -4,4 +4,10 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'moremekanismprocessing:processing/draconium/ingot/from_nugget' })
     event.remove({ id: 'moremekanismprocessing:processing/lithium/dust/from_ore' })
     event.remove({ id: 'moremekanismprocessing:processing/lithium/dust/from_raw_ore' })
+    // 钛矿物必须经过矿物溶解线
+    for (const output of ['shard', 'clump', 'dust']) {
+        for (const input of ['ore', 'raw_ore', 'raw_storage_blocks']) {
+            event.remove({ id: `moremekanismprocessing:processing/titanium/${output}/from_${input}` })
+        }
+    }
 })

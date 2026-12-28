@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "group_e0txzu",
+  "name": {
+    "translate": "collapsible_groups.group.group_e0txzu",
+    "fallback": "江南烧肉"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:dongpo_pork",
+    "flavor_immersed_daily_cibi:meigan_pork"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:dongpo_pork"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:meigan_pork"
+      }
+    ]
+  }
+}

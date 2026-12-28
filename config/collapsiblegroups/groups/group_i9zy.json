@@ -162,31 +162,43 @@
       },
       {
         "type": "item",
-        "id": "moderndelight:ice_lolly"
-      },
-      {
-        "type": "item",
-        "id": "moderndelight:wither_ice_lolly"
-      },
-      {
-        "type": "item",
-        "id": "moderndelight:matcha_ice_lolly"
-      },
-      {
-        "type": "item",
-        "id": "moderndelight:cherry_ice_lolly"
-      },
-      {
-        "type": "item",
-        "id": "moderndelight:chocolate_crunch_ice_lolly"
-      },
-      {
-        "type": "item",
         "id": "flavor_immersed_daily_argo:pomelo_popsicle"
       },
       {
         "type": "item",
         "id": "flavor_immersed_daily_argo:guava_popsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_popsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_popsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_popsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:grass_jelly_popsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_popsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_popsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_popsicle"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_popsicle"
       }
     ]
   }

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_1vw965s",
+  "name": {
+    "translate": "collapsible_groups.group.group_1vw965s",
+    "fallback": "豆腐与豆干"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:celery_with_pressed_tofu",
+    "flavor_immersed_daily_cibi:tofu_with_shiitake"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:celery_with_pressed_tofu"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:tofu_with_shiitake"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:garlic_scapes_with_pressed_tofu"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:tomato_braised_tofu"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_tofu"
+      }
+    ]
+  }
+}

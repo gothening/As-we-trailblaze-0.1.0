@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_14tq5z7",
+  "name": {
+    "translate": "collapsible_groups.group.group_14tq5z7",
+    "fallback": "酸甜与芥末凉菜"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:mustard_peanuts",
+    "flavor_immersed_daily_cibi:peanuts_in_aged_vinegar"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:mustard_peanuts"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:peanuts_in_aged_vinegar"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:mustard_cucumber"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sweet_and_sour_daikon"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sweet_and_sour_napa_cabbage"
+      }
+    ]
+  }
+}

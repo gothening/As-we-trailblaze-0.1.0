@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_jmt3zz",
+  "name": {
+    "translate": "collapsible_groups.group.group_jmt3zz",
+    "fallback": "风味米饭"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:rose_rice",
+    "flavor_immersed_daily_potus:black_sesame_rice"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_rice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_rice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_rice"
+      }
+    ]
+  }
+}

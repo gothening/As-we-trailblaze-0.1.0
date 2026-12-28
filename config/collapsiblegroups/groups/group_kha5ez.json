@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_kha5ez",
+  "name": {
+    "translate": "collapsible_groups.group.group_kha5ez",
+    "fallback": "鸡肉小炒"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:shiitake_chicken",
+    "flavor_immersed_daily_cibi:cucumber_and_diced_chicken"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:shiitake_chicken"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cucumber_and_diced_chicken"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:walnut_chicken"
+      }
+    ]
+  }
+}

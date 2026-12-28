@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_i2lb",
+  "name": {
+    "translate": "collapsible_groups.group.group_i2lb",
+    "fallback": "果冻"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:rose_jelly",
+    "flavor_immersed_daily_potus:honey_pomelo_jelly"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_jelly"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "group_e2vy6p",
+  "name": {
+    "translate": "collapsible_groups.group.group_e2vy6p",
+    "fallback": "水果冰沙"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:apple_smoothie",
+    "flavor_immersed_daily_potus:green_apple_smoothie"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "flavor_immersed_daily_potus:drinks/smoothie"
+      }
+    ]
+  }
+}

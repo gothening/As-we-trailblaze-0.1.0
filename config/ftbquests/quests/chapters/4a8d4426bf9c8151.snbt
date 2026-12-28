@@ -1,5 +1,5 @@
 {
-	autofocus_id: "44363FE04DE0481A"
+	autofocus_id: "1A24800D47E14786"
 	default_hide_dependency_lines: false
 	default_quest_shape: "awt_diamond"
 	filename: "4a8d4426bf9c8151"
@@ -49,16 +49,6 @@
 			width: 15.0d
 			x: 5.5d
 			y: 1.0d
-		}
-		{
-			click_action: "none:quest_enhance:text_v3:1.0:17:minecraft:default核废料 化学品（缺失）"
-			height: 0.3055555555555556d
-			id: "7103F82634F9F029"
-			image: ""
-			rotation: 0.0d
-			width: 1.4444444444444444d
-			x: 4.5d
-			y: 33.5d
 		}
 		{
 			height: 1.0d
@@ -278,11 +268,21 @@
 				type: "loot"
 			}]
 			size: 1.2d
-			tasks: [{
-				id: "7B2291DE2B045A2B"
-				item: { count: 1, id: "mekanism:electrolytic_separator" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7B2291DE2B045A2B"
+					item: { count: 1, id: "mekanism:electrolytic_separator" }
+					type: "item"
+				}
+				{
+					amount: 1000L
+					chemical: "mekanism:oxygen"
+					consume: false
+					id: "4684C9CBFC2C44AE"
+					optional_task: true
+					type: "ftb_quest_nexus:mek_chemical"
+				}
+			]
 			x: 5.3999999999999995d
 			y: 16.2d
 		}
@@ -913,7 +913,7 @@
 				{
 					fluid: {
 						amount: 1
-						id: "brineline:sodium_hydroxide_solution"
+						id: "welt_tech:sodium_hydroxide_solution"
 					}
 					id: "68956531593AED94"
 					optional_task: true
@@ -922,7 +922,7 @@
 				{
 					fluid: {
 						amount: 1
-						id: "brineline:molten_sodium_chloride"
+						id: "welt_tech:molten_sodium_chloride"
 					}
 					id: "5D6CDECC7ED15EF8"
 					optional_task: true
@@ -966,12 +966,6 @@
 					count: 16L
 					id: "4AFEE4018BC262B3"
 					item: { count: 1, id: "oritech:energite_ingot" }
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "57750CBA3F060097"
-					item: { count: 1, id: "moremekanismprocessing:dust_platinum" }
 					type: "item"
 				}
 			]
@@ -1066,7 +1060,10 @@
 			y: 21.0d
 		}
 		{
-			dependencies: ["6CE5C2AF2AB23186"]
+			dependencies: [
+				"6CE5C2AF2AB23186"
+				"24F3388F2B272D72"
+			]
 			entity_vis_size: 1.0f
 			hide_dependency_lines: false
 			hide_until_deps_complete: false
@@ -1082,7 +1079,7 @@
 				type: "loot"
 			}]
 			shape: "none"
-			size: 1.0d
+			size: 1.2d
 			tasks: [
 				{
 					id: "1DEB6B4021FF2929"
@@ -1096,8 +1093,8 @@
 					type: "item"
 				}
 			]
-			x: 8.1d
-			y: 7.199999999999999d
+			x: 7.199999999999999d
+			y: 7.8d
 		}
 		{
 			dependencies: ["49AA64879DBBC2B7"]
@@ -1129,7 +1126,7 @@
 					type: "item"
 				}
 			]
-			x: 7.199999999999999d
+			x: 7.8d
 			y: 7.199999999999999d
 		}
 		{
@@ -1173,6 +1170,7 @@
 				{
 					id: "529681E161CE4406"
 					item: { count: 1, id: "mekanicalcreate:simulation_chamber" }
+					optional_task: true
 					type: "item"
 				}
 			]
@@ -1180,17 +1178,20 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["6CE5C2AF2AB23186"]
+			dependencies: ["49AA64879DBBC2B7"]
 			entity_vis_size: 1.0f
 			hide_dependency_lines: false
 			hide_until_deps_complete: false
 			hide_until_deps_visible: false
 			id: "24F3388F2B272D72"
 			rewards: [{
-				exclude_from_claim_all: true
-				id: "1073193773498B04"
-				table_id: 342224790532069426L
-				type: "loot"
+				count: 4
+				id: "57C9B71C13D2921A"
+				item: {
+					count: 1
+					id: "create_connected:empty_fan_catalyst"
+				}
+				type: "item"
 			}]
 			shape: "none"
 			size: 1.2d
@@ -1211,8 +1212,8 @@
 					type: "item"
 				}
 			]
-			x: 7.199999999999999d
-			y: 8.399999999999999d
+			x: 6.6d
+			y: 7.199999999999999d
 		}
 		{
 			dependencies: ["4DDA0ED71CC96E5A"]
@@ -1532,6 +1533,15 @@
 					item: { count: 1, id: "oritech:refinery_module_block" }
 					type: "item"
 				}
+				{
+					fluid: {
+						amount: 1000
+						id: "oritech:still_oil"
+					}
+					id: "197B0A8CAA1C7670"
+					optional_task: true
+					type: "fluid"
+				}
 			]
 			x: 6.6d
 			y: 18.599999999999998d
@@ -1666,12 +1676,6 @@
 				{
 					id: "10833591C1DA06E0"
 					item: { count: 1, id: "oritech:machine_redstone_addon" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "67E6EBE1B6592799"
-					item: { count: 1, id: "oritechthings:addon_block_cross_dimensional" }
 					optional_task: true
 					type: "item"
 				}
@@ -1886,12 +1890,6 @@
 					type: "item"
 				}
 				{
-					count: 128L
-					id: "0716FD8AACCC86CE"
-					item: { count: 1, id: "minecraft:ender_pearl" }
-					type: "item"
-				}
-				{
 					count: 32L
 					id: "00057EF2DFE99559"
 					item: { count: 1, id: "appflux:charged_redstone" }
@@ -1915,6 +1913,12 @@
 				id: "oritech:accelerator_controller"
 			}
 			id: "48C438C8DF423B69"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2C7A12720632A81F"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					count: 2L
@@ -1935,12 +1939,18 @@
 				}
 			]
 			x: 9.0d
-			y: 30.0d
+			y: 30.5d
 		}
 		{
-			dependencies: ["073B86F25DCA2A76"]
+			dependencies: ["48C438C8DF423B69"]
 			entity_vis_size: 1.0f
 			id: "521F7D47C07326D0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1E673D7DD284C483"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			size: 1.0d
 			tasks: [
 				{
@@ -1975,51 +1985,18 @@
 			y: 33.0d
 		}
 		{
-			dependencies: ["48C438C8DF423B69"]
-			entity_vis_size: 1.0f
-			icon: {
-				id: "oritechthings:accelerator_magnetic_field"
-			}
-			id: "073B86F25DCA2A76"
-			size: 1.0d
-			tasks: [
-				{
-					id: "1AA26D2635B36E91"
-					item: { count: 1, id: "oritechthings:accelerator_magnetic_field" }
-					type: "item"
-				}
-				{
-					id: "01B9EEC537786FBC"
-					item: { count: 1, id: "oritech:machine_extender" }
-					type: "item"
-				}
-				{
-					id: "45FC0140B7E1BD5C"
-					item: { count: 1, id: "oritechthings:advanced_target_designator" }
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "5AE6F0251E70C03B"
-					item: { count: 1, id: "oritechthings:addon_block_speed_tier_2" }
-					type: "item"
-				}
-				{
-					id: "7BD22BEE4FC99B60"
-					item: { count: 1, id: "oritechthings:addon_block_efficiency_tier_2" }
-					type: "item"
-				}
-			]
-			x: 9.0d
-			y: 31.5d
-		}
-		{
 			dependencies: ["521F7D47C07326D0"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "avaritia:sculk_crafting_table"
 			}
 			id: "40145321D5869A1B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "642E88083CC4A88C"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			size: 1.0d
 			tasks: [
 				{
@@ -2045,22 +2022,30 @@
 				id: "mekanismgenerators:fission_reactor_port"
 			}
 			id: "6092D1341C302FD3"
-			rewards: [{
-				id: "622D0974C53C927E"
-				item: {
-					components: {
-						"mekanism:fluids": {
-							fluid_tanks: [{
-								amount: 2147483647
-								id: "minecraft:water"
-							}]
+			rewards: [
+				{
+					id: "622D0974C53C927E"
+					item: {
+						components: {
+							"mekanism:fluids": {
+								fluid_tanks: [{
+									amount: 2147483647
+									id: "minecraft:water"
+								}]
+							}
 						}
+						count: 1
+						id: "mekanism:creative_fluid_tank"
 					}
-					count: 1
-					id: "mekanism:creative_fluid_tank"
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					exclude_from_claim_all: true
+					id: "33FFE169F06B4800"
+					table_id: 4457898970474187244L
+					type: "loot"
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
@@ -2140,12 +2125,20 @@
 				id: "mekanism:sps_casing"
 			}
 			id: "37732B27DCF09252"
-			rewards: [{
-				exclude_from_claim_all: true
-				id: "421B13B5B6F71D47"
-				table_id: 4457898970474187244L
-				type: "loot"
-			}]
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "421B13B5B6F71D47"
+					table_id: 4457898970474187244L
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "08FCA9E6C4CA61AC"
+					table_id: 4457898970474187244L
+					type: "loot"
+				}
+			]
 			size: 1.0d
 			tasks: [
 				{
@@ -2183,6 +2176,12 @@
 				id: "mekanism:antiprotonic_nucleosynthesizer"
 			}
 			id: "701F8A553E92D81F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7D7312D519356F64"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			size: 1.0d
 			tasks: [
 				{
@@ -2203,42 +2202,6 @@
 			]
 			x: 5.5d
 			y: 37.5d
-		}
-		{
-			dependencies: ["40145321D5869A1B"]
-			entity_vis_size: 1.0f
-			id: "1E6953351FA9CAA1"
-			optional: true
-			size: 1.0d
-			tasks: [{
-				id: "6D98FD2D32ECEBE2"
-				item: { count: 1, id: "eplus:advanced_table" }
-				type: "item"
-			}]
-			x: 8.5d
-			y: 36.0d
-		}
-		{
-			dependencies: ["48C438C8DF423B69"]
-			entity_vis_size: 1.0f
-			id: "4D81CC5B6D25C53F"
-			optional: true
-			rewards: [{
-				id: "30DDDF861D8E96EC"
-				item: {
-					count: 1
-					id: "avaritia_integration:neutron_solar_generator"
-				}
-				type: "item"
-			}]
-			size: 1.0d
-			tasks: [{
-				id: "6C79B8333A6A111E"
-				item: { count: 1, id: "oritechthings:addon_block_efficient_speed_tier_9" }
-				type: "item"
-			}]
-			x: 8.0d
-			y: 30.5d
 		}
 		{
 			dependencies: ["60B7B1FCC81DDDC9"]
@@ -2360,7 +2323,7 @@
 				}
 			]
 			x: 5.5d
-			y: 47.0d
+			y: 46.5d
 		}
 		{
 			dependencies: ["0BBB61EC166BC9A5"]
@@ -2383,7 +2346,7 @@
 				}
 			]
 			x: 5.5d
-			y: 46.0d
+			y: 45.5d
 		}
 		{
 			dependencies: [
@@ -2395,6 +2358,7 @@
 				id: "mekanismsun:supernova_alloy"
 			}
 			id: "72CE46124C8778F7"
+			shape: "none"
 			size: 1.0d
 			tasks: [
 				{
@@ -2410,7 +2374,7 @@
 				}
 			]
 			x: 5.5d
-			y: 48.0d
+			y: 47.5d
 		}
 		{
 			dependencies: ["5264E1AF9C2A17F0"]
@@ -2488,7 +2452,7 @@
 				}
 			]
 			x: 4.5d
-			y: 47.5d
+			y: 46.5d
 		}
 		{
 			dependencies: [
@@ -2519,7 +2483,7 @@
 				}
 			]
 			x: 5.5d
-			y: 49.0d
+			y: 48.5d
 		}
 		{
 			dependencies: ["7AFA9F43E4C06A60"]
@@ -2547,7 +2511,7 @@
 				}
 			]
 			x: 4.5d
-			y: 49.0d
+			y: 48.0d
 		}
 		{
 			dependencies: ["3E3F8004C9C5540C"]
@@ -2571,7 +2535,7 @@
 				}
 			]
 			x: 5.5d
-			y: 50.0d
+			y: 49.5d
 		}
 		{
 			dependencies: [
@@ -2598,7 +2562,7 @@
 				}
 			]
 			x: 5.5d
-			y: 51.5d
+			y: 50.5d
 		}
 		{
 			dependencies: ["3E53DF18CD2AE187"]
@@ -2657,7 +2621,7 @@
 				type: "item"
 			}]
 			x: 5.5d
-			y: 53.5d
+			y: 51.5d
 		}
 		{
 			dependencies: ["6E4DA0AD57716752"]
@@ -2708,7 +2672,7 @@
 			shape: "none"
 			size: 1.0d
 			tasks: [{
-				id: "4F443CFACCF57A0A"
+				id: "64BCE21440A8DCE3"
 				item: { count: 1, id: "enderio:rocket_fuel_bucket" }
 				type: "item"
 			}]
@@ -2752,7 +2716,7 @@
 				}
 			]
 			x: 3.5d
-			y: 48.5d
+			y: 47.5d
 		}
 		{
 			dependencies: ["6902EDC9875AE0FB"]
@@ -2849,8 +2813,8 @@
 					type: "item"
 				}
 			]
-			x: 5.3999999999999995d
-			y: 57.5d
+			x: 5.5d
+			y: 55.5d
 		}
 		{
 			dependencies: ["3CAD897735FEF552"]
@@ -2937,7 +2901,11 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["24F3388F2B272D72"]
+			dependencies: [
+				"24F3388F2B272D72"
+				"6CE5C2AF2AB23186"
+			]
+			dependency_requirement: "one_completed"
 			entity_vis_size: 1.0f
 			id: "1827B120ABED45FD"
 			rewards: [{
@@ -3030,7 +2998,7 @@
 				type: "item"
 			}]
 			x: 7.5d
-			y: 48.0d
+			y: 47.5d
 		}
 		{
 			dependencies: ["7670B0C20E49ECEE"]
@@ -3050,7 +3018,7 @@
 				}
 			]
 			x: 7.5d
-			y: 49.5d
+			y: 49.0d
 		}
 		{
 			dependencies: ["3361D2FE00FB87DA"]
@@ -3085,6 +3053,7 @@
 				}
 				type: "item"
 			}]
+			shape: "none"
 			size: 1.2d
 			tasks: [
 				{
@@ -3265,6 +3234,9 @@
 		{
 			dependencies: ["32D19509A1D38713"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "mekanism:chemical_dissolution_chamber"
+			}
 			id: "1DDDCBF5848194EF"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -3273,11 +3245,21 @@
 				type: "loot"
 			}]
 			size: 1.2d
-			tasks: [{
-				id: "66A4D0BCBC40FE1E"
-				item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "66A4D0BCBC40FE1E"
+					item: { count: 1, id: "mekanism:chemical_dissolution_chamber" }
+					type: "item"
+				}
+				{
+					amount: 1000L
+					chemical: "welt_tech:spent_liquor"
+					consume: false
+					id: "6A438A80DCFC1197"
+					optional_task: true
+					type: "ftb_quest_nexus:mek_chemical"
+				}
+			]
 			x: 7.8d
 			y: 23.4d
 		}
@@ -3330,6 +3312,9 @@
 		{
 			dependencies: ["122977DB95E9CD46"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "mekanism:chemical_oxidizer"
+			}
 			id: "592609DE5EEE03BF"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -3338,17 +3323,30 @@
 				type: "loot"
 			}]
 			size: 1.2d
-			tasks: [{
-				id: "3894B881A456BB55"
-				item: { count: 1, id: "mekanism:chemical_oxidizer" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "3894B881A456BB55"
+					item: { count: 1, id: "mekanism:chemical_oxidizer" }
+					type: "item"
+				}
+				{
+					amount: 1000L
+					chemical: "mekanism:sulfur_dioxide"
+					consume: false
+					id: "67E2EEB8115D02BC"
+					optional_task: true
+					type: "ftb_quest_nexus:mek_chemical"
+				}
+			]
 			x: 5.3999999999999995d
 			y: 19.8d
 		}
 		{
 			dependencies: ["592609DE5EEE03BF"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "mekanism:chemical_infuser"
+			}
 			id: "691D7EAA018CCECB"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -3357,11 +3355,29 @@
 				type: "loot"
 			}]
 			size: 1.2d
-			tasks: [{
-				id: "782ADF2763F87DAE"
-				item: { count: 1, id: "mekanism:chemical_infuser" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "782ADF2763F87DAE"
+					item: { count: 1, id: "mekanism:chemical_infuser" }
+					type: "item"
+				}
+				{
+					amount: 1000L
+					chemical: "mekanism:sulfur_trioxide"
+					consume: false
+					id: "628BFACA2BEB25DB"
+					optional_task: true
+					type: "ftb_quest_nexus:mek_chemical"
+				}
+				{
+					amount: 1000L
+					chemical: "mekanism:hydrogen_chloride"
+					consume: false
+					id: "0C0E28F99FD69A62"
+					optional_task: true
+					type: "ftb_quest_nexus:mek_chemical"
+				}
+			]
 			x: 5.3999999999999995d
 			y: 21.0d
 		}
@@ -3478,6 +3494,9 @@
 				"7423EF2BD31C4A85"
 			]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "mekanism:chemical_washer"
+			}
 			id: "280DFDBF17081916"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -3486,11 +3505,21 @@
 				type: "loot"
 			}]
 			size: 1.2d
-			tasks: [{
-				id: "00FC0ABF33DB9C69"
-				item: { count: 1, id: "mekanism:chemical_washer" }
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "00FC0ABF33DB9C69"
+					item: { count: 1, id: "mekanism:chemical_washer" }
+					type: "item"
+				}
+				{
+					amount: 1000L
+					chemical: "mekanism:ethene"
+					consume: false
+					id: "002682A7E4477EAF"
+					optional_task: true
+					type: "ftb_quest_nexus:mek_chemical"
+				}
+			]
 			x: 7.8d
 			y: 24.599999999999998d
 		}
@@ -3515,6 +3544,24 @@
 					id: "405D294DCBDA19E3"
 					item: { count: 1, id: "chemlib:aluminum_oxide_dust" }
 					type: "item"
+				}
+				{
+					fluid: {
+						amount: 1000
+						id: "enderio:fluid_hootch_still"
+					}
+					id: "4A1D6ED6E94BA74D"
+					optional_task: true
+					type: "fluid"
+				}
+				{
+					fluid: {
+						amount: 1000
+						id: "chemlib:ethanol_fluid"
+					}
+					id: "76B03A5F3583C631"
+					optional_task: true
+					type: "fluid"
 				}
 			]
 			x: 9.0d
@@ -3743,8 +3790,8 @@
 					type: "item"
 				}
 			]
-			x: 5.5d
-			y: 67.9d
+			x: 6.0d
+			y: 68.0d
 		}
 		{
 			dependencies: ["207FC3F3CC4ED6EB"]
@@ -3755,8 +3802,8 @@
 				item: { components: { "mekanism:energy": { energy_containers: [L;9223372036854775807L] }, "mekanism:side_config": { config: { energy: { eject: 1b, side: { back: "output", bottom: "output", front: "output", left: "output", right: "output", top: "output" } }, items: { side: { back: "input", bottom: "input", front: "output", left: "input", right: "input", top: "input" } } } } }, count: 1, id: "mekanism:creative_energy_cube" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 67.9d
+			x: 5.0d
+			y: 68.0d
 		}
 		{
 			dependencies: ["207FC3F3CC4ED6EB"]
@@ -3777,20 +3824,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 67.9d
-		}
-		{
-			dependencies: ["207FC3F3CC4ED6EB"]
-			entity_vis_size: 1.0f
-			id: "56BEE168F0CE0C9D"
-			tasks: [{
-				id: "47B01649E4E8531C"
-				item: { count: 1, id: "oritech:creative_storage_block" }
-				type: "item"
-			}]
-			x: 7.499999999999999d
-			y: 67.9d
+			x: 4.0d
+			y: 68.0d
 		}
 		{
 			dependencies: ["207FC3F3CC4ED6EB"]
@@ -3801,15 +3836,14 @@
 				item: { count: 1, id: "excessive_utilities:creative_mill" }
 				type: "item"
 			}]
-			x: 6.5d
-			y: 67.9d
+			x: 7.0d
+			y: 68.0d
 		}
 		{
 			dependencies: [
 				"66AF887412C0C619"
 				"22EA1AF11985D68C"
 				"3C9FDED59913F25C"
-				"56BEE168F0CE0C9D"
 				"34E1EFB66C153BEA"
 			]
 			entity_vis_size: 1.0f
@@ -3829,6 +3863,12 @@
 				id: "mekanism:crystal_uranium"
 			}
 			id: "15650DCE1D4E516B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2BF2B806FBC45FA0"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					id: "6CA09FC12949EA0E"
@@ -3856,6 +3896,12 @@
 				id: "oritech:ion_thruster"
 			}
 			id: "7EDF2A19695C7202"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22CEA5D7B42A198D"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					id: "3F38EF25B8AA19C6"
@@ -3879,6 +3925,12 @@
 				id: "enderio:z_logic_controller"
 			}
 			id: "643724E9316DA05F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33DFAF1925EFFEAC"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			size: 1.0d
 			tasks: [
 				{
@@ -3899,16 +3951,29 @@
 			dependencies: ["15650DCE1D4E516B"]
 			entity_vis_size: 1.0f
 			id: "08C6CEFE46940F6E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A5EBF603837A785"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
 			tasks: [
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanism:uranium_oxide"
+					}
 					id: "6670344A0D80401E"
-					item: { count: 1, id: "mekanism:uranium_oxide_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanism:uranium_hexafluoride"
+					}
 					id: "79E3866144F3887A"
-					item: { count: 1, id: "mekanism:uranium_hexafluoride_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 				{
 					id: "369782A88C413421"
@@ -3926,6 +3991,12 @@
 				id: "mekanism_extras:alloy_radiance"
 			}
 			id: "1EE80953278E2F3A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4ABA4746D458D5DA"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			shape: "none"
 			size: 1.5d
 			tasks: [
@@ -3952,6 +4023,12 @@
 			dependencies: ["1EE80953278E2F3A"]
 			entity_vis_size: 1.0f
 			id: "29782D712FDAF2C0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E7A890D1A6D5C2F"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "35C4AA86513FBD17"
 				item: { count: 1, id: "mekanism:solar_neutron_activator" }
@@ -3963,12 +4040,31 @@
 		{
 			dependencies: ["1EE80953278E2F3A"]
 			entity_vis_size: 1.0f
+			icon: {
+				id: "mekanism:isotopic_centrifuge"
+			}
 			id: "414B907556016E95"
-			tasks: [{
-				id: "6E6151CA1B950B91"
-				item: { count: 1, id: "mekanism:isotopic_centrifuge" }
-				type: "item"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0CE25AB82CF734A1"
+				table_id: 4457898970474187244L
+				type: "loot"
 			}]
+			tasks: [
+				{
+					id: "6E6151CA1B950B91"
+					item: { count: 1, id: "mekanism:isotopic_centrifuge" }
+					type: "item"
+				}
+				{
+					amount: 1000L
+					chemical: "mekanism:fissile_fuel"
+					consume: false
+					id: "2B360C367E6B570B"
+					optional_task: true
+					type: "ftb_quest_nexus:mek_chemical"
+				}
+			]
 			x: 5.5d
 			y: 31.5d
 		}
@@ -3982,6 +4078,12 @@
 				id: "mekanismelements:adsorption_separator"
 			}
 			id: "339C388A39E2C756"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2F1DB8BE3F06541A"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					id: "6B12DBFE75D96FCC"
@@ -3989,9 +4091,12 @@
 					type: "item"
 				}
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanismelements:nitrogen"
+					}
 					id: "40C62B508C75CBC7"
-					item: { count: 1, id: "mekanismelements:nitrogen_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 				{
 					id: "6C593713672C8DE7"
@@ -3999,9 +4104,12 @@
 					type: "item"
 				}
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanism:lithium"
+					}
 					id: "406867604B97F419"
-					item: { count: 1, id: "mekanism:lithium_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 			]
 			x: 1.5d
@@ -4017,6 +4125,12 @@
 				id: "mekanismelements:seawater_pump"
 			}
 			id: "463BA59F2F7FC55F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "716FA2B1308EE542"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					id: "12C97C5C5786CEB1"
@@ -4024,14 +4138,20 @@
 					type: "item"
 				}
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanismelements:seawater"
+					}
 					id: "5F5D19DCB81B1B48"
-					item: { count: 1, id: "mekanismelements:seawater_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanismelements:potassium_chloride"
+					}
 					id: "4EFC1EF32C8EA99C"
-					item: { count: 1, id: "mekanismelements:potassium_chloride_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 			]
 			x: 3.5d
@@ -4041,6 +4161,12 @@
 			dependencies: ["453B1F80FE613FDD"]
 			entity_vis_size: 1.0f
 			id: "6DE8A38099FB73C4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "444EA3C1DEE45E07"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "72084A716C89B9BF"
 				item: { count: 1, id: "mekanismelements:air_compressor" }
@@ -4053,10 +4179,20 @@
 			dependencies: ["29782D712FDAF2C0"]
 			entity_vis_size: 1.0f
 			id: "1F695D7465C3ECC8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49A2BE237CBF5517"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
 			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "mekanismgenerators:tritium"
+				}
 				id: "0D1CD9592C175952"
-				item: { count: 1, id: "mekanismgenerators:tritium_bucket" }
-				type: "item"
+				type: "fluid"
 			}]
 			x: 7.0d
 			y: 33.5d
@@ -4065,6 +4201,12 @@
 			dependencies: ["1EE80953278E2F3A"]
 			entity_vis_size: 1.0f
 			id: "69C01A855A9219D1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5B8A76E6146F34BC"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					id: "281170B760AD5F7D"
@@ -4077,9 +4219,12 @@
 					type: "item"
 				}
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanism:heavy_water"
+					}
 					id: "2646588FC438A247"
-					item: { count: 1, id: "mekanism:heavy_water_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 			]
 			x: 8.0d
@@ -4090,16 +4235,29 @@
 			entity_vis_size: 1.0f
 			id: "4267AC8307218F34"
 			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2859A7F68D99E084"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
 			tasks: [
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanismelements:strontium"
+					}
 					id: "2AC05F12092870CD"
-					item: { count: 1, id: "mekanismelements:strontium_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanismelements:yttrium"
+					}
 					id: "120E04D63CF9C59C"
-					item: { count: 1, id: "mekanismelements:yttrium_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 			]
 			x: 6.5d
@@ -4109,11 +4267,29 @@
 			dependencies: ["6092D1341C302FD3"]
 			entity_vis_size: 1.0f
 			id: "3332225376E92B15"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5B9ABC888F4135B6"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
 			tasks: [
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanism:superheated_sodium"
+					}
 					id: "1A740A67DD9860FB"
-					item: { count: 1, id: "mekanism:superheated_sodium_bucket" }
-					type: "item"
+					type: "fluid"
+				}
+				{
+					amount: 1000L
+					chemical: "mekanism_extras:molten_thermonuclear"
+					consume: false
+					id: "737CF0266DEC6A9A"
+					optional_task: true
+					type: "ftb_quest_nexus:mek_chemical"
 				}
 				{
 					id: "205BBA451E49EE2B"
@@ -4128,10 +4304,20 @@
 			dependencies: ["69C01A855A9219D1"]
 			entity_vis_size: 1.0f
 			id: "0EA728CE1024D4B4"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "051DEEB5198621AA"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
 			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "mekanismgenerators:deuterium"
+				}
 				id: "0FF11A5FEC85D602"
-				item: { count: 1, id: "mekanismgenerators:deuterium_bucket" }
-				type: "item"
+				type: "fluid"
 			}]
 			x: 8.0d
 			y: 32.5d
@@ -4143,10 +4329,20 @@
 			]
 			entity_vis_size: 1.0f
 			id: "29BD3BFAAE34C77B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40E51831A1971B62"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
 			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "mekanismgenerators:fusion_fuel"
+				}
 				id: "5E5014306937EE9F"
-				item: { count: 1, id: "mekanismgenerators:fusion_fuel_bucket" }
-				type: "item"
+				type: "fluid"
 			}]
 			x: 7.5d
 			y: 34.5d
@@ -4161,6 +4357,12 @@
 				id: "mekanism_extras:alloy_thermonuclear"
 			}
 			id: "2CAB749B61822653"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "58495E140C51D1FE"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			shape: "none"
 			size: 1.5d
 			tasks: [
@@ -4182,25 +4384,44 @@
 			dependencies: ["339C388A39E2C756"]
 			entity_vis_size: 1.0f
 			id: "6101BCA36304F8A1"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70AA33733926C52F"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
 			tasks: [
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanismelements:ammonia"
+					}
 					id: "5FE025E8A3314C1F"
-					item: { count: 1, id: "mekanismelements:ammonia_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanismelements:hydrogen_cyanide"
+					}
 					id: "52E71A91056EBC3D"
-					item: { count: 1, id: "mekanismelements:hydrogen_cyanide_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 			]
 			x: 1.5d
 			y: 32.5d
 		}
 		{
-			dependencies: ["6092D1341C302FD3"]
+			dependencies: ["12CC67EE7F3A690B"]
 			entity_vis_size: 1.0f
 			id: "247FD5E2F7E8C527"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "629E9EBD35F4481C"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "678D8CB95D74B1C1"
 				item: { count: 1, id: "mekanism:pellet_polonium" }
@@ -4210,12 +4431,18 @@
 			y: 34.5d
 		}
 		{
-			dependencies: ["6092D1341C302FD3"]
+			dependencies: ["12CC67EE7F3A690B"]
 			entity_vis_size: 1.0f
 			icon: {
 				id: "mekanism:pellet_plutonium"
 			}
 			id: "6AD2702D64ABC232"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C74BCA3F13B5897"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					id: "43A6531C78B4CA5A"
@@ -4235,10 +4462,20 @@
 			dependencies: ["463BA59F2F7FC55F"]
 			entity_vis_size: 1.0f
 			id: "2E8F4CFE4BDD0FBF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "02D02CC0A50A5549"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
 			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "mekanismelements:potassium_hydroxide"
+				}
 				id: "058A86FB8BEC3A67"
-				item: { count: 1, id: "mekanismelements:potassium_hydroxide_bucket" }
-				type: "item"
+				type: "fluid"
 			}]
 			x: 3.5d
 			y: 32.5d
@@ -4250,11 +4487,21 @@
 			]
 			entity_vis_size: 1.0f
 			id: "2D28C74C6C092A5A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B918595F562FCB8"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
 			tasks: [
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanismelements:potassium_cyanide"
+					}
 					id: "28C60BEFF9ADF85C"
-					item: { count: 1, id: "mekanismelements:potassium_cyanide_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 				{
 					id: "1A5C01A1B651B220"
@@ -4269,11 +4516,39 @@
 			dependencies: ["6101BCA36304F8A1"]
 			entity_vis_size: 1.0f
 			id: "40AAE77119E7933D"
-			tasks: [{
-				id: "2CF0210D1EBAE127"
-				item: { count: 1, id: "mekanismelements:nitric_acid_bucket" }
-				type: "item"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4A13540783AAC7D8"
+				table_id: 4457898970474187244L
+				type: "loot"
 			}]
+			shape: "none"
+			tasks: [
+				{
+					fluid: {
+						amount: 1000
+						id: "mekanismelements:nitric_acid"
+					}
+					id: "2CF0210D1EBAE127"
+					type: "fluid"
+				}
+				{
+					amount: 1000L
+					chemical: "mekanismelements:aqua_regia"
+					consume: false
+					id: "5098ED97A850B5CC"
+					optional_task: true
+					type: "ftb_quest_nexus:mek_chemical"
+				}
+				{
+					amount: 1000L
+					chemical: "mekanismelements:netherite_acid"
+					consume: false
+					id: "1FBEF9BAA43CA98F"
+					optional_task: true
+					type: "ftb_quest_nexus:mek_chemical"
+				}
+			]
 			x: 1.5d
 			y: 35.0d
 		}
@@ -4281,6 +4556,12 @@
 			dependencies: ["2D28C74C6C092A5A"]
 			entity_vis_size: 1.0f
 			id: "2708585D9A1F6F31"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CE072B3ACFB90AD"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "3F516538CB9A9696"
 				item: { count: 1, id: "mekanismsun:advance_induction_casing" }
@@ -4293,6 +4574,12 @@
 			dependencies: ["2CAB749B61822653"]
 			entity_vis_size: 1.0f
 			id: "4EFB19B68DCE1EC6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "657EAF3B456CE5D4"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "7F85E31DD8AA986C"
 				item: { count: 1, id: "mekmm:ambient_gas_collector" }
@@ -4305,6 +4592,12 @@
 			dependencies: ["247FD5E2F7E8C527"]
 			entity_vis_size: 1.0f
 			id: "03847134D0659903"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0AA16A6A23BFEB72"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "6DB1F7C9CCD50D68"
 				item: { count: 1, id: "mekanismelements:chemical_demolition_machine" }
@@ -4321,6 +4614,12 @@
 			]
 			entity_vis_size: 1.0f
 			id: "4D6A07C984573104"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "42E7704BBAFEED97"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "24C87FCD2E15EBDE"
 				item: { count: 1, id: "mekmm:empty_crystal" }
@@ -4339,6 +4638,12 @@
 				id: "mekmm:recycler"
 			}
 			id: "00016083EE8436B3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0274684282B9B1C4"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					id: "14DCD1C458A7DC2E"
@@ -4360,7 +4665,7 @@
 			y: 36.0d
 		}
 		{
-			dependencies: ["15924E883E2D6B58"]
+			dependencies: ["3E53DF18CD2AE187"]
 			entity_vis_size: 1.0f
 			id: "1DD97991148045DE"
 			size: 1.0d
@@ -4370,7 +4675,7 @@
 				type: "item"
 			}]
 			x: 5.5d
-			y: 44.0d
+			y: 43.5d
 		}
 		{
 			dependencies: ["1DD97991148045DE"]
@@ -4406,7 +4711,7 @@
 				}
 			]
 			x: 5.5d
-			y: 45.0d
+			y: 44.5d
 		}
 		{
 			dependencies: ["4990713056DF0509"]
@@ -4416,6 +4721,12 @@
 			}
 			id: "13AE4992B06175AC"
 			optional: true
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C9110C1B0D1E5E7"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [
 				{
 					id: "015C36358B217612"
@@ -4435,6 +4746,12 @@
 			dependencies: ["4990713056DF0509"]
 			entity_vis_size: 1.0f
 			id: "34FE233F5AEFCBB2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0596436431D98DC0"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "0E8C7E4191B984C6"
 				item: { count: 1, id: "avaritia:end_crafting_table" }
@@ -4450,6 +4767,12 @@
 				id: "mekanism_extras:alloy_shining"
 			}
 			id: "3BADBF1CBFEF6D54"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5B69B95052F9953C"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			shape: "none"
 			size: 1.5d
 			tasks: [
@@ -4476,6 +4799,12 @@
 			dependencies: ["40145321D5869A1B"]
 			entity_vis_size: 1.0f
 			id: "4990713056DF0509"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27BE9D7FD7B86981"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "398AD4D3FECDADB1"
 				item: { count: 1, id: "avaritia:nether_crafting_table" }
@@ -4491,6 +4820,12 @@
 			]
 			entity_vis_size: 1.0f
 			id: "66BE85CAEEF6EB50"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "484C8DB06E48F786"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "4D657C67C3680B24"
 				item: { count: 1, id: "mekmm:uu_matter" }
@@ -4509,6 +4844,12 @@
 				id: "mekanism_extras:alloy_spectrum"
 			}
 			id: "075CC8C3A73E7719"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "347C4CE05AAFDB60"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			shape: "none"
 			size: 1.5d
 			tasks: [
@@ -4538,6 +4879,12 @@
 			]
 			entity_vis_size: 1.0f
 			id: "64D683A064A1A764"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "778B1FD982D303B4"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "29616036DB7ABFFA"
 				item: { count: 1, id: "mekanismelements:radiation_irradiator" }
@@ -4550,11 +4897,21 @@
 			dependencies: ["6AD2702D64ABC232"]
 			entity_vis_size: 1.0f
 			id: "638CC05290CE0D27"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1AC851688E5B3F7B"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
 			tasks: [
 				{
+					fluid: {
+						amount: 1000
+						id: "mekanismelements:beryllium"
+					}
 					id: "19BBC9E48F9FCC9E"
-					item: { count: 1, id: "mekanismelements:beryllium_bucket" }
-					type: "item"
+					type: "fluid"
 				}
 				{
 					id: "1633CC73B580E57A"
@@ -4569,6 +4926,12 @@
 			dependencies: ["40AAE77119E7933D"]
 			entity_vis_size: 1.0f
 			id: "23DC03D3741D17C7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "45999E37B0F11306"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
 				id: "359DD3763F76A3FF"
 				item: { count: 1, id: "allthemodium:ancient_stone" }
@@ -4581,25 +4944,79 @@
 			dependencies: ["23DC03D3741D17C7"]
 			entity_vis_size: 1.0f
 			id: "0F820434CD5ED2BF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "51CFFB7A155E8E57"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
+				fluid: {
+					amount: 1000
+					id: "allthemodium:soul_lava"
+				}
 				id: "420353FD65AC04EB"
-				item: { count: 1, id: "allthemodium:soul_lava_bucket" }
-				type: "item"
+				type: "fluid"
 			}]
 			x: 1.5d
 			y: 40.0d
 		}
 		{
-			dependencies: ["3E53DF18CD2AE187"]
+			dependencies: ["48C438C8DF423B69"]
 			entity_vis_size: 1.0f
-			id: "15924E883E2D6B58"
+			id: "212949C25CA2D65F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "07063ECE85A7EDEE"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
 			tasks: [{
-				id: "293535810902BC46"
-				item: { count: 1, id: "avaritia:neutron_collector" }
+				id: "2942B7DA66595907"
+				item: { count: 1, id: "ae2mm:ae_particle_collider" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: 43.0d
+			x: 8.0d
+			y: 30.5d
+		}
+		{
+			dependencies: ["6092D1341C302FD3"]
+			entity_vis_size: 1.0f
+			id: "12CC67EE7F3A690B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "415509988970A48B"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			shape: "none"
+			tasks: [{
+				amount: 1000L
+				chemical: "mekanism:nuclear_waste"
+				consume: false
+				id: "4FB9C96FC7F97D2F"
+				type: "ftb_quest_nexus:mek_chemical"
+			}]
+			x: 4.5d
+			y: 33.5d
+		}
+		{
+			dependencies: ["40145321D5869A1B"]
+			entity_vis_size: 1.0f
+			id: "07D882951EEB8C12"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C0EA7AAC7539065"
+				table_id: 4457898970474187244L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "7E08D780341010F8"
+				item: { count: 1, id: "avaritia:crystal_matrix_ingot" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 36.0d
 		}
 	]
 }

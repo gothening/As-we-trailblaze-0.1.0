@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_e33pvg",
+  "name": {
+    "translate": "collapsible_groups.group.group_e33pvg",
+    "fallback": "水果红茶"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:blood_orange_black_tea",
+    "flavor_immersed_daily_cibi:green_apple_black_tea"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:blood_orange_black_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:green_apple_black_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:green_mango_black_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:flat_peach_black_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sumo_citrus_black_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:honey_melon_black_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:yellow_peach_black_tea"
+      }
+    ]
+  }
+}

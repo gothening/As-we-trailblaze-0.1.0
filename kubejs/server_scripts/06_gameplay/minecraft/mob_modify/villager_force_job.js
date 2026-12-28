@@ -48,7 +48,7 @@ function vfjDistSqr(a, b) {
 	return dx * dx + dy * dy + dz * dz
 }
 
-function vfjAssignJob(level, pm, v) {
+function vfjAssignJob(level, pm, v, cache) {
 	var pos = v.blockPosition()
 	var recs = pm.getInRange(VFJ_PRED, pos, VFJ_RADIUS, $VFJOccupancy.HAS_SPACE).toList()
 	var best = null
@@ -60,7 +60,14 @@ function vfjAssignJob(level, pm, v) {
 		if (prof == null) continue
 		// 不用 pt.is()：Lootr 的 MixinPoiType 把 lootr 桶在 is() 里强制返回 true
 		// 直接查 matchingStates 原始集合，伪站点会落空
-		if (!pt.matchingStates().contains(level.getBlockState(rec.getPos()))) {
+		var states = cache.get(pt)
+		if (states == null) {
+			states = new $VFJMap()
+			cache.put(pt, states)
+		}
+		var state = level.getBlockState(rec.getPos())
+		if (!states.containsKey(state)) states.put(state, pt.matchingStates().contains(state))
+		if (!states.get(state)) {
 			vfjStat.rej++
 			continue
 		}
@@ -95,28 +102,60 @@ function vfjAssignJob(level, pm, v) {
 		' | taken=' + (taken != null && taken.isPresent()))
 }
 
+function vfjGroupBox(groups, level, box) {
+    for (var i = 0; i < groups.length; i++) {
+        var group = groups[i]
+        if (group.dim !== String(level.dimension)) continue
+        if (!group.bounds.intersects(box)) continue
+        for (var j = 0; j < group.boxes.length; j++) {
+            if (!group.boxes[j].intersects(box)) continue
+            var merged = group.bounds.minmax(box)
+            if (merged.getXsize() > box.getXsize() * 2 || merged.getYsize() > box.getYsize() * 2 || merged.getZsize() > box.getZsize() * 2) break
+            group.bounds = merged
+            group.boxes.push(box)
+            return group
+        }
+    }
+    var created = { dim: String(level.dimension), bounds: box, boxes: [box] }
+    groups.push(created)
+    return created
+}
+
 ServerEvents.tick(event => {
 	vfjTicks++
 	if (vfjTicks % VFJ_INTERVAL !== 0) return
 	vfjStat = { villager: 0, ok: 0, rej: 0, none: 0 }
-	var players = event.server.players
+	var cache = new $VFJMap()
+    var groups = [], scans = [], seen = {}, generation = 0
+    var players = event.server.players
 	for (var pi = 0; pi < players.size(); pi++) {
 		var player = players.get(pi)
 		var level = player.level
 		if (!(level instanceof $VFJLevel)) continue
-		var pm = level.getPoiManager()
 		var box = new $VFJAABB(player.x - VFJ_SCAN, player.y - 48, player.z - VFJ_SCAN,
 			player.x + VFJ_SCAN, player.y + 48, player.z + VFJ_SCAN)
-		var all = level.getEntities(null, box)
+		scans.push({level: level, box: box, group: vfjGroupBox(groups, level, box)})
+    }
+    for (var si = 0; si < scans.length; si++) {
+        var scan = scans[si]
+        var level = scan.level
+        var pm = level.getPoiManager()
+        if (!scan.group.all) scan.group.all = level.getEntities(null, scan.group.bounds)
+        var all = scan.group.all
 		for (var m = 0; m < all.size(); m++) {
 			var e = all.get(m)
 			if (!(e instanceof $VFJVillager)) continue
-			if (e.isBaby()) continue
+			if (e.isBaby() || !e.isAlive() || e.isRemoved()) continue
+            if (!scan.box.intersects(e.getBoundingBox())) continue
+            var key = scan.group.dim + '|' + String(e.uuid)
+            if (seen[key] === generation) continue
 			// 用 profession 名字字符串判定，避免 Rhino 下 Java 对象比较歧义
 			if ('' + e.getVillagerData().getProfession().name() !== 'none') continue
 			vfjStat.villager++
 			try {
-				vfjAssignJob(level, pm, e)
+				vfjAssignJob(level, pm, e, cache)
+                if (String(e.getVillagerData().getProfession().name()) !== 'none') generation++
+                seen[key] = generation
 			} catch (err) {
 				console.warn(VFJ_TAG + 'assign failed: ' + err)
 			}

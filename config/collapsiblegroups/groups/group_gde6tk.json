@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "group_gde6tk",
+  "name": {
+    "translate": "collapsible_groups.group.group_gde6tk",
+    "fallback": "糖霜坚果"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:candied_pistachios",
+    "flavor_immersed_daily_cibi:candied_peanuts"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:candied_pistachios"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:candied_peanuts"
+      }
+    ]
+  }
+}

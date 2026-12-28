@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_hogo4m",
+  "name": {
+    "translate": "collapsible_groups.group.group_hogo4m",
+    "fallback": "蜜饯果脯"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:honey_pomelo_preserved_fruit",
+    "flavor_immersed_daily_potus:smoked_plum_preserved_fruit"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_preserved_fruit"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_preserved_fruit"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_preserved_fruit"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_preserved_fruit"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_preserved_fruit"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_dn4no9",
+  "name": {
+    "translate": "collapsible_groups.group.group_dn4no9",
+    "fallback": "椰奶冻饮"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:original_coconut_jelly_drink",
+    "flavor_immersed_daily_potus:mango_coconut_jelly_drink"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:original_coconut_jelly_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:mango_coconut_jelly_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:strawberry_coconut_jelly_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:matcha_coconut_jelly_drink"
+      }
+    ]
+  }
+}

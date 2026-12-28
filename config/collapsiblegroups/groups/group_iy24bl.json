@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "group_iy24bl",
+  "name": {
+    "translate": "collapsible_groups.group.group_iy24bl",
+    "fallback": "酸辣时蔬"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:chili_potato_shreds",
+    "flavor_immersed_daily_cibi:vinegar_fried_napa_cabbage"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chili_potato_shreds"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:vinegar_fried_napa_cabbage"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:spicy_lotus_root_dice"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chili_napa_cabbage"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:hot_and_sour_potato_shreds"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:hot_and_sour_lotus_root"
+      }
+    ]
+  }
+}

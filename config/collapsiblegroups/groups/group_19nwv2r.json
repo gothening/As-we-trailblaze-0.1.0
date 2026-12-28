@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_19nwv2r",
+  "name": {
+    "translate": "collapsible_groups.group.group_19nwv2r",
+    "fallback": "玉米与蛋黄时蔬"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:corn_with_walnuts",
+    "flavor_immersed_daily_cibi:salted_yolk_potatoes"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:corn_with_walnuts"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:salted_yolk_potatoes"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:winter_melon_with_salted_yolk"
+      }
+    ]
+  }
+}

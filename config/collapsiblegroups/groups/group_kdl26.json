@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_kdl26",
+  "name": {
+    "translate": "collapsible_groups.group.group_kdl26",
+    "fallback": "蛋花汤"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:luffa_egg_drop_soup",
+    "flavor_immersed_daily_cibi:spinach_egg_drop_soup"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:luffa_egg_drop_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:spinach_egg_drop_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:tomato_egg_drop_soup"
+      }
+    ]
+  }
+}

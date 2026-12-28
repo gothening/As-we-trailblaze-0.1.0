@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_jmqzdp",
+  "name": {
+    "translate": "collapsible_groups.group.group_jmqzdp",
+    "fallback": "风味牛乳"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:brown_sugar_pearls_whole_milk",
+    "flavor_immersed_daily_potus:crystal_jelly_whole_milk"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:brown_sugar_pearls_whole_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:crystal_jelly_whole_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:brown_sugar_mochi_whole_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:taro_paste_mochi_whole_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_fermented_rice_fresh_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:osmanthus_red_bean_fresh_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_paste_whole_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_walnut_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:peanut_mochi_whole_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:peanut_black_sesame_whole_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_bean_sticky_rice_whole_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_bean_matcha_fresh_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:peach_gum_jujube_whole_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:snow_fungus_peach_gum_whole_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:purple_rice_fermented_rice_whole_milk"
+      }
+    ]
+  }
+}

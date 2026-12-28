@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "group_mm0f1m",
+  "name": {
+    "translate": "collapsible_groups.group.group_mm0f1m",
+    "fallback": "巧克力饮品"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:brown_sugar_pearls_cocoa_drink",
+    "flavor_immersed_daily_potus:fresh_coconut_cocoa"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:brown_sugar_pearls_cocoa_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:fresh_coconut_cocoa"
+      }
+    ]
+  }
+}

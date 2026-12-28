@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_euup0m",
+  "name": {
+    "translate": "collapsible_groups.group.group_euup0m",
+    "fallback": "爆炒肝胗"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:chives_with_pork_liver",
+    "flavor_immersed_daily_cibi:onion_with_pork_liver"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chives_with_pork_liver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:onion_with_pork_liver"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:peppers_and_chicken_gizzards"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:bell_pepper_with_pork_liver"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "id": "group_icd6",
+  "name": {
+    "translate": "collapsible_groups.group.group_icd6",
+    "fallback": "果茶"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:kale_garden_tea",
+    "flavor_immersed_daily_potus:grape_lemon_tea"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:kale_garden_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:grape_lemon_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pomelo_lemon_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:starfruit_pineapple_snow_pear_iced_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:peach_four_seasons"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:taro_balls_grape_iced_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:peach_mango_iced_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_taro_balls_grape"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:lemon_green_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:passionfruit_flavored_pineapple_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_fruit_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_fruit_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_fruit_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_fruit_tea"
+      }
+    ]
+  }
+}

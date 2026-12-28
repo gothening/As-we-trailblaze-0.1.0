@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_1jzbexb",
+  "name": {
+    "translate": "collapsible_groups.group.group_1jzbexb",
+    "fallback": "肉丸与肥牛汤"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:shepherds_purse_meatball_soup",
+    "flavor_immersed_daily_cibi:enoki_and_marbled_beef_soup"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:shepherds_purse_meatball_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:enoki_and_marbled_beef_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:tomato_and_marbled_beef_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:winter_melon_meatball_soup"
+      }
+    ]
+  }
+}

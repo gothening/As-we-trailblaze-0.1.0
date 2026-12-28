@@ -23,7 +23,6 @@ ServerEvents.tags('item', event => {
     ])
     event.add('c:clumps/platinum', [
         'oritech:platinum_clump',
-        'moremekanismprocessing:clump_platinum',
         'create:crushed_raw_platinum'
     ])
     event.add('c:crystals/platinum', [

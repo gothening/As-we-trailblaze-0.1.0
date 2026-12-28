@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "id": "group_hnky",
+  "name": {
+    "translate": "collapsible_groups.group.group_hnky",
+    "fallback": "拿铁"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:apple_latte",
+    "flavor_immersed_daily_potus:green_apple_latte"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:apple_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:banana_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:starfruit_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:dragon_fruit_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:hami_melon_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:hawthorn_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_peach_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:kiwi_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:lemon_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:loquat_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:lychee_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:mangosteen_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:nectarine_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:orange_c_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:snow_pear_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pineapple_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:plum_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pomegranate_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:jujube_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:winter_jujube_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:melon_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:mandarin_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:blueberry_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:grape_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_grape_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:mulberry_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:strawberry_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:apricot_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cherry_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:fresh_coconut_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:durian_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:mango_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:papaya_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_plum_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:watermelon_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:blood_orange_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:citrus_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:dekopon_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:horn_melon_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:flat_peach_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_mango_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:yellow_peach_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pomelo_c_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:guava_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:sweet_berry_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:caramel_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:vanilla_ice_cream_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:soy_milk_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:butter_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:fresh_coconut_matcha_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_matcha_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cream_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:dark_chocolate_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:white_chocolate_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:jasmine_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:velvet_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:matcha_velvet_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:oat_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:vanilla_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rich_cheese_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_matcha_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:foam_black_tea_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:foam_green_tea_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_tea_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:lemon_black_tea_latte"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:lemon_green_tea_latte"
+      }
+    ]
+  }
+}

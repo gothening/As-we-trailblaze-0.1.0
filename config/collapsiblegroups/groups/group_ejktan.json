@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_ejktan",
+  "name": {
+    "translate": "collapsible_groups.group.group_ejktan",
+    "fallback": "滋补汤羹"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:chicken_and_chestnut_soup",
+    "flavor_immersed_daily_cibi:pear_and_tremella_sweet_soup"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chicken_and_chestnut_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:pear_and_tremella_sweet_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:papaya_and_tremella_sweet_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chinese_yam_and_tremella_sweet_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:lotus_root_and_tremella_soup"
+      }
+    ]
+  }
+}

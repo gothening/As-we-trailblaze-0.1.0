@@ -64,19 +64,120 @@ function armoryDrawFour(pool) {
   return copy.slice(0, 4)
 }
 
-function armoryOpenGui(player, heldStack, title, choices) {
+var ARMORY_STACK = Java.loadClass('net.minecraft.world.item.ItemStack')
+var ARMORY_TAG = Java.loadClass('net.minecraft.nbt.CompoundTag')
+var ARMORY_UUID = Java.loadClass('java.util.UUID')
+var ARMORY_INT = Java.loadClass('java.lang.Integer')
+var ARMORY_RECEIPT = 'awt_armory_receipt'
+var ARMORY_WAIT = {}
+
+function armoryDeliver(player) {
+  var data = player.persistentData
+  if (!data.contains(ARMORY_RECEIPT)) return
+  var rec = data.getCompound(ARMORY_RECEIPT)
+  var phase = String(rec.getString('phase'))
+  if (phase !== 'pending' && phase !== 'refund') return
+  if (!player.isAlive() || !player.containerMenu.equals(player.inventoryMenu)) return
+  if (!rec.getUUID('owner').equals(player.getUUID())) return
+  if (player.server.restoreInventories().containsKey(player.getUUID())) return
+  var id = String(rec.getString('serial'))
+  if (ARMORY_WAIT[id]) return
+  var inv = player.getInventory()
+  var output
+  try {
+    output = ARMORY_STACK.parseOptional(player.registryAccess(), rec.getCompound(phase === 'pending' ? 'reward' : 'source'))
+  } catch (err) {
+    console.warn('[AWT] armory decode ' + id + ': ' + err)
+  }
+  if (!output || output.getCount() !== 1) {
+    rec.putString('phase', phase === 'pending' ? 'refund' : 'review')
+    return
+  }
+  var target = inv.getSlotWithRemainingSpace(output)
+  if (target < 0) target = inv.getFreeSlot()
+  if (target < 0) return
+  var dest = inv.getItem(target)
+  var before = dest.getCount()
+  if (before && !ARMORY_STACK.isSameItemSameComponents(dest, output)) return
+  rec.putInt('target', target)
+  rec.putInt('previous', before)
+  rec.putString('phase', 'review')
+  if (before) dest.grow(1)
+  else inv.setItem(target, output.copy())
+  var after = inv.getItem(target)
+  if (after.getCount() !== before + 1 || !ARMORY_STACK.isSameItemSameComponents(after, output)) return
+  rec.putString('phase', phase === 'pending' ? 'delivered' : 'refunded')
+  inv.setChanged()
+  player.inventoryMenu.broadcastChanges()
+}
+
+PlayerEvents.loggedIn(event => armoryDeliver(event.player))
+PlayerEvents.tick(event => {
+  if (event.player.server.getTickCount() % 20 === 0) armoryDeliver(event.player)
+})
+
+function armoryOpenGui(player, heldStack, hand, title, choices) {
+  var server = player.server
+  if (!server || !server.isSameThread() || !player.containerMenu.equals(player.inventoryMenu)) return
+  var data = player.persistentData
+  if (data.contains(ARMORY_RECEIPT)) {
+    var phase = String(data.getCompound(ARMORY_RECEIPT).getString('phase'))
+    if (phase !== 'delivered' && phase !== 'refunded') return
+  }
+  var uuid = player.getUUID()
+  var serial = String(ARMORY_UUID.randomUUID())
+  var offhand = String(hand) === 'OFF_HAND'
+  var inv = player.getInventory()
+  var index = offhand ? Java.loadClass('net.minecraft.world.entity.player.Inventory').SLOT_OFFHAND : inv.selected
+  var source = heldStack.copy()
+  var locked = false
   player.openChestGUI(ARMORY_COMPONENT.literal(title), 1, function (gui) {
     var xs = [1, 3, 5, 7]
+    gui.closed = function () { locked = true }
     for (var i = 0; i < choices.length; i++) {
       (function (itemId, x) {
+        var selected = Item.of(itemId).copyWithCount(1)
         gui.slot(x, 0, function (slot) {
-          slot.setItem(Item.of(itemId))
+          slot.setItem(selected.copy())
           slot.setLeftClicked(function (event) {
-            if (heldStack.isEmpty()) return
-            heldStack.shrink(1)
-            player.closeMenu()
-            // 关界面当 tick 末尾会整格归还背包，give 晚 2 tick 才不会被覆盖
-            player.server.scheduleInTicks(2, function () { player.give(Item.of(itemId)) })
+            if (locked || !server.isSameThread()) return
+            locked = true
+            var owner = server.getPlayerList().getPlayer(uuid)
+            if (!owner || !owner.equals(player) || !owner.isAlive()) return
+            if (!owner.containerMenu.data || !owner.containerMenu.data.equals(gui)) return
+            if (!event.slot.equals(slot) || selected.isEmpty()) return
+            var captured = server.restoreInventories().get(uuid)
+            var stack = offhand ? inv.getItem(index) : captured && captured.get(ARMORY_INT.valueOf(index))
+            if ((!offhand && inv.selected !== index) || !stack || stack.isEmpty() ||
+                stack.getCount() !== source.getCount() || !ARMORY_STACK.isSameItemSameComponents(stack, source)) {
+              owner.closeMenu()
+              return
+            }
+            var rec = new ARMORY_TAG()
+            rec.putUUID('owner', uuid)
+            rec.putString('serial', serial)
+            rec.putString('hand', String(hand))
+            rec.putInt('slot', index)
+            rec.putInt('count', stack.getCount())
+            rec.put('source', source.copyWithCount(1).save(owner.registryAccess()))
+            rec.put('reward', selected.save(owner.registryAccess()))
+            rec.putString('phase', 'debit')
+            data.put(ARMORY_RECEIPT, rec)
+            stack.shrink(1)
+            if (stack.getCount() !== source.getCount() - 1) {
+              rec.putString('phase', stack.getCount() === source.getCount() ? 'cancelled' : 'review')
+              if (String(rec.getString('phase')) === 'cancelled') data.remove(ARMORY_RECEIPT)
+              owner.closeMenu()
+              return
+            }
+            rec.putString('phase', 'pending')
+            ARMORY_WAIT[serial] = true
+            owner.closeMenu()
+            server.scheduleInTicks(2, function () {
+              delete ARMORY_WAIT[serial]
+              var online = server.getPlayerList().getPlayer(uuid)
+              if (online) armoryDeliver(online)
+            })
           })
         })
       })(choices[i], xs[i])
@@ -87,14 +188,14 @@ function armoryOpenGui(player, heldStack, title, choices) {
 ItemEvents.rightClicked('himeko_adventure:basic_weapon_box', function (event) {
   var player = event.player || event.entity
   if (!player) return
-  armoryOpenGui(player, event.item, '简易武装箱 · 随机四选一', armoryDrawFour(ARMORY_SIMPLE_POOL))
+  armoryOpenGui(player, event.item, event.hand, '简易武装箱 · 随机四选一', armoryDrawFour(ARMORY_SIMPLE_POOL))
   event.cancel() // cancel() 立刻抛 EventExit 中止脚本，必须放在最后一行
 })
 
 ItemEvents.rightClicked('himeko_adventure:advanced_weapon_box', function (event) {
   var player = event.player || event.entity
   if (!player) return
-  armoryOpenGui(player, event.item, '进阶武装箱 · 随机四选一', armoryDrawFour(ARMORY_ADVANCED_POOL))
+  armoryOpenGui(player, event.item, event.hand, '进阶武装箱 · 随机四选一', armoryDrawFour(ARMORY_ADVANCED_POOL))
   event.cancel()
 })
 

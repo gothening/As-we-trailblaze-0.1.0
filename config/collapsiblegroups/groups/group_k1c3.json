@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_k1c3",
+  "name": {
+    "translate": "collapsible_groups.group.group_k1c3",
+    "fallback": "烙饼"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:garlic_chive_flatbread",
+    "flavor_immersed_daily_cibi:fennel_flatbread"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:garlic_chive_flatbread"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:fennel_flatbread"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sesame_flatbread"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:garlic_flatbread"
+      }
+    ]
+  }
+}

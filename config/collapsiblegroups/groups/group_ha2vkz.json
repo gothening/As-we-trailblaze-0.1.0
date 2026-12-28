@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_ha2vkz",
+  "name": {
+    "translate": "collapsible_groups.group.group_ha2vkz",
+    "fallback": "蒜蓉时蔬"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:garlic_broccoli",
+    "flavor_immersed_daily_cibi:garlic_okra"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:garlic_broccoli"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:garlic_okra"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:garlic_bok_choy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:garlic_king_oyster_mushrooms"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:garlic_enoki"
+      }
+    ]
+  }
+}

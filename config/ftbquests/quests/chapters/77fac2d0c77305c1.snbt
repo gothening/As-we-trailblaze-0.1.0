@@ -1901,6 +1901,7 @@
 				type: "item"
 			}]
 			tasks: [{
+				atlas_image: "6AC2221000000064"
 				id: "6AC2221000000066"
 				target: 10
 				type: "trailblazer:atlas_milestone"
@@ -1928,6 +1929,7 @@
 				type: "item"
 			}]
 			tasks: [{
+				atlas_image: "6AC2221000000069"
 				id: "6AC222100000006B"
 				target: 20
 				type: "trailblazer:atlas_milestone"
@@ -1955,6 +1957,7 @@
 				type: "item"
 			}]
 			tasks: [{
+				atlas_image: "6AC222100000006E"
 				id: "6AC2221000000070"
 				target: 30
 				type: "trailblazer:atlas_milestone"
@@ -1982,6 +1985,7 @@
 				type: "item"
 			}]
 			tasks: [{
+				atlas_image: "6AC2221000000073"
 				id: "6AC2221000000075"
 				target: 50
 				type: "trailblazer:atlas_milestone"
@@ -2020,6 +2024,7 @@
 				}
 			]
 			tasks: [{
+				atlas_image: "6AC2221000000078"
 				id: "6AC222100000007A"
 				target: 60
 				type: "trailblazer:atlas_milestone"

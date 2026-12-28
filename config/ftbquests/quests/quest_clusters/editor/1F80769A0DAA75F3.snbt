@@ -2,5 +2,8 @@
 	version: 1
 	chapter: "1F80769A0DAA75F3"
 	background: "minecraft:textures/entity/end_portal.png"
-	prerequisites: ["07443A3474907A5A"]
+	prerequisites: [
+		"07443A3474907A5A"
+		"1F3414BD8C65AEBF"
+	]
 }

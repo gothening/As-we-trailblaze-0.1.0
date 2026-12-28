@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_x93uor",
+  "name": {
+    "translate": "collapsible_groups.group.group_x93uor",
+    "fallback": "干锅与焖炖"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:dry_pot_cauliflower",
+    "flavor_immersed_daily_cibi:napa_cabbage_and_pork_belly"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:dry_pot_cauliflower"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:napa_cabbage_and_pork_belly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:papaya_and_pork_rib_soup"
+      }
+    ]
+  }
+}

@@ -31,28 +31,39 @@
         return list[random.nextInt(list.length)]
     }
 
-    function hasRoom(level, pos, aquatic) {
-        const ids = aquatic ? waterIds : landIds
-        const chunkLimit = aquatic ? 4 : 2
-        const areaLimit = aquatic ? 24 : 12
-        let chunkCount = 0
-        let areaCount = 0
+    function track(index, entity) {
+        if (!entity.isAlive() || entity.isRemoved()) return
+        const id = String(Registries.ENTITY_TYPE.getKey(entity.getType()))
+        const buckets = waterIds.indexOf(id) >= 0 ? index.water :
+            landIds.indexOf(id) >= 0 ? index.land : null
+        if (!buckets) return
+        const key = Math.floor(entity.getX() / 16) + ',' + Math.floor(entity.getZ() / 16)
+        if (!buckets[key]) buckets[key] = []
+        buckets[key].push(entity)
+    }
 
-        // ponytail: scans loaded entities per attempt; index by chunk if profiling warrants it.
-        for (const entity of level.getAllEntities()) {
-            if (!entity.isAlive() || entity.isRemoved()) continue
-            const id = String(Registries.ENTITY_TYPE.getKey(entity.getType()))
-            if (ids.indexOf(id) < 0) continue
-
-            const dx = entity.getX() - pos.getX()
-            const dz = entity.getZ() - pos.getZ()
-            if (dx * dx + dz * dz <= 64 * 64) areaCount++
-            if (
-                Math.floor(entity.getX() / 16) === Math.floor(pos.getX() / 16) &&
-                Math.floor(entity.getZ() / 16) === Math.floor(pos.getZ() / 16)
-            ) chunkCount++
-
-            if (chunkCount >= chunkLimit || areaCount >= areaLimit) return false
+    function hasRoom(level, pos, aquatic, index) {
+        if (!index.ready) {
+            for (const entity of level.getAllEntities()) track(index, entity)
+            index.ready = true
+        }
+        const buckets = aquatic ? index.water : index.land
+        const cx = Math.floor(pos.getX() / 16)
+        const cz = Math.floor(pos.getZ() / 16)
+        let area = 0
+        let chunk = 0
+        for (let x = cx - 4; x <= cx + 4; x++) {
+            for (let z = cz - 4; z <= cz + 4; z++) {
+                const bucket = buckets[x + ',' + z]
+                if (!bucket) continue
+                for (const entity of bucket) {
+                    if (!entity.isAlive() || entity.isRemoved()) continue
+                    if (x === cx && z === cz && ++chunk >= (aquatic ? 4 : 2)) return false
+                    const dx = entity.getX() - pos.getX()
+                    const dz = entity.getZ() - pos.getZ()
+                    if (dx * dx + dz * dz <= 4096 && ++area >= (aquatic ? 24 : 12)) return false
+                }
+            }
         }
         return true
     }
@@ -61,7 +72,7 @@
         return level.getFluidState(pos).getTags().toList().contains(FluidTags.WATER)
     }
 
-    function attempt(level, player, aquatic) {
+    function attempt(level, player, aquatic, index) {
         const random = level.getRandom()
         for (let i = 0; i < 8; i++) {
             const angle = random.nextDouble() * Math.PI * 2
@@ -115,11 +126,13 @@
                 }
                 if (!isWater(level, pos) || !isWater(level, pos.above())) continue
             }
-            if (!hasRoom(level, pos, aquatic)) continue
+            if (!hasRoom(level, pos, aquatic, index)) continue
             const entity = level.createEntity(namespace + species)
             if (entity == null) continue
             entity.setPos(pos.getX() + 0.5, pos.getY() + (aquatic ? 0.2 : 0), pos.getZ() + 0.5)
             entity.spawn()
+            const added = level.getEntity(entity.getUUID())
+            if (added != null) track(index, added)
             return
         }
     }
@@ -129,10 +142,11 @@
         const level = event.server.overworld()
         if (!level.getGameRules().getBoolean(GameRules.RULE_DOMOBSPAWNING)) return
 
+        const index = { ready: false, water: {}, land: {} }
         for (const player of level.players) {
             if (player.isSpectator()) continue
-            if (level.getRandom().nextFloat() < 0.5) attempt(level, player, false)
-            if (level.getRandom().nextFloat() < 0.5) attempt(level, player, true)
+            // FIDA already schedules land herds. Keep only the aquatic supplement here.
+            if (level.getRandom().nextFloat() < 0.5) attempt(level, player, true, index)
         }
     })
 })()

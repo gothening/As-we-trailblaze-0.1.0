@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "group_epwjfb",
+  "name": {
+    "translate": "collapsible_groups.group.group_epwjfb",
+    "fallback": "烧炖鸡肉"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:chestnut_chicken",
+    "flavor_immersed_daily_cibi:braised_chicken_with_potatoes"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chestnut_chicken"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:braised_chicken_with_potatoes"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chicken_stew_with_chinese_yam"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chicken_stew_with_lotus_root"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chicken_stew_with_potatoes"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chicken_stew_with_carrots"
+      }
+    ]
+  }
+}

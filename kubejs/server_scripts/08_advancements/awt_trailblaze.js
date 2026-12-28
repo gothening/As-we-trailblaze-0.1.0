@@ -87,8 +87,6 @@ if (Platform.isLoaded('biologydictionary')) {
 }
 
 // ---- MC冒险家 / 这才叫开拓：已走过的结构类型数 ----
-// 原版不记录「已发现结构」，只能自己记：玩家每换一个区块，看脚下是否落在某个结构的
-// 方块范围内；同一个结构只计一次（persistentData 里一个结构一个布尔位）。
 const STRUCT_TIERS = [
     [10, 'adventurer_1'], [20, 'adventurer_2'], [50, 'adventurer_3'], [100, 'trailblazer_for_real']
 ]
@@ -96,22 +94,38 @@ const STRUCT_TIERS = [
 var STRUCT_KEY = null
 var structWarned = false
 
+var awtStructPosition = {}
+function awtForgetPosition(event) {
+    delete awtStructPosition[String(event.player.uuid)]
+}
+PlayerEvents.loggedIn(awtForgetPosition)
+PlayerEvents.loggedOut(awtForgetPosition)
+PlayerEvents.respawned(awtForgetPosition)
+
 PlayerEvents.tick(event => {
     const player = event.player
     const data = player.persistentData
     // 例外：blockPosition 的 private 字段未暴露，属性访问拿到的是 Function，必须调用方法
     const pos = player.blockPosition()
-    const cx = pos.getX() >> 4
-    const cz = pos.getZ() >> 4
-    if (data.getInt('awt_st_cx') === cx && data.getInt('awt_st_cz') === cz) return
-    data.putInt('awt_st_cx', cx)
-    data.putInt('awt_st_cz', cz)
-    if (data.getInt('awt_st_n') >= 100) return
+    const uuid = String(player.uuid)
+    const position = [String(player.level.dimension), pos.getX(), pos.getY(), pos.getZ()].join('|')
+    if (awtStructPosition[uuid] === position) return
+    delete awtStructPosition[uuid]
     try {
+        var level = player.server.getLevel(player.level.dimension)
+        if (!level || !level.isLoaded(pos)) return
+        var count = data.getInt('awt_st_n')
+        STRUCT_TIERS.forEach(t => {
+            if (count >= t[0] && !data.getBoolean('awt_granted_' + TB + t[1]))
+                awtGrantAdvancement(player, TB + t[1])
+        })
+        if (count >= 100) {
+            awtStructPosition[uuid] = position
+            return
+        }
         // Rhino 里 dimension / structureManager 按属性取；registryAccess 实测取到的是方法对象，
         // 按属性用时 registryOrThrow 报 "Cannot find function"，必须调用；blockPosition 也必须调用。
         if (!STRUCT_KEY) STRUCT_KEY = Java.loadClass('net.minecraft.core.registries.Registries').STRUCTURE
-        var level = player.server.getLevel(player.level.dimension)
         var sm = level.structureManager
         var reg = level.registryAccess().registryOrThrow(STRUCT_KEY)
         var it = sm.getAllStructuresAt(pos).keySet().iterator()
@@ -125,6 +139,7 @@ PlayerEvents.tick(event => {
             data.putInt('awt_st_n', cnt)
             STRUCT_TIERS.forEach(t => { if (cnt >= t[0]) awtGrantAdvancement(player, TB + t[1]) })
         }
+        awtStructPosition[uuid] = position
     } catch (e) {
         if (!structWarned) { console.warn('[AWT] 结构探测失败: ' + e); structWarned = true }
     }

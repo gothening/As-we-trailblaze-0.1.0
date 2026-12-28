@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "group_dlo371",
+  "name": {
+    "translate": "collapsible_groups.group.group_dlo371",
+    "fallback": "椰乳特调"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:fresh_coconut_black_sesame",
+    "flavor_immersed_daily_potus:taro_paste_rich_coconut_milk"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:fresh_coconut_black_sesame"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:taro_paste_rich_coconut_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_bean_rich_coconut_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:mango_rich_coconut_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:double_coconut"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:all_coconut_supreme"
+      }
+    ]
+  }
+}

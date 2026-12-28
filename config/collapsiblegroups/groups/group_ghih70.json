@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "group_ghih70",
+  "name": {
+    "translate": "collapsible_groups.group.group_ghih70",
+    "fallback": "美式咖啡"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:apple_americano",
+    "flavor_immersed_daily_potus:green_apple_americano"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "flavor_immersed_daily_potus:drinks/americano"
+      }
+    ]
+  }
+}

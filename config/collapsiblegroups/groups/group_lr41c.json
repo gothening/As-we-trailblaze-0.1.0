@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_lr41c",
+  "name": {
+    "translate": "collapsible_groups.group.group_lr41c",
+    "fallback": "酸奶饮"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:yogurt_purple_rice_nectar",
+    "flavor_immersed_daily_potus:mango_coconut_yogurt_drink"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:yogurt_purple_rice_nectar"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:mango_coconut_yogurt_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:banana_cocoa_yogurt_drink"
+      }
+    ]
+  }
+}

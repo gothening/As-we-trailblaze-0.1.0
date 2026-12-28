@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_rbnc",
+  "name": {
+    "translate": "collapsible_groups.group.group_rbnc",
+    "fallback": "鱼肴"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:west_lake_fish",
+    "flavor_immersed_daily_cibi:steamed_bass"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:west_lake_fish"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_bass"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_pomfret"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_tilapia"
+      }
+    ]
+  }
+}

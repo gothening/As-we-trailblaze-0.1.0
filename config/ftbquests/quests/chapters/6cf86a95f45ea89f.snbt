@@ -902,6 +902,7 @@
 				type: "item"
 			}]
 			tasks: [{
+				atlas_image: "6AC222100000010D"
 				id: "6AC222100000010F"
 				target: 10
 				type: "trailblazer:atlas_milestone"
@@ -928,6 +929,7 @@
 				type: "item"
 			}]
 			tasks: [{
+				atlas_image: "6AC2221000000112"
 				id: "6AC2221000000114"
 				target: 20
 				type: "trailblazer:atlas_milestone"
@@ -955,6 +957,7 @@
 				type: "item"
 			}]
 			tasks: [{
+				atlas_image: "6AC2221000000117"
 				id: "6AC2221000000119"
 				target: 30
 				type: "trailblazer:atlas_milestone"
@@ -982,6 +985,7 @@
 				type: "item"
 			}]
 			tasks: [{
+				atlas_image: "6AC222100000011C"
 				id: "6AC222100000011E"
 				target: 50
 				type: "trailblazer:atlas_milestone"
@@ -1020,6 +1024,7 @@
 				}
 			]
 			tasks: [{
+				atlas_image: "6AC2221000000121"
 				id: "6AC2221000000123"
 				target: 60
 				type: "trailblazer:atlas_milestone"

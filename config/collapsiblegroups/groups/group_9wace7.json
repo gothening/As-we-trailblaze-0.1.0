@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "group_9wace7",
+  "name": {
+    "translate": "collapsible_groups.group.group_9wace7",
+    "fallback": "多肉水果茶"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:pulpy_grape",
+    "flavor_immersed_daily_potus:pulpy_green_grape"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_grape"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_green_grape"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_mango"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_strawberry"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_peach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_lychee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_bayberry"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_mulberry"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_watermelon"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_guava"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_pulpy_grape"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_pulpy_green_grape"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_pulpy_strawberry"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_pulpy_mango"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_pulpy_peach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_pulpy_lychee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_pulpy_blueberry"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_pulpy_mulberry"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_pulpy_dragon_fruit"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cheese_pulpy_pineapple"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_pulpy_lychee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:jasmine_pulpy_green_grape"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:osmanthus_pulpy_snow_pear"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:gardenia_pulpy_peach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:magnolia_pulpy_grape"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:hibiscus_pulpy_strawberry"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:peach_blossom_pulpy_yellow_peach"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:butterfly_pea_pulpy_lemon"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_cheese_pulpy_lychee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:osmanthus_cheese_pulpy_grape"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_blueberry"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_dragon_fruit"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pulpy_pineapple"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:osmanthus_pulpy_grape"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_fxtkn",
+  "name": {
+    "translate": "collapsible_groups.group.group_fxtkn",
+    "fallback": "植物乳"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:oat_milk",
+    "flavor_immersed_daily_potus:coconut_milk"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:oat_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:coconut_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rich_coconut_milk"
+      }
+    ]
+  }
+}

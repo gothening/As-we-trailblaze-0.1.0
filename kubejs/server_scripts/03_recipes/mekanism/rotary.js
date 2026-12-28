@@ -111,16 +111,16 @@ ServerEvents.recipes(event => {
         }
     }).id('kubejs:rotary/rocket_fuel')
 
-    // Vanilla brine rotary recipe is replaced by the two brineline pairs below.
+    // Vanilla brine rotary recipe is replaced by the two welt_tech pairs below.
     event.remove({ id: 'mekanism:rotary/brine' })
 
     // Rotary Condensentrator: sodium hydroxide solution <-> sodium hydroxide.
     event.custom({
         type: 'mekanism:rotary',
-        chemical_input: { amount: 1, chemical: 'brineline:sodium_hydroxide' },
-        chemical_output: { amount: 1, id: 'brineline:sodium_hydroxide' },
-        fluid_input: { amount: 1, fluid: 'brineline:sodium_hydroxide_solution' },
-        fluid_output: { amount: 1, id: 'brineline:sodium_hydroxide_solution' }
+        chemical_input: { amount: 1, chemical: 'welt_tech:sodium_hydroxide' },
+        chemical_output: { amount: 1, id: 'welt_tech:sodium_hydroxide' },
+        fluid_input: { amount: 1, fluid: 'welt_tech:sodium_hydroxide_solution' },
+        fluid_output: { amount: 1, id: 'welt_tech:sodium_hydroxide_solution' }
     }).id('brineline:hydroxide_solution')
 
     // Rotary Condensentrator: #c:brine <-> mekanism:brine.

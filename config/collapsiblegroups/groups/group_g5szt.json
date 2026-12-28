@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "group_g5szt",
+  "name": {
+    "translate": "collapsible_groups.group.group_g5szt",
+    "fallback": "橡皮糖"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:rose_gummy_candy",
+    "flavor_immersed_daily_potus:honey_pomelo_gummy_candy"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_gummy_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_gummy_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_gummy_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_gummy_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_gummy_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_gummy_candy"
+      }
+    ]
+  }
+}

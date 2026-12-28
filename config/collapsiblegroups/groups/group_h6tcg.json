@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_h6tcg",
+  "name": {
+    "translate": "collapsible_groups.group.group_h6tcg",
+    "fallback": "炒酸奶"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:rose_fried_yogurt",
+    "flavor_immersed_daily_potus:honey_pomelo_fried_yogurt"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_fried_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_fried_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_fried_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_fried_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_fried_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_fried_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_fried_yogurt"
+      }
+    ]
+  }
+}

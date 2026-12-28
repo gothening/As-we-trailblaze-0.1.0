@@ -2900,7 +2900,7 @@
 			id: "31BB3251EC4AD2B8"
 			tasks: [{
 				id: "5070C9E0F2D3F73F"
-				item: { count: 1, id: "eplus:advanced_table" }
+				item: { components: { "ftbquests:missing_item": "eplus:advanced_table" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 17.0d

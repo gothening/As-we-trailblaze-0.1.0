@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_donpy",
+  "name": {
+    "translate": "collapsible_groups.group.group_donpy",
+    "fallback": "奶盖茶"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:foam_black_tea",
+    "flavor_immersed_daily_potus:foam_green_tea"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:foam_black_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:foam_green_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:matcha_cheese_foam"
+      }
+    ]
+  }
+}

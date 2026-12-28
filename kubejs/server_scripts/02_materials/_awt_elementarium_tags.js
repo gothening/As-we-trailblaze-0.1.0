@@ -1,7 +1,7 @@
 // Elementarium 接管铝/银/铱：把它的锭与原料并入 c: 约定标签。
 // 依据：config/elementarium/elements.json 中 aluminum/silver/iridium 的 forms 均含 ingot；
 //       elementarium:raw_bauxite / raw_native_silver / raw_iridosmine 存在于运行时 smelting/blasting 配方。
-// 锭的最终代表由 config/almostunified/unification/materials.json 的 priority_overrides 指定为 elementarium；
+// 锭的最终代表由 config/almostunified/unification/materials.json 的 priority_overrides 指定为 moremekanismprocessing；
 // 粉仍由 moremekanismprocessing 提供，不在此处并入，避免出现两套粉。
 ServerEvents.tags('item', event => {
     event.add('c:ingots/aluminum', ['elementarium:aluminum_ingot'])

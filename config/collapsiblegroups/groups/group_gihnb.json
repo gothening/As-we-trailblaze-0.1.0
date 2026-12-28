@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_gihnb",
+  "name": {
+    "translate": "collapsible_groups.group.group_gihnb",
+    "fallback": "清凉冻"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:red_bean_crystal_jelly",
+    "flavor_immersed_daily_potus:green_plum_crystal_jelly"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_bean_crystal_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_plum_crystal_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:lychee_crystal_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:grape_crystal_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:lemon_crystal_jelly"
+      }
+    ]
+  }
+}

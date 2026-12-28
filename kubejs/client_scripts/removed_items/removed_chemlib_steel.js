@@ -73,11 +73,6 @@ RecipeViewerEvents.removeEntriesCompletely('item', event => {
         'chicken_roost:ingot_aluminum',
 
         // More Mekanism Processing aluminum processing chain
-        'moremekanismprocessing:crystal_aluminum',
-        'moremekanismprocessing:shard_aluminum',
-        'moremekanismprocessing:clump_aluminum',
-        'moremekanismprocessing:dirty_dust_aluminum',
-        'moremekanismprocessing:dust_aluminum',
 
         // The Titans Neo steel tier
         'thetitansneo:steel_ingot',

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "group_kgzwd5",
+  "name": {
+    "translate": "collapsible_groups.group.group_kgzwd5",
+    "fallback": "麻汁凉菜"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:spinach_in_sesame_sauce",
+    "flavor_immersed_daily_cibi:eggplant_in_sesame_sauce"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:spinach_in_sesame_sauce"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:eggplant_in_sesame_sauce"
+      }
+    ]
+  }
+}

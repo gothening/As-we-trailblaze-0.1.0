@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_1dgecut",
+  "name": {
+    "translate": "collapsible_groups.group.group_1dgecut",
+    "fallback": "桂花与生椰甜品"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:osmanthus_fermented_rice_dumplings",
+    "flavor_immersed_daily_potus:fresh_coconut_matcha_mochi"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:osmanthus_fermented_rice_dumplings"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:fresh_coconut_matcha_mochi"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:mango_pomelo_sago"
+      }
+    ]
+  }
+}

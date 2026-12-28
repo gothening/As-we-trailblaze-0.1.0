@@ -35,18 +35,4 @@ function fixPrevPos(stack) {
     return true
 }
 
-PlayerEvents.tick(event => {
-    if (event.player.getServer().getTickCount() % 20 !== 0) return
-    const player = event.player
-    const inventory = player.getInventory()
-    let changed = false
-    for (let i = 0; i < inventory.getContainerSize(); i++) {
-        const stack = inventory.getItem(i)
-        if (stack.isEmpty() || stack.id !== COMPASS_ID) continue
-        if (fixPrevPos(stack)) changed = true
-    }
-    if (changed) {
-        inventory.setChanged()
-        player.containerMenu.broadcastChanges()
-    }
-})
+global.awtFixCompass = stack => !stack.isEmpty() && stack.id === COMPASS_ID && fixPrevPos(stack)

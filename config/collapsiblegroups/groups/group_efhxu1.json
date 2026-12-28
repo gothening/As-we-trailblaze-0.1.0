@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_efhxu1",
+  "name": {
+    "translate": "collapsible_groups.group.group_efhxu1",
+    "fallback": "清蒸时蔬"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:steamed_sweet_potato",
+    "flavor_immersed_daily_cibi:steamed_purple_potato"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_sweet_potato"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_purple_potato"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_taro"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_eggplant"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_lotus"
+      }
+    ]
+  }
+}

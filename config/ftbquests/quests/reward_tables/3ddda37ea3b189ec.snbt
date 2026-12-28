@@ -1,5 +1,14 @@
 {
 	id: "3DDDA37EA3B189EC"
+	loot_crate: {
+		color: 16777215
+		drops: {
+			boss: 0
+			monster: 0
+			passive: 0
+		}
+		string_id: "_"
+	}
 	loot_size: 1
 	order_index: 10
 	rewards: [
@@ -9,7 +18,7 @@
 				count: 1
 				id: "oritech:prometheum_ingot"
 			}
-			weight: 0.1f
+			weight: 0.3f
 		}
 		{
 			id: "658AD73298019F6A"
@@ -17,7 +26,7 @@
 				count: 1
 				id: "minecraft:nether_star"
 			}
-			weight: 0.5f
+			weight: 1.5f
 		}
 		{
 			count: 4
@@ -26,7 +35,7 @@
 				count: 1
 				id: "minecraft:echo_shard"
 			}
-			weight: 0.5f
+			weight: 1.5f
 		}
 		{
 			count: 2
@@ -44,6 +53,7 @@
 				count: 1
 				id: "mekanism:yellow_cake_uranium"
 			}
+			weight: 2.0f
 		}
 		{
 			count: 16
@@ -52,6 +62,7 @@
 				count: 1
 				id: "mekanism:fluorite_gem"
 			}
+			weight: 2.0f
 		}
 		{
 			id: "25711903E72D30D1"
@@ -69,7 +80,19 @@
 			}
 			weight: 0.25f
 		}
-		{ id: "319EF898242BDB3A", item: { components: { "mekanism:energy": { energy_containers: [L;256000000L] } }, count: 1, id: "mekanism:ultimate_energy_cube" } }
+		{
+			id: "319EF898242BDB3A"
+			item: {
+				components: {
+					"mekanism:energy": {
+						energy_containers: [L;1024000000L]
+					}
+				}
+				count: 1
+				id: "mekanism_extras:absolute_energy_cube"
+			}
+			weight: 0.5f
+		}
 		{
 			count: 4
 			id: "17CB5AC49849EE8E"
@@ -77,6 +100,75 @@
 				count: 1
 				id: "minecraft:netherite_ingot"
 			}
+		}
+		{
+			amount: 8000L
+			chemical: "mekanism:ethene"
+			id: "6D1398C3054109E4"
+			type: "ftb_quest_nexus:mek_chemical"
+			weight: 1.2f
+		}
+		{
+			amount: 1000L
+			chemical: "mekanism:nuclear_waste"
+			id: "2410A8829A0465BF"
+			type: "ftb_quest_nexus:mek_chemical"
+			weight: 0.4f
+		}
+		{
+			amount: 1000L
+			chemical: "mekanismgenerators:fusion_fuel"
+			id: "2FBCDDA7E10C2156"
+			type: "ftb_quest_nexus:mek_chemical"
+			weight: 0.1f
+		}
+		{
+			amount: 1000L
+			chemical: "mekanismelements:aqua_regia"
+			id: "59B34D1FC77B12B1"
+			type: "ftb_quest_nexus:mek_chemical"
+			weight: 0.6f
+		}
+		{
+			count: 32
+			id: "7EE68F32F6768D36"
+			item: {
+				count: 1
+				id: "extendedae:entro_crystal"
+			}
+		}
+		{
+			count: 16
+			id: "1716256E1D233AB3"
+			item: {
+				count: 1
+				id: "extendedae_plus:lattra_crystal"
+			}
+		}
+		{
+			id: "2B9275FBF1F38024"
+			item: {
+				count: 1
+				id: "appflux:core_256m"
+			}
+			weight: 0.05f
+		}
+		{ id: "614FB0B1A9F9DDC1", item: { count: 1, id: "ae2mm:ae_hidden_backup_power" } }
+		{
+			id: "45B987AA98C8D56C"
+			item: {
+				components: {
+					"mekanism:chemicals": {
+						chemical_tanks: [{
+							amount: 9223372036854775807L
+							id: "mekanism:uranium_oxide"
+						}]
+					}
+				}
+				count: 1
+				id: "mekanism:creative_chemical_tank"
+			}
+			weight: 0.01f
 		}
 	]
 }

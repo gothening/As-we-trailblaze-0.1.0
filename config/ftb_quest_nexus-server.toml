@@ -1,0 +1,9 @@
+[defaults]
+	matching = false
+	queuedRewards = true
+	completionToast = true
+
+[rules]
+	autoSubmit = true
+	autoCheck = true
+	networkRewards = true

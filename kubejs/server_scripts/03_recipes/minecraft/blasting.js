@@ -7,7 +7,7 @@ ServerEvents.recipes(event => {
     event.blasting('moremekanismprocessing:dust_apatite', 'elementarium:raw_apatite')
         .xp(0.7)
         .cookingTime(100)
-        .id('kubejs:raw_native_silver_to_silver_ingot_blasting')
+        .id('kubejs:raw_apatite_to_apatite_dust_blasting')
 })
 
 // ==== Phase 13：Elementarium 1 粉 → 1 锭（高炉），仅补齐缺失项 ====

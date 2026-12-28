@@ -1,0 +1,10 @@
+{
+  "item.welt_tech.sodium": "Sodium",
+  "chemical.welt_tech.sodium_hydroxide": "Sodium Hydroxide",
+  "fluid.welt_tech.molten_sodium_chloride": "Molten Sodium Chloride",
+  "block.welt_tech.molten_sodium_chloride": "Molten Sodium Chloride",
+  "item.welt_tech.molten_sodium_chloride_bucket": "Molten Sodium Chloride Bucket",
+  "fluid.welt_tech.sodium_hydroxide_solution": "Sodium Hydroxide Solution",
+  "block.welt_tech.sodium_hydroxide_solution": "Sodium Hydroxide Solution",
+  "item.welt_tech.sodium_hydroxide_solution_bucket": "Sodium Hydroxide Solution Bucket"
+}

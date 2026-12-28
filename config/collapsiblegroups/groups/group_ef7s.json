@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "group_ef7s",
+  "name": {
+    "translate": "collapsible_groups.group.group_ef7s",
+    "fallback": "刨冰"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:rose_sorbet",
+    "flavor_immersed_daily_potus:honey_pomelo_sorbet"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_sorbet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_sorbet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_sorbet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:grass_jelly_sorbet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_sorbet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_sorbet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_sorbet"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_sorbet"
+      }
+    ]
+  }
+}

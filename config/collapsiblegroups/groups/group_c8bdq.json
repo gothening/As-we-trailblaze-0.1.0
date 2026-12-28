@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "group_c8bdq",
+  "name": {
+    "translate": "collapsible_groups.group.group_c8bdq",
+    "fallback": "乳饮料"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:cultured_milk",
+    "flavor_immersed_daily_potus:hot_fresh_milk"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cultured_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:hot_fresh_milk"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_milk_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_milk_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_milk_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:grass_jelly_milk_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_milk_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_milk_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_milk_drink"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_milk_drink"
+      }
+    ]
+  }
+}

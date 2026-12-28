@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "group_1x7hp83",
+  "name": {
+    "translate": "collapsible_groups.group.group_1x7hp83",
+    "fallback": "麻花与麻糖"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:brown_sugar_twist",
+    "flavor_immersed_daily_cibi:sesame_brittle"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:brown_sugar_twist"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sesame_brittle"
+      }
+    ]
+  }
+}

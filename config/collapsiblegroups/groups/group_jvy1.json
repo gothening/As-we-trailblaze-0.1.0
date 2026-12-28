@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_jvy1",
+  "name": {
+    "translate": "collapsible_groups.group.group_jvy1",
+    "fallback": "炒蛋"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:green_pepper_scrambled_eggs",
+    "flavor_immersed_daily_cibi:garlic_chive_scrambled_eggs"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:green_pepper_scrambled_eggs"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:garlic_chive_scrambled_eggs"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:onion_scrambled_eggs"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:wood_ear_scrambled_eggs"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cucumber_scrambled_eggs"
+      }
+    ]
+  }
+}

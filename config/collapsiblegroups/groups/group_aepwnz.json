@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "group_aepwnz",
+  "name": {
+    "translate": "collapsible_groups.group.group_aepwnz",
+    "fallback": "水果气泡水"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:apple_sparkling_water",
+    "flavor_immersed_daily_potus:green_apple_sparkling_water"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "flavor_immersed_daily_potus:drinks/sparkling_water"
+      }
+    ]
+  }
+}

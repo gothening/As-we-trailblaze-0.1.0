@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_fwjp7",
+  "name": {
+    "translate": "collapsible_groups.group.group_fwjp7",
+    "fallback": "桃胶饮"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:osmanthus_peach_gum_nectar",
+    "flavor_immersed_daily_potus:jujube_peach_gum_nectar"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:osmanthus_peach_gum_nectar"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:jujube_peach_gum_nectar"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_peach_gum_drink"
+      }
+    ]
+  }
+}

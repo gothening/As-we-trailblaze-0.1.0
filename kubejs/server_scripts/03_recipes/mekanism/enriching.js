@@ -90,7 +90,7 @@ ServerEvents.recipes(event => {
             count: 2,
             id: 'chemlib:manganese_oxide_dust'
         }
-    }).id('kubejs:cardboard_from_pulp')
+    }).id('kubejs:manganese_oxide_dust_from_manganese_dust_enriching')
 })
 
 // 2026-12-08 修复：原配方 input 多包一层 ingredient，按原 ID 重建

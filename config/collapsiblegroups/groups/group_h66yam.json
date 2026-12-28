@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_h66yam",
+  "name": {
+    "translate": "collapsible_groups.group.group_h66yam",
+    "fallback": "菌菇小炒"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:chinese_yam_with_wood_ear",
+    "flavor_immersed_daily_cibi:bell_pepper_with_king_oyster_mushrooms"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chinese_yam_with_wood_ear"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:bell_pepper_with_king_oyster_mushrooms"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:shiitake_and_enoki"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:mixed_mushroom_stir_fry"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "group_jmvo4v",
+  "name": {
+    "translate": "collapsible_groups.group.group_jmvo4v",
+    "fallback": "风味豆腐"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:zezi_jelly",
+    "flavor_immersed_daily_cibi:stinky_tofu"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:zezi_jelly"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:stinky_tofu"
+      }
+    ]
+  }
+}

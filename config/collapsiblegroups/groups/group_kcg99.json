@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "group_kcg99",
+  "name": {
+    "translate": "collapsible_groups.group.group_kcg99",
+    "fallback": "蛋糕卷"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:banana_cake_roll",
+    "flavor_immersed_daily_cibi:dragon_fruit_cake_roll"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:banana_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:dragon_fruit_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:durian_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:kiwi_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:nectarine_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:melon_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:coconut_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:apple_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:apricot_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:blueberry_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:star_fruit_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cherry_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:grape_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:green_grape_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:green_plum_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:hami_melon_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:hawthorn_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:honey_peach_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:lemon_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:loquat_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:lychee_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:mango_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:mangosteen_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:mulberry_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:orange_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:papaya_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:pear_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:pineapple_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:plum_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:pomegranate_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sweet_berry_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:mandarin_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:watermelon_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:winter_jujube_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:pomelo_cake_roll"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:guava_cake_roll"
+      }
+    ]
+  }
+}

@@ -39,14 +39,14 @@ ServerEvents.recipes(event => {
         }
     }).id('kubejs:hdpe_pellet_from_ethene')
 
-    // Vanilla salt crystallizing is replaced by the brineline recipe below.
+    // Vanilla salt crystallizing is replaced by the welt_tech recipe below.
     event.remove({ id: 'mekanism:crystallizing/salt' })
 
-    // Chemical Crystallizer: 1000 mB sodium -> 1x brineline sodium.
+    // Chemical Crystallizer: 1000 mB sodium -> 1x welt_tech sodium.
     event.custom({
         type: 'mekanism:crystallizing',
         input: { amount: 100, chemical: 'mekanism:sodium' },
-        output: { count: 1, id: 'brineline:sodium' }
+        output: { count: 1, id: 'welt_tech:sodium' }
     }).id('brineline:sodium_item')
 
     // Chemical Crystallizer: 15 mB brine -> 1x salt.

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_kr0f2",
+  "name": {
+    "translate": "collapsible_groups.group.group_kr0f2",
+    "fallback": "西米露"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:sago_nectar",
+    "flavor_immersed_daily_potus:nata_de_coco_sago_nectar"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:sago_nectar"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:nata_de_coco_sago_nectar"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:pudding_sago_nectar"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:taro_balls_sago_nectar"
+      }
+    ]
+  }
+}

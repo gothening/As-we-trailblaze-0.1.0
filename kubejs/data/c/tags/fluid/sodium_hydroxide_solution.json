@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "brineline:sodium_hydroxide_solution",
-    "brineline:flowing_sodium_hydroxide_solution"
+    "welt_tech:sodium_hydroxide_solution",
+    "welt_tech:flowing_sodium_hydroxide_solution"
   ]
 }

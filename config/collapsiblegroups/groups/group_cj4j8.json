@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_cj4j8",
+  "name": {
+    "translate": "collapsible_groups.group.group_cj4j8",
+    "fallback": "冬瓜汤"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:winter_melon_and_shrimp_soup",
+    "flavor_immersed_daily_cibi:winter_melon_and_sweet_corn_soup"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:winter_melon_and_shrimp_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:winter_melon_and_sweet_corn_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:winter_melon_and_mung_bean_soup"
+      }
+    ]
+  }
+}

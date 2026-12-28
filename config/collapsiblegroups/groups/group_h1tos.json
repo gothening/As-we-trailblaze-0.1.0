@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "group_h1tos",
+  "name": {
+    "translate": "collapsible_groups.group.group_h1tos",
+    "fallback": "炖牛腱"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:tomato_beef_shank_stew",
+    "flavor_immersed_daily_cibi:daikon_beef_shank_stew"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:tomato_beef_shank_stew"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:daikon_beef_shank_stew"
+      }
+    ]
+  }
+}

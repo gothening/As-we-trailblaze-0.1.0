@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_zem7lm",
+  "name": {
+    "translate": "collapsible_groups.group.group_zem7lm",
+    "fallback": "焖面与粉条"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:braised_noodles_with_cowpeas",
+    "flavor_immersed_daily_cibi:pickled_cabbage_with_starch_noodles"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:braised_noodles_with_cowpeas"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:pickled_cabbage_with_starch_noodles"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:pork_and_vermicelli"
+      }
+    ]
+  }
+}

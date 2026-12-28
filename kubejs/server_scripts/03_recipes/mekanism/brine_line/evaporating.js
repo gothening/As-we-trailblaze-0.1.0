@@ -1,5 +1,5 @@
 // Mekanism thermal evaporation recipes.
-// brineline chemicals come from startup_scripts/brine_line.js; registrations require a full restart.
+// welt_tech chemicals come from startup_scripts/brine_line.js; registrations require a full restart.
 ServerEvents.recipes(event => {
     // Vanilla lithium evaporation is replaced by the brine route below.
     event.remove({ id: 'mekanism:evaporating/lithium' })
@@ -8,6 +8,6 @@ ServerEvents.recipes(event => {
     event.custom({
         type: 'mekanism:evaporating',
         input: { amount: 10, tag: 'c:brine' },
-        output: { amount: 1, id: 'brineline:molten_sodium_chloride' }
+        output: { amount: 1, id: 'welt_tech:molten_sodium_chloride' }
     }).id('brineline:lithium_evaporation')
 })

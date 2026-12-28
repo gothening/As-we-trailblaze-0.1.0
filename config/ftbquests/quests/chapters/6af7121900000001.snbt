@@ -11001,8 +11001,9 @@
 				}
 			]
 			tasks: [{
+				atlas_image: "6AC22210000000F7"
 				id: "6AC1221000000074"
-				target: 30
+				target: 20
 				type: "trailblazer:atlas_milestone"
 			}]
 			x: -2.5d
@@ -11035,6 +11036,7 @@
 				}
 			]
 			tasks: [{
+				atlas_image: "6AC22210000000F9"
 				id: "6AC1221000000078"
 				target: 50
 				type: "trailblazer:atlas_milestone"
@@ -11069,6 +11071,7 @@
 				}
 			]
 			tasks: [{
+				atlas_image: "6AC22210000000FB"
 				id: "6AC122100000007C"
 				target: 100
 				type: "trailblazer:atlas_milestone"
@@ -11103,8 +11106,9 @@
 				}
 			]
 			tasks: [{
+				atlas_image: "6AC22210000000FD"
 				id: "6AC1221000000080"
-				target: 180
+				target: 170
 				type: "trailblazer:atlas_milestone"
 			}]
 			x: 0.5d
@@ -11146,8 +11150,9 @@
 				}
 			]
 			tasks: [{
+				atlas_image: "6AC22210000000FF"
 				id: "6AC1221000000085"
-				target: 260
+				target: 250
 				type: "trailblazer:atlas_milestone"
 			}]
 			x: 1.5d
@@ -11198,8 +11203,9 @@
 				}
 			]
 			tasks: [{
+				atlas_image: "6AC2221000000101"
 				id: "6AC122100000008B"
-				target: 330
+				target: 320
 				type: "trailblazer:atlas_milestone"
 			}]
 			x: 2.5d
@@ -11268,8 +11274,9 @@
 				}
 			]
 			tasks: [{
+				atlas_image: "6AC2221000000103"
 				id: "6AC2221000000105"
-				target: 410
+				target: 400
 				type: "trailblazer:atlas_milestone"
 			}]
 			x: 3.5d

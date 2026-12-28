@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_atq1zi",
+  "name": {
+    "translate": "collapsible_groups.group.group_atq1zi",
+    "fallback": "冰糖水果"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:yellow_peach_in_rock_sugar_syrup",
+    "flavor_immersed_daily_cibi:hawthorn_in_rock_sugar_syrup"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:yellow_peach_in_rock_sugar_syrup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:hawthorn_in_rock_sugar_syrup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:loquats_in_rock_sugar_syrup"
+      }
+    ]
+  }
+}

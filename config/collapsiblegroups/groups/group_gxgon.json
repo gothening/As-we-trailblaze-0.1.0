@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "group_gxgon",
+  "name": {
+    "translate": "collapsible_groups.group.group_gxgon",
+    "fallback": "烧仙草"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:original_grass_jelly_drink",
+    "flavor_immersed_daily_potus:fresh_milk_grass_jelly_drink"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "flavor_immersed_daily_potus:drinks/grass_jelly"
+      }
+    ]
+  }
+}

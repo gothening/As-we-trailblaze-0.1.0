@@ -158,10 +158,6 @@
       },
       {
         "type": "item",
-        "id": "moderndelight:ice_cream"
-      },
-      {
-        "type": "item",
         "id": "flavor_immersed_daily:appleicecream"
       },
       {
@@ -171,6 +167,38 @@
       {
         "type": "item",
         "id": "flavor_immersed_daily_argo:guava_icecream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_ice_cream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_ice_cream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_ice_cream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:grass_jelly_ice_cream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_ice_cream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_ice_cream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_ice_cream"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_ice_cream"
       }
     ]
   }

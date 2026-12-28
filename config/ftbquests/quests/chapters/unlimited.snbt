@@ -32,62 +32,7 @@
 		}
 	]
 	order_index: 1
-	quest_links: [
-		{
-			id: "257DA7B90E8AF4F9"
-			linked_quest: "22232A7CEC217A85"
-			x: -4.0d
-			y: 5.5d
-		}
-		{
-			id: "666F1022AFCD6358"
-			linked_quest: "000E84DFDFA923F1"
-			x: -3.0d
-			y: 4.5d
-		}
-		{
-			id: "27D255C25EF32FC0"
-			linked_quest: "14D5B2FBC28C95B0"
-			x: -4.0d
-			y: 4.5d
-		}
-		{
-			id: "777A70630BCDBB38"
-			linked_quest: "0B7B74680B49BB88"
-			x: -2.0d
-			y: 3.5d
-		}
-		{
-			id: "5236DBE35324E1CA"
-			linked_quest: "5D8DF7A4BD0E1703"
-			x: -3.0d
-			y: 3.5d
-		}
-		{
-			id: "3F24EF431DEEC482"
-			linked_quest: "3BA20A7ECE89C2C1"
-			x: -4.0d
-			y: 2.5d
-		}
-		{
-			id: "677F23080B39DE17"
-			linked_quest: "49990B6C534B5E7A"
-			x: -3.0d
-			y: 2.5d
-		}
-		{
-			id: "56E8B663706C5361"
-			linked_quest: "5EF1546F21EC1557"
-			x: -2.0d
-			y: 2.5d
-		}
-		{
-			id: "07F22237731A94A1"
-			linked_quest: "49009B2285C7174A"
-			x: -4.0d
-			y: 3.5d
-		}
-	]
+	quest_links: [ ]
 	quests: [
 		{
 			entity_vis_size: 1.0f
@@ -1840,6 +1785,144 @@
 			]
 			x: 6.0d
 			y: 3.5d
+		}
+		{
+			dependencies: ["0192630647333EB5"]
+			entity_vis_size: 1.0f
+			id: "66F983D855178BFA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66F878D57ADF0C55"
+				table_id: 4274405403221927115L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "5B8942130B6E989F"
+				item: { count: 1, id: "mekanism:enrichment_chamber" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0192630647333EB5"]
+			entity_vis_size: 1.0f
+			id: "0EAD90DCDFB6FAB9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1EAD4F79675E3A6B"
+				table_id: 4274405403221927115L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "4A76A8F93190C31F"
+				item: { count: 1, id: "mekanism:nutritional_liquifier" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0192630647333EB5"]
+			entity_vis_size: 1.0f
+			id: "0C35455E435DAB05"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D1B5BB02095088C"
+				table_id: 4274405403221927115L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "004524B33E3D8041"
+				item: { count: 1, id: "mekanism:formulaic_assemblicator" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["24224059F7018EFC"]
+			entity_vis_size: 1.0f
+			id: "14302C39613303C3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C05B7530BB1148C"
+				table_id: 4274405403221927115L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "60E73FD2E0507ADE"
+				item: { count: 1, id: "mekanism:electrolytic_separator" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["24224059F7018EFC"]
+			entity_vis_size: 1.0f
+			id: "0D2F6D1D8AACF6EE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "782A4DE7FC8111D5"
+				table_id: 4274405403221927115L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "461B9B50E56AA4AB"
+				item: { count: 1, id: "mekanism:osmium_compressor" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["24224059F7018EFC"]
+			entity_vis_size: 1.0f
+			id: "02BBB87EF68911F8"
+			tasks: [{
+				id: "6FB6DFF73E437B5E"
+				item: { count: 1, id: "mekanism:pressurized_reaction_chamber" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3118D1A0EF903C61"]
+			entity_vis_size: 1.0f
+			id: "238E035E9EF3AC7A"
+			tasks: [{
+				id: "4659610C3BEB148F"
+				item: { count: 1, id: "mekanism:chemical_injection_chamber" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3118D1A0EF903C61"]
+			entity_vis_size: 1.0f
+			id: "26C9226984913E72"
+			tasks: [{
+				id: "7B2CF215BB1449D8"
+				item: { count: 1, id: "mekmm:planting_station" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["23ACBB80A3A33351"]
+			entity_vis_size: 1.0f
+			id: "6A6B621C87F621F3"
+			tasks: [{
+				id: "6EC9ECE51204E71C"
+				item: { count: 1, id: "mekanism:digital_miner" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.5d
 		}
 	]
 }

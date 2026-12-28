@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_fww9",
+  "name": {
+    "translate": "collapsible_groups.group.group_fww9",
+    "fallback": "奶绿"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:jasmine_green_milk_tea",
+    "flavor_immersed_daily_potus:apple_green_milk_tea"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:jasmine_green_milk_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:apple_green_milk_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:taro_paste_green_milk_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cookie_green_milk_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:taro_balls_green_milk_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_grape_jasmine_green_milk_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:creme_brulee_green_milk_tea"
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_h4w0l",
+  "name": {
+    "translate": "collapsible_groups.group.group_h4w0l",
+    "fallback": "炒虾仁"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:broccoli_and_shrimp",
+    "flavor_immersed_daily_cibi:cucumber_and_shrimp"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:broccoli_and_shrimp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cucumber_and_shrimp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:peas_and_shrimp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sweet_corn_and_shrimp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chives_and_shrimp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:luffa_and_shrimp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:longjing_shrimp"
+      }
+    ]
+  }
+}

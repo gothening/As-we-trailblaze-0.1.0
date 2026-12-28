@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_e2wgp4",
+  "name": {
+    "translate": "collapsible_groups.group.group_e2wgp4",
+    "fallback": "水果啵啵"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:watermelon_boba",
+    "flavor_immersed_daily_potus:mango_boba"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:watermelon_boba"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:mango_boba"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:strawberry_boba"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_grape_boba"
+      }
+    ]
+  }
+}

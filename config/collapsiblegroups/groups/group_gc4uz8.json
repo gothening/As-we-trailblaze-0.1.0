@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "id": "group_gc4uz8",
+  "name": {
+    "translate": "collapsible_groups.group.group_gc4uz8",
+    "fallback": "经典咖啡"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:espresso",
+    "flavor_immersed_daily_potus:cold_brew"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:espresso"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cold_brew"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:cafe_au_lait"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:caramel_macchiato"
+      }
+    ]
+  }
+}

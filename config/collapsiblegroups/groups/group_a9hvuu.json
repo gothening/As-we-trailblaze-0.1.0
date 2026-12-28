@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_a9hvuu",
+  "name": {
+    "translate": "collapsible_groups.group.group_a9hvuu",
+    "fallback": "中式糕点"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:cassava_cake",
+    "flavor_immersed_daily_cibi:coconut_cassava_cake"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cassava_cake"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:coconut_cassava_cake"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:mung_bean_cake"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:walnut_flour_cake"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:brown_rice_sponge"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:osmanthus_rice_cake"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:pear_rice_cake"
+      }
+    ]
+  }
+}

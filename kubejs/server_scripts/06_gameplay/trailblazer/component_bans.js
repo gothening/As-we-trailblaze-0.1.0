@@ -57,9 +57,16 @@ PlayerEvents.tick(event => {
     const player = event.player
     if (player.getServer().getTickCount() % CHECK_INTERVAL_TICKS !== 0) return
 
+    let changed = false
     const inventory = player.getInventory()
     for (let i = 0; i < inventory.getContainerSize(); i++) {
-        purgeStack(inventory.getItem(i))
+        const stack = inventory.getItem(i)
+        if (global.awtFixCompass(stack)) changed = true
+        purgeStack(stack)
+    }
+    if (changed) {
+        inventory.setChanged()
+        player.containerMenu.broadcastChanges()
     }
 
     // Covers whatever container the player has open right now.

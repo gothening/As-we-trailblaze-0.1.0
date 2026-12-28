@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_gubx9e",
+  "name": {
+    "translate": "collapsible_groups.group.group_gubx9e",
+    "fallback": "腊肉小炒"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:chilies_with_cured_pork",
+    "flavor_immersed_daily_cibi:cowpeas_with_cured_pork"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chilies_with_cured_pork"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cowpeas_with_cured_pork"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cauliflower_with_cured_pork"
+      }
+    ]
+  }
+}

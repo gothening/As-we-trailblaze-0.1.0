@@ -211,6 +211,9 @@
   "balm": {
     "jade": true
   },
+  "ftb_quest_nexus": {
+    "submitter": true
+  },
   "modularrouters": {
     "router": true
   },

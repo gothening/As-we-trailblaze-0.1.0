@@ -137,7 +137,7 @@ ServerEvents.recipes(event => {
         },
         "chemical_input": {
             "amount": 30,
-            "chemical": "brineline:sodium_hydroxide"
+            "chemical": "welt_tech:sodium_hydroxide"
         },
         "item_output": {
             "count": 2,
@@ -160,7 +160,7 @@ ServerEvents.recipes(event => {
         },
         "chemical_input": {
             "amount": 30,
-            "chemical": "brineline:sodium_hydroxide"
+            "chemical": "welt_tech:sodium_hydroxide"
         },
         "item_output": {
             "count": 2,
@@ -183,7 +183,7 @@ ServerEvents.recipes(event => {
         },
         "chemical_input": {
             "amount": 20,
-            "chemical": "brineline:sodium_hydroxide"
+            "chemical": "welt_tech:sodium_hydroxide"
         },
         "item_output": {
             "count": 4,
@@ -208,7 +208,7 @@ ServerEvents.recipes(event => {
         },
         "chemical_input": {
             "amount": 20,
-            "chemical": "brineline:sodium_hydroxide"
+            "chemical": "welt_tech:sodium_hydroxide"
         },
         "item_output": {
             "count": 4,
@@ -231,7 +231,7 @@ ServerEvents.recipes(event => {
         },
         "chemical_input": {
             "amount": 20,
-            "chemical": "brineline:sodium_hydroxide"
+            "chemical": "welt_tech:sodium_hydroxide"
         },
         "item_output": {
             "count": 1,
@@ -257,7 +257,7 @@ ServerEvents.recipes(event => {
         },
         "chemical_input": {
             "amount": 100,
-            "chemical": "brineline:sodium_hydroxide"
+            "chemical": "welt_tech:sodium_hydroxide"
         },
         "item_output": {
             "count": 10,
@@ -394,4 +394,29 @@ ServerEvents.recipes(event => {
             id: 'mekanism_extras:molten_thermonuclear'
         }
     }).id('mekanism_extras:reaction/molten_thermonuclear_gasification/molten_thermonuclear')
+})
+const ptStates = ['pt_4', 'pt_3', 'pt_2', 'pt_1', 'pt_spent']
+ServerEvents.recipes(event => {
+  const pt = i => 'welt_tech:' + ptStates[i]
+  function prc(name, input, fluid, mb, chemical, amount, output, count, gas, qty) {
+    const data = {
+      type: 'mekanism:reaction',
+      item_input: { item: input, count: 1 },
+      fluid_input: { fluid: fluid, amount: mb },
+      chemical_input: { chemical: chemical, amount: amount },
+      item_output: { id: output, count: count },
+      duration: 100
+    }
+    if (gas) data.chemical_output = { id: gas, amount: qty }
+    event.custom(data).id('welt_tech:reaction/pt_' + name)
+  }
+  prc('activate', 'oritech:platinum_ingot', 'minecraft:water', 100,
+    'mekanismelements:aqua_regia', 25, pt(0), 1)
+  for (let i = 0; i < 4; i++) {
+    prc('acid_' + (4 - i), pt(i), 'mekanismelements:nitrogen_dioxide', 600,
+      'mekanism:water_vapor', 200, pt(i + 1), 1, 'mekanismelements:nitric_acid', 625)
+  }
+  prc('recover', pt(4), 'minecraft:water', 100,
+    'mekanismelements:aqua_regia', 25, 'oritech:platinum_nugget', 8,
+    'welt_tech:spent_liquor', 100)
 })

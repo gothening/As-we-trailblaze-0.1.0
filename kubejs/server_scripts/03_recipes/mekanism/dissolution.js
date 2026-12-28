@@ -18,7 +18,7 @@ event.remove({ id: 'moremekanismprocessing:processing/apatite/gem/from_ore' })
 
     const sohy = {
         amount: 100,
-        chemical: 'brineline:sodium_hydroxide'
+        chemical: 'welt_tech:sodium_hydroxide'
     }
     const waste = {
         amount: 100,
@@ -37,7 +37,7 @@ event.remove({ id: 'moremekanismprocessing:processing/apatite/gem/from_ore' })
         { id: 'aluminum_from_ore', tag: 'c:ores/aluminum', acid: sohy, output: { amount: 1200, id: 'moremekanismprocessing:dirty_aluminum' } },
         { id: 'apatite_from_ore', item: 'minecraft:netherrack', acid: sohy, output: { amount: 1200, id: 'moremekanismprocessing:dirty_apatite' } },
         { id: 'acid_recycle', item: 'mekanism:dust_sulfur', acid: waste, output: { amount: 200, id: 'mekanism:sulfur_dioxide' } },
-        { id: 'akanine_recycle', item: 'brineline:sodium', acid: waste, output: { amount: 200, id: 'brineline:sodium_hydroxide' } },
+        { id: 'akanine_recycle', item: 'welt_tech:sodium', acid: waste, output: { amount: 200, id: 'welt_tech:sodium_hydroxide' } },
         { id: 'netherite_recycle', item: 'mekanism:dust_netherite', acid: waste, output: { amount: 200, id: 'mekanismelements:netherite_acid' } },
         { id: 'silver_from_ore', tag: 'c:ores/silver', acid: acid, output: { amount: 1600, id: 'moremekanismprocessing:dirty_silver' } }, 
         { id: 'naquadah_from_ore', tag: 'c:ores/naquadah', acid: acid, output: { amount: 1200, id: 'mekanism_extras:dirty_naquadah' } },
@@ -72,7 +72,7 @@ event.remove({ id: 'moremekanismprocessing:processing/apatite/gem/from_ore' })
 ServerEvents.recipes(event => {
     const sohy = {
         amount: 10,
-        chemical: 'brineline:sodium_hydroxide'
+        chemical: 'welt_tech:sodium_hydroxide'
     }
 
     const colors = [

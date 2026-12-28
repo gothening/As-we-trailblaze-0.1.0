@@ -152,23 +152,6 @@ ServerEvents.recipes(event => {
     ).id("avaritia_tweak:ad_astra_compressor");
 
     avaritia.shaped_table(
-        1,
-        "eplus:advanced_table",
-        [
-            "!#!",
-            "$%$",
-            "!&!"
-        ],
-        {
-            "!": "allthemodium:unobtainium_ingot",
-            "#": "eplus:decorative_book",
-            "$": "minecraft:gold_ingot",
-            "%": "minecraft:enchanting_table",
-            "&": "minecraft:ender_eye"
-        }
-    ).id("avaritia_tweak:advanced_enchant_table");
-
-    avaritia.shaped_table(
         4,
         "ae2:creative_energy_cell",
         [
@@ -186,7 +169,7 @@ ServerEvents.recipes(event => {
             "!": "excessive_utilities:creative_mill",
             "#": "mekanism:creative_energy_cube",
             "$": "draconicevolution:creative_op_capacitor",
-            "%": "oritech:creative_storage_block",
+            "%": "create:creative_motor",
             "&": "enderio:creative_power",
             "(": "avaritia_integration:infinity_control_circuit"
         }
@@ -483,22 +466,6 @@ ServerEvents.recipes(event => {
             "#": "ad_astra:etrium_nugget"
         }
     ).id("avaritia_tweak:electronic_core");
-
-    avaritia.shaped_table(
-        1,
-        "eplus:decorative_book",
-        [
-            "!#",
-            "$%",
-            "!#"
-        ],
-        {
-            "!": "excessive_utilities:enchanted_ingot",
-            "#": "allthemodium:allthemodium_ingot",
-            "$": "minecraft:book",
-            "%": "minecraft:experience_bottle"
-        }
-    ).id("avaritia_tweak:enchant_book");
 
     avaritia.shaped_table(
         4,
@@ -1009,30 +976,6 @@ ServerEvents.recipes(event => {
             "%": "avaritia:dense_neutron_collector"
         }
     ).id("avaritia_tweak:neutron_mk2");
-
-    avaritia.shaped_table(
-        4,
-        "oritech:creative_storage_block",
-        [
-            "!#######!",
-            "#!$%%%$!#",
-            "#$!$&$!$#",
-            "#%$%%%$%#",
-            "#%&%(%&%#",
-            "#%$%%%$%#",
-            "#$!$&$!$#",
-            "#!$%%%$!#",
-            "!#######!"
-        ],
-        {
-            "!": "oritech:nuke",
-            "#": "oritech:black_hole_block",
-            "$": "oritechthings:addon_block_efficient_speed_tier_9",
-            "%": "avaritia:infinity_ingot",
-            "&": "oritech:capacitor_addon_extender",
-            "(": "oritech:small_storage_block"
-        }
-    ).id("avaritia_tweak:oritech_energy");
 
     avaritia.shaped_table(
         1,

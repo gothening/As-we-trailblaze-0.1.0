@@ -65,7 +65,7 @@
   },
   {
     "matchItems": ["elementarium:nickel_ingot"],
-    "resultItems": "moremekanismprocessing:nickel_ingot",
+    "resultItems": "oritech:nickel_ingot",
     "rules": {
       "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
       "tag": {"item": "replace"}
@@ -81,7 +81,7 @@
   },
   {
     "matchItems": ["elementarium:platinum_ingot"],
-    "resultItems": "moremekanismprocessing:platinum_ingot",
+    "resultItems": "oritech:platinum_ingot",
     "rules": {
       "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
       "tag": {"item": "replace"}
@@ -121,7 +121,7 @@
   },
   {
     "matchItems": ["elementarium:zinc_ingot"],
-    "resultItems": "moremekanismprocessing:zinc_ingot",
+    "resultItems": "create:zinc_ingot",
     "rules": {
       "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
       "tag": {"item": "replace"}
@@ -185,7 +185,7 @@
   },
   {
     "matchItems": ["elementarium:nickel_dust"],
-    "resultItems": "moremekanismprocessing:dust_nickel",
+    "resultItems": "oritech:nickel_dust",
     "rules": {
       "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
       "tag": {"item": "replace"}
@@ -201,7 +201,7 @@
   },
   {
     "matchItems": ["elementarium:platinum_dust"],
-    "resultItems": "moremekanismprocessing:dust_platinum",
+    "resultItems": "oritech:platinum_dust",
     "rules": {
       "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
       "tag": {"item": "replace"}
@@ -246,5 +246,9 @@
       "data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"},
       "tag": {"item": "replace"}
     }
-  }
+  },
+  {"matchItems": ["moremekanismprocessing:clump_nickel"], "resultItems": "oritech:nickel_clump", "rules": {"data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"}, "tag": {"item": "replace"}}},
+  {"matchItems": ["moremekanismprocessing:clump_platinum"], "resultItems": "oritech:platinum_clump", "rules": {"data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"}, "tag": {"item": "replace"}}},
+  {"matchItems": ["moremekanismprocessing:clump_zinc"], "resultItems": "create:crushed_raw_zinc", "rules": {"data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"}, "tag": {"item": "replace"}}},
+  {"matchItems": ["moremekanismprocessing:shard_silver"], "resultItems": "mekmm:shard_silver", "rules": {"data": {"recipe": "replace", "loot_table": "replace", "advancement": "replace"}, "tag": {"item": "replace"}}}
 ]

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "group_fct1b",
+  "name": {
+    "translate": "collapsible_groups.group.group_fct1b",
+    "fallback": "星冰乐"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:matcha_frappe",
+    "flavor_immersed_daily_potus:black_tea_frappe"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "flavor_immersed_daily_potus:drinks/frappuccino"
+      }
+    ]
+  }
+}

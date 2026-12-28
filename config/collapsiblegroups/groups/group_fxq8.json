@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "group_fxq8",
+  "name": {
+    "translate": "collapsible_groups.group.group_fxq8",
+    "fallback": "奶茶"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:taro_paste_milk_tea",
+    "flavor_immersed_daily_potus:cookie_milk_tea"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "tag": "flavor_immersed_daily_potus:drinks/milk_tea"
+      }
+    ]
+  }
+}

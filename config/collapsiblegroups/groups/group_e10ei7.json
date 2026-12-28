@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "group_e10ei7",
+  "name": {
+    "translate": "collapsible_groups.group.group_e10ei7",
+    "fallback": "江南面点"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:jinhua_crisp",
+    "flavor_immersed_daily_cibi:brown_sugar_bun"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:jinhua_crisp"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:brown_sugar_bun"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:donghe_pancake"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:jizi_guo"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sesame_shaobing"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "item.welt_tech.sodium": "钠",
+  "chemical.welt_tech.sodium_hydroxide": "氢氧化钠",
+  "fluid.welt_tech.molten_sodium_chloride": "熔融氯化钠",
+  "block.welt_tech.molten_sodium_chloride": "熔融氯化钠",
+  "item.welt_tech.molten_sodium_chloride_bucket": "熔融氯化钠桶",
+  "fluid.welt_tech.sodium_hydroxide_solution": "氢氧化钠溶液",
+  "block.welt_tech.sodium_hydroxide_solution": "氢氧化钠溶液",
+  "item.welt_tech.sodium_hydroxide_solution_bucket": "氢氧化钠溶液桶"
+}

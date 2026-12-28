@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_j1p3",
+  "name": {
+    "translate": "collapsible_groups.group.group_j1p3",
+    "fallback": "汽水"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:rose_soda",
+    "flavor_immersed_daily_potus:honey_pomelo_soda"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_soda"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_soda"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:grass_jelly_soda"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_soda"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_soda"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_soda"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_soda"
+      }
+    ]
+  }
+}

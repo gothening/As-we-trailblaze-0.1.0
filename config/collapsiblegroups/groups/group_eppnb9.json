@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "group_eppnb9",
+  "name": {
+    "translate": "collapsible_groups.group.group_eppnb9",
+    "fallback": "烧焖时蔬"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:soy_braised_winter_melon",
+    "flavor_immersed_daily_cibi:soy_braised_eggplant"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:soy_braised_winter_melon"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:soy_braised_eggplant"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sichuan_garlic_eggplant"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cowpeas_with_eggplant"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:napa_cabbage_with_starch_sheets"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cabbage_with_vermicelli"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "group_jmwc2r",
+  "name": {
+    "translate": "collapsible_groups.group.group_jmwc2r",
+    "fallback": "风味酸奶"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:rose_yogurt",
+    "flavor_immersed_daily_potus:honey_pomelo_yogurt"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:grass_jelly_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_yogurt"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_yogurt"
+      }
+    ]
+  }
+}

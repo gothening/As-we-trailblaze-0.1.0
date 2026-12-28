@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "group_l622",
+  "name": {
+    "translate": "collapsible_groups.group.group_l622",
+    "fallback": "硬糖"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:rose_hard_candy",
+    "flavor_immersed_daily_potus:honey_pomelo_hard_candy"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:rose_hard_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:honey_pomelo_hard_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:black_sesame_hard_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:smoked_plum_hard_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:green_apple_hard_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:red_date_hard_candy"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:bayberry_hard_candy"
+      }
+    ]
+  }
+}

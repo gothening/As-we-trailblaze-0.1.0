@@ -33,7 +33,7 @@
 			y: 4.0d
 		}
 		{
-			alpha: 20
+			alpha: 100
 			click_action: "none:"
 			height: 16.0d
 			id: "40A9AEF0BB855BB4"

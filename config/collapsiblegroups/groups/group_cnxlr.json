@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "group_cnxlr",
+  "name": {
+    "translate": "collapsible_groups.group.group_cnxlr",
+    "fallback": "原叶茶"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_potus:longjing_green_tea",
+    "flavor_immersed_daily_potus:biluochun"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:longjing_green_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:biluochun"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:ceylon_black_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:assam_black_tea"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:tieguanyin"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:roasted_tieguanyin"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:four_seasons"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:jin_xuan_oolong"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:da_hong_pao"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_potus:roasted_rock_tea"
+      }
+    ]
+  }
+}

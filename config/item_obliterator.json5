@@ -771,10 +771,6 @@
   "chicken_roost:ingot_aluminum",
   // More Mekanism Processing aluminum processing chain - disabled and cleared
   // from inventories, opened containers and item entities in the world
-  "moremekanismprocessing:crystal_aluminum",
-  "moremekanismprocessing:shard_aluminum",
-  "moremekanismprocessing:clump_aluminum",
-  "moremekanismprocessing:dirty_dust_aluminum",
   // The Titans Neo steel tier - item ids only (Obliterator matches by id, so
   // SolsRelicData custom_data variants are covered by the base id)
   "thetitansneo:steel_ingot",
@@ -819,26 +815,13 @@
   // ATO / MMP duplicate registration ids that lost their obtainability to
   // Almost Unified (recipes now output the surviving same-material id).
   // Only the legacy ids are banned; every replacement stays registered.
-  "moremekanismprocessing:clump_iridium",
   "moremekanismprocessing:clump_nickel",
   "moremekanismprocessing:clump_platinum",
   "moremekanismprocessing:clump_zinc",
-  "moremekanismprocessing:crystal_iridium",
-  "moremekanismprocessing:crystal_nickel",
-  "moremekanismprocessing:crystal_platinum",
-  "moremekanismprocessing:crystal_zinc",
-  "moremekanismprocessing:dirty_dust_iridium",
-  "moremekanismprocessing:dirty_dust_nickel",
-  "moremekanismprocessing:dirty_dust_platinum",
-  "moremekanismprocessing:dirty_dust_zinc",
   "moremekanismprocessing:dust_nickel",
   "moremekanismprocessing:dust_platinum",
   "moremekanismprocessing:dust_ruby",
-  "moremekanismprocessing:shard_iridium",
-  "moremekanismprocessing:shard_nickel",
-  "moremekanismprocessing:shard_platinum",
   "moremekanismprocessing:shard_silver",
-  "moremekanismprocessing:shard_zinc",
   "moremekanismprocessing:zinc_ingot",
   "moremekanismprocessing:zinc_nugget",
   "mek_ex:upgrade_void",

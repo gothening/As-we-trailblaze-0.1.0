@@ -1,0 +1,11 @@
+[ftbqUi]
+	#Allowed Values: ORIGINAL, GLASS
+	mode = "ORIGINAL"
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0
+	opacity = 1.0
+	# Default: 8
+	# Range: 0 ~ 16
+	blurRadius = 8
+	showSubmitterButton = true
+	searchSuggestions = true

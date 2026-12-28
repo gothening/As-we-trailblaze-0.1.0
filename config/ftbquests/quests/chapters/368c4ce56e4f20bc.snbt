@@ -87,13 +87,13 @@
 			id: "2413E32ABE8CE689"
 			rewards: [
 				{
-					auto: "enabled"
+					auto: "disabled"
 					command: "/scoreboard objectives add death deathCount"
 					id: "2C345F8E6E463C67"
 					type: "command"
 				}
 				{
-					auto: "enabled"
+					auto: "disabled"
 					command: "/scoreboard objectives setdisplay sidebar death"
 					id: "7F2D01A36F433BD8"
 					type: "command"

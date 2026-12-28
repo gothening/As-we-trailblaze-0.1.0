@@ -294,11 +294,11 @@
       },
       {
         "type": "fluid",
-        "id": "brineline:molten_sodium_chloride"
+        "id": "welt_tech:molten_sodium_chloride"
       },
       {
         "type": "fluid",
-        "id": "brineline:sodium_hydroxide_solution"
+        "id": "welt_tech:sodium_hydroxide_solution"
       },
       {
         "type": "fluid",

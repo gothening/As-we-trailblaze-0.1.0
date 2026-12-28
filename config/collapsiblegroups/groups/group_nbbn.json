@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "group_nbbn",
+  "name": {
+    "translate": "collapsible_groups.group.group_nbbn",
+    "fallback": "蒸蛋"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:clam_custard",
+    "flavor_immersed_daily_cibi:shrimp_custard"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:clam_custard"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:shrimp_custard"
+      }
+    ]
+  }
+}

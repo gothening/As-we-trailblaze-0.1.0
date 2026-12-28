@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "id": "group_efojv5",
+  "name": {
+    "translate": "collapsible_groups.group.group_efojv5",
+    "fallback": "清蒸贝类"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:steamed_yesso",
+    "flavor_immersed_daily_cibi:steamed_razor"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_yesso"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_razor"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:steamed_mussel"
+      }
+    ]
+  }
+}

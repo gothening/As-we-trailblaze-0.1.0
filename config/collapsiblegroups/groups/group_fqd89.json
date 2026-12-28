@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "group_fqd89",
+  "name": {
+    "translate": "collapsible_groups.group.group_fqd89",
+    "fallback": "杂粮粥"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:millet_and_sweet_potato_congee",
+    "flavor_immersed_daily_cibi:millet_and_yam_congee"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:millet_and_sweet_potato_congee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:millet_and_yam_congee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:oat_porridge_with_jujubes"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:walnut_oat_porridge"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:red_bean_and_sorghum_congee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sticky_rice_congee_with_cured_pork"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:pea_and_sticky_rice_congee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:purple_sweet_potato_congee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sweet_potato_congee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:chinese_yam_congee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:sweet_corn_congee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:red_date_congee"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:red_bean_rice_congee"
+      }
+    ]
+  }
+}

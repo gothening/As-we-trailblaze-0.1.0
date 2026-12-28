@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "group_eydlbm",
+  "name": {
+    "translate": "collapsible_groups.group.group_eydlbm",
+    "fallback": "牛羊小炒"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:onion_and_beef",
+    "flavor_immersed_daily_cibi:scallion_lamb"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:onion_and_beef"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:scallion_lamb"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:scallion_beef"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cumin_lamb"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:king_oyster_mushrooms_with_beef"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:cumin_beef_with_bell_peppers"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:two_pepper_beef"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:broccoli_with_beef"
+      }
+    ]
+  }
+}

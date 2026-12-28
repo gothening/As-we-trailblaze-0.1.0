@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "group_fbxla",
+  "name": {
+    "translate": "collapsible_groups.group.group_fbxla",
+    "fallback": "排骨汤"
+  },
+  "enabled": true,
+  "icon": [
+    "flavor_immersed_daily_cibi:corn_and_pork_rib_soup",
+    "flavor_immersed_daily_cibi:lotus_root_and_pork_rib_soup"
+  ],
+  "filter": {
+    "any": [
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:corn_and_pork_rib_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:lotus_root_and_pork_rib_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:yam_and_pork_rib_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:winter_melon_and_pork_rib_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:daikon_and_pork_rib_soup"
+      },
+      {
+        "type": "item",
+        "id": "flavor_immersed_daily_cibi:carrot_corn_and_rib_soup"
+      }
+    ]
+  }
+}

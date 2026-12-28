@@ -102,18 +102,52 @@
         return true
     }
 
+    function campfireGroupBox(groups, level, box) {
+        for (var i = 0; i < groups.length; i++) {
+            var group = groups[i]
+            if (group.dim !== String(level.dimension)) continue
+            if (!group.bounds.intersects(box)) continue
+            for (var j = 0; j < group.boxes.length; j++) {
+                if (!group.boxes[j].intersects(box)) continue
+                var merged = group.bounds.minmax(box)
+                if (merged.getXsize() > box.getXsize() * 2 || merged.getYsize() > box.getYsize() * 2 || merged.getZsize() > box.getZsize() * 2) break
+                group.bounds = merged
+                group.boxes.push(box)
+                return group
+            }
+        }
+        var created = { dim: String(level.dimension), bounds: box, boxes: [box] }
+        groups.push(created)
+        return created
+    }
+
     ServerEvents.tick(function (event) {
         if (event.server.getTickCount() % CHECK_INTERVAL !== 0) return
         var fires = collectLitCampfires(event.server)
 
-        // 玩家：一轮只判定一次，多个营火不会叠加或重复刷新
+        var buckets = {}
+        Object.keys(fires).forEach(function (dim) {
+            var byChunk = buckets[dim] = {}
+            fires[dim].forEach(function (fire) {
+                var key = Math.floor(fire.x / 16) + ',' + Math.floor(fire.z / 16)
+                if (!byChunk[key]) byChunk[key] = []
+                byChunk[key].push(fire)
+            })
+        })
         event.server.players.forEach(function (player) {
-            var list = fires[String(player.level.dimension)]
-            if (!list) return
-            for (var i = 0; i < list.length; i++) {
-                if (near(list[i], player, PLAYER_R2)) {
-                    heal(player)
-                    return
+            var byChunk = buckets[String(player.level.dimension)]
+            if (!byChunk) return
+            var r = CONFIG.healingRadius
+            for (var x = Math.floor((player.x - r) / 16); x <= Math.floor((player.x + r) / 16); x++) {
+                for (var z = Math.floor((player.z - r) / 16); z <= Math.floor((player.z + r) / 16); z++) {
+                    var list = byChunk[x + ',' + z]
+                    if (!list) continue
+                    for (var i = 0; i < list.length; i++) {
+                        if (near(list[i], player, PLAYER_R2)) {
+                            heal(player)
+                            return
+                        }
+                    }
                 }
             }
         })
@@ -121,14 +155,21 @@
         if (!CONFIG.healPassiveMobs) return
         Object.keys(fires).forEach(function (dim) {
             var list = fires[dim]
-            var done = {}
+            var done = {}, groups = [], queries = []
             for (var i = 0; i < list.length; i++) {
                 var f = list[i]
                 var box = new $AABB(
                     f.x - MOB_R, f.y - MOB_R, f.z - MOB_R,
                     f.x + MOB_R, f.y + MOB_R, f.z + MOB_R
                 )
-                f.level.getEntities(null, box).forEach(function (e) {
+                queries.push({ fire: f, group: campfireGroupBox(groups, f.level, box), box: box })
+            }
+            for (var j = 0; j < queries.length; j++) {
+                var query = queries[j]
+                var f = query.fire
+                if (!query.group.all) query.group.all = f.level.getEntities(null, query.group.bounds)
+                query.group.all.forEach(function (e) {
+                    if (!query.box.intersects(e.getBoundingBox())) return
                     if (e.type === 'minecraft:player' || !isPassiveMob(e)) return
                     if (!near(f, e, MOB_R2)) return
                     var id = String(e.uuid)
