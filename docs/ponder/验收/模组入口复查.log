@@ -1,0 +1,99 @@
+START	1798571005412-en_us	340x245
+JEI	56134
+TICK	create:basin	create:basin	create:basin	1130	1130	true	6	8,0	Processing Items in the Basin
+TICK	create:mechanical_mixer/mixing	create:basin	create:mechanical_mixer	509	509	true	3	0,0	Processing Items with the Mechanical Mixer
+TICK	create:mechanical_press/compacting	create:basin	create:mechanical_press_compacting	503	503	true	3	0,0	Compacting items with the Mechanical Press
+TICK	create:crushing_wheel	create:crushing_wheel	create:crushing_wheels	406	406	true	4	25,0	Processing Items with Crushing Wheels
+TICK	create:deployer/contraption	create:deployer	create:deployer_contraption	526	526	true	3	0,0	Using Deployers on Contraptions
+TICK	create:deployer/filter	create:deployer	create:deployer	896	896	true	5	8,34	Using the Deployer
+TICK	create:deployer/modes	create:deployer	create:deployer_modes	289	289	true	2	0,0	Modes of the Deployer
+TICK	create:deployer/processing	create:deployer	create:deployer_processing	513	513	true	3	0,0	Processing Items using Deployers
+TICK	create:deployer/redstone	create:deployer	create:deployer_redstone	358	358	true	2	0,0	Controlling Deployers with Redstone
+TICK	create:depot	create:depot	create:depot	461	461	true	4	0,0	Using Depots
+TICK	create:fan/direction	create:encased_fan	create:fan_direction	198	198	true	2	0,0	Air flow of Encased Fans
+TICK	create:fan/processing	create:encased_fan	create:fan_processing	1150	1150	true	5	54,0	Processing Items using Encased Fans
+TICK	create:large_water_wheel	create:large_water_wheel	create:large_water_wheel	569	569	true	3	0,0	Generating Rotational Force using Large Water Wheels
+TICK	create:mechanical_crafter/connect	create:mechanical_crafter	create:mechanical_crafter_connect	533	533	true	3	0,0	Connecting Inventories of Crafters
+TICK	create:mechanical_crafter/covers	create:mechanical_crafter	create:mechanical_crafter_covers	553	553	true	3	10,0	Covering slots of Mechanical Crafters
+TICK	create:mechanical_crafter/setup	create:mechanical_crafter	create:mechanical_crafter	998	998	true	7	0,0	Setting up Mechanical Crafters
+TICK	create:mechanical_mixer/mixing	create:mechanical_mixer	create:mechanical_mixer	509	509	true	3	0,0	Processing Items with the Mechanical Mixer
+TICK	create:mechanical_press/compacting	create:mechanical_press	create:mechanical_press_compacting	503	503	true	3	0,0	Compacting items with the Mechanical Press
+TICK	create:mechanical_press/pressing	create:mechanical_press	create:mechanical_press	471	471	true	3	0,0	Processing Items with the Mechanical Press
+TICK	create:millstone	create:millstone	create:millstone	500	500	true	4	3,0	Processing Items in the Millstone
+TICK	create:sail	create:white_sail	create:sail	418	418	true	4	0,0	Assembling Windmills using Sails
+TICK	create:windmill_bearing/source	create:windmill_bearing	create:windmill_source	629	629	true	5	0,0	Generating Rotational Force using Windmill Bearings
+TICK	create:windmill_bearing/structure	create:windmill_bearing	create:windmill_structure	157	157	true	1	0,0	Windmill Contraptions
+TICK	create_connected:kinetic_battery	create_connected:kinetic_battery	create_connected:kinetic_battery	1160	1160	true	6	0,0	Storing kinetic stress with Kinetic Battery
+TICK	create_connected:kinetic_battery_automation	create_connected:kinetic_battery	create_connected:kinetic_battery_automation	810	810	true	4	82,0	Automating energy transfer
+TICK	create_connected:kinetic_battery_chaining	create_connected:kinetic_battery	create_connected:kinetic_battery_chaining	960	960	true	5	0,0	Chaining multiple Kinetic Batteries
+TICK	create:train_track/portal	mekanicalcreate:fluid_mekanical_factory	mekanicalcreate:mekanical_factory_structure	699	699	true	9	0,0	Mekanical Factory Structure
+TICK	create:train_track/portal	mekanicalcreate:mekanical_factory_casing	mekanicalcreate:mekanical_factory_structure	699	699	true	9	0,0	Mekanical Factory Structure
+TICK	create:train_track/portal	mekanicalcreate:mekanical_factory_fluid_core	mekanicalcreate:mekanical_factory_structure	699	699	true	9	0,0	Mekanical Factory Structure
+TICK	create:train_track/portal	mekanicalcreate:mekanical_factory_port	mekanicalcreate:mekanical_factory_structure	699	699	true	9	0,0	Mekanical Factory Structure
+TICK	mekanism_ponders:creating_thermoelectric_boiler	mekanism:boiler_casing	mekanism_ponders:creating_thermoelectric_boiler	2843	2843	true	3	0,0	Creating a Thermoelectric Boiler
+TICK	mekanism_ponders:creating_thermoelectric_boiler	mekanism:boiler_valve	mekanism_ponders:creating_thermoelectric_boiler	2843	2843	true	3	0,0	Creating a Thermoelectric Boiler
+TICK	mekanism_ponders:creating_sps	mekanism:sps_casing	mekanism_ponders:creating_sps	2166	2166	true	2	0,0	Creating a Supercritical Phase Shifter
+TICK	mekanism_ponders:creating_sps	mekanism:sps_port	mekanism_ponders:creating_sps	2166	2166	true	2	0,0	Creating a Supercritical Phase Shifter
+TICK	create:train_track/portal	mekanism:structural_glass	mekanicalcreate:mekanical_factory_structure	699	699	true	9	0,0	Mekanical Factory Structure
+TICK	mekanism_ponders:creating_sps	mekanism:supercharged_coil	mekanism_ponders:creating_sps	2166	2166	true	2	0,0	Creating a Supercritical Phase Shifter
+TICK	mekanism_ponders:creating_thermoelectric_boiler	mekanism:superheating_element	mekanism_ponders:creating_thermoelectric_boiler	2843	2843	true	3	0,0	Creating a Thermoelectric Boiler
+TICK	mekanism_ponders:creating_thermal_evaporation_plant	mekanism:thermal_evaporation_block	mekanism_ponders:creating_thermal_evaporation_plant	2071	2071	true	3	0,0	Creating a Thermal Evaporation Plant
+TICK	mekanism_ponders:creating_thermal_evaporation_plant	mekanism:thermal_evaporation_controller	mekanism_ponders:creating_thermal_evaporation_plant	2071	2071	true	3	0,0	Creating a Thermal Evaporation Plant
+TICK	mekanism_ponders:creating_thermal_evaporation_plant	mekanism:thermal_evaporation_valve	mekanism_ponders:creating_thermal_evaporation_plant	2071	2071	true	3	0,0	Creating a Thermal Evaporation Plant
+TICK	mekanism_ponders:configuring_fission_reactor	mekanismgenerators:control_rod_assembly	mekanism_ponders:configuring_fission_reactor	2051	2051	true	2	0,0	Configuring a Fission Reactor
+TICK	mekanism_ponders:cooling_fission_reactor	mekanismgenerators:control_rod_assembly	mekanism_ponders:cooling_fission_reactor	1175	1175	true	2	0,0	Cooling a Fission Reactor
+TICK	mekanism_ponders:creating_fission_reactor	mekanismgenerators:control_rod_assembly	mekanism_ponders:creating_fission_reactor	1156	1156	true	2	0,0	Creating a Fission Reactor
+TICK	mekanism_ponders:running_fission_reactor	mekanismgenerators:control_rod_assembly	mekanism_ponders:running_fission_reactor	1050	1050	true	2	0,0	Running a Fission Reactor
+TICK	mekanism_ponders:configuring_fission_reactor	mekanismgenerators:fission_fuel_assembly	mekanism_ponders:configuring_fission_reactor	2051	2051	true	2	0,0	Configuring a Fission Reactor
+TICK	mekanism_ponders:cooling_fission_reactor	mekanismgenerators:fission_fuel_assembly	mekanism_ponders:cooling_fission_reactor	1175	1175	true	2	0,0	Cooling a Fission Reactor
+TICK	mekanism_ponders:creating_fission_reactor	mekanismgenerators:fission_fuel_assembly	mekanism_ponders:creating_fission_reactor	1156	1156	true	2	0,0	Creating a Fission Reactor
+TICK	mekanism_ponders:running_fission_reactor	mekanismgenerators:fission_fuel_assembly	mekanism_ponders:running_fission_reactor	1050	1050	true	2	0,0	Running a Fission Reactor
+TICK	mekanism_ponders:configuring_fission_reactor	mekanismgenerators:fission_reactor_casing	mekanism_ponders:configuring_fission_reactor	2051	2051	true	2	0,0	Configuring a Fission Reactor
+TICK	mekanism_ponders:cooling_fission_reactor	mekanismgenerators:fission_reactor_casing	mekanism_ponders:cooling_fission_reactor	1175	1175	true	2	0,0	Cooling a Fission Reactor
+TICK	mekanism_ponders:creating_fission_reactor	mekanismgenerators:fission_reactor_casing	mekanism_ponders:creating_fission_reactor	1156	1156	true	2	0,0	Creating a Fission Reactor
+TICK	mekanism_ponders:running_fission_reactor	mekanismgenerators:fission_reactor_casing	mekanism_ponders:running_fission_reactor	1050	1050	true	2	0,0	Running a Fission Reactor
+TICK	mekanism_ponders:configuring_fission_reactor	mekanismgenerators:fission_reactor_logic_adapter	mekanism_ponders:configuring_fission_reactor	2051	2051	true	2	0,0	Configuring a Fission Reactor
+TICK	mekanism_ponders:cooling_fission_reactor	mekanismgenerators:fission_reactor_logic_adapter	mekanism_ponders:cooling_fission_reactor	1175	1175	true	2	0,0	Cooling a Fission Reactor
+TICK	mekanism_ponders:creating_fission_reactor	mekanismgenerators:fission_reactor_logic_adapter	mekanism_ponders:creating_fission_reactor	1156	1156	true	2	0,0	Creating a Fission Reactor
+TICK	mekanism_ponders:running_fission_reactor	mekanismgenerators:fission_reactor_logic_adapter	mekanism_ponders:running_fission_reactor	1050	1050	true	2	0,0	Running a Fission Reactor
+TICK	mekanism_ponders:configuring_fission_reactor	mekanismgenerators:fission_reactor_port	mekanism_ponders:configuring_fission_reactor	2051	2051	true	2	0,0	Configuring a Fission Reactor
+TICK	mekanism_ponders:cooling_fission_reactor	mekanismgenerators:fission_reactor_port	mekanism_ponders:cooling_fission_reactor	1175	1175	true	2	0,0	Cooling a Fission Reactor
+TICK	mekanism_ponders:creating_fission_reactor	mekanismgenerators:fission_reactor_port	mekanism_ponders:creating_fission_reactor	1156	1156	true	2	0,0	Creating a Fission Reactor
+TICK	mekanism_ponders:running_fission_reactor	mekanismgenerators:fission_reactor_port	mekanism_ponders:running_fission_reactor	1050	1050	true	2	0,0	Running a Fission Reactor
+TICK	mekanism_ponders:configuring_fusion_reactor	mekanismgenerators:fusion_reactor_controller	mekanism_ponders:configuring_fusion_reactor	1216	1216	true	2	0,0	Configuring a Fusion Reactor
+TICK	mekanism_ponders:constructing_fusion_reactor	mekanismgenerators:fusion_reactor_controller	mekanism_ponders:constructing_fusion_reactor	620	620	true	2	0,0	Constructing a Fusion Reactor
+TICK	mekanism_ponders:fueling_fusion_reactor	mekanismgenerators:fusion_reactor_controller	mekanism_ponders:fueling_fusion_reactor	765	765	true	2	0,0	Fueling a Fusion Reactor
+TICK	mekanism_ponders:starting_fusion_reactor	mekanismgenerators:fusion_reactor_controller	mekanism_ponders:starting_fusion_reactor	1153	1153	true	1	0,0	Starting a Fusion Reactor
+TICK	mekanism_ponders:configuring_fusion_reactor	mekanismgenerators:fusion_reactor_frame	mekanism_ponders:configuring_fusion_reactor	1216	1216	true	2	0,0	Configuring a Fusion Reactor
+TICK	mekanism_ponders:constructing_fusion_reactor	mekanismgenerators:fusion_reactor_frame	mekanism_ponders:constructing_fusion_reactor	620	620	true	2	0,0	Constructing a Fusion Reactor
+TICK	mekanism_ponders:fueling_fusion_reactor	mekanismgenerators:fusion_reactor_frame	mekanism_ponders:fueling_fusion_reactor	765	765	true	2	0,0	Fueling a Fusion Reactor
+TICK	mekanism_ponders:starting_fusion_reactor	mekanismgenerators:fusion_reactor_frame	mekanism_ponders:starting_fusion_reactor	1153	1153	true	1	0,0	Starting a Fusion Reactor
+TICK	mekanism_ponders:configuring_fusion_reactor	mekanismgenerators:fusion_reactor_logic_adapter	mekanism_ponders:configuring_fusion_reactor	1216	1216	true	2	0,0	Configuring a Fusion Reactor
+TICK	mekanism_ponders:constructing_fusion_reactor	mekanismgenerators:fusion_reactor_logic_adapter	mekanism_ponders:constructing_fusion_reactor	620	620	true	2	0,0	Constructing a Fusion Reactor
+TICK	mekanism_ponders:fueling_fusion_reactor	mekanismgenerators:fusion_reactor_logic_adapter	mekanism_ponders:fueling_fusion_reactor	765	765	true	2	0,0	Fueling a Fusion Reactor
+TICK	mekanism_ponders:starting_fusion_reactor	mekanismgenerators:fusion_reactor_logic_adapter	mekanism_ponders:starting_fusion_reactor	1153	1153	true	1	0,0	Starting a Fusion Reactor
+TICK	mekanism_ponders:configuring_fusion_reactor	mekanismgenerators:fusion_reactor_port	mekanism_ponders:configuring_fusion_reactor	1216	1216	true	2	0,0	Configuring a Fusion Reactor
+TICK	mekanism_ponders:constructing_fusion_reactor	mekanismgenerators:fusion_reactor_port	mekanism_ponders:constructing_fusion_reactor	620	620	true	2	0,0	Constructing a Fusion Reactor
+TICK	mekanism_ponders:fueling_fusion_reactor	mekanismgenerators:fusion_reactor_port	mekanism_ponders:fueling_fusion_reactor	765	765	true	2	0,0	Fueling a Fusion Reactor
+TICK	mekanism_ponders:starting_fusion_reactor	mekanismgenerators:fusion_reactor_port	mekanism_ponders:starting_fusion_reactor	1153	1153	true	1	0,0	Starting a Fusion Reactor
+TICK	mekanism_ponders:configuring_fusion_reactor	mekanismgenerators:hohlraum	mekanism_ponders:configuring_fusion_reactor	1216	1216	true	2	0,0	Configuring a Fusion Reactor
+TICK	mekanism_ponders:constructing_fusion_reactor	mekanismgenerators:hohlraum	mekanism_ponders:constructing_fusion_reactor	620	620	true	2	0,0	Constructing a Fusion Reactor
+TICK	mekanism_ponders:fueling_fusion_reactor	mekanismgenerators:hohlraum	mekanism_ponders:fueling_fusion_reactor	765	765	true	2	0,0	Fueling a Fusion Reactor
+TICK	mekanism_ponders:starting_fusion_reactor	mekanismgenerators:hohlraum	mekanism_ponders:starting_fusion_reactor	1153	1153	true	1	0,0	Starting a Fusion Reactor
+TICK	mekanism_ponders:configuring_fusion_reactor	mekanismgenerators:laser_focus_matrix	mekanism_ponders:configuring_fusion_reactor	1216	1216	true	2	0,0	Configuring a Fusion Reactor
+TICK	mekanism_ponders:constructing_fusion_reactor	mekanismgenerators:laser_focus_matrix	mekanism_ponders:constructing_fusion_reactor	620	620	true	2	0,0	Constructing a Fusion Reactor
+TICK	mekanism_ponders:fueling_fusion_reactor	mekanismgenerators:laser_focus_matrix	mekanism_ponders:fueling_fusion_reactor	765	765	true	2	0,0	Fueling a Fusion Reactor
+TICK	mekanism_ponders:starting_fusion_reactor	mekanismgenerators:laser_focus_matrix	mekanism_ponders:starting_fusion_reactor	1153	1153	true	1	0,0	Starting a Fusion Reactor
+TICK	mekanism_ponders:creating_industrial_turbine	mekanismgenerators:rotational_complex	mekanism_ponders:creating_industrial_turbine	2126	2126	true	2	0,0	Creating an Industrial Turbine
+TICK	mekanism_ponders:running_industrial_turbine	mekanismgenerators:rotational_complex	mekanism_ponders:running_industrial_turbine	1600	1600	true	3	0,0	Running an Industrial Turbine
+TICK	mekanism_ponders:creating_industrial_turbine	mekanismgenerators:turbine_blade	mekanism_ponders:creating_industrial_turbine	2126	2126	true	2	0,0	Creating an Industrial Turbine
+TICK	mekanism_ponders:running_industrial_turbine	mekanismgenerators:turbine_blade	mekanism_ponders:running_industrial_turbine	1600	1600	true	3	0,0	Running an Industrial Turbine
+TICK	mekanism_ponders:creating_industrial_turbine	mekanismgenerators:turbine_casing	mekanism_ponders:creating_industrial_turbine	2126	2126	true	2	0,0	Creating an Industrial Turbine
+TICK	mekanism_ponders:running_industrial_turbine	mekanismgenerators:turbine_casing	mekanism_ponders:running_industrial_turbine	1600	1600	true	3	0,0	Running an Industrial Turbine
+TICK	mekanism_ponders:creating_industrial_turbine	mekanismgenerators:turbine_rotor	mekanism_ponders:creating_industrial_turbine	2126	2126	true	2	0,0	Creating an Industrial Turbine
+TICK	mekanism_ponders:running_industrial_turbine	mekanismgenerators:turbine_rotor	mekanism_ponders:running_industrial_turbine	1600	1600	true	3	0,0	Running an Industrial Turbine
+TICK	mekanism_ponders:creating_industrial_turbine	mekanismgenerators:turbine_valve	mekanism_ponders:creating_industrial_turbine	2126	2126	true	2	0,0	Creating an Industrial Turbine
+TICK	mekanism_ponders:running_industrial_turbine	mekanismgenerators:turbine_valve	mekanism_ponders:running_industrial_turbine	1600	1600	true	3	0,0	Running an Industrial Turbine
+TICK	mekanism_ponders:creating_industrial_turbine	mekanismgenerators:turbine_vent	mekanism_ponders:creating_industrial_turbine	2126	2126	true	2	0,0	Creating an Industrial Turbine
+TICK	mekanism_ponders:running_industrial_turbine	mekanismgenerators:turbine_vent	mekanism_ponders:running_industrial_turbine	1600	1600	true	3	0,0	Running an Industrial Turbine
+DONE	1798571005412-en_us

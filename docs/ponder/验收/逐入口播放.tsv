@@ -1,0 +1,873 @@
+﻿语言	场景	绑定物品	实际结构	总刻	到达刻	已完成	关键帧	采样计数	显示标题
+zh_cn	trailblazer:advanced_ae/quantum_scaling	advanced_ae:quantum_core	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	量子计算机 · 存储与并行
+zh_cn	trailblazer:advanced_ae/quantum_scaling	advanced_ae:data_entangler	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	量子计算机 · 存储与并行
+zh_cn	trailblazer:advanced_ae/quantum_scaling	advanced_ae:quantum_multi_threader	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	量子计算机 · 存储与并行
+zh_cn	trailblazer:advanced_ae/quantum_scaling	advanced_ae:quantum_accelerator	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	量子计算机 · 存储与并行
+zh_cn	trailblazer:advanced_ae/quantum_scaling	advanced_ae:quantum_unit	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	量子计算机 · 存储与并行
+zh_cn	trailblazer:advanced_ae/quantum_scaling	advanced_ae:quantum_storage_256	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	量子计算机 · 存储与并行
+zh_cn	trailblazer:advanced_ae/quantum_shell	advanced_ae:quantum_core	trailblazer:advanced_ae/quantum_shell	1120	1120	true	3	0,0	量子计算机 · 从单核到整机
+zh_cn	trailblazer:advanced_ae/quantum_shell	advanced_ae:quantum_structure	trailblazer:advanced_ae/quantum_shell	1120	1120	true	3	0,0	量子计算机 · 从单核到整机
+zh_cn	trailblazer:advanced_ae/quantum_shell	advanced_ae:quantum_storage_128	trailblazer:advanced_ae/quantum_shell	1120	1120	true	3	0,0	量子计算机 · 从单核到整机
+zh_cn	trailblazer:advanced_ae/reaction_chamber	advanced_ae:reaction_chamber	trailblazer:advanced_ae/reaction_chamber	976	976	true	3	11,0	反应仓 · 自动生产量子合金板
+zh_cn	trailblazer:advanced_ae/reaction_chamber	advanced_ae:quantum_alloy	trailblazer:advanced_ae/reaction_chamber	976	976	true	3	11,0	反应仓 · 自动生产量子合金板
+zh_cn	trailblazer:advanced_ae/reaction_chamber	advanced_ae:quantum_alloy_plate	trailblazer:advanced_ae/reaction_chamber	976	976	true	3	11,0	反应仓 · 自动生产量子合金板
+zh_cn	trailblazer:ae2/autocrafting	ae2:pattern_provider	trailblazer:ae2/autocrafting	2284	2284	true	6	47,0	自动合成系统
+zh_cn	trailblazer:ae2/autocrafting	ae2:molecular_assembler	trailblazer:ae2/autocrafting	2284	2284	true	6	47,0	自动合成系统
+zh_cn	trailblazer:ae2/autocrafting	ae2:pattern_encoding_terminal	trailblazer:ae2/autocrafting	2284	2284	true	6	47,0	自动合成系统
+zh_cn	trailblazer:ae2/autocrafting	ae2:1k_crafting_storage	trailblazer:ae2/autocrafting	2284	2284	true	6	47,0	自动合成系统
+zh_cn	trailblazer:ae2/automated_processing	ae2:pattern_provider	trailblazer:ae2/automated_processing	2385	2385	true	5	24,0	自动加工系统
+zh_cn	trailblazer:ae2/automated_processing	ae2:import_bus	trailblazer:ae2/automated_processing	2385	2385	true	5	24,0	自动加工系统
+zh_cn	trailblazer:ae2/automated_processing	mekanism:enrichment_chamber	trailblazer:ae2/automated_processing	2385	2385	true	5	24,0	自动加工系统
+zh_cn	trailblazer:ae2/basic_me_network	ae2:drive	trailblazer:ae2/basic_me_network	1578	1578	true	5	12,0	初识 ME 网络
+zh_cn	trailblazer:ae2/basic_me_network	ae2:terminal	trailblazer:ae2/basic_me_network	1578	1578	true	5	12,0	初识 ME 网络
+zh_cn	trailblazer:ae2/basic_me_network	ae2:energy_acceptor	trailblazer:ae2/basic_me_network	1578	1578	true	5	12,0	初识 ME 网络
+zh_cn	trailblazer:ae2/me_controller	ae2:controller	trailblazer:ae2/me_controller	2262	2262	true	5	0,0	ME 控制器与频道
+zh_cn	trailblazer:ae2/me_controller	ae2:fluix_smart_cable	trailblazer:ae2/me_controller	2262	2262	true	5	0,0	ME 控制器与频道
+zh_cn	trailblazer:ae2/me_controller	ae2:fluix_smart_dense_cable	trailblazer:ae2/me_controller	2262	2262	true	5	0,0	ME 控制器与频道
+zh_cn	trailblazer:alchemistry/elements_1_sorting	alchemistry:dissolver	trailblazer:alchemistry/elements_1_sorting	1271	1271	true	3	23,0	元素重组 · 分离氧与铬
+zh_cn	trailblazer:alchemistry/elements_1_sorting	alchemistry:combiner	trailblazer:alchemistry/elements_1_sorting	1271	1271	true	3	23,0	元素重组 · 分离氧与铬
+zh_cn	trailblazer:alchemistry/elements_1_sorting	elementarium:chromium_ingot	trailblazer:alchemistry/elements_1_sorting	1271	1271	true	3	23,0	元素重组 · 分离氧与铬
+zh_cn	trailblazer:alchemistry/elements_1_sorting	chemlib:chromium	trailblazer:alchemistry/elements_1_sorting	1271	1271	true	3	23,0	元素重组 · 分离氧与铬
+zh_cn	trailblazer:alchemistry/elements_2_oxide	alchemistry:combiner	trailblazer:alchemistry/elements_2_oxide	969	969	true	2	37,0	元素重组 · 化合与压缩
+zh_cn	trailblazer:alchemistry/elements_2_oxide	alchemistry:compactor	trailblazer:alchemistry/elements_2_oxide	969	969	true	2	37,0	元素重组 · 化合与压缩
+zh_cn	trailblazer:alchemistry/elements_2_oxide	alchemistry:dissolver	trailblazer:alchemistry/elements_2_oxide	969	969	true	2	37,0	元素重组 · 化合与压缩
+zh_cn	trailblazer:alchemistry/elements_2_oxide	chemlib:chromium_oxide	trailblazer:alchemistry/elements_2_oxide	969	969	true	2	37,0	元素重组 · 化合与压缩
+zh_cn	trailblazer:alchemistry/elements_2_oxide	chemlib:chromium_oxide_dust	trailblazer:alchemistry/elements_2_oxide	969	969	true	2	37,0	元素重组 · 化合与压缩
+zh_cn	trailblazer:alchemistry/elements_3_skull	alchemistry:dissolver	trailblazer:alchemistry/elements_3_skull	905	905	true	2	18,0	元素重组 · 用骨粉制骷髅头颅
+zh_cn	trailblazer:alchemistry/elements_3_skull	alchemistry:combiner	trailblazer:alchemistry/elements_3_skull	905	905	true	2	18,0	元素重组 · 用骨粉制骷髅头颅
+zh_cn	trailblazer:alchemistry/elements_3_skull	alchemistry:compactor	trailblazer:alchemistry/elements_3_skull	905	905	true	2	18,0	元素重组 · 用骨粉制骷髅头颅
+zh_cn	trailblazer:alchemistry/elements_3_skull	minecraft:skeleton_skull	trailblazer:alchemistry/elements_3_skull	905	905	true	2	18,0	元素重组 · 用骨粉制骷髅头颅
+zh_cn	trailblazer:draconicevolution/energy_core_1	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_1	1080	1080	true	2	0,0	能量核心 I · 稳定与双向供电
+zh_cn	trailblazer:draconicevolution/energy_core_1	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_1	1080	1080	true	2	0,0	能量核心 I · 稳定与双向供电
+zh_cn	trailblazer:draconicevolution/energy_core_1	draconicevolution:energy_pylon	trailblazer:draconicevolution/energy_core_1	1080	1080	true	2	0,0	能量核心 I · 稳定与双向供电
+zh_cn	trailblazer:draconicevolution/energy_core_2_3	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_2_3	768	768	true	2	0,0	能量核心 II–III · 六面与立方体
+zh_cn	trailblazer:draconicevolution/energy_core_2_3	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_2_3	768	768	true	2	0,0	能量核心 II–III · 六面与立方体
+zh_cn	trailblazer:draconicevolution/energy_core_2_3	draconicevolution:draconium_block	trailblazer:draconicevolution/energy_core_2_3	768	768	true	2	0,0	能量核心 II–III · 六面与立方体
+zh_cn	trailblazer:draconicevolution/energy_core_4	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_4	726	726	true	3	0,0	能量核心 IV · 红石内胆
+zh_cn	trailblazer:draconicevolution/energy_core_4	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_4	726	726	true	3	0,0	能量核心 IV · 红石内胆
+zh_cn	trailblazer:draconicevolution/energy_core_5	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_5	1015	1015	true	3	0,0	能量核心 V · 升级稳定器
+zh_cn	trailblazer:draconicevolution/energy_core_5	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_5	1015	1015	true	3	0,0	能量核心 V · 升级稳定器
+zh_cn	trailblazer:draconicevolution/energy_core_6	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_6	860	860	true	3	0,0	能量核心 VI · 九格外径
+zh_cn	trailblazer:draconicevolution/energy_core_6	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_6	860	860	true	3	0,0	能量核心 VI · 九格外径
+zh_cn	trailblazer:draconicevolution/energy_core_7	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_7	847	847	true	3	0,0	能量核心 VII · 十一格外径
+zh_cn	trailblazer:draconicevolution/energy_core_7	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_7	847	847	true	3	0,0	能量核心 VII · 十一格外径
+zh_cn	trailblazer:draconicevolution/energy_core_8	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_8	1014	1014	true	3	0,0	能量核心 VIII · 觉醒龙块外壳
+zh_cn	trailblazer:draconicevolution/energy_core_8	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_8	1014	1014	true	3	0,0	能量核心 VIII · 觉醒龙块外壳
+zh_cn	trailblazer:draconicevolution/energy_core_8	draconicevolution:awakened_draconium_block	trailblazer:draconicevolution/energy_core_8	1014	1014	true	3	0,0	能量核心 VIII · 觉醒龙块外壳
+zh_cn	trailblazer:draconicevolution/fusion_crafting	draconicevolution:crafting_core	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	聚合核心 · 制作觉醒核心
+zh_cn	trailblazer:draconicevolution/fusion_crafting	draconicevolution:wyvern_crafting_injector	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	聚合核心 · 制作觉醒核心
+zh_cn	trailblazer:draconicevolution/fusion_crafting	draconicevolution:basic_crafting_injector	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	聚合核心 · 制作觉醒核心
+zh_cn	trailblazer:draconicevolution/fusion_crafting	draconicevolution:awakened_crafting_injector	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	聚合核心 · 制作觉醒核心
+zh_cn	trailblazer:draconicevolution/fusion_crafting	draconicevolution:chaotic_crafting_injector	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	聚合核心 · 制作觉醒核心
+zh_cn	trailblazer:draconicevolution/fusion_crafting	draconicevolution:awakened_core	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	聚合核心 · 制作觉醒核心
+zh_cn	trailblazer:draconicevolution/reactor_control	draconicevolution:reactor_core	trailblazer:draconicevolution/reactor_control	1289	1289	true	3	3,255	神龙反应堆 · 充能、稳场与停机
+zh_cn	trailblazer:draconicevolution/reactor_control	draconicevolution:reactor_stabilizer	trailblazer:draconicevolution/reactor_control	1289	1289	true	3	3,255	神龙反应堆 · 充能、稳场与停机
+zh_cn	trailblazer:draconicevolution/reactor_control	draconicevolution:reactor_injector	trailblazer:draconicevolution/reactor_control	1289	1289	true	3	3,255	神龙反应堆 · 充能、稳场与停机
+zh_cn	trailblazer:draconicevolution/reactor_control	draconicevolution:flux_gate	trailblazer:draconicevolution/reactor_control	1289	1289	true	3	3,255	神龙反应堆 · 充能、稳场与停机
+zh_cn	trailblazer:draconicevolution/reactor_layout	draconicevolution:reactor_core	trailblazer:draconicevolution/reactor_layout	1060	1060	true	3	0,209	神龙反应堆 · 对准核心与接线
+zh_cn	trailblazer:draconicevolution/reactor_layout	draconicevolution:reactor_stabilizer	trailblazer:draconicevolution/reactor_layout	1060	1060	true	3	0,209	神龙反应堆 · 对准核心与接线
+zh_cn	trailblazer:draconicevolution/reactor_layout	draconicevolution:reactor_injector	trailblazer:draconicevolution/reactor_layout	1060	1060	true	3	0,209	神龙反应堆 · 对准核心与接线
+zh_cn	trailblazer:draconicevolution/reactor_layout	draconicevolution:flux_gate	trailblazer:draconicevolution/reactor_layout	1060	1060	true	3	0,209	神龙反应堆 · 对准核心与接线
+zh_cn	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_frame	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	装配矩阵 · 两个必要核心
+zh_cn	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_wall	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	装配矩阵 · 两个必要核心
+zh_cn	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_glass	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	装配矩阵 · 两个必要核心
+zh_cn	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_pattern	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	装配矩阵 · 两个必要核心
+zh_cn	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_crafter	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	装配矩阵 · 两个必要核心
+zh_cn	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_speed	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	装配矩阵 · 两个必要核心
+zh_cn	trailblazer:extendedae/matrix_crafting	extendedae:assembler_matrix_pattern	trailblazer:extendedae/matrix_crafting	888	888	true	2	16,0	装配矩阵 · 从样板到成品
+zh_cn	trailblazer:extendedae/matrix_crafting	extendedae:assembler_matrix_crafter	trailblazer:extendedae/matrix_crafting	888	888	true	2	16,0	装配矩阵 · 从样板到成品
+zh_cn	trailblazer:extendedae/matrix_crafting	extendedae:assembler_matrix_speed	trailblazer:extendedae/matrix_crafting	888	888	true	2	16,0	装配矩阵 · 从样板到成品
+zh_cn	trailblazer:extendedae/matrix_crafting	extendedae:assembler_matrix_frame	trailblazer:extendedae/matrix_crafting	888	888	true	2	16,0	装配矩阵 · 从样板到成品
+zh_cn	trailblazer:extendedae_plus/matrix_upgrades	extendedae_plus:assembler_matrix_pattern_plus	trailblazer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	矩阵升级 · 从分立核心到混合核心
+zh_cn	trailblazer:extendedae_plus/matrix_upgrades	extendedae_plus:assembler_matrix_crafter_plus	trailblazer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	矩阵升级 · 从分立核心到混合核心
+zh_cn	trailblazer:extendedae_plus/matrix_upgrades	extendedae_plus:assembler_matrix_speed_plus	trailblazer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	矩阵升级 · 从分立核心到混合核心
+zh_cn	trailblazer:extendedae_plus/matrix_upgrades	extendedae_plus:assembler_matrix_upload_core	trailblazer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	矩阵升级 · 从分立核心到混合核心
+zh_cn	trailblazer:extendedae_plus/matrix_upgrades	extendedae_plus:assembler_matrix_hybrid_plus	trailblazer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	矩阵升级 · 从分立核心到混合核心
+zh_cn	trailblazer:extendedae_plus/ultimate_matrix	extendedae_plus:ultimate_super_assembler_matrix_builder	trailblazer:extendedae_plus/ultimate_matrix	1591	1591	true	3	9,0	终极超级装配矩阵 · 定位、分层与运行
+zh_cn	trailblazer:extendedae_plus/ultimate_matrix	extendedae_plus:assembler_matrix_hybrid_plus	trailblazer:extendedae_plus/ultimate_matrix	1591	1591	true	3	9,0	终极超级装配矩阵 · 定位、分层与运行
+zh_cn	trailblazer:extendedae_plus/ultimate_matrix	extendedae_plus:super_assembler_matrix_frame	trailblazer:extendedae_plus/ultimate_matrix	1591	1591	true	3	9,0	终极超级装配矩阵 · 定位、分层与运行
+zh_cn	trailblazer:extendedae_plus/ultimate_matrix	extendedae_plus:super_assembler_matrix_wall	trailblazer:extendedae_plus/ultimate_matrix	1591	1591	true	3	9,0	终极超级装配矩阵 · 定位、分层与运行
+zh_cn	trailblazer:extendedae_plus/ultimate_matrix	extendedae_plus:assembler_matrix_upload_core	trailblazer:extendedae_plus/ultimate_matrix	1591	1591	true	3	9,0	终极超级装配矩阵 · 定位、分层与运行
+zh_cn	trailblazer:machines/ad_astra/compressor	ad_astra:compressor	trailblazer:machines/ad_astra/compressor	806	806	true	4	5,158	压缩机
+zh_cn	trailblazer:machines/advanced_ae/reaction_chamber	advanced_ae:reaction_chamber	trailblazer:machines/advanced_ae/reaction_chamber	806	806	true	4	5,0	反应仓
+zh_cn	trailblazer:machines/advanced_ae/reaction_chamber_etrium	advanced_ae:reaction_chamber	trailblazer:machines/advanced_ae/reaction_chamber_etrium	553	553	true	3	12,0	爱特利姆锭
+zh_cn	trailblazer:machines/ae2/charger	ae2:charger	trailblazer:machines/ae2/charger	806	806	true	4	5,0	充能器
+zh_cn	trailblazer:machines/ae2/creative_energy_cell	ae2:creative_energy_cell	trailblazer:machines/ae2/creative_energy_cell	771	771	true	4	0,0	创造能源元件
+zh_cn	trailblazer:machines/ae2/inscriber	ae2:inscriber	trailblazer:machines/ae2/inscriber	806	806	true	4	5,0	压印器
+zh_cn	trailblazer:machines/ae2/vibration_chamber	ae2:vibration_chamber	trailblazer:machines/ae2/vibration_chamber	771	771	true	4	3,0	谐振仓
+zh_cn	trailblazer:machines/ae2mm/ae_particle_collider	ae2mm:ae_particle_collider	trailblazer:machines/ae2mm/ae_particle_collider	806	806	true	4	8,0	AE粒子对撞机
+zh_cn	trailblazer:machines/avaritia/end_crafting_table	avaritia:end_crafting_table	trailblazer:machines/avaritia/end_crafting_table	771	771	true	4	11,1103	终末工作台
+zh_cn	trailblazer:machines/avaritia/extreme_crafting_table	avaritia:extreme_crafting_table	trailblazer:machines/avaritia/extreme_crafting_table	771	771	true	4	11,968	终焉工作台
+zh_cn	trailblazer:machines/avaritia/nether_crafting_table	avaritia:nether_crafting_table	trailblazer:machines/avaritia/nether_crafting_table	825	825	true	4	18,321	炼狱工作台
+zh_cn	trailblazer:machines/avaritia/sculk_crafting_table	avaritia:sculk_crafting_table	trailblazer:machines/avaritia/sculk_crafting_table	771	771	true	4	8,201	幽匿工作台
+zh_cn	trailblazer:machines/avaritia_integration/neutron_collector	avaritia_integration:neutron_collector	trailblazer:machines/avaritia_integration/neutron_collector	806	806	true	4	2,0	中子态素收集器
+zh_cn	trailblazer:machines/avaritia_integration/singularity_compressor	avaritia_integration:singularity_compressor	trailblazer:machines/avaritia_integration/singularity_compressor	810	810	true	4	15,0	奇点压缩机
+zh_cn	trailblazer:machines/cobblegengalore/block_gen_iron	cobblegengalore:block_gen_iron	trailblazer:machines/cobblegengalore/block_gen_iron	786	786	true	4	5,0	中级刷石机
+zh_cn	trailblazer:machines/create/crushing_wheel	create:crushing_wheel	trailblazer:machines/create/crushing_wheel	806	806	true	4	10,0	粉碎轮
+zh_cn	trailblazer:machines/create/deployer	create:deployer	trailblazer:machines/create/deployer	806	806	true	4	5,26	机械手
+zh_cn	trailblazer:machines/create/encased_fan	create:encased_fan	trailblazer:machines/create/encased_fan	821	821	true	4	3,0	鼓风机
+zh_cn	trailblazer:machines/create/mechanical_crafter	create:mechanical_crafter	trailblazer:machines/create/mechanical_crafter	806	806	true	4	5,98	动力合成器
+zh_cn	trailblazer:machines/create/mechanical_mixer	create:mechanical_mixer	trailblazer:machines/create/mechanical_mixer	821	821	true	4	3,0	动力搅拌器
+zh_cn	trailblazer:machines/create/mechanical_mixer	create:basin	trailblazer:machines/create/mechanical_mixer	821	821	true	4	3,0	动力搅拌器
+zh_cn	trailblazer:machines/create/mechanical_mixer_turbofuel	create:mechanical_mixer	trailblazer:machines/create/mechanical_mixer_turbofuel	637	637	true	3	3,0	搅拌涡轮燃料
+zh_cn	trailblazer:machines/create/mechanical_mixer_turbofuel	create:basin	trailblazer:machines/create/mechanical_mixer_turbofuel	637	637	true	3	3,0	搅拌涡轮燃料
+zh_cn	trailblazer:machines/create/mechanical_press	create:mechanical_press	trailblazer:machines/create/mechanical_press	806	806	true	4	5,0	动力冲压机
+zh_cn	trailblazer:machines/create/mechanical_press	create:depot	trailblazer:machines/create/mechanical_press	806	806	true	4	5,0	动力冲压机
+zh_cn	trailblazer:machines/create/millstone	create:millstone	trailblazer:machines/create/millstone	806	806	true	4	5,0	石磨
+zh_cn	trailblazer:machines/create/nozzle	create:nozzle	trailblazer:machines/create/nozzle	806	806	true	4	8,0	分散网
+zh_cn	trailblazer:machines/draconicevolution/crafting_core	draconicevolution:crafting_core	trailblazer:machines/draconicevolution/crafting_core	771	771	true	4	11,0	聚合核心
+zh_cn	trailblazer:machines/draconicevolution/crafting_core	draconicevolution:awakened_crafting_injector	trailblazer:machines/draconicevolution/crafting_core	771	771	true	4	11,0	聚合核心
+zh_cn	trailblazer:machines/draconicevolution/crafting_core	draconicevolution:awakened_draconium_block	trailblazer:machines/draconicevolution/crafting_core	771	771	true	4	11,0	聚合核心
+zh_cn	trailblazer:machines/draconicevolution/creative_op_capacitor	draconicevolution:creative_op_capacitor	trailblazer:machines/draconicevolution/creative_op_capacitor	771	771	true	4	0,151	创造模式能量源
+zh_cn	trailblazer:machines/draconicevolution/creative_op_capacitor	draconicevolution:creative_capacitor	trailblazer:machines/draconicevolution/creative_op_capacitor	771	771	true	4	0,151	创造模式能量源
+zh_cn	trailblazer:machines/draconicevolution/grinder	draconicevolution:grinder	trailblazer:machines/draconicevolution/grinder	806	806	true	4	0,48	怪物磨床
+zh_cn	trailblazer:machines/draconicevolution/stabilized_spawner	draconicevolution:stabilized_spawner	trailblazer:machines/draconicevolution/stabilized_spawner	771	771	true	4	0,9	稳定刷怪笼
+zh_cn	trailblazer:machines/enderio/alloy_smelter	enderio:alloy_smelter	trailblazer:machines/enderio/alloy_smelter	840	840	true	4	9,0	合金炉
+zh_cn	trailblazer:machines/enderio/creative_power	enderio:creative_power	trailblazer:machines/enderio/creative_power	771	771	true	4	0,0	创造能源
+zh_cn	trailblazer:machines/enderio/enchanter	enderio:enchanter	trailblazer:machines/enderio/enchanter	771	771	true	4	11,0	附魔器
+zh_cn	trailblazer:machines/enderio/fluid_tank	enderio:fluid_tank	trailblazer:machines/enderio/fluid_tank	771	771	true	4	5,0	流体储罐
+zh_cn	trailblazer:machines/enderio/powered_spawner	enderio:powered_spawner	trailblazer:machines/enderio/powered_spawner	840	840	true	4	0,10	电动刷怪笼
+zh_cn	trailblazer:machines/enderio/sag_mill	enderio:sag_mill	trailblazer:machines/enderio/sag_mill	855	855	true	4	6,0	半自磨机
+zh_cn	trailblazer:machines/enderio/slice_and_splice	enderio:slice_and_splice	trailblazer:machines/enderio/slice_and_splice	854	854	true	4	15,137	头颅装配机
+zh_cn	trailblazer:machines/enderio/soul_binder	enderio:soul_binder	trailblazer:machines/enderio/soul_binder	840	840	true	4	9,0	灵魂绑定器
+zh_cn	trailblazer:machines/enderio/vat	enderio:vat	trailblazer:machines/enderio/vat	771	771	true	4	6,0	酿液桶
+zh_cn	trailblazer:machines/excessive_utilities/creative_mill	excessive_utilities:creative_mill	trailblazer:machines/excessive_utilities/creative_mill	771	771	true	4	0,0	创造模式发电机
+zh_cn	trailblazer:machines/mek_ex/antimatter_supercharged_coil	mek_ex:antimatter_supercharged_coil	trailblazer:machines/mek_ex/antimatter_supercharged_coil	806	806	true	4	0,0	反物质增压线圈
+zh_cn	trailblazer:machines/mek_ex/environmental_radiation_generator	mek_ex:environmental_radiation_generator	trailblazer:machines/mek_ex/environmental_radiation_generator	771	771	true	4	0,0	环境辐射发电机
+zh_cn	trailblazer:machines/mek_ex/neutron_activator	mek_ex:neutron_activator	trailblazer:machines/mek_ex/neutron_activator	846	846	true	4	0,0	中子活化器
+zh_cn	trailblazer:machines/mek_ex/potion_nebulizer	mek_ex:potion_nebulizer	trailblazer:machines/mek_ex/potion_nebulizer	806	806	true	4	2,0	药水雾化机
+zh_cn	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	mekanicalcreate:fluid_mekanical_factory	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	854	854	true	4	12,0	流体通用动力工厂
+zh_cn	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	mekanicalcreate:mekanical_factory_fluid_core	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	854	854	true	4	12,0	流体通用动力工厂
+zh_cn	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	mekanicalcreate:mekanical_factory_port	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	854	854	true	4	12,0	流体通用动力工厂
+zh_cn	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	mekanicalcreate:mekanical_factory_casing	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	854	854	true	4	12,0	流体通用动力工厂
+zh_cn	trailblazer:machines/mekanicalcreate/simulation_chamber	mekanicalcreate:simulation_chamber	trailblazer:machines/mekanicalcreate/simulation_chamber	806	806	true	4	5,0	通用动力工厂
+zh_cn	trailblazer:machines/mekanism/antiprotonic_nucleosynthesizer	mekanism:antiprotonic_nucleosynthesizer	trailblazer:machines/mekanism/antiprotonic_nucleosynthesizer	806	806	true	4	5,0	反质子核合成器
+zh_cn	trailblazer:machines/mekanism/basic_fluid_tank	mekanism:basic_fluid_tank	trailblazer:machines/mekanism/basic_fluid_tank	771	771	true	4	0,151	基础流体储罐
+zh_cn	trailblazer:machines/mekanism/boiler_casing	mekanism:boiler_casing	trailblazer:machines/mekanism/boiler_casing	771	771	true	4	0,0	热力锅炉
+zh_cn	trailblazer:machines/mekanism/boiler_casing	mekanism:boiler_valve	trailblazer:machines/mekanism/boiler_casing	771	771	true	4	0,0	热力锅炉
+zh_cn	trailblazer:machines/mekanism/boiler_casing	mekanism:pressure_disperser	trailblazer:machines/mekanism/boiler_casing	771	771	true	4	0,0	热力锅炉
+zh_cn	trailblazer:machines/mekanism/boiler_casing	mekanism:superheating_element	trailblazer:machines/mekanism/boiler_casing	771	771	true	4	0,0	热力锅炉
+zh_cn	trailblazer:machines/mekanism/boiler_casing	mekanism:structural_glass	trailblazer:machines/mekanism/boiler_casing	771	771	true	4	0,0	热力锅炉
+zh_cn	trailblazer:machines/mekanism/chargepad	mekanism:chargepad	trailblazer:machines/mekanism/chargepad	806	806	true	4	0,118	充能台
+zh_cn	trailblazer:machines/mekanism/chargepad	mekanism:robit	trailblazer:machines/mekanism/chargepad	806	806	true	4	0,118	充能台
+zh_cn	trailblazer:machines/mekanism/chemical_crystallizer	mekanism:chemical_crystallizer	trailblazer:machines/mekanism/chemical_crystallizer	806	806	true	4	2,0	化学结晶器
+zh_cn	trailblazer:machines/mekanism/chemical_dissolution_chamber	mekanism:chemical_dissolution_chamber	trailblazer:machines/mekanism/chemical_dissolution_chamber	806	806	true	4	3,0	化学溶解室
+zh_cn	trailblazer:machines/mekanism/chemical_infuser	mekanism:chemical_infuser	trailblazer:machines/mekanism/chemical_infuser	806	806	true	4	0,0	化学灌注器
+zh_cn	trailblazer:machines/mekanism/chemical_infuser_fusion_fuel	mekanism:chemical_infuser	trailblazer:machines/mekanism/chemical_infuser_fusion_fuel	553	553	true	3	0,0	氘氚聚变燃料
+zh_cn	trailblazer:machines/mekanism/chemical_infuser_rocket_fuel_chemical	mekanism:chemical_infuser	trailblazer:machines/mekanism/chemical_infuser_rocket_fuel_chemical	553	553	true	3	0,0	合成火箭燃料
+zh_cn	trailblazer:machines/mekanism/chemical_injection_chamber	mekanism:chemical_injection_chamber	trailblazer:machines/mekanism/chemical_injection_chamber	806	806	true	4	5,0	化学压射室
+zh_cn	trailblazer:machines/mekanism/chemical_oxidizer	mekanism:chemical_oxidizer	trailblazer:machines/mekanism/chemical_oxidizer	806	806	true	4	3,0	化学氧化机
+zh_cn	trailblazer:machines/mekanism/chemical_oxidizer_oritech_plutonium	mekanism:chemical_oxidizer	trailblazer:machines/mekanism/chemical_oxidizer_oritech_plutonium	553	553	true	3	3,0	钚粉转化学品
+zh_cn	trailblazer:machines/mekanism/chemical_washer	mekanism:chemical_washer	trailblazer:machines/mekanism/chemical_washer	806	806	true	4	0,0	化学清洗机
+zh_cn	trailblazer:machines/mekanism/combiner	mekanism:combiner	trailblazer:machines/mekanism/combiner	806	806	true	4	8,0	融合机
+zh_cn	trailblazer:machines/mekanism/combiner_rose_quartz	mekanism:combiner	trailblazer:machines/mekanism/combiner_rose_quartz	553	553	true	3	9,0	磨制玫瑰石英
+zh_cn	trailblazer:machines/mekanism/combiner_supernova_alloy	mekanism:combiner	trailblazer:machines/mekanism/combiner_supernova_alloy	553	553	true	3	9,0	超新星合金
+zh_cn	trailblazer:machines/mekanism/creative_energy_cube	mekanism:creative_energy_cube	trailblazer:machines/mekanism/creative_energy_cube	771	771	true	4	0,0	创造能量立方
+zh_cn	trailblazer:machines/mekanism/crusher	mekanism:crusher	trailblazer:machines/mekanism/crusher	806	806	true	4	5,0	粉碎机
+zh_cn	trailblazer:machines/mekanism/crusher	mekanism:basic_crushing_factory	trailblazer:machines/mekanism/crusher	806	806	true	4	5,0	粉碎机
+zh_cn	trailblazer:machines/mekanism/digital_miner	mekanism:digital_miner	trailblazer:machines/mekanism/digital_miner	840	840	true	4	3,0	数字型采矿机
+zh_cn	trailblazer:machines/mekanism/electric_pump	mekanism:electric_pump	trailblazer:machines/mekanism/electric_pump	806	806	true	4	0,0	电动泵
+zh_cn	trailblazer:machines/mekanism/electrolytic_separator	mekanism:electrolytic_separator	trailblazer:machines/mekanism/electrolytic_separator	806	806	true	4	0,0	电解分离器
+zh_cn	trailblazer:machines/mekanism/electrolytic_separator_heavy_water_deuterium	mekanism:electrolytic_separator	trailblazer:machines/mekanism/electrolytic_separator_heavy_water_deuterium	553	553	true	3	0,0	重水制氘与氧
+zh_cn	trailblazer:machines/mekanism/electrolytic_separator_potassium_hydroxide	mekanism:electrolytic_separator	trailblazer:machines/mekanism/electrolytic_separator_potassium_hydroxide	553	553	true	3	0,0	氢氧化钾与氯
+zh_cn	trailblazer:machines/mekanism/energized_smelter	mekanism:energized_smelter	trailblazer:machines/mekanism/energized_smelter	806	806	true	4	5,0	电力熔炼炉
+zh_cn	trailblazer:machines/mekanism/enrichment_chamber	mekanism:enrichment_chamber	trailblazer:machines/mekanism/enrichment_chamber	806	806	true	4	5,0	富集仓
+zh_cn	trailblazer:machines/mekanism/enrichment_chamber	mekanism:elite_enriching_factory	trailblazer:machines/mekanism/enrichment_chamber	806	806	true	4	5,0	富集仓
+zh_cn	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	mekanism:enrichment_chamber	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	553	553	true	3	6,0	铀晶体制黄饼
+zh_cn	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	mekanism:elite_enriching_factory	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	553	553	true	3	6,0	铀晶体制黄饼
+zh_cn	trailblazer:machines/mekanism/formulaic_assemblicator	mekanism:formulaic_assemblicator	trailblazer:machines/mekanism/formulaic_assemblicator	835	835	true	4	15,201	公式装配器
+zh_cn	trailblazer:machines/mekanism/fuelwood_heater	mekanism:fuelwood_heater	trailblazer:machines/mekanism/fuelwood_heater	771	771	true	4	3,0	固体燃料加热器
+zh_cn	trailblazer:machines/mekanism/isotopic_centrifuge	mekanism:isotopic_centrifuge	trailblazer:machines/mekanism/isotopic_centrifuge	806	806	true	4	0,0	同位素离心机
+zh_cn	trailblazer:machines/mekanism/isotopic_centrifuge_waste_plutonium	mekanism:isotopic_centrifuge	trailblazer:machines/mekanism/isotopic_centrifuge_waste_plutonium	553	553	true	3	0,0	核废料制钚
+zh_cn	trailblazer:machines/mekanism/laser	mekanism:laser	trailblazer:machines/mekanism/laser	806	806	true	4	0,0	激光发射器
+zh_cn	trailblazer:machines/mekanism/metallurgic_infuser	mekanism:metallurgic_infuser	trailblazer:machines/mekanism/metallurgic_infuser	806	806	true	4	5,0	冶金灌注机
+zh_cn	trailblazer:machines/mekanism/metallurgic_infuser	mekanism:elite_infusing_factory	trailblazer:machines/mekanism/metallurgic_infuser	806	806	true	4	5,0	冶金灌注机
+zh_cn	trailblazer:machines/mekanism/nutritional_liquifier	mekanism:nutritional_liquifier	trailblazer:machines/mekanism/nutritional_liquifier	806	806	true	4	3,0	营养液化器
+zh_cn	trailblazer:machines/mekanism/osmium_compressor	mekanism:osmium_compressor	trailblazer:machines/mekanism/osmium_compressor	806	806	true	4	5,0	锇压缩机
+zh_cn	trailblazer:machines/mekanism/osmium_compressor	mekanism:elite_compressing_factory	trailblazer:machines/mekanism/osmium_compressor	806	806	true	4	5,0	锇压缩机
+zh_cn	trailblazer:machines/mekanism/osmium_compressor_sun_casing	mekanism:osmium_compressor	trailblazer:machines/mekanism/osmium_compressor_sun_casing	553	553	true	3	6,0	十重压缩沙与 UU 物质
+zh_cn	trailblazer:machines/mekanism/osmium_compressor_sun_casing	mekanism:elite_compressing_factory	trailblazer:machines/mekanism/osmium_compressor_sun_casing	553	553	true	3	6,0	十重压缩沙与 UU 物质
+zh_cn	trailblazer:machines/mekanism/precision_sawmill	mekanism:precision_sawmill	trailblazer:machines/mekanism/precision_sawmill	806	806	true	4	5,0	精密锯木机
+zh_cn	trailblazer:machines/mekanism/pressurized_reaction_chamber	mekanism:pressurized_reaction_chamber	trailblazer:machines/mekanism/pressurized_reaction_chamber	806	806	true	4	5,0	加压反应室
+zh_cn	trailblazer:machines/mekanism/pressurized_reaction_chamber_empty_crystal	mekanism:pressurized_reaction_chamber	trailblazer:machines/mekanism/pressurized_reaction_chamber_empty_crystal	553	553	true	3	6,0	废料箱制空晶体
+zh_cn	trailblazer:machines/mekanism/pressurized_reaction_chamber_waste_pellets	mekanism:pressurized_reaction_chamber	trailblazer:machines/mekanism/pressurized_reaction_chamber_waste_pellets	609	609	true	3	8,0	钋球与钚球
+zh_cn	trailblazer:machines/mekanism/pressurized_reaction_chamber_yttrium_superconductor	mekanism:pressurized_reaction_chamber	trailblazer:machines/mekanism/pressurized_reaction_chamber_yttrium_superconductor	553	553	true	3	6,0	铜、钇与氧制超导体
+zh_cn	trailblazer:machines/mekanism/purification_chamber	mekanism:purification_chamber	trailblazer:machines/mekanism/purification_chamber	806	806	true	4	10,0	提纯仓
+zh_cn	trailblazer:machines/mekanism/resistive_heater	mekanism:resistive_heater	trailblazer:machines/mekanism/resistive_heater	806	806	true	4	0,0	电阻型加热器
+zh_cn	trailblazer:machines/mekanism/rotary_condensentrator	mekanism:rotary_condensentrator	trailblazer:machines/mekanism/rotary_condensentrator	806	806	true	4	0,0	回旋式气液转换机
+zh_cn	trailblazer:machines/mekanism/rotary_condensentrator_compressed_air_phase	mekanism:rotary_condensentrator	trailblazer:machines/mekanism/rotary_condensentrator_compressed_air_phase	553	553	true	3	0,0	冷凝压缩空气
+zh_cn	trailblazer:machines/mekanism/rotary_condensentrator_rocket_fuel_liquid	mekanism:rotary_condensentrator	trailblazer:machines/mekanism/rotary_condensentrator_rocket_fuel_liquid	553	553	true	3	0,0	冷凝火箭燃料
+zh_cn	trailblazer:machines/mekanism/solar_neutron_activator	mekanism:solar_neutron_activator	trailblazer:machines/mekanism/solar_neutron_activator	819	819	true	4	0,0	太阳能中子活化器
+zh_cn	trailblazer:machines/mekanism/solar_neutron_activator_lithium_tritium	mekanism:solar_neutron_activator	trailblazer:machines/mekanism/solar_neutron_activator_lithium_tritium	566	566	true	3	0,0	锂活化制氚
+zh_cn	trailblazer:machines/mekanism/solar_neutron_activator_strontium_yttrium	mekanism:solar_neutron_activator	trailblazer:machines/mekanism/solar_neutron_activator_strontium_yttrium	566	566	true	3	0,0	六氟化铀制锶
+zh_cn	trailblazer:machines/mekanism/sps_casing	mekanism:sps_casing	trailblazer:machines/mekanism/sps_casing	806	806	true	4	0,0	超临界移相器
+zh_cn	trailblazer:machines/mekanism/sps_casing	mekanism:sps_port	trailblazer:machines/mekanism/sps_casing	806	806	true	4	0,0	超临界移相器
+zh_cn	trailblazer:machines/mekanism/sps_casing	mekanism:supercharged_coil	trailblazer:machines/mekanism/sps_casing	806	806	true	4	0,0	超临界移相器
+zh_cn	trailblazer:machines/mekanism/sps_casing	mekanism:structural_glass	trailblazer:machines/mekanism/sps_casing	806	806	true	4	0,0	超临界移相器
+zh_cn	trailblazer:machines/mekanism/thermal_evaporation_controller	mekanism:thermal_evaporation_controller	trailblazer:machines/mekanism/thermal_evaporation_controller	806	806	true	4	0,0	热力蒸馏控制器
+zh_cn	trailblazer:machines/mekanism/thermal_evaporation_controller	mekanism:thermal_evaporation_block	trailblazer:machines/mekanism/thermal_evaporation_controller	806	806	true	4	0,0	热力蒸馏控制器
+zh_cn	trailblazer:machines/mekanism/thermal_evaporation_controller	mekanism:thermal_evaporation_valve	trailblazer:machines/mekanism/thermal_evaporation_controller	806	806	true	4	0,0	热力蒸馏控制器
+zh_cn	trailblazer:machines/mekanism/thermal_evaporation_controller	mekanism:structural_glass	trailblazer:machines/mekanism/thermal_evaporation_controller	806	806	true	4	0,0	热力蒸馏控制器
+zh_cn	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	mekanism:thermal_evaporation_controller	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	553	553	true	3	0,0	从海水到氯化钾
+zh_cn	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	mekanism:thermal_evaporation_block	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	553	553	true	3	0,0	从海水到氯化钾
+zh_cn	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	mekanism:thermal_evaporation_valve	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	553	553	true	3	0,0	从海水到氯化钾
+zh_cn	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	mekanism:structural_glass	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	553	553	true	3	0,0	从海水到氯化钾
+zh_cn	trailblazer:machines/mekanism_extras/advanced_electric_pump	mekanism_extras:advanced_electric_pump	trailblazer:machines/mekanism_extras/advanced_electric_pump	843	843	true	4	0,0	先进电动泵
+zh_cn	trailblazer:machines/mekanismelements/adsorption_separator	mekanismelements:adsorption_separator	trailblazer:machines/mekanismelements/adsorption_separator	806	806	true	4	3,0	吸附分离器
+zh_cn	trailblazer:machines/mekanismelements/air_compressor	mekanismelements:air_compressor	trailblazer:machines/mekanismelements/air_compressor	806	806	true	4	0,0	空气压缩机
+zh_cn	trailblazer:machines/mekanismelements/chemical_demolition_machine	mekanismelements:chemical_demolition_machine	trailblazer:machines/mekanismelements/chemical_demolition_machine	806	806	true	4	8,0	化学拆解机
+zh_cn	trailblazer:machines/mekanismelements/infinity_ore_reprocessing	mekanismelements:infinity_ore_reprocessing	trailblazer:machines/mekanismelements/infinity_ore_reprocessing	806	806	true	4	5,0	无限矿石再处理机
+zh_cn	trailblazer:machines/mekanismelements/radiation_irradiator	mekanismelements:radiation_irradiator	trailblazer:machines/mekanismelements/radiation_irradiator	806	806	true	4	0,0	辐射辐照器
+zh_cn	trailblazer:machines/mekanismelements/seawater_pump	mekanismelements:seawater_pump	trailblazer:machines/mekanismelements/seawater_pump	806	806	true	4	0,0	海水泵
+zh_cn	trailblazer:machines/mekanismgenerators/advanced_solar_generator	mekanismgenerators:advanced_solar_generator	trailblazer:machines/mekanismgenerators/advanced_solar_generator	819	819	true	4	0,0	高级太阳能发电机
+zh_cn	trailblazer:machines/mekanismgenerators/bio_generator	mekanismgenerators:bio_generator	trailblazer:machines/mekanismgenerators/bio_generator	771	771	true	4	3,0	生物能发电机
+zh_cn	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:fission_reactor_casing	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	裂变反应堆
+zh_cn	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:fission_reactor_port	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	裂变反应堆
+zh_cn	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:fission_reactor_logic_adapter	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	裂变反应堆
+zh_cn	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:fission_fuel_assembly	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	裂变反应堆
+zh_cn	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:control_rod_assembly	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	裂变反应堆
+zh_cn	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:reactor_glass	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	裂变反应堆
+zh_cn	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:fusion_reactor_controller	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	聚变反应堆控制器
+zh_cn	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:fusion_reactor_frame	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	聚变反应堆控制器
+zh_cn	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:fusion_reactor_port	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	聚变反应堆控制器
+zh_cn	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:fusion_reactor_logic_adapter	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	聚变反应堆控制器
+zh_cn	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:laser_focus_matrix	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	聚变反应堆控制器
+zh_cn	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:reactor_glass	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	聚变反应堆控制器
+zh_cn	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:hohlraum	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	聚变反应堆控制器
+zh_cn	trailblazer:machines/mekanismgenerators/heat_generator	mekanismgenerators:heat_generator	trailblazer:machines/mekanismgenerators/heat_generator	786	786	true	4	0,129	热力发电机
+zh_cn	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:turbine_casing	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	工业蒸汽涡轮
+zh_cn	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:turbine_valve	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	工业蒸汽涡轮
+zh_cn	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:turbine_vent	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	工业蒸汽涡轮
+zh_cn	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:rotational_complex	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	工业蒸汽涡轮
+zh_cn	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:turbine_rotor	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	工业蒸汽涡轮
+zh_cn	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:turbine_blade	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	工业蒸汽涡轮
+zh_cn	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:electromagnetic_coil	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	工业蒸汽涡轮
+zh_cn	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:saturating_condenser	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	工业蒸汽涡轮
+zh_cn	trailblazer:machines/mekanismsun/alloyer	mekanismsun:alloyer	trailblazer:machines/mekanismsun/alloyer	806	806	true	4	8,0	合金炉
+zh_cn	trailblazer:machines/mekanismsun/alloyer_extraterrestrial_alloys	mekanismsun:alloyer	trailblazer:machines/mekanismsun/alloyer_extraterrestrial_alloys	654	654	true	3	14,0	两种天外材料
+zh_cn	trailblazer:machines/mekanismsun/alloyer_spectrum	mekanismsun:alloyer	trailblazer:machines/mekanismsun/alloyer_spectrum	553	553	true	3	9,0	富集光谱
+zh_cn	trailblazer:machines/mekanismsun/artificial_sun_casing	mekanismsun:artificial_sun_casing	trailblazer:machines/mekanismsun/artificial_sun_casing	829	829	true	4	0,0	人造太阳
+zh_cn	trailblazer:machines/mekanismsun/artificial_sun_casing	mekanismsun:artificial_sun_port	trailblazer:machines/mekanismsun/artificial_sun_casing	829	829	true	4	0,0	人造太阳
+zh_cn	trailblazer:machines/mekanismsun/artificial_sun_casing	mekanism:structural_glass	trailblazer:machines/mekanismsun/artificial_sun_casing	829	829	true	4	0,0	人造太阳
+zh_cn	trailblazer:machines/mekanismsun/transmutator	mekanismsun:transmutator	trailblazer:machines/mekanismsun/transmutator	806	806	true	4	5,0	嬗变机
+zh_cn	trailblazer:machines/mekmm/ambient_gas_collector	mekmm:ambient_gas_collector	trailblazer:machines/mekmm/ambient_gas_collector	806	806	true	4	0,0	环境气体收集器
+zh_cn	trailblazer:machines/mekmm/cnc_stamper	mekmm:cnc_stamper	trailblazer:machines/mekmm/cnc_stamper	806	806	true	4	5,0	数控压模机
+zh_cn	trailblazer:machines/mekmm/large_antiprotonic_nucleosynthesizer	mekmm:large_antiprotonic_nucleosynthesizer	trailblazer:machines/mekmm/large_antiprotonic_nucleosynthesizer	806	806	true	4	5,0	大型反质子核合成器
+zh_cn	trailblazer:machines/mekmm/planting_station	mekmm:planting_station	trailblazer:machines/mekmm/planting_station	806	806	true	4	5,0	种植站
+zh_cn	trailblazer:machines/mekmm/recycler	mekmm:recycler	trailblazer:machines/mekmm/recycler	806	806	true	4	7,0	回收机
+zh_cn	trailblazer:machines/oritech/accelerator_controller	oritech:accelerator_controller	trailblazer:machines/oritech/accelerator_controller	747	747	true	4	13,0	粒子加速器
+zh_cn	trailblazer:machines/oritech/accelerator_controller	oritech:accelerator_ring	trailblazer:machines/oritech/accelerator_controller	747	747	true	4	13,0	粒子加速器
+zh_cn	trailblazer:machines/oritech/accelerator_controller	oritech:accelerator_motor	trailblazer:machines/oritech/accelerator_controller	747	747	true	4	13,0	粒子加速器
+zh_cn	trailblazer:machines/oritech/accelerator_controller	oritech:accelerator_sensor	trailblazer:machines/oritech/accelerator_controller	747	747	true	4	13,0	粒子加速器
+zh_cn	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	oritech:accelerator_controller	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	494	494	true	3	14,0	两个黑洞制暗物质
+zh_cn	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	oritech:accelerator_ring	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	494	494	true	3	14,0	两个黑洞制暗物质
+zh_cn	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	oritech:accelerator_motor	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	494	494	true	3	14,0	两个黑洞制暗物质
+zh_cn	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	oritech:accelerator_sensor	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	494	494	true	3	14,0	两个黑洞制暗物质
+zh_cn	trailblazer:machines/oritech/assembler_block	oritech:assembler_block	trailblazer:machines/oritech/assembler_block	820	820	true	4	15,0	装配器
+zh_cn	trailblazer:machines/oritech/assembler_block_ion_thruster	oritech:assembler_block	trailblazer:machines/oritech/assembler_block_ion_thruster	553	553	true	3	15,0	离子推进器与马达
+zh_cn	trailblazer:machines/oritech/assembler_block_ion_thruster	oritech:ion_thruster	trailblazer:machines/oritech/assembler_block_ion_thruster	553	553	true	3	15,0	离子推进器与马达
+zh_cn	trailblazer:machines/oritech/assembler_block_plutonium_pellets	oritech:assembler_block	trailblazer:machines/oritech/assembler_block_plutonium_pellets	553	553	true	3	15,0	装配钚球
+zh_cn	trailblazer:machines/oritech/atomic_forge_block	oritech:atomic_forge_block	trailblazer:machines/oritech/atomic_forge_block	889	889	true	4	12,0	原子锻造器
+zh_cn	trailblazer:machines/oritech/atomic_forge_block	oritech:laser_arm_block	trailblazer:machines/oritech/atomic_forge_block	889	889	true	4	12,0	原子锻造器
+zh_cn	trailblazer:machines/oritech/atomic_forge_block	oritech:target_designator	trailblazer:machines/oritech/atomic_forge_block	889	889	true	4	12,0	原子锻造器
+zh_cn	trailblazer:machines/oritech/black_hole_block	oritech:black_hole_block	trailblazer:machines/oritech/black_hole_block	747	747	true	4	13,0	黑洞
+zh_cn	trailblazer:machines/oritech/centrifuge_block	oritech:centrifuge_block	trailblazer:machines/oritech/centrifuge_block	855	855	true	4	6,0	离心机
+zh_cn	trailblazer:machines/oritech/centrifuge_block	oritech:machine_fluid_addon	trailblazer:machines/oritech/centrifuge_block	855	855	true	4	6,0	离心机
+zh_cn	trailblazer:machines/oritech/centrifuge_block	oritech:machine_core_2	trailblazer:machines/oritech/centrifuge_block	855	855	true	4	6,0	离心机
+zh_cn	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	oritech:centrifuge_block	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	602	602	true	3	5,0	轻石脑油与石油树脂
+zh_cn	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	oritech:machine_fluid_addon	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	602	602	true	3	5,0	轻石脑油与石油树脂
+zh_cn	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	oritech:machine_core_2	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	602	602	true	3	5,0	轻石脑油与石油树脂
+zh_cn	trailblazer:machines/oritech/deep_drill_block	oritech:deep_drill_block	trailblazer:machines/oritech/deep_drill_block	889	889	true	4	3,0	基岩层钻机
+zh_cn	trailblazer:machines/oritech/drone_port_block	oritech:drone_port_block	trailblazer:machines/oritech/drone_port_block	855	855	true	4	6,0	无人机港
+zh_cn	trailblazer:machines/oritech/drone_port_block	oritech:machine_redstone_addon	trailblazer:machines/oritech/drone_port_block	855	855	true	4	6,0	无人机港
+zh_cn	trailblazer:machines/oritech/foundry_block	oritech:foundry_block	trailblazer:machines/oritech/foundry_block	806	806	true	4	8,0	铸造器
+zh_cn	trailblazer:machines/oritech/foundry_block_tungsten_steel	oritech:foundry_block	trailblazer:machines/oritech/foundry_block_tungsten_steel	553	553	true	3	9,0	钨钢
+zh_cn	trailblazer:machines/oritech/fragment_forge_block	oritech:fragment_forge_block	trailblazer:machines/oritech/fragment_forge_block	806	806	true	4	5,0	粉碎工厂
+zh_cn	trailblazer:machines/oritech/fuel_generator_block	oritech:fuel_generator_block	trailblazer:machines/oritech/fuel_generator_block	771	771	true	4	0,0	燃料发电机
+zh_cn	trailblazer:machines/oritech/pump_block	oritech:pump_block	trailblazer:machines/oritech/pump_block	806	806	true	4	0,0	电动泵
+zh_cn	trailblazer:machines/oritech/refinery_block	oritech:refinery_block	trailblazer:machines/oritech/refinery_block	806	806	true	4	5,0	精炼厂
+zh_cn	trailblazer:machines/oritech/refinery_block	oritech:refinery_module_block	trailblazer:machines/oritech/refinery_block	806	806	true	4	5,0	精炼厂
+zh_cn	trailblazer:machines/oritech/refinery_block_carbon_sheet	oritech:refinery_block	trailblazer:machines/oritech/refinery_block_carbon_sheet	553	553	true	3	6,0	强化碳纤维板
+zh_cn	trailblazer:machines/oritech/refinery_block_carbon_sheet	oritech:refinery_module_block	trailblazer:machines/oritech/refinery_block_carbon_sheet	553	553	true	3	6,0	强化碳纤维板
+zh_cn	trailblazer:machines/projecte/collector_mk1	projecte:collector_mk1	trailblazer:machines/projecte/collector_mk1	834	834	true	4	0,0	能量收集器MK1
+zh_cn	trailblazer:machines/projecte/condenser_mk1	projecte:condenser_mk1	trailblazer:machines/projecte/condenser_mk1	771	771	true	4	3,0	能量凝聚器
+zh_cn	trailblazer:machines/projecte/relay_mk1	projecte:relay_mk1	trailblazer:machines/projecte/relay_mk1	771	771	true	4	0,0	反物质继电器MK1
+zh_cn	trailblazer:mek_ex/builder	mek_ex:multiblocks_builder	trailblazer:mek_ex/builder	957	957	true	3	9,0	多方块结构建造机 · 从预设到成品
+zh_cn	trailblazer:mek_ex/heart	mek_ex:block_antimatter	trailblazer:mek_ex/heart	1521	1521	true	4	5,0	机械之心 · 层序与无线供电
+zh_cn	trailblazer:mek_ex/heart	mekanism:ultimate_induction_cell	trailblazer:mek_ex/heart	1521	1521	true	4	5,0	机械之心 · 层序与无线供电
+zh_cn	trailblazer:mek_ex/heart	mekanism:ultimate_induction_provider	trailblazer:mek_ex/heart	1521	1521	true	4	5,0	机械之心 · 层序与无线供电
+zh_cn	trailblazer:mek_ex/nuclear_control_tank	mek_ex:nuclear_control_tank	trailblazer:mek_ex/nuclear_control_tank	1050	1050	true	3	0,0	核控储罐 · 留空、扩容与转运
+zh_cn	trailblazer:mek_ex/nuclear_control_tank	mek_ex:nuclear_control_valve	trailblazer:mek_ex/nuclear_control_tank	1050	1050	true	3	0,0	核控储罐 · 留空、扩容与转运
+zh_cn	trailblazer:mekanism/brine_1_evaporation	mekanism:thermal_evaporation_controller	trailblazer:mekanism/brine_1_evaporation	1289	1289	true	2	0,0	环盐水 · 两座蒸馏塔串联
+zh_cn	trailblazer:mekanism/brine_1_evaporation	mekanism:thermal_evaporation_valve	trailblazer:mekanism/brine_1_evaporation	1289	1289	true	2	0,0	环盐水 · 两座蒸馏塔串联
+zh_cn	trailblazer:mekanism/brine_1_evaporation	mekanism:resistive_heater	trailblazer:mekanism/brine_1_evaporation	1289	1289	true	2	0,0	环盐水 · 两座蒸馏塔串联
+zh_cn	trailblazer:mekanism/brine_1_evaporation	mekanism:electrolytic_separator	trailblazer:mekanism/brine_1_evaporation	1289	1289	true	2	0,0	环盐水 · 两座蒸馏塔串联
+zh_cn	trailblazer:mekanism/brine_2_electrolysis	mekanism:electrolytic_separator	trailblazer:mekanism/brine_2_electrolysis	1295	1295	true	2	2,0	环盐水 · 两条电解支路
+zh_cn	trailblazer:mekanism/brine_2_electrolysis	mekanism:thermal_evaporation_controller	trailblazer:mekanism/brine_2_electrolysis	1295	1295	true	2	2,0	环盐水 · 两条电解支路
+zh_cn	trailblazer:mekanism/brine_2_electrolysis	mekanism:chemical_crystallizer	trailblazer:mekanism/brine_2_electrolysis	1295	1295	true	2	2,0	环盐水 · 两条电解支路
+zh_cn	trailblazer:mekanism/brine_2_electrolysis	mekanism:chemical_infuser	trailblazer:mekanism/brine_2_electrolysis	1295	1295	true	2	2,0	环盐水 · 两条电解支路
+zh_cn	trailblazer:mekanism/brine_3_alkali	mekanism:electrolytic_separator	trailblazer:mekanism/brine_3_alkali	1185	1185	true	2	9,0	环盐水 · 氢氧化钠与磷灰石
+zh_cn	trailblazer:mekanism/brine_3_alkali	mekanism:chemical_dissolution_chamber	trailblazer:mekanism/brine_3_alkali	1185	1185	true	2	9,0	环盐水 · 氢氧化钠与磷灰石
+zh_cn	trailblazer:mekanism/brine_3_alkali	mekanism:chemical_crystallizer	trailblazer:mekanism/brine_3_alkali	1185	1185	true	2	9,0	环盐水 · 氢氧化钠与磷灰石
+zh_cn	trailblazer:mekanism/brine_3_alkali	mekanism:rotary_condensentrator	trailblazer:mekanism/brine_3_alkali	1185	1185	true	2	9,0	环盐水 · 氢氧化钠与磷灰石
+zh_cn	trailblazer:mekanism/iron_1_acid	mekanism:chemical_dissolution_chamber	trailblazer:mekanism/iron_1_acid	1084	1084	true	2	3,0	铁矿五倍 · 硫酸供给
+zh_cn	trailblazer:mekanism/iron_1_acid	mekanism:chemical_oxidizer	trailblazer:mekanism/iron_1_acid	1084	1084	true	2	3,0	铁矿五倍 · 硫酸供给
+zh_cn	trailblazer:mekanism/iron_1_acid	mekanism:chemical_infuser	trailblazer:mekanism/iron_1_acid	1084	1084	true	2	3,0	铁矿五倍 · 硫酸供给
+zh_cn	trailblazer:mekanism/iron_1_acid	mekanism:rotary_condensentrator	trailblazer:mekanism/iron_1_acid	1084	1084	true	2	3,0	铁矿五倍 · 硫酸供给
+zh_cn	trailblazer:mekanism/iron_2_gases	mekanism:electrolytic_separator	trailblazer:mekanism/iron_2_gases	1096	1096	true	2	2,0	铁矿五倍 · 氯化氢与氧气
+zh_cn	trailblazer:mekanism/iron_2_gases	mekanism:chemical_infuser	trailblazer:mekanism/iron_2_gases	1096	1096	true	2	2,0	铁矿五倍 · 氯化氢与氧气
+zh_cn	trailblazer:mekanism/iron_2_gases	mekanism:chemical_injection_chamber	trailblazer:mekanism/iron_2_gases	1096	1096	true	2	2,0	铁矿五倍 · 氯化氢与氧气
+zh_cn	trailblazer:mekanism/iron_2_gases	mekanism:purification_chamber	trailblazer:mekanism/iron_2_gases	1096	1096	true	2	2,0	铁矿五倍 · 氯化氢与氧气
+zh_cn	trailblazer:mekanism/iron_3_slurry	mekanism:chemical_dissolution_chamber	trailblazer:mekanism/iron_3_slurry	1267	1267	true	2	16,0	铁矿五倍 · 溶解与离心
+zh_cn	trailblazer:mekanism/iron_3_slurry	mekanism:rotary_condensentrator	trailblazer:mekanism/iron_3_slurry	1267	1267	true	2	16,0	铁矿五倍 · 溶解与离心
+zh_cn	trailblazer:mekanism/iron_3_slurry	oritech:centrifuge_block	trailblazer:mekanism/iron_3_slurry	1267	1267	true	2	16,0	铁矿五倍 · 溶解与离心
+zh_cn	trailblazer:mekanism/iron_3_slurry	mekanism:crystal_iron	trailblazer:mekanism/iron_3_slurry	1267	1267	true	2	16,0	铁矿五倍 · 溶解与离心
+zh_cn	trailblazer:mekanism/iron_4_ingots	mekanism:chemical_injection_chamber	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+zh_cn	trailblazer:mekanism/iron_4_ingots	mekanism:purification_chamber	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+zh_cn	trailblazer:mekanism/iron_4_ingots	mekanism:crusher	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+zh_cn	trailblazer:mekanism/iron_4_ingots	mekanism:enrichment_chamber	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+zh_cn	trailblazer:mekanism/iron_4_ingots	mekanism:energized_smelter	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+zh_cn	trailblazer:mekanism/iron_4_ingots	mekanism:crystal_iron	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+zh_cn	trailblazer:mekanism/liquor_1_loop	oritech:centrifuge_block	trailblazer:mekanism/liquor_1_loop	1564	1564	true	3	11,0	废液回收 · 接回硫酸线
+zh_cn	trailblazer:mekanism/liquor_1_loop	mekanism:rotary_condensentrator	trailblazer:mekanism/liquor_1_loop	1564	1564	true	3	11,0	废液回收 · 接回硫酸线
+zh_cn	trailblazer:mekanism/liquor_1_loop	mekanism:chemical_dissolution_chamber	trailblazer:mekanism/liquor_1_loop	1564	1564	true	3	11,0	废液回收 · 接回硫酸线
+zh_cn	trailblazer:mekanism/liquor_1_loop	mekanism:chemical_infuser	trailblazer:mekanism/liquor_1_loop	1564	1564	true	3	11,0	废液回收 · 接回硫酸线
+zh_cn	trailblazer:mekanism/liquor_2_branches	mekanism:chemical_dissolution_chamber	trailblazer:mekanism/liquor_2_branches	1007	1007	true	2	15,0	废液回收 · 分配到四条支路
+zh_cn	trailblazer:mekanism/liquor_2_branches	mekanism:rotary_condensentrator	trailblazer:mekanism/liquor_2_branches	1007	1007	true	2	15,0	废液回收 · 分配到四条支路
+zh_cn	trailblazer:mekanism/liquor_2_branches	mekanism:osmium_compressor	trailblazer:mekanism/liquor_2_branches	1007	1007	true	2	15,0	废液回收 · 分配到四条支路
+zh_cn	trailblazer:mekanism/liquor_2_branches	mekmm:scrap_box	trailblazer:mekanism/liquor_2_branches	1007	1007	true	2	15,0	废液回收 · 分配到四条支路
+zh_cn	trailblazer:mekanism_extras/fuel_1_uranium	mekanism:crystal_uranium	trailblazer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	硅岩燃料 · 铀晶体与铀黄饼
+zh_cn	trailblazer:mekanism_extras/fuel_1_uranium	mekanism:yellow_cake_uranium	trailblazer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	硅岩燃料 · 铀晶体与铀黄饼
+zh_cn	trailblazer:mekanism_extras/fuel_1_uranium	mekanism:enrichment_chamber	trailblazer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	硅岩燃料 · 铀晶体与铀黄饼
+zh_cn	trailblazer:mekanism_extras/fuel_1_uranium	mekanism:chemical_oxidizer	trailblazer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	硅岩燃料 · 铀晶体与铀黄饼
+zh_cn	trailblazer:mekanism_extras/fuel_1_uranium	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	硅岩燃料 · 铀晶体与铀黄饼
+zh_cn	trailblazer:mekanism_extras/fuel_2_fluorides	mekanism:chemical_dissolution_chamber	trailblazer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	硅岩燃料 · 两路六氟化物
+zh_cn	trailblazer:mekanism_extras/fuel_2_fluorides	mekanism:chemical_infuser	trailblazer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	硅岩燃料 · 两路六氟化物
+zh_cn	trailblazer:mekanism_extras/fuel_2_fluorides	mekanism_extras:ingot_naquadah	trailblazer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	硅岩燃料 · 两路六氟化物
+zh_cn	trailblazer:mekanism_extras/fuel_2_fluorides	mekanism_extras:fluorinated_naquadah_uranium_fuel_bucket	trailblazer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	硅岩燃料 · 两路六氟化物
+zh_cn	trailblazer:mekanism_extras/fuel_2_fluorides	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	硅岩燃料 · 两路六氟化物
+zh_cn	trailblazer:mekanism_extras/fuel_3_reaction	mekanism_extras:fluorinated_naquadah_uranium_fuel_bucket	trailblazer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	硅岩燃料 · 加压反应与装腔
+zh_cn	trailblazer:mekanism_extras/fuel_3_reaction	mekanism:pressurized_reaction_chamber	trailblazer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	硅岩燃料 · 加压反应与装腔
+zh_cn	trailblazer:mekanism_extras/fuel_3_reaction	mekanism_extras:naquadah_hohlraum	trailblazer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	硅岩燃料 · 加压反应与装腔
+zh_cn	trailblazer:mekanism_extras/fuel_3_reaction	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	硅岩燃料 · 加压反应与装腔
+zh_cn	trailblazer:mekanism_extras/fuel_3_reaction	mekanism:chemical_oxidizer	trailblazer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	硅岩燃料 · 加压反应与装腔
+zh_cn	trailblazer:mekanism_extras/fuel_4_osmium	mekanism:pressurized_reaction_chamber	trailblazer:mekanism_extras/fuel_4_osmium	932	932	true	2	13,0	硅岩燃料 · 锇碎片回用
+zh_cn	trailblazer:mekanism_extras/fuel_4_osmium	mekanism:shard_osmium	trailblazer:mekanism_extras/fuel_4_osmium	932	932	true	2	13,0	硅岩燃料 · 锇碎片回用
+zh_cn	trailblazer:mekanism_extras/fuel_4_osmium	mekanism:purification_chamber	trailblazer:mekanism_extras/fuel_4_osmium	932	932	true	2	13,0	硅岩燃料 · 锇碎片回用
+zh_cn	trailblazer:mekanism_extras/fuel_4_osmium	mekanism:enrichment_chamber	trailblazer:mekanism_extras/fuel_4_osmium	932	932	true	2	13,0	硅岩燃料 · 锇碎片回用
+zh_cn	trailblazer:mekanism_extras/fuel_5_membranes	mekanism_extras:advanced_electric_pump	trailblazer:mekanism_extras/fuel_5_membranes	1251	1251	true	3	6,0	硅岩燃料 · 离子膜提取两种富燃料
+zh_cn	trailblazer:mekanism_extras/fuel_5_membranes	mekanism_extras:upgrade_ionic_membrane	trailblazer:mekanism_extras/fuel_5_membranes	1251	1251	true	3	6,0	硅岩燃料 · 离子膜提取两种富燃料
+zh_cn	trailblazer:mekanism_extras/fuel_5_membranes	mekanism_extras:naquadah_hohlraum	trailblazer:mekanism_extras/fuel_5_membranes	1251	1251	true	3	6,0	硅岩燃料 · 离子膜提取两种富燃料
+zh_cn	trailblazer:mekanism_extras/fuel_5_membranes	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_5_membranes	1251	1251	true	3	6,0	硅岩燃料 · 离子膜提取两种富燃料
+zh_cn	trailblazer:mekanism_extras/fuel_6_ports	mekanism_extras:naquadah_reactor_port	trailblazer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	硅岩燃料 · 反应堆双路供料
+zh_cn	trailblazer:mekanism_extras/fuel_6_ports	mekanism_extras:naquadah_hohlraum	trailblazer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	硅岩燃料 · 反应堆双路供料
+zh_cn	trailblazer:mekanism_extras/fuel_6_ports	mekanism_extras:advanced_electric_pump	trailblazer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	硅岩燃料 · 反应堆双路供料
+zh_cn	trailblazer:mekanism_extras/fuel_6_ports	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	硅岩燃料 · 反应堆双路供料
+zh_cn	trailblazer:mekanism_extras/fuel_6_ports	mekanism:pressurized_reaction_chamber	trailblazer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	硅岩燃料 · 反应堆双路供料
+zh_cn	trailblazer:mekanism_extras/fuel_7_steam	mekanism_extras:naquadah_reactor_port	trailblazer:mekanism_extras/fuel_7_steam	1185	1185	true	3	0,0	硅岩燃料 · 含钋蒸汽的去向
+zh_cn	trailblazer:mekanism_extras/fuel_7_steam	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_7_steam	1185	1185	true	3	0,0	硅岩燃料 · 含钋蒸汽的去向
+zh_cn	trailblazer:mekanism_extras/fuel_7_steam	mekanism:rotary_condensentrator	trailblazer:mekanism_extras/fuel_7_steam	1185	1185	true	3	0,0	硅岩燃料 · 含钋蒸汽的去向
+zh_cn	trailblazer:mekanism_extras/fuel_7_steam	mekanism:solar_neutron_activator	trailblazer:mekanism_extras/fuel_7_steam	1185	1185	true	3	0,0	硅岩燃料 · 含钋蒸汽的去向
+zh_cn	trailblazer:mekanism_extras/naquadah_ignition	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/naquadah_ignition	1257	1257	true	3	0,0	硅岩反应堆 · 点火与热量利用
+zh_cn	trailblazer:mekanism_extras/naquadah_ignition	mekanism_extras:lead_coated_laser_focus_matrix	trailblazer:mekanism_extras/naquadah_ignition	1257	1257	true	3	0,0	硅岩反应堆 · 点火与热量利用
+zh_cn	trailblazer:mekanism_extras/naquadah_ignition	mekanism_extras:naquadah_hohlraum	trailblazer:mekanism_extras/naquadah_ignition	1257	1257	true	3	0,0	硅岩反应堆 · 点火与热量利用
+zh_cn	trailblazer:mekanism_extras/naquadah_ignition	mekanism_extras:naquadah_reactor_port	trailblazer:mekanism_extras/naquadah_ignition	1257	1257	true	3	0,0	硅岩反应堆 · 点火与热量利用
+zh_cn	trailblazer:mekanism_extras/naquadah_shell	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	硅岩反应堆 · 切角外壳
+zh_cn	trailblazer:mekanism_extras/naquadah_shell	mekanism_extras:naquadah_reactor_casing	trailblazer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	硅岩反应堆 · 切角外壳
+zh_cn	trailblazer:mekanism_extras/naquadah_shell	mekanism_extras:naquadah_reactor_port	trailblazer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	硅岩反应堆 · 切角外壳
+zh_cn	trailblazer:mekanism_extras/naquadah_shell	mekanism_extras:naquadah_reactor_logic_adapter	trailblazer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	硅岩反应堆 · 切角外壳
+zh_cn	trailblazer:mekanism_extras/naquadah_shell	mekanism_extras:lead_coated_laser_focus_matrix	trailblazer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	硅岩反应堆 · 切角外壳
+zh_cn	trailblazer:mekanismelements/aqua_1_adsorption	mekanismelements:air_compressor	trailblazer:mekanismelements/aqua_1_adsorption	1236	1236	true	3	9,0	王水 · 制氮与吸附剂
+zh_cn	trailblazer:mekanismelements/aqua_1_adsorption	mekanismelements:adsorption_separator	trailblazer:mekanismelements/aqua_1_adsorption	1236	1236	true	3	9,0	王水 · 制氮与吸附剂
+zh_cn	trailblazer:mekanismelements/aqua_1_adsorption	mekanismelements:nitric_acid_bucket	trailblazer:mekanismelements/aqua_1_adsorption	1236	1236	true	3	9,0	王水 · 制氮与吸附剂
+zh_cn	trailblazer:mekanismelements/aqua_1_adsorption	mekanism:chemical_infuser	trailblazer:mekanismelements/aqua_1_adsorption	1236	1236	true	3	9,0	王水 · 制氮与吸附剂
+zh_cn	trailblazer:mekanismelements/aqua_2_acids	mekanismelements:nitric_acid_bucket	trailblazer:mekanismelements/aqua_2_acids	1202	1202	true	2	5,0	王水 · 硝酸、王水与下界合金酸
+zh_cn	trailblazer:mekanismelements/aqua_2_acids	mekanism:chemical_infuser	trailblazer:mekanismelements/aqua_2_acids	1202	1202	true	2	5,0	王水 · 硝酸、王水与下界合金酸
+zh_cn	trailblazer:mekanismelements/aqua_2_acids	mekanism:chemical_dissolution_chamber	trailblazer:mekanismelements/aqua_2_acids	1202	1202	true	2	5,0	王水 · 硝酸、王水与下界合金酸
+zh_cn	trailblazer:mekanismelements/aqua_2_acids	mekanism:dust_netherite	trailblazer:mekanismelements/aqua_2_acids	1202	1202	true	2	5,0	王水 · 硝酸、王水与下界合金酸
+zh_cn	trailblazer:mekanismelements/aqua_3_other	mekanism:chemical_dissolution_chamber	trailblazer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	王水 · 振金矿石与废液回酸
+zh_cn	trailblazer:mekanismelements/aqua_3_other	oritech:centrifuge_block	trailblazer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	王水 · 振金矿石与废液回酸
+zh_cn	trailblazer:mekanismelements/aqua_3_other	allthemodium:other_vibranium_ore	trailblazer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	王水 · 振金矿石与废液回酸
+zh_cn	trailblazer:mekanismelements/aqua_3_other	allthemodium:vibranium_crystal	trailblazer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	王水 · 振金矿石与废液回酸
+zh_cn	trailblazer:mekanismelements/aqua_3_other	allthemodium:ancient_stone	trailblazer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	王水 · 振金矿石与废液回酸
+zh_cn	trailblazer:mekanismelements/aqua_4_ingots	allthemodium:vibranium_crystal	trailblazer:mekanismelements/aqua_4_ingots	780	780	true	2	17,0	王水 · 从振金晶体到振金锭
+zh_cn	trailblazer:mekanismelements/aqua_4_ingots	mekanism:chemical_injection_chamber	trailblazer:mekanismelements/aqua_4_ingots	780	780	true	2	17,0	王水 · 从振金晶体到振金锭
+zh_cn	trailblazer:mekanismelements/aqua_4_ingots	allthemodium:vibranium_ingot	trailblazer:mekanismelements/aqua_4_ingots	780	780	true	2	17,0	王水 · 从振金晶体到振金锭
+zh_cn	trailblazer:mekanismsun/artificial_sun	mekanismsun:artificial_sun_casing	trailblazer:mekanismsun/artificial_sun	1261	1261	true	3	0,0	人造太阳 · 氢、氦与永昼
+zh_cn	trailblazer:mekanismsun/artificial_sun	mekanismsun:artificial_sun_port	trailblazer:mekanismsun/artificial_sun	1261	1261	true	3	0,0	人造太阳 · 氢、氦与永昼
+zh_cn	trailblazer:oritech/accelerator_impact	oritech:accelerator_controller	trailblazer:oritech/accelerator_impact	983	983	true	2	9,0	粒子碰撞 · 两份煤粉制钻石
+zh_cn	trailblazer:oritech/accelerator_impact	oritech:accelerator_sensor	trailblazer:oritech/accelerator_impact	983	983	true	2	9,0	粒子碰撞 · 两份煤粉制钻石
+zh_cn	trailblazer:oritech/accelerator_impact	oritech:accelerator_motor	trailblazer:oritech/accelerator_impact	983	983	true	2	9,0	粒子碰撞 · 两份煤粉制钻石
+zh_cn	trailblazer:oritech/accelerator_loop	oritech:accelerator_controller	trailblazer:oritech/accelerator_loop	1396	1396	true	3	0,0	粒子加速器 · 让导向环闭合
+zh_cn	trailblazer:oritech/accelerator_loop	oritech:accelerator_ring	trailblazer:oritech/accelerator_loop	1396	1396	true	3	0,0	粒子加速器 · 让导向环闭合
+zh_cn	trailblazer:oritech/accelerator_loop	oritech:accelerator_motor	trailblazer:oritech/accelerator_loop	1396	1396	true	3	0,0	粒子加速器 · 让导向环闭合
+zh_cn	trailblazer:oritech/assembler	oritech:assembler_block	trailblazer:oritech/assembler	781	781	true	2	15,0	装配器 · 四路进料
+zh_cn	trailblazer:oritech/assembler	oritech:processing_unit	trailblazer:oritech/assembler	781	781	true	2	15,0	装配器 · 四路进料
+zh_cn	trailblazer:oritech/atomic_forge	oritech:atomic_forge_block	trailblazer:oritech/atomic_forge	1027	1027	true	3	11,0	原子锻造器 · 绑定末影激光器
+zh_cn	trailblazer:oritech/atomic_forge	oritech:laser_arm_block	trailblazer:oritech/atomic_forge	1027	1027	true	3	11,0	原子锻造器 · 绑定末影激光器
+zh_cn	trailblazer:oritech/atomic_forge	oritech:target_designator	trailblazer:oritech/atomic_forge	1027	1027	true	3	11,0	原子锻造器 · 绑定末影激光器
+zh_cn	trailblazer:oritech/foundry	oritech:foundry_block	trailblazer:oritech/foundry	1072	1072	true	3	9,0	铸造器 · 核心与扩展坞
+zh_cn	trailblazer:oritech/foundry	oritech:machine_core_2	trailblazer:oritech/foundry	1072	1072	true	3	9,0	铸造器 · 核心与扩展坞
+zh_cn	trailblazer:oritech/foundry	oritech:machine_extender	trailblazer:oritech/foundry	1072	1072	true	3	9,0	铸造器 · 核心与扩展坞
+zh_cn	trailblazer:oritech/fragment_forge	oritech:fragment_forge_block	trailblazer:oritech/fragment_forge	826	826	true	2	5,0	粉碎工厂 · 填满立方体
+zh_cn	trailblazer:oritech/fragment_forge	oritech:enderic_compound	trailblazer:oritech/fragment_forge	826	826	true	2	5,0	粉碎工厂 · 填满立方体
+zh_cn	trailblazer:oritech/oil_fractions	oritech:refinery_block	trailblazer:oritech/oil_fractions	1265	1265	true	2	6,0	石油分馏 · 从原油到石油树脂
+zh_cn	trailblazer:oritech/oil_fractions	oritech:refinery_module_block	trailblazer:oritech/oil_fractions	1265	1265	true	2	6,0	石油分馏 · 从原油到石油树脂
+zh_cn	trailblazer:oritech/oil_fractions	oritech:centrifuge_block	trailblazer:oritech/oil_fractions	1265	1265	true	2	6,0	石油分馏 · 从原油到石油树脂
+zh_cn	trailblazer:oritech/oil_fractions	oritech:machine_fluid_addon	trailblazer:oritech/oil_fractions	1265	1265	true	2	6,0	石油分馏 · 从原油到石油树脂
+zh_cn	trailblazer:oritech/oil_fractions	oritech:polymer_resin	trailblazer:oritech/oil_fractions	1265	1265	true	2	6,0	石油分馏 · 从原油到石油树脂
+zh_cn	trailblazer:oritech/reactor_heat	oritech:reactor_controller	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	核反应堆 · 燃料与热量管理
+zh_cn	trailblazer:oritech/reactor_heat	oritech:reactor_fuel_port	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	核反应堆 · 燃料与热量管理
+zh_cn	trailblazer:oritech/reactor_heat	oritech:reactor_absorber_port	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	核反应堆 · 燃料与热量管理
+zh_cn	trailblazer:oritech/reactor_heat	oritech:reactor_redstone_port	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	核反应堆 · 燃料与热量管理
+zh_cn	trailblazer:oritech/reactor_heat	oritech:reactor_energy_port	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	核反应堆 · 燃料与热量管理
+zh_cn	trailblazer:oritech/reactor_heat	oritech:reactor_heat_pipe	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	核反应堆 · 燃料与热量管理
+zh_cn	trailblazer:oritech/reactor_heat	oritech:reactor_vent	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	核反应堆 · 燃料与热量管理
+zh_cn	trailblazer:oritech/reactor_vessel	oritech:reactor_controller	trailblazer:oritech/reactor_vessel	1274	1274	true	3	0,0	核反应堆 · 外框与竖列
+zh_cn	trailblazer:oritech/reactor_vessel	oritech:reactor_wall	trailblazer:oritech/reactor_vessel	1274	1274	true	3	0,0	核反应堆 · 外框与竖列
+zh_cn	trailblazer:oritech/reactor_vessel	oritech:reactor_rod	trailblazer:oritech/reactor_vessel	1274	1274	true	3	0,0	核反应堆 · 外框与竖列
+zh_cn	trailblazer:oritech/reactor_vessel	oritech:reactor_reflector	trailblazer:oritech/reactor_vessel	1274	1274	true	3	0,0	核反应堆 · 外框与竖列
+zh_cn	trailblazer:oritech/reactor_vessel	oritech:reactor_condenser	trailblazer:oritech/reactor_vessel	1274	1274	true	3	0,0	核反应堆 · 外框与竖列
+zh_cn	trailblazer:oritech/refinery	oritech:refinery_block	trailblazer:oritech/refinery	1087	1087	true	3	0,0	精炼厂 · 塔身与罐室模块
+zh_cn	trailblazer:oritech/refinery	oritech:refinery_module_block	trailblazer:oritech/refinery	1087	1087	true	3	0,0	精炼厂 · 塔身与罐室模块
+zh_cn	trailblazer:oritech/tainted_fraction	oritech:refinery_block	trailblazer:oritech/tainted_fraction	1067	1067	true	3	0,0	坍染精炼厂 · 只取一种馏分
+zh_cn	trailblazer:oritech/tainted_fraction	oritech:tainted_refinery_block	trailblazer:oritech/tainted_fraction	1067	1067	true	3	0,0	坍染精炼厂 · 只取一种馏分
+zh_cn	trailblazer:oritech/tainted_fraction	oritech:enchantment_catalyst_block	trailblazer:oritech/tainted_fraction	1067	1067	true	3	0,0	坍染精炼厂 · 只取一种馏分
+zh_cn	trailblazer:oritech/vertical_machines	oritech:centrifuge_block	trailblazer:oritech/vertical_machines	828	828	true	2	10,0	离心机和电炉 · 单核心竖装
+zh_cn	trailblazer:oritech/vertical_machines	oritech:powered_furnace_block	trailblazer:oritech/vertical_machines	828	828	true	2	10,0	离心机和电炉 · 单核心竖装
+en_us	trailblazer:advanced_ae/quantum_scaling	advanced_ae:quantum_core	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	Sizing quantum storage and co-processors
+en_us	trailblazer:advanced_ae/quantum_scaling	advanced_ae:data_entangler	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	Sizing quantum storage and co-processors
+en_us	trailblazer:advanced_ae/quantum_scaling	advanced_ae:quantum_multi_threader	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	Sizing quantum storage and co-processors
+en_us	trailblazer:advanced_ae/quantum_scaling	advanced_ae:quantum_accelerator	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	Sizing quantum storage and co-processors
+en_us	trailblazer:advanced_ae/quantum_scaling	advanced_ae:quantum_unit	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	Sizing quantum storage and co-processors
+en_us	trailblazer:advanced_ae/quantum_scaling	advanced_ae:quantum_storage_256	trailblazer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	Sizing quantum storage and co-processors
+en_us	trailblazer:advanced_ae/quantum_shell	advanced_ae:quantum_core	trailblazer:advanced_ae/quantum_shell	1120	1120	true	3	0,0	From a single Quantum Core to a computer
+en_us	trailblazer:advanced_ae/quantum_shell	advanced_ae:quantum_structure	trailblazer:advanced_ae/quantum_shell	1120	1120	true	3	0,0	From a single Quantum Core to a computer
+en_us	trailblazer:advanced_ae/quantum_shell	advanced_ae:quantum_storage_128	trailblazer:advanced_ae/quantum_shell	1120	1120	true	3	0,0	From a single Quantum Core to a computer
+en_us	trailblazer:advanced_ae/reaction_chamber	advanced_ae:reaction_chamber	trailblazer:advanced_ae/reaction_chamber	976	976	true	3	11,0	Automating Quantum Alloy Plates
+en_us	trailblazer:advanced_ae/reaction_chamber	advanced_ae:quantum_alloy	trailblazer:advanced_ae/reaction_chamber	976	976	true	3	11,0	Automating Quantum Alloy Plates
+en_us	trailblazer:advanced_ae/reaction_chamber	advanced_ae:quantum_alloy_plate	trailblazer:advanced_ae/reaction_chamber	976	976	true	3	11,0	Automating Quantum Alloy Plates
+en_us	trailblazer:ae2/autocrafting	ae2:pattern_provider	trailblazer:ae2/autocrafting	2284	2284	true	6	47,0	ME Autocrafting
+en_us	trailblazer:ae2/autocrafting	ae2:molecular_assembler	trailblazer:ae2/autocrafting	2284	2284	true	6	47,0	ME Autocrafting
+en_us	trailblazer:ae2/autocrafting	ae2:pattern_encoding_terminal	trailblazer:ae2/autocrafting	2284	2284	true	6	47,0	ME Autocrafting
+en_us	trailblazer:ae2/autocrafting	ae2:1k_crafting_storage	trailblazer:ae2/autocrafting	2284	2284	true	6	47,0	ME Autocrafting
+en_us	trailblazer:ae2/automated_processing	ae2:pattern_provider	trailblazer:ae2/automated_processing	2385	2385	true	5	24,0	ME Automated Processing
+en_us	trailblazer:ae2/automated_processing	ae2:import_bus	trailblazer:ae2/automated_processing	2385	2385	true	5	24,0	ME Automated Processing
+en_us	trailblazer:ae2/automated_processing	mekanism:enrichment_chamber	trailblazer:ae2/automated_processing	2385	2385	true	5	24,0	ME Automated Processing
+en_us	trailblazer:ae2/basic_me_network	ae2:drive	trailblazer:ae2/basic_me_network	1578	1578	true	5	12,0	Introduction to ME Networks
+en_us	trailblazer:ae2/basic_me_network	ae2:terminal	trailblazer:ae2/basic_me_network	1578	1578	true	5	12,0	Introduction to ME Networks
+en_us	trailblazer:ae2/basic_me_network	ae2:energy_acceptor	trailblazer:ae2/basic_me_network	1578	1578	true	5	12,0	Introduction to ME Networks
+en_us	trailblazer:ae2/me_controller	ae2:controller	trailblazer:ae2/me_controller	2262	2262	true	5	0,0	ME Controllers and Channels
+en_us	trailblazer:ae2/me_controller	ae2:fluix_smart_cable	trailblazer:ae2/me_controller	2262	2262	true	5	0,0	ME Controllers and Channels
+en_us	trailblazer:ae2/me_controller	ae2:fluix_smart_dense_cable	trailblazer:ae2/me_controller	2262	2262	true	5	0,0	ME Controllers and Channels
+en_us	trailblazer:alchemistry/elements_1_sorting	alchemistry:dissolver	trailblazer:alchemistry/elements_1_sorting	1271	1271	true	3	23,0	Elements I · Separating oxygen and chromium
+en_us	trailblazer:alchemistry/elements_1_sorting	alchemistry:combiner	trailblazer:alchemistry/elements_1_sorting	1271	1271	true	3	23,0	Elements I · Separating oxygen and chromium
+en_us	trailblazer:alchemistry/elements_1_sorting	elementarium:chromium_ingot	trailblazer:alchemistry/elements_1_sorting	1271	1271	true	3	23,0	Elements I · Separating oxygen and chromium
+en_us	trailblazer:alchemistry/elements_1_sorting	chemlib:chromium	trailblazer:alchemistry/elements_1_sorting	1271	1271	true	3	23,0	Elements I · Separating oxygen and chromium
+en_us	trailblazer:alchemistry/elements_2_oxide	alchemistry:combiner	trailblazer:alchemistry/elements_2_oxide	969	969	true	2	37,0	Elements II · Combining and compacting
+en_us	trailblazer:alchemistry/elements_2_oxide	alchemistry:compactor	trailblazer:alchemistry/elements_2_oxide	969	969	true	2	37,0	Elements II · Combining and compacting
+en_us	trailblazer:alchemistry/elements_2_oxide	alchemistry:dissolver	trailblazer:alchemistry/elements_2_oxide	969	969	true	2	37,0	Elements II · Combining and compacting
+en_us	trailblazer:alchemistry/elements_2_oxide	chemlib:chromium_oxide	trailblazer:alchemistry/elements_2_oxide	969	969	true	2	37,0	Elements II · Combining and compacting
+en_us	trailblazer:alchemistry/elements_2_oxide	chemlib:chromium_oxide_dust	trailblazer:alchemistry/elements_2_oxide	969	969	true	2	37,0	Elements II · Combining and compacting
+en_us	trailblazer:alchemistry/elements_3_skull	alchemistry:dissolver	trailblazer:alchemistry/elements_3_skull	905	905	true	2	18,0	Elements III · From Bone Meal to a Skeleton Skull
+en_us	trailblazer:alchemistry/elements_3_skull	alchemistry:combiner	trailblazer:alchemistry/elements_3_skull	905	905	true	2	18,0	Elements III · From Bone Meal to a Skeleton Skull
+en_us	trailblazer:alchemistry/elements_3_skull	alchemistry:compactor	trailblazer:alchemistry/elements_3_skull	905	905	true	2	18,0	Elements III · From Bone Meal to a Skeleton Skull
+en_us	trailblazer:alchemistry/elements_3_skull	minecraft:skeleton_skull	trailblazer:alchemistry/elements_3_skull	905	905	true	2	18,0	Elements III · From Bone Meal to a Skeleton Skull
+en_us	trailblazer:draconicevolution/energy_core_1	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_1	1080	1080	true	2	0,0	Energy Core I — stabilization and pylons
+en_us	trailblazer:draconicevolution/energy_core_1	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_1	1080	1080	true	2	0,0	Energy Core I — stabilization and pylons
+en_us	trailblazer:draconicevolution/energy_core_1	draconicevolution:energy_pylon	trailblazer:draconicevolution/energy_core_1	1080	1080	true	2	0,0	Energy Core I — stabilization and pylons
+en_us	trailblazer:draconicevolution/energy_core_2_3	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_2_3	768	768	true	2	0,0	Energy Core II–III — six faces to a cube
+en_us	trailblazer:draconicevolution/energy_core_2_3	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_2_3	768	768	true	2	0,0	Energy Core II–III — six faces to a cube
+en_us	trailblazer:draconicevolution/energy_core_2_3	draconicevolution:draconium_block	trailblazer:draconicevolution/energy_core_2_3	768	768	true	2	0,0	Energy Core II–III — six faces to a cube
+en_us	trailblazer:draconicevolution/energy_core_4	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_4	726	726	true	3	0,0	Energy Core IV — Redstone lining
+en_us	trailblazer:draconicevolution/energy_core_4	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_4	726	726	true	3	0,0	Energy Core IV — Redstone lining
+en_us	trailblazer:draconicevolution/energy_core_5	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_5	1015	1015	true	3	0,0	Energy Core V — Advanced stabilizers
+en_us	trailblazer:draconicevolution/energy_core_5	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_5	1015	1015	true	3	0,0	Energy Core V — Advanced stabilizers
+en_us	trailblazer:draconicevolution/energy_core_6	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_6	860	860	true	3	0,0	Energy Core VI — Nine-block diameter
+en_us	trailblazer:draconicevolution/energy_core_6	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_6	860	860	true	3	0,0	Energy Core VI — Nine-block diameter
+en_us	trailblazer:draconicevolution/energy_core_7	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_7	847	847	true	3	0,0	Energy Core VII — Eleven-block diameter
+en_us	trailblazer:draconicevolution/energy_core_7	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_7	847	847	true	3	0,0	Energy Core VII — Eleven-block diameter
+en_us	trailblazer:draconicevolution/energy_core_8	draconicevolution:energy_core	trailblazer:draconicevolution/energy_core_8	1014	1014	true	3	0,0	Energy Core VIII — Awakened shell
+en_us	trailblazer:draconicevolution/energy_core_8	draconicevolution:energy_core_stabilizer	trailblazer:draconicevolution/energy_core_8	1014	1014	true	3	0,0	Energy Core VIII — Awakened shell
+en_us	trailblazer:draconicevolution/energy_core_8	draconicevolution:awakened_draconium_block	trailblazer:draconicevolution/energy_core_8	1014	1014	true	3	0,0	Energy Core VIII — Awakened shell
+en_us	trailblazer:draconicevolution/fusion_crafting	draconicevolution:crafting_core	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	Fusion crafting an Awakened Core
+en_us	trailblazer:draconicevolution/fusion_crafting	draconicevolution:wyvern_crafting_injector	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	Fusion crafting an Awakened Core
+en_us	trailblazer:draconicevolution/fusion_crafting	draconicevolution:basic_crafting_injector	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	Fusion crafting an Awakened Core
+en_us	trailblazer:draconicevolution/fusion_crafting	draconicevolution:awakened_crafting_injector	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	Fusion crafting an Awakened Core
+en_us	trailblazer:draconicevolution/fusion_crafting	draconicevolution:chaotic_crafting_injector	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	Fusion crafting an Awakened Core
+en_us	trailblazer:draconicevolution/fusion_crafting	draconicevolution:awakened_core	trailblazer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	Fusion crafting an Awakened Core
+en_us	trailblazer:draconicevolution/reactor_control	draconicevolution:reactor_core	trailblazer:draconicevolution/reactor_control	1289	1289	true	3	3,255	Charging, containment and shutdown
+en_us	trailblazer:draconicevolution/reactor_control	draconicevolution:reactor_stabilizer	trailblazer:draconicevolution/reactor_control	1289	1289	true	3	3,255	Charging, containment and shutdown
+en_us	trailblazer:draconicevolution/reactor_control	draconicevolution:reactor_injector	trailblazer:draconicevolution/reactor_control	1289	1289	true	3	3,255	Charging, containment and shutdown
+en_us	trailblazer:draconicevolution/reactor_control	draconicevolution:flux_gate	trailblazer:draconicevolution/reactor_control	1289	1289	true	3	3,255	Charging, containment and shutdown
+en_us	trailblazer:draconicevolution/reactor_layout	draconicevolution:reactor_core	trailblazer:draconicevolution/reactor_layout	1060	1060	true	3	0,209	Reactor alignment and flow gates
+en_us	trailblazer:draconicevolution/reactor_layout	draconicevolution:reactor_stabilizer	trailblazer:draconicevolution/reactor_layout	1060	1060	true	3	0,209	Reactor alignment and flow gates
+en_us	trailblazer:draconicevolution/reactor_layout	draconicevolution:reactor_injector	trailblazer:draconicevolution/reactor_layout	1060	1060	true	3	0,209	Reactor alignment and flow gates
+en_us	trailblazer:draconicevolution/reactor_layout	draconicevolution:flux_gate	trailblazer:draconicevolution/reactor_layout	1060	1060	true	3	0,209	Reactor alignment and flow gates
+en_us	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_frame	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	Building and extending an Assembler Matrix
+en_us	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_wall	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	Building and extending an Assembler Matrix
+en_us	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_glass	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	Building and extending an Assembler Matrix
+en_us	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_pattern	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	Building and extending an Assembler Matrix
+en_us	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_crafter	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	Building and extending an Assembler Matrix
+en_us	trailblazer:extendedae/assembler_matrix	extendedae:assembler_matrix_speed	trailblazer:extendedae/assembler_matrix	1032	1032	true	2	0,0	Building and extending an Assembler Matrix
+en_us	trailblazer:extendedae/matrix_crafting	extendedae:assembler_matrix_pattern	trailblazer:extendedae/matrix_crafting	888	888	true	2	16,0	Crafting a workbench with the matrix
+en_us	trailblazer:extendedae/matrix_crafting	extendedae:assembler_matrix_crafter	trailblazer:extendedae/matrix_crafting	888	888	true	2	16,0	Crafting a workbench with the matrix
+en_us	trailblazer:extendedae/matrix_crafting	extendedae:assembler_matrix_speed	trailblazer:extendedae/matrix_crafting	888	888	true	2	16,0	Crafting a workbench with the matrix
+en_us	trailblazer:extendedae/matrix_crafting	extendedae:assembler_matrix_frame	trailblazer:extendedae/matrix_crafting	888	888	true	2	16,0	Crafting a workbench with the matrix
+en_us	trailblazer:extendedae_plus/matrix_upgrades	extendedae_plus:assembler_matrix_pattern_plus	trailblazer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	From individual upgrades to Hybrid Cores
+en_us	trailblazer:extendedae_plus/matrix_upgrades	extendedae_plus:assembler_matrix_crafter_plus	trailblazer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	From individual upgrades to Hybrid Cores
+en_us	trailblazer:extendedae_plus/matrix_upgrades	extendedae_plus:assembler_matrix_speed_plus	trailblazer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	From individual upgrades to Hybrid Cores
+en_us	trailblazer:extendedae_plus/matrix_upgrades	extendedae_plus:assembler_matrix_upload_core	trailblazer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	From individual upgrades to Hybrid Cores
+en_us	trailblazer:extendedae_plus/matrix_upgrades	extendedae_plus:assembler_matrix_hybrid_plus	trailblazer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	From individual upgrades to Hybrid Cores
+en_us	trailblazer:extendedae_plus/ultimate_matrix	extendedae_plus:ultimate_super_assembler_matrix_builder	trailblazer:extendedae_plus/ultimate_matrix	1591	1591	true	3	9,0	The Ultimate Super Assembler Matrix
+en_us	trailblazer:extendedae_plus/ultimate_matrix	extendedae_plus:assembler_matrix_hybrid_plus	trailblazer:extendedae_plus/ultimate_matrix	1591	1591	true	3	9,0	The Ultimate Super Assembler Matrix
+en_us	trailblazer:extendedae_plus/ultimate_matrix	extendedae_plus:super_assembler_matrix_frame	trailblazer:extendedae_plus/ultimate_matrix	1591	1591	true	3	9,0	The Ultimate Super Assembler Matrix
+en_us	trailblazer:extendedae_plus/ultimate_matrix	extendedae_plus:super_assembler_matrix_wall	trailblazer:extendedae_plus/ultimate_matrix	1591	1591	true	3	9,0	The Ultimate Super Assembler Matrix
+en_us	trailblazer:extendedae_plus/ultimate_matrix	extendedae_plus:assembler_matrix_upload_core	trailblazer:extendedae_plus/ultimate_matrix	1591	1591	true	3	9,0	The Ultimate Super Assembler Matrix
+en_us	trailblazer:machines/ad_astra/compressor	ad_astra:compressor	trailblazer:machines/ad_astra/compressor	806	806	true	4	5,158	Compressor
+en_us	trailblazer:machines/advanced_ae/reaction_chamber	advanced_ae:reaction_chamber	trailblazer:machines/advanced_ae/reaction_chamber	806	806	true	4	5,0	Reaction Chamber
+en_us	trailblazer:machines/advanced_ae/reaction_chamber_etrium	advanced_ae:reaction_chamber	trailblazer:machines/advanced_ae/reaction_chamber_etrium	553	553	true	3	12,0	Etrium Ingots
+en_us	trailblazer:machines/ae2/charger	ae2:charger	trailblazer:machines/ae2/charger	806	806	true	4	5,0	Charger
+en_us	trailblazer:machines/ae2/creative_energy_cell	ae2:creative_energy_cell	trailblazer:machines/ae2/creative_energy_cell	771	771	true	4	0,0	Creative Energy Cell
+en_us	trailblazer:machines/ae2/inscriber	ae2:inscriber	trailblazer:machines/ae2/inscriber	806	806	true	4	5,0	Inscriber
+en_us	trailblazer:machines/ae2/vibration_chamber	ae2:vibration_chamber	trailblazer:machines/ae2/vibration_chamber	771	771	true	4	3,0	Vibration Chamber
+en_us	trailblazer:machines/ae2mm/ae_particle_collider	ae2mm:ae_particle_collider	trailblazer:machines/ae2mm/ae_particle_collider	806	806	true	4	8,0	AE Particle Collider
+en_us	trailblazer:machines/avaritia/end_crafting_table	avaritia:end_crafting_table	trailblazer:machines/avaritia/end_crafting_table	771	771	true	4	11,1103	End Crafting Table
+en_us	trailblazer:machines/avaritia/extreme_crafting_table	avaritia:extreme_crafting_table	trailblazer:machines/avaritia/extreme_crafting_table	771	771	true	4	11,968	Extreme Crafting Table
+en_us	trailblazer:machines/avaritia/nether_crafting_table	avaritia:nether_crafting_table	trailblazer:machines/avaritia/nether_crafting_table	825	825	true	4	18,321	Nether Crafting Table
+en_us	trailblazer:machines/avaritia/sculk_crafting_table	avaritia:sculk_crafting_table	trailblazer:machines/avaritia/sculk_crafting_table	771	771	true	4	8,201	Sculk Crafting Table
+en_us	trailblazer:machines/avaritia_integration/neutron_collector	avaritia_integration:neutron_collector	trailblazer:machines/avaritia_integration/neutron_collector	806	806	true	4	2,0	Neutron Collector
+en_us	trailblazer:machines/avaritia_integration/singularity_compressor	avaritia_integration:singularity_compressor	trailblazer:machines/avaritia_integration/singularity_compressor	810	810	true	4	15,0	Singularity Compressor
+en_us	trailblazer:machines/cobblegengalore/block_gen_iron	cobblegengalore:block_gen_iron	trailblazer:machines/cobblegengalore/block_gen_iron	786	786	true	4	5,0	Iron Block Generator
+en_us	trailblazer:machines/create/crushing_wheel	create:crushing_wheel	trailblazer:machines/create/crushing_wheel	806	806	true	4	10,0	Crushing Wheel
+en_us	trailblazer:machines/create/deployer	create:deployer	trailblazer:machines/create/deployer	806	806	true	4	5,26	Deployer
+en_us	trailblazer:machines/create/encased_fan	create:encased_fan	trailblazer:machines/create/encased_fan	821	821	true	4	3,0	Encased Fan
+en_us	trailblazer:machines/create/mechanical_crafter	create:mechanical_crafter	trailblazer:machines/create/mechanical_crafter	806	806	true	4	5,98	Mechanical Crafter
+en_us	trailblazer:machines/create/mechanical_mixer	create:mechanical_mixer	trailblazer:machines/create/mechanical_mixer	821	821	true	4	3,0	Mechanical Mixer
+en_us	trailblazer:machines/create/mechanical_mixer	create:basin	trailblazer:machines/create/mechanical_mixer	821	821	true	4	3,0	Mechanical Mixer
+en_us	trailblazer:machines/create/mechanical_mixer_turbofuel	create:mechanical_mixer	trailblazer:machines/create/mechanical_mixer_turbofuel	637	637	true	3	3,0	Mixing Turbo Fuel
+en_us	trailblazer:machines/create/mechanical_mixer_turbofuel	create:basin	trailblazer:machines/create/mechanical_mixer_turbofuel	637	637	true	3	3,0	Mixing Turbo Fuel
+en_us	trailblazer:machines/create/mechanical_press	create:mechanical_press	trailblazer:machines/create/mechanical_press	806	806	true	4	5,0	Mechanical Press
+en_us	trailblazer:machines/create/mechanical_press	create:depot	trailblazer:machines/create/mechanical_press	806	806	true	4	5,0	Mechanical Press
+en_us	trailblazer:machines/create/millstone	create:millstone	trailblazer:machines/create/millstone	806	806	true	4	5,0	Millstone
+en_us	trailblazer:machines/create/nozzle	create:nozzle	trailblazer:machines/create/nozzle	806	806	true	4	8,0	Nozzle
+en_us	trailblazer:machines/draconicevolution/crafting_core	draconicevolution:crafting_core	trailblazer:machines/draconicevolution/crafting_core	771	771	true	4	11,0	Fusion Crafting Core
+en_us	trailblazer:machines/draconicevolution/crafting_core	draconicevolution:awakened_crafting_injector	trailblazer:machines/draconicevolution/crafting_core	771	771	true	4	11,0	Fusion Crafting Core
+en_us	trailblazer:machines/draconicevolution/crafting_core	draconicevolution:awakened_draconium_block	trailblazer:machines/draconicevolution/crafting_core	771	771	true	4	11,0	Fusion Crafting Core
+en_us	trailblazer:machines/draconicevolution/creative_op_capacitor	draconicevolution:creative_op_capacitor	trailblazer:machines/draconicevolution/creative_op_capacitor	771	771	true	4	0,151	Creative Power Source
+en_us	trailblazer:machines/draconicevolution/creative_op_capacitor	draconicevolution:creative_capacitor	trailblazer:machines/draconicevolution/creative_op_capacitor	771	771	true	4	0,151	Creative Power Source
+en_us	trailblazer:machines/draconicevolution/grinder	draconicevolution:grinder	trailblazer:machines/draconicevolution/grinder	806	806	true	4	0,48	Mob Grinder
+en_us	trailblazer:machines/draconicevolution/stabilized_spawner	draconicevolution:stabilized_spawner	trailblazer:machines/draconicevolution/stabilized_spawner	771	771	true	4	0,9	Stabilized Mob Spawner
+en_us	trailblazer:machines/enderio/alloy_smelter	enderio:alloy_smelter	trailblazer:machines/enderio/alloy_smelter	840	840	true	4	9,0	Alloy Smelter
+en_us	trailblazer:machines/enderio/creative_power	enderio:creative_power	trailblazer:machines/enderio/creative_power	771	771	true	4	0,0	Creative Power
+en_us	trailblazer:machines/enderio/enchanter	enderio:enchanter	trailblazer:machines/enderio/enchanter	771	771	true	4	11,0	Enchanter
+en_us	trailblazer:machines/enderio/fluid_tank	enderio:fluid_tank	trailblazer:machines/enderio/fluid_tank	771	771	true	4	5,0	Fluid Tank
+en_us	trailblazer:machines/enderio/powered_spawner	enderio:powered_spawner	trailblazer:machines/enderio/powered_spawner	840	840	true	4	0,10	Powered Spawner
+en_us	trailblazer:machines/enderio/sag_mill	enderio:sag_mill	trailblazer:machines/enderio/sag_mill	855	855	true	4	6,0	SAG Mill
+en_us	trailblazer:machines/enderio/slice_and_splice	enderio:slice_and_splice	trailblazer:machines/enderio/slice_and_splice	854	854	true	4	15,137	Slice'N'Splice
+en_us	trailblazer:machines/enderio/soul_binder	enderio:soul_binder	trailblazer:machines/enderio/soul_binder	840	840	true	4	9,0	Soul Binder
+en_us	trailblazer:machines/enderio/vat	enderio:vat	trailblazer:machines/enderio/vat	771	771	true	4	6,0	VAT
+en_us	trailblazer:machines/excessive_utilities/creative_mill	excessive_utilities:creative_mill	trailblazer:machines/excessive_utilities/creative_mill	771	771	true	4	0,0	Creative Mill
+en_us	trailblazer:machines/mek_ex/antimatter_supercharged_coil	mek_ex:antimatter_supercharged_coil	trailblazer:machines/mek_ex/antimatter_supercharged_coil	806	806	true	4	0,0	Antimatter Supercharged Coil
+en_us	trailblazer:machines/mek_ex/environmental_radiation_generator	mek_ex:environmental_radiation_generator	trailblazer:machines/mek_ex/environmental_radiation_generator	771	771	true	4	0,0	Environmental Radiation Generator
+en_us	trailblazer:machines/mek_ex/neutron_activator	mek_ex:neutron_activator	trailblazer:machines/mek_ex/neutron_activator	846	846	true	4	0,0	Neutron Activator
+en_us	trailblazer:machines/mek_ex/potion_nebulizer	mek_ex:potion_nebulizer	trailblazer:machines/mek_ex/potion_nebulizer	806	806	true	4	2,0	Potion Nebulizer
+en_us	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	mekanicalcreate:fluid_mekanical_factory	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	854	854	true	4	12,0	Fluid Mekanical Factory
+en_us	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	mekanicalcreate:mekanical_factory_fluid_core	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	854	854	true	4	12,0	Fluid Mekanical Factory
+en_us	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	mekanicalcreate:mekanical_factory_port	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	854	854	true	4	12,0	Fluid Mekanical Factory
+en_us	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	mekanicalcreate:mekanical_factory_casing	trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	854	854	true	4	12,0	Fluid Mekanical Factory
+en_us	trailblazer:machines/mekanicalcreate/simulation_chamber	mekanicalcreate:simulation_chamber	trailblazer:machines/mekanicalcreate/simulation_chamber	806	806	true	4	5,0	Mekanical Factory
+en_us	trailblazer:machines/mekanism/antiprotonic_nucleosynthesizer	mekanism:antiprotonic_nucleosynthesizer	trailblazer:machines/mekanism/antiprotonic_nucleosynthesizer	806	806	true	4	5,0	Antiprotonic Nucleosynthesizer
+en_us	trailblazer:machines/mekanism/basic_fluid_tank	mekanism:basic_fluid_tank	trailblazer:machines/mekanism/basic_fluid_tank	771	771	true	4	0,151	Basic Fluid Tank
+en_us	trailblazer:machines/mekanism/boiler_casing	mekanism:boiler_casing	trailblazer:machines/mekanism/boiler_casing	771	771	true	4	0,0	Thermoelectric Boiler
+en_us	trailblazer:machines/mekanism/boiler_casing	mekanism:boiler_valve	trailblazer:machines/mekanism/boiler_casing	771	771	true	4	0,0	Thermoelectric Boiler
+en_us	trailblazer:machines/mekanism/boiler_casing	mekanism:pressure_disperser	trailblazer:machines/mekanism/boiler_casing	771	771	true	4	0,0	Thermoelectric Boiler
+en_us	trailblazer:machines/mekanism/boiler_casing	mekanism:superheating_element	trailblazer:machines/mekanism/boiler_casing	771	771	true	4	0,0	Thermoelectric Boiler
+en_us	trailblazer:machines/mekanism/boiler_casing	mekanism:structural_glass	trailblazer:machines/mekanism/boiler_casing	771	771	true	4	0,0	Thermoelectric Boiler
+en_us	trailblazer:machines/mekanism/chargepad	mekanism:chargepad	trailblazer:machines/mekanism/chargepad	806	806	true	4	0,118	Chargepad
+en_us	trailblazer:machines/mekanism/chargepad	mekanism:robit	trailblazer:machines/mekanism/chargepad	806	806	true	4	0,118	Chargepad
+en_us	trailblazer:machines/mekanism/chemical_crystallizer	mekanism:chemical_crystallizer	trailblazer:machines/mekanism/chemical_crystallizer	806	806	true	4	2,0	Chemical Crystallizer
+en_us	trailblazer:machines/mekanism/chemical_dissolution_chamber	mekanism:chemical_dissolution_chamber	trailblazer:machines/mekanism/chemical_dissolution_chamber	806	806	true	4	3,0	Chemical Dissolution Chamber
+en_us	trailblazer:machines/mekanism/chemical_infuser	mekanism:chemical_infuser	trailblazer:machines/mekanism/chemical_infuser	806	806	true	4	0,0	Chemical Infuser
+en_us	trailblazer:machines/mekanism/chemical_infuser_fusion_fuel	mekanism:chemical_infuser	trailblazer:machines/mekanism/chemical_infuser_fusion_fuel	553	553	true	3	0,0	D-T Fuel
+en_us	trailblazer:machines/mekanism/chemical_infuser_rocket_fuel_chemical	mekanism:chemical_infuser	trailblazer:machines/mekanism/chemical_infuser_rocket_fuel_chemical	553	553	true	3	0,0	Synthesizing Rocket Fuel
+en_us	trailblazer:machines/mekanism/chemical_injection_chamber	mekanism:chemical_injection_chamber	trailblazer:machines/mekanism/chemical_injection_chamber	806	806	true	4	5,0	Chemical Injection Chamber
+en_us	trailblazer:machines/mekanism/chemical_oxidizer	mekanism:chemical_oxidizer	trailblazer:machines/mekanism/chemical_oxidizer	806	806	true	4	3,0	Chemical Oxidizer
+en_us	trailblazer:machines/mekanism/chemical_oxidizer_oritech_plutonium	mekanism:chemical_oxidizer	trailblazer:machines/mekanism/chemical_oxidizer_oritech_plutonium	553	553	true	3	3,0	Oxidizing Plutonium Dust
+en_us	trailblazer:machines/mekanism/chemical_washer	mekanism:chemical_washer	trailblazer:machines/mekanism/chemical_washer	806	806	true	4	0,0	Chemical Washer
+en_us	trailblazer:machines/mekanism/combiner	mekanism:combiner	trailblazer:machines/mekanism/combiner	806	806	true	4	8,0	Combiner
+en_us	trailblazer:machines/mekanism/combiner_rose_quartz	mekanism:combiner	trailblazer:machines/mekanism/combiner_rose_quartz	553	553	true	3	9,0	Polished Rose Quartz
+en_us	trailblazer:machines/mekanism/combiner_supernova_alloy	mekanism:combiner	trailblazer:machines/mekanism/combiner_supernova_alloy	553	553	true	3	9,0	Supernova Alloy
+en_us	trailblazer:machines/mekanism/creative_energy_cube	mekanism:creative_energy_cube	trailblazer:machines/mekanism/creative_energy_cube	771	771	true	4	0,0	Creative Energy Cube
+en_us	trailblazer:machines/mekanism/crusher	mekanism:crusher	trailblazer:machines/mekanism/crusher	806	806	true	4	5,0	Crusher
+en_us	trailblazer:machines/mekanism/crusher	mekanism:basic_crushing_factory	trailblazer:machines/mekanism/crusher	806	806	true	4	5,0	Crusher
+en_us	trailblazer:machines/mekanism/digital_miner	mekanism:digital_miner	trailblazer:machines/mekanism/digital_miner	840	840	true	4	3,0	Digital Miner
+en_us	trailblazer:machines/mekanism/electric_pump	mekanism:electric_pump	trailblazer:machines/mekanism/electric_pump	806	806	true	4	0,0	Electric Pump
+en_us	trailblazer:machines/mekanism/electrolytic_separator	mekanism:electrolytic_separator	trailblazer:machines/mekanism/electrolytic_separator	806	806	true	4	0,0	Electrolytic Separator
+en_us	trailblazer:machines/mekanism/electrolytic_separator_heavy_water_deuterium	mekanism:electrolytic_separator	trailblazer:machines/mekanism/electrolytic_separator_heavy_water_deuterium	553	553	true	3	0,0	Deuterium and oxygen from heavy water
+en_us	trailblazer:machines/mekanism/electrolytic_separator_potassium_hydroxide	mekanism:electrolytic_separator	trailblazer:machines/mekanism/electrolytic_separator_potassium_hydroxide	553	553	true	3	0,0	Potassium hydroxide and chlorine
+en_us	trailblazer:machines/mekanism/energized_smelter	mekanism:energized_smelter	trailblazer:machines/mekanism/energized_smelter	806	806	true	4	5,0	Energized Smelter
+en_us	trailblazer:machines/mekanism/enrichment_chamber	mekanism:enrichment_chamber	trailblazer:machines/mekanism/enrichment_chamber	806	806	true	4	5,0	Enrichment Chamber
+en_us	trailblazer:machines/mekanism/enrichment_chamber	mekanism:elite_enriching_factory	trailblazer:machines/mekanism/enrichment_chamber	806	806	true	4	5,0	Enrichment Chamber
+en_us	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	mekanism:enrichment_chamber	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	553	553	true	3	6,0	Uranium crystals to yellowcake
+en_us	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	mekanism:elite_enriching_factory	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	553	553	true	3	6,0	Uranium crystals to yellowcake
+en_us	trailblazer:machines/mekanism/formulaic_assemblicator	mekanism:formulaic_assemblicator	trailblazer:machines/mekanism/formulaic_assemblicator	835	835	true	4	15,201	Formulaic Assemblicator
+en_us	trailblazer:machines/mekanism/fuelwood_heater	mekanism:fuelwood_heater	trailblazer:machines/mekanism/fuelwood_heater	771	771	true	4	3,0	Fuelwood Heater
+en_us	trailblazer:machines/mekanism/isotopic_centrifuge	mekanism:isotopic_centrifuge	trailblazer:machines/mekanism/isotopic_centrifuge	806	806	true	4	0,0	Isotopic Centrifuge
+en_us	trailblazer:machines/mekanism/isotopic_centrifuge_waste_plutonium	mekanism:isotopic_centrifuge	trailblazer:machines/mekanism/isotopic_centrifuge_waste_plutonium	553	553	true	3	0,0	Plutonium from nuclear waste
+en_us	trailblazer:machines/mekanism/laser	mekanism:laser	trailblazer:machines/mekanism/laser	806	806	true	4	0,0	Laser
+en_us	trailblazer:machines/mekanism/metallurgic_infuser	mekanism:metallurgic_infuser	trailblazer:machines/mekanism/metallurgic_infuser	806	806	true	4	5,0	Metallurgic Infuser
+en_us	trailblazer:machines/mekanism/metallurgic_infuser	mekanism:elite_infusing_factory	trailblazer:machines/mekanism/metallurgic_infuser	806	806	true	4	5,0	Metallurgic Infuser
+en_us	trailblazer:machines/mekanism/nutritional_liquifier	mekanism:nutritional_liquifier	trailblazer:machines/mekanism/nutritional_liquifier	806	806	true	4	3,0	Nutritional Liquifier
+en_us	trailblazer:machines/mekanism/osmium_compressor	mekanism:osmium_compressor	trailblazer:machines/mekanism/osmium_compressor	806	806	true	4	5,0	Osmium Compressor
+en_us	trailblazer:machines/mekanism/osmium_compressor	mekanism:elite_compressing_factory	trailblazer:machines/mekanism/osmium_compressor	806	806	true	4	5,0	Osmium Compressor
+en_us	trailblazer:machines/mekanism/osmium_compressor_sun_casing	mekanism:osmium_compressor	trailblazer:machines/mekanism/osmium_compressor_sun_casing	553	553	true	3	6,0	Solar casings from sand and UU-Matter
+en_us	trailblazer:machines/mekanism/osmium_compressor_sun_casing	mekanism:elite_compressing_factory	trailblazer:machines/mekanism/osmium_compressor_sun_casing	553	553	true	3	6,0	Solar casings from sand and UU-Matter
+en_us	trailblazer:machines/mekanism/precision_sawmill	mekanism:precision_sawmill	trailblazer:machines/mekanism/precision_sawmill	806	806	true	4	5,0	Precision Sawmill
+en_us	trailblazer:machines/mekanism/pressurized_reaction_chamber	mekanism:pressurized_reaction_chamber	trailblazer:machines/mekanism/pressurized_reaction_chamber	806	806	true	4	5,0	Pressurized Reaction Chamber
+en_us	trailblazer:machines/mekanism/pressurized_reaction_chamber_empty_crystal	mekanism:pressurized_reaction_chamber	trailblazer:machines/mekanism/pressurized_reaction_chamber_empty_crystal	553	553	true	3	6,0	Empty Crystals from Scrap Boxes
+en_us	trailblazer:machines/mekanism/pressurized_reaction_chamber_waste_pellets	mekanism:pressurized_reaction_chamber	trailblazer:machines/mekanism/pressurized_reaction_chamber_waste_pellets	609	609	true	3	8,0	Polonium and Plutonium Pellets
+en_us	trailblazer:machines/mekanism/pressurized_reaction_chamber_yttrium_superconductor	mekanism:pressurized_reaction_chamber	trailblazer:machines/mekanism/pressurized_reaction_chamber_yttrium_superconductor	553	553	true	3	6,0	Superconductors from copper, yttrium and oxygen
+en_us	trailblazer:machines/mekanism/purification_chamber	mekanism:purification_chamber	trailblazer:machines/mekanism/purification_chamber	806	806	true	4	10,0	Purification Chamber
+en_us	trailblazer:machines/mekanism/resistive_heater	mekanism:resistive_heater	trailblazer:machines/mekanism/resistive_heater	806	806	true	4	0,0	Resistive Heater
+en_us	trailblazer:machines/mekanism/rotary_condensentrator	mekanism:rotary_condensentrator	trailblazer:machines/mekanism/rotary_condensentrator	806	806	true	4	0,0	Rotary Condensentrator
+en_us	trailblazer:machines/mekanism/rotary_condensentrator_compressed_air_phase	mekanism:rotary_condensentrator	trailblazer:machines/mekanism/rotary_condensentrator_compressed_air_phase	553	553	true	3	0,0	Condensing compressed air
+en_us	trailblazer:machines/mekanism/rotary_condensentrator_rocket_fuel_liquid	mekanism:rotary_condensentrator	trailblazer:machines/mekanism/rotary_condensentrator_rocket_fuel_liquid	553	553	true	3	0,0	Condensing Rocket Fuel
+en_us	trailblazer:machines/mekanism/solar_neutron_activator	mekanism:solar_neutron_activator	trailblazer:machines/mekanism/solar_neutron_activator	819	819	true	4	0,0	Solar Neutron Activator
+en_us	trailblazer:machines/mekanism/solar_neutron_activator_lithium_tritium	mekanism:solar_neutron_activator	trailblazer:machines/mekanism/solar_neutron_activator_lithium_tritium	566	566	true	3	0,0	Tritium from lithium
+en_us	trailblazer:machines/mekanism/solar_neutron_activator_strontium_yttrium	mekanism:solar_neutron_activator	trailblazer:machines/mekanism/solar_neutron_activator_strontium_yttrium	566	566	true	3	0,0	Strontium from uranium hexafluoride
+en_us	trailblazer:machines/mekanism/sps_casing	mekanism:sps_casing	trailblazer:machines/mekanism/sps_casing	806	806	true	4	0,0	Supercritical Phase Shifter
+en_us	trailblazer:machines/mekanism/sps_casing	mekanism:sps_port	trailblazer:machines/mekanism/sps_casing	806	806	true	4	0,0	Supercritical Phase Shifter
+en_us	trailblazer:machines/mekanism/sps_casing	mekanism:supercharged_coil	trailblazer:machines/mekanism/sps_casing	806	806	true	4	0,0	Supercritical Phase Shifter
+en_us	trailblazer:machines/mekanism/sps_casing	mekanism:structural_glass	trailblazer:machines/mekanism/sps_casing	806	806	true	4	0,0	Supercritical Phase Shifter
+en_us	trailblazer:machines/mekanism/thermal_evaporation_controller	mekanism:thermal_evaporation_controller	trailblazer:machines/mekanism/thermal_evaporation_controller	806	806	true	4	0,0	Thermal Evaporation Controller
+en_us	trailblazer:machines/mekanism/thermal_evaporation_controller	mekanism:thermal_evaporation_block	trailblazer:machines/mekanism/thermal_evaporation_controller	806	806	true	4	0,0	Thermal Evaporation Controller
+en_us	trailblazer:machines/mekanism/thermal_evaporation_controller	mekanism:thermal_evaporation_valve	trailblazer:machines/mekanism/thermal_evaporation_controller	806	806	true	4	0,0	Thermal Evaporation Controller
+en_us	trailblazer:machines/mekanism/thermal_evaporation_controller	mekanism:structural_glass	trailblazer:machines/mekanism/thermal_evaporation_controller	806	806	true	4	0,0	Thermal Evaporation Controller
+en_us	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	mekanism:thermal_evaporation_controller	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	553	553	true	3	0,0	Potassium chloride from seawater
+en_us	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	mekanism:thermal_evaporation_block	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	553	553	true	3	0,0	Potassium chloride from seawater
+en_us	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	mekanism:thermal_evaporation_valve	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	553	553	true	3	0,0	Potassium chloride from seawater
+en_us	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	mekanism:structural_glass	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	553	553	true	3	0,0	Potassium chloride from seawater
+en_us	trailblazer:machines/mekanism_extras/advanced_electric_pump	mekanism_extras:advanced_electric_pump	trailblazer:machines/mekanism_extras/advanced_electric_pump	843	843	true	4	0,0	Advanced Electric Pump
+en_us	trailblazer:machines/mekanismelements/adsorption_separator	mekanismelements:adsorption_separator	trailblazer:machines/mekanismelements/adsorption_separator	806	806	true	4	3,0	Adsorption Separator
+en_us	trailblazer:machines/mekanismelements/air_compressor	mekanismelements:air_compressor	trailblazer:machines/mekanismelements/air_compressor	806	806	true	4	0,0	Air Compressor
+en_us	trailblazer:machines/mekanismelements/chemical_demolition_machine	mekanismelements:chemical_demolition_machine	trailblazer:machines/mekanismelements/chemical_demolition_machine	806	806	true	4	8,0	Chemical Demolition Machine
+en_us	trailblazer:machines/mekanismelements/infinity_ore_reprocessing	mekanismelements:infinity_ore_reprocessing	trailblazer:machines/mekanismelements/infinity_ore_reprocessing	806	806	true	4	5,0	Infinity Ore Reprocessing
+en_us	trailblazer:machines/mekanismelements/radiation_irradiator	mekanismelements:radiation_irradiator	trailblazer:machines/mekanismelements/radiation_irradiator	806	806	true	4	0,0	Radiation Irradiator
+en_us	trailblazer:machines/mekanismelements/seawater_pump	mekanismelements:seawater_pump	trailblazer:machines/mekanismelements/seawater_pump	806	806	true	4	0,0	Seawater Pump
+en_us	trailblazer:machines/mekanismgenerators/advanced_solar_generator	mekanismgenerators:advanced_solar_generator	trailblazer:machines/mekanismgenerators/advanced_solar_generator	819	819	true	4	0,0	Advanced Solar Generator
+en_us	trailblazer:machines/mekanismgenerators/bio_generator	mekanismgenerators:bio_generator	trailblazer:machines/mekanismgenerators/bio_generator	771	771	true	4	3,0	Bio-Generator
+en_us	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:fission_reactor_casing	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	Fission Reactor
+en_us	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:fission_reactor_port	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	Fission Reactor
+en_us	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:fission_reactor_logic_adapter	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	Fission Reactor
+en_us	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:fission_fuel_assembly	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	Fission Reactor
+en_us	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:control_rod_assembly	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	Fission Reactor
+en_us	trailblazer:machines/mekanismgenerators/fission_reactor_casing	mekanismgenerators:reactor_glass	trailblazer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	Fission Reactor
+en_us	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:fusion_reactor_controller	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	Fusion Reactor Controller
+en_us	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:fusion_reactor_frame	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	Fusion Reactor Controller
+en_us	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:fusion_reactor_port	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	Fusion Reactor Controller
+en_us	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:fusion_reactor_logic_adapter	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	Fusion Reactor Controller
+en_us	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:laser_focus_matrix	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	Fusion Reactor Controller
+en_us	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:reactor_glass	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	Fusion Reactor Controller
+en_us	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	mekanismgenerators:hohlraum	trailblazer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	Fusion Reactor Controller
+en_us	trailblazer:machines/mekanismgenerators/heat_generator	mekanismgenerators:heat_generator	trailblazer:machines/mekanismgenerators/heat_generator	786	786	true	4	0,129	Heat Generator
+en_us	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:turbine_casing	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	Industrial Turbine
+en_us	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:turbine_valve	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	Industrial Turbine
+en_us	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:turbine_vent	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	Industrial Turbine
+en_us	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:rotational_complex	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	Industrial Turbine
+en_us	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:turbine_rotor	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	Industrial Turbine
+en_us	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:turbine_blade	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	Industrial Turbine
+en_us	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:electromagnetic_coil	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	Industrial Turbine
+en_us	trailblazer:machines/mekanismgenerators/turbine_casing	mekanismgenerators:saturating_condenser	trailblazer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	Industrial Turbine
+en_us	trailblazer:machines/mekanismsun/alloyer	mekanismsun:alloyer	trailblazer:machines/mekanismsun/alloyer	806	806	true	4	8,0	Alloyer
+en_us	trailblazer:machines/mekanismsun/alloyer_extraterrestrial_alloys	mekanismsun:alloyer	trailblazer:machines/mekanismsun/alloyer_extraterrestrial_alloys	654	654	true	3	14,0	Calorite and Ostrum
+en_us	trailblazer:machines/mekanismsun/alloyer_spectrum	mekanismsun:alloyer	trailblazer:machines/mekanismsun/alloyer_spectrum	553	553	true	3	9,0	Enriched Spectrum
+en_us	trailblazer:machines/mekanismsun/artificial_sun_casing	mekanismsun:artificial_sun_casing	trailblazer:machines/mekanismsun/artificial_sun_casing	829	829	true	4	0,0	Artificial Sun
+en_us	trailblazer:machines/mekanismsun/artificial_sun_casing	mekanismsun:artificial_sun_port	trailblazer:machines/mekanismsun/artificial_sun_casing	829	829	true	4	0,0	Artificial Sun
+en_us	trailblazer:machines/mekanismsun/artificial_sun_casing	mekanism:structural_glass	trailblazer:machines/mekanismsun/artificial_sun_casing	829	829	true	4	0,0	Artificial Sun
+en_us	trailblazer:machines/mekanismsun/transmutator	mekanismsun:transmutator	trailblazer:machines/mekanismsun/transmutator	806	806	true	4	5,0	Transmutator
+en_us	trailblazer:machines/mekmm/ambient_gas_collector	mekmm:ambient_gas_collector	trailblazer:machines/mekmm/ambient_gas_collector	806	806	true	4	0,0	Ambient Gas Collector
+en_us	trailblazer:machines/mekmm/cnc_stamper	mekmm:cnc_stamper	trailblazer:machines/mekmm/cnc_stamper	806	806	true	4	5,0	CNC Stamper
+en_us	trailblazer:machines/mekmm/large_antiprotonic_nucleosynthesizer	mekmm:large_antiprotonic_nucleosynthesizer	trailblazer:machines/mekmm/large_antiprotonic_nucleosynthesizer	806	806	true	4	5,0	Large Antiprotonic Nucleosynthesizer
+en_us	trailblazer:machines/mekmm/planting_station	mekmm:planting_station	trailblazer:machines/mekmm/planting_station	806	806	true	4	5,0	Planting Station
+en_us	trailblazer:machines/mekmm/recycler	mekmm:recycler	trailblazer:machines/mekmm/recycler	806	806	true	4	7,0	Recycler
+en_us	trailblazer:machines/oritech/accelerator_controller	oritech:accelerator_controller	trailblazer:machines/oritech/accelerator_controller	747	747	true	4	13,0	Particle Accelerator
+en_us	trailblazer:machines/oritech/accelerator_controller	oritech:accelerator_ring	trailblazer:machines/oritech/accelerator_controller	747	747	true	4	13,0	Particle Accelerator
+en_us	trailblazer:machines/oritech/accelerator_controller	oritech:accelerator_motor	trailblazer:machines/oritech/accelerator_controller	747	747	true	4	13,0	Particle Accelerator
+en_us	trailblazer:machines/oritech/accelerator_controller	oritech:accelerator_sensor	trailblazer:machines/oritech/accelerator_controller	747	747	true	4	13,0	Particle Accelerator
+en_us	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	oritech:accelerator_controller	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	494	494	true	3	14,0	Dark Matter from two Black Holes
+en_us	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	oritech:accelerator_ring	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	494	494	true	3	14,0	Dark Matter from two Black Holes
+en_us	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	oritech:accelerator_motor	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	494	494	true	3	14,0	Dark Matter from two Black Holes
+en_us	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	oritech:accelerator_sensor	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	494	494	true	3	14,0	Dark Matter from two Black Holes
+en_us	trailblazer:machines/oritech/assembler_block	oritech:assembler_block	trailblazer:machines/oritech/assembler_block	820	820	true	4	15,0	Assembler
+en_us	trailblazer:machines/oritech/assembler_block_ion_thruster	oritech:assembler_block	trailblazer:machines/oritech/assembler_block_ion_thruster	553	553	true	3	15,0	Ion Thrusters and motors
+en_us	trailblazer:machines/oritech/assembler_block_ion_thruster	oritech:ion_thruster	trailblazer:machines/oritech/assembler_block_ion_thruster	553	553	true	3	15,0	Ion Thrusters and motors
+en_us	trailblazer:machines/oritech/assembler_block_plutonium_pellets	oritech:assembler_block	trailblazer:machines/oritech/assembler_block_plutonium_pellets	553	553	true	3	15,0	Assembling Oritech Plutonium Pellets
+en_us	trailblazer:machines/oritech/atomic_forge_block	oritech:atomic_forge_block	trailblazer:machines/oritech/atomic_forge_block	889	889	true	4	12,0	Atomic Forge
+en_us	trailblazer:machines/oritech/atomic_forge_block	oritech:laser_arm_block	trailblazer:machines/oritech/atomic_forge_block	889	889	true	4	12,0	Atomic Forge
+en_us	trailblazer:machines/oritech/atomic_forge_block	oritech:target_designator	trailblazer:machines/oritech/atomic_forge_block	889	889	true	4	12,0	Atomic Forge
+en_us	trailblazer:machines/oritech/black_hole_block	oritech:black_hole_block	trailblazer:machines/oritech/black_hole_block	747	747	true	4	13,0	Black Hole
+en_us	trailblazer:machines/oritech/centrifuge_block	oritech:centrifuge_block	trailblazer:machines/oritech/centrifuge_block	855	855	true	4	6,0	Centrifuge
+en_us	trailblazer:machines/oritech/centrifuge_block	oritech:machine_fluid_addon	trailblazer:machines/oritech/centrifuge_block	855	855	true	4	6,0	Centrifuge
+en_us	trailblazer:machines/oritech/centrifuge_block	oritech:machine_core_2	trailblazer:machines/oritech/centrifuge_block	855	855	true	4	6,0	Centrifuge
+en_us	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	oritech:centrifuge_block	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	602	602	true	3	5,0	Light Naphtha and Polymer Resin
+en_us	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	oritech:machine_fluid_addon	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	602	602	true	3	5,0	Light Naphtha and Polymer Resin
+en_us	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	oritech:machine_core_2	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	602	602	true	3	5,0	Light Naphtha and Polymer Resin
+en_us	trailblazer:machines/oritech/deep_drill_block	oritech:deep_drill_block	trailblazer:machines/oritech/deep_drill_block	889	889	true	4	3,0	Bedrock Extractor
+en_us	trailblazer:machines/oritech/drone_port_block	oritech:drone_port_block	trailblazer:machines/oritech/drone_port_block	855	855	true	4	6,0	Drone Port
+en_us	trailblazer:machines/oritech/drone_port_block	oritech:machine_redstone_addon	trailblazer:machines/oritech/drone_port_block	855	855	true	4	6,0	Drone Port
+en_us	trailblazer:machines/oritech/foundry_block	oritech:foundry_block	trailblazer:machines/oritech/foundry_block	806	806	true	4	8,0	Foundry
+en_us	trailblazer:machines/oritech/foundry_block_tungsten_steel	oritech:foundry_block	trailblazer:machines/oritech/foundry_block_tungsten_steel	553	553	true	3	9,0	Tungsten Steel
+en_us	trailblazer:machines/oritech/fragment_forge_block	oritech:fragment_forge_block	trailblazer:machines/oritech/fragment_forge_block	806	806	true	4	5,0	Fragment Forge
+en_us	trailblazer:machines/oritech/fuel_generator_block	oritech:fuel_generator_block	trailblazer:machines/oritech/fuel_generator_block	771	771	true	4	0,0	Fuel Generator
+en_us	trailblazer:machines/oritech/pump_block	oritech:pump_block	trailblazer:machines/oritech/pump_block	806	806	true	4	0,0	Pump
+en_us	trailblazer:machines/oritech/refinery_block	oritech:refinery_block	trailblazer:machines/oritech/refinery_block	806	806	true	4	5,0	Refinery
+en_us	trailblazer:machines/oritech/refinery_block	oritech:refinery_module_block	trailblazer:machines/oritech/refinery_block	806	806	true	4	5,0	Refinery
+en_us	trailblazer:machines/oritech/refinery_block_carbon_sheet	oritech:refinery_block	trailblazer:machines/oritech/refinery_block_carbon_sheet	553	553	true	3	6,0	Reinforced Carbon Sheets
+en_us	trailblazer:machines/oritech/refinery_block_carbon_sheet	oritech:refinery_module_block	trailblazer:machines/oritech/refinery_block_carbon_sheet	553	553	true	3	6,0	Reinforced Carbon Sheets
+en_us	trailblazer:machines/projecte/collector_mk1	projecte:collector_mk1	trailblazer:machines/projecte/collector_mk1	834	834	true	4	0,0	Energy Collector MK1
+en_us	trailblazer:machines/projecte/condenser_mk1	projecte:condenser_mk1	trailblazer:machines/projecte/condenser_mk1	771	771	true	4	3,0	Energy Condenser
+en_us	trailblazer:machines/projecte/relay_mk1	projecte:relay_mk1	trailblazer:machines/projecte/relay_mk1	771	771	true	4	0,0	Anti-Matter Relay MK1
+en_us	trailblazer:mek_ex/builder	mek_ex:multiblocks_builder	trailblazer:mek_ex/builder	957	957	true	3	9,0	Building from a preset
+en_us	trailblazer:mek_ex/heart	mek_ex:block_antimatter	trailblazer:mek_ex/heart	1521	1521	true	4	5,0	Mekanism Heart layers and wireless power
+en_us	trailblazer:mek_ex/heart	mekanism:ultimate_induction_cell	trailblazer:mek_ex/heart	1521	1521	true	4	5,0	Mekanism Heart layers and wireless power
+en_us	trailblazer:mek_ex/heart	mekanism:ultimate_induction_provider	trailblazer:mek_ex/heart	1521	1521	true	4	5,0	Mekanism Heart layers and wireless power
+en_us	trailblazer:mek_ex/nuclear_control_tank	mek_ex:nuclear_control_tank	trailblazer:mek_ex/nuclear_control_tank	1050	1050	true	3	0,0	Nuclear Control Tank capacity and transfer
+en_us	trailblazer:mek_ex/nuclear_control_tank	mek_ex:nuclear_control_valve	trailblazer:mek_ex/nuclear_control_tank	1050	1050	true	3	0,0	Nuclear Control Tank capacity and transfer
+en_us	trailblazer:mekanism/brine_1_evaporation	mekanism:thermal_evaporation_controller	trailblazer:mekanism/brine_1_evaporation	1289	1289	true	2	0,0	Brine I · Two linked evaporation plants
+en_us	trailblazer:mekanism/brine_1_evaporation	mekanism:thermal_evaporation_valve	trailblazer:mekanism/brine_1_evaporation	1289	1289	true	2	0,0	Brine I · Two linked evaporation plants
+en_us	trailblazer:mekanism/brine_1_evaporation	mekanism:resistive_heater	trailblazer:mekanism/brine_1_evaporation	1289	1289	true	2	0,0	Brine I · Two linked evaporation plants
+en_us	trailblazer:mekanism/brine_1_evaporation	mekanism:electrolytic_separator	trailblazer:mekanism/brine_1_evaporation	1289	1289	true	2	0,0	Brine I · Two linked evaporation plants
+en_us	trailblazer:mekanism/brine_2_electrolysis	mekanism:electrolytic_separator	trailblazer:mekanism/brine_2_electrolysis	1295	1295	true	2	2,0	Brine II · Two electrolytic routes
+en_us	trailblazer:mekanism/brine_2_electrolysis	mekanism:thermal_evaporation_controller	trailblazer:mekanism/brine_2_electrolysis	1295	1295	true	2	2,0	Brine II · Two electrolytic routes
+en_us	trailblazer:mekanism/brine_2_electrolysis	mekanism:chemical_crystallizer	trailblazer:mekanism/brine_2_electrolysis	1295	1295	true	2	2,0	Brine II · Two electrolytic routes
+en_us	trailblazer:mekanism/brine_2_electrolysis	mekanism:chemical_infuser	trailblazer:mekanism/brine_2_electrolysis	1295	1295	true	2	2,0	Brine II · Two electrolytic routes
+en_us	trailblazer:mekanism/brine_3_alkali	mekanism:electrolytic_separator	trailblazer:mekanism/brine_3_alkali	1185	1185	true	2	9,0	Brine III · Hydroxide and apatite
+en_us	trailblazer:mekanism/brine_3_alkali	mekanism:chemical_dissolution_chamber	trailblazer:mekanism/brine_3_alkali	1185	1185	true	2	9,0	Brine III · Hydroxide and apatite
+en_us	trailblazer:mekanism/brine_3_alkali	mekanism:chemical_crystallizer	trailblazer:mekanism/brine_3_alkali	1185	1185	true	2	9,0	Brine III · Hydroxide and apatite
+en_us	trailblazer:mekanism/brine_3_alkali	mekanism:rotary_condensentrator	trailblazer:mekanism/brine_3_alkali	1185	1185	true	2	9,0	Brine III · Hydroxide and apatite
+en_us	trailblazer:mekanism/iron_1_acid	mekanism:chemical_dissolution_chamber	trailblazer:mekanism/iron_1_acid	1084	1084	true	2	3,0	Fivefold iron I · Sulfuric acid
+en_us	trailblazer:mekanism/iron_1_acid	mekanism:chemical_oxidizer	trailblazer:mekanism/iron_1_acid	1084	1084	true	2	3,0	Fivefold iron I · Sulfuric acid
+en_us	trailblazer:mekanism/iron_1_acid	mekanism:chemical_infuser	trailblazer:mekanism/iron_1_acid	1084	1084	true	2	3,0	Fivefold iron I · Sulfuric acid
+en_us	trailblazer:mekanism/iron_1_acid	mekanism:rotary_condensentrator	trailblazer:mekanism/iron_1_acid	1084	1084	true	2	3,0	Fivefold iron I · Sulfuric acid
+en_us	trailblazer:mekanism/iron_2_gases	mekanism:electrolytic_separator	trailblazer:mekanism/iron_2_gases	1096	1096	true	2	2,0	Fivefold iron II · Hydrogen chloride and oxygen
+en_us	trailblazer:mekanism/iron_2_gases	mekanism:chemical_infuser	trailblazer:mekanism/iron_2_gases	1096	1096	true	2	2,0	Fivefold iron II · Hydrogen chloride and oxygen
+en_us	trailblazer:mekanism/iron_2_gases	mekanism:chemical_injection_chamber	trailblazer:mekanism/iron_2_gases	1096	1096	true	2	2,0	Fivefold iron II · Hydrogen chloride and oxygen
+en_us	trailblazer:mekanism/iron_2_gases	mekanism:purification_chamber	trailblazer:mekanism/iron_2_gases	1096	1096	true	2	2,0	Fivefold iron II · Hydrogen chloride and oxygen
+en_us	trailblazer:mekanism/iron_3_slurry	mekanism:chemical_dissolution_chamber	trailblazer:mekanism/iron_3_slurry	1267	1267	true	2	16,0	Fivefold iron III · Slurry centrifugation
+en_us	trailblazer:mekanism/iron_3_slurry	mekanism:rotary_condensentrator	trailblazer:mekanism/iron_3_slurry	1267	1267	true	2	16,0	Fivefold iron III · Slurry centrifugation
+en_us	trailblazer:mekanism/iron_3_slurry	oritech:centrifuge_block	trailblazer:mekanism/iron_3_slurry	1267	1267	true	2	16,0	Fivefold iron III · Slurry centrifugation
+en_us	trailblazer:mekanism/iron_3_slurry	mekanism:crystal_iron	trailblazer:mekanism/iron_3_slurry	1267	1267	true	2	16,0	Fivefold iron III · Slurry centrifugation
+en_us	trailblazer:mekanism/iron_4_ingots	mekanism:chemical_injection_chamber	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+en_us	trailblazer:mekanism/iron_4_ingots	mekanism:purification_chamber	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+en_us	trailblazer:mekanism/iron_4_ingots	mekanism:crusher	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+en_us	trailblazer:mekanism/iron_4_ingots	mekanism:enrichment_chamber	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+en_us	trailblazer:mekanism/iron_4_ingots	mekanism:energized_smelter	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+en_us	trailblazer:mekanism/iron_4_ingots	mekanism:crystal_iron	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+en_us	trailblazer:mekanism/liquor_1_loop	oritech:centrifuge_block	trailblazer:mekanism/liquor_1_loop	1564	1564	true	3	11,0	Spent Liquor I · Feed the acid line
+en_us	trailblazer:mekanism/liquor_1_loop	mekanism:rotary_condensentrator	trailblazer:mekanism/liquor_1_loop	1564	1564	true	3	11,0	Spent Liquor I · Feed the acid line
+en_us	trailblazer:mekanism/liquor_1_loop	mekanism:chemical_dissolution_chamber	trailblazer:mekanism/liquor_1_loop	1564	1564	true	3	11,0	Spent Liquor I · Feed the acid line
+en_us	trailblazer:mekanism/liquor_1_loop	mekanism:chemical_infuser	trailblazer:mekanism/liquor_1_loop	1564	1564	true	3	11,0	Spent Liquor I · Feed the acid line
+en_us	trailblazer:mekanism/liquor_2_branches	mekanism:chemical_dissolution_chamber	trailblazer:mekanism/liquor_2_branches	1007	1007	true	2	15,0	Spent Liquor II · Four destinations
+en_us	trailblazer:mekanism/liquor_2_branches	mekanism:rotary_condensentrator	trailblazer:mekanism/liquor_2_branches	1007	1007	true	2	15,0	Spent Liquor II · Four destinations
+en_us	trailblazer:mekanism/liquor_2_branches	mekanism:osmium_compressor	trailblazer:mekanism/liquor_2_branches	1007	1007	true	2	15,0	Spent Liquor II · Four destinations
+en_us	trailblazer:mekanism/liquor_2_branches	mekmm:scrap_box	trailblazer:mekanism/liquor_2_branches	1007	1007	true	2	15,0	Spent Liquor II · Four destinations
+en_us	trailblazer:mekanism_extras/fuel_1_uranium	mekanism:crystal_uranium	trailblazer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	Naquadah fuel I · Uranium crystals and yellow cake
+en_us	trailblazer:mekanism_extras/fuel_1_uranium	mekanism:yellow_cake_uranium	trailblazer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	Naquadah fuel I · Uranium crystals and yellow cake
+en_us	trailblazer:mekanism_extras/fuel_1_uranium	mekanism:enrichment_chamber	trailblazer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	Naquadah fuel I · Uranium crystals and yellow cake
+en_us	trailblazer:mekanism_extras/fuel_1_uranium	mekanism:chemical_oxidizer	trailblazer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	Naquadah fuel I · Uranium crystals and yellow cake
+en_us	trailblazer:mekanism_extras/fuel_1_uranium	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	Naquadah fuel I · Uranium crystals and yellow cake
+en_us	trailblazer:mekanism_extras/fuel_2_fluorides	mekanism:chemical_dissolution_chamber	trailblazer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	Naquadah fuel II · Two hexafluorides
+en_us	trailblazer:mekanism_extras/fuel_2_fluorides	mekanism:chemical_infuser	trailblazer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	Naquadah fuel II · Two hexafluorides
+en_us	trailblazer:mekanism_extras/fuel_2_fluorides	mekanism_extras:ingot_naquadah	trailblazer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	Naquadah fuel II · Two hexafluorides
+en_us	trailblazer:mekanism_extras/fuel_2_fluorides	mekanism_extras:fluorinated_naquadah_uranium_fuel_bucket	trailblazer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	Naquadah fuel II · Two hexafluorides
+en_us	trailblazer:mekanism_extras/fuel_2_fluorides	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	Naquadah fuel II · Two hexafluorides
+en_us	trailblazer:mekanism_extras/fuel_3_reaction	mekanism_extras:fluorinated_naquadah_uranium_fuel_bucket	trailblazer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	Naquadah fuel III · The pressurized reaction
+en_us	trailblazer:mekanism_extras/fuel_3_reaction	mekanism:pressurized_reaction_chamber	trailblazer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	Naquadah fuel III · The pressurized reaction
+en_us	trailblazer:mekanism_extras/fuel_3_reaction	mekanism_extras:naquadah_hohlraum	trailblazer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	Naquadah fuel III · The pressurized reaction
+en_us	trailblazer:mekanism_extras/fuel_3_reaction	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	Naquadah fuel III · The pressurized reaction
+en_us	trailblazer:mekanism_extras/fuel_3_reaction	mekanism:chemical_oxidizer	trailblazer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	Naquadah fuel III · The pressurized reaction
+en_us	trailblazer:mekanism_extras/fuel_4_osmium	mekanism:pressurized_reaction_chamber	trailblazer:mekanism_extras/fuel_4_osmium	932	932	true	2	13,0	Naquadah fuel IV · Reclaiming osmium
+en_us	trailblazer:mekanism_extras/fuel_4_osmium	mekanism:shard_osmium	trailblazer:mekanism_extras/fuel_4_osmium	932	932	true	2	13,0	Naquadah fuel IV · Reclaiming osmium
+en_us	trailblazer:mekanism_extras/fuel_4_osmium	mekanism:purification_chamber	trailblazer:mekanism_extras/fuel_4_osmium	932	932	true	2	13,0	Naquadah fuel IV · Reclaiming osmium
+en_us	trailblazer:mekanism_extras/fuel_4_osmium	mekanism:enrichment_chamber	trailblazer:mekanism_extras/fuel_4_osmium	932	932	true	2	13,0	Naquadah fuel IV · Reclaiming osmium
+en_us	trailblazer:mekanism_extras/fuel_5_membranes	mekanism_extras:advanced_electric_pump	trailblazer:mekanism_extras/fuel_5_membranes	1251	1251	true	3	6,0	Naquadah fuel V · Ionic membrane pumps
+en_us	trailblazer:mekanism_extras/fuel_5_membranes	mekanism_extras:upgrade_ionic_membrane	trailblazer:mekanism_extras/fuel_5_membranes	1251	1251	true	3	6,0	Naquadah fuel V · Ionic membrane pumps
+en_us	trailblazer:mekanism_extras/fuel_5_membranes	mekanism_extras:naquadah_hohlraum	trailblazer:mekanism_extras/fuel_5_membranes	1251	1251	true	3	6,0	Naquadah fuel V · Ionic membrane pumps
+en_us	trailblazer:mekanism_extras/fuel_5_membranes	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_5_membranes	1251	1251	true	3	6,0	Naquadah fuel V · Ionic membrane pumps
+en_us	trailblazer:mekanism_extras/fuel_6_ports	mekanism_extras:naquadah_reactor_port	trailblazer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	Naquadah fuel VI · Feeding the reactor
+en_us	trailblazer:mekanism_extras/fuel_6_ports	mekanism_extras:naquadah_hohlraum	trailblazer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	Naquadah fuel VI · Feeding the reactor
+en_us	trailblazer:mekanism_extras/fuel_6_ports	mekanism_extras:advanced_electric_pump	trailblazer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	Naquadah fuel VI · Feeding the reactor
+en_us	trailblazer:mekanism_extras/fuel_6_ports	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	Naquadah fuel VI · Feeding the reactor
+en_us	trailblazer:mekanism_extras/fuel_6_ports	mekanism:pressurized_reaction_chamber	trailblazer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	Naquadah fuel VI · Feeding the reactor
+en_us	trailblazer:mekanism_extras/fuel_7_steam	mekanism_extras:naquadah_reactor_port	trailblazer:mekanism_extras/fuel_7_steam	1185	1185	true	3	0,0	Naquadah fuel VII · Processing the steam
+en_us	trailblazer:mekanism_extras/fuel_7_steam	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/fuel_7_steam	1185	1185	true	3	0,0	Naquadah fuel VII · Processing the steam
+en_us	trailblazer:mekanism_extras/fuel_7_steam	mekanism:rotary_condensentrator	trailblazer:mekanism_extras/fuel_7_steam	1185	1185	true	3	0,0	Naquadah fuel VII · Processing the steam
+en_us	trailblazer:mekanism_extras/fuel_7_steam	mekanism:solar_neutron_activator	trailblazer:mekanism_extras/fuel_7_steam	1185	1185	true	3	0,0	Naquadah fuel VII · Processing the steam
+en_us	trailblazer:mekanism_extras/naquadah_ignition	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/naquadah_ignition	1257	1257	true	3	0,0	Ignition and heat recovery
+en_us	trailblazer:mekanism_extras/naquadah_ignition	mekanism_extras:lead_coated_laser_focus_matrix	trailblazer:mekanism_extras/naquadah_ignition	1257	1257	true	3	0,0	Ignition and heat recovery
+en_us	trailblazer:mekanism_extras/naquadah_ignition	mekanism_extras:naquadah_hohlraum	trailblazer:mekanism_extras/naquadah_ignition	1257	1257	true	3	0,0	Ignition and heat recovery
+en_us	trailblazer:mekanism_extras/naquadah_ignition	mekanism_extras:naquadah_reactor_port	trailblazer:mekanism_extras/naquadah_ignition	1257	1257	true	3	0,0	Ignition and heat recovery
+en_us	trailblazer:mekanism_extras/naquadah_shell	mekanism_extras:naquadah_reactor_controller	trailblazer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	Framing the Naquadah Reactor
+en_us	trailblazer:mekanism_extras/naquadah_shell	mekanism_extras:naquadah_reactor_casing	trailblazer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	Framing the Naquadah Reactor
+en_us	trailblazer:mekanism_extras/naquadah_shell	mekanism_extras:naquadah_reactor_port	trailblazer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	Framing the Naquadah Reactor
+en_us	trailblazer:mekanism_extras/naquadah_shell	mekanism_extras:naquadah_reactor_logic_adapter	trailblazer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	Framing the Naquadah Reactor
+en_us	trailblazer:mekanism_extras/naquadah_shell	mekanism_extras:lead_coated_laser_focus_matrix	trailblazer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	Framing the Naquadah Reactor
+en_us	trailblazer:mekanismelements/aqua_1_adsorption	mekanismelements:air_compressor	trailblazer:mekanismelements/aqua_1_adsorption	1236	1236	true	3	9,0	Aqua regia I · Nitrogen and the adsorbent
+en_us	trailblazer:mekanismelements/aqua_1_adsorption	mekanismelements:adsorption_separator	trailblazer:mekanismelements/aqua_1_adsorption	1236	1236	true	3	9,0	Aqua regia I · Nitrogen and the adsorbent
+en_us	trailblazer:mekanismelements/aqua_1_adsorption	mekanismelements:nitric_acid_bucket	trailblazer:mekanismelements/aqua_1_adsorption	1236	1236	true	3	9,0	Aqua regia I · Nitrogen and the adsorbent
+en_us	trailblazer:mekanismelements/aqua_1_adsorption	mekanism:chemical_infuser	trailblazer:mekanismelements/aqua_1_adsorption	1236	1236	true	3	9,0	Aqua regia I · Nitrogen and the adsorbent
+en_us	trailblazer:mekanismelements/aqua_2_acids	mekanismelements:nitric_acid_bucket	trailblazer:mekanismelements/aqua_2_acids	1202	1202	true	2	5,0	Aqua regia II · From ammonia to Netherite Acid
+en_us	trailblazer:mekanismelements/aqua_2_acids	mekanism:chemical_infuser	trailblazer:mekanismelements/aqua_2_acids	1202	1202	true	2	5,0	Aqua regia II · From ammonia to Netherite Acid
+en_us	trailblazer:mekanismelements/aqua_2_acids	mekanism:chemical_dissolution_chamber	trailblazer:mekanismelements/aqua_2_acids	1202	1202	true	2	5,0	Aqua regia II · From ammonia to Netherite Acid
+en_us	trailblazer:mekanismelements/aqua_2_acids	mekanism:dust_netherite	trailblazer:mekanismelements/aqua_2_acids	1202	1202	true	2	5,0	Aqua regia II · From ammonia to Netherite Acid
+en_us	trailblazer:mekanismelements/aqua_3_other	mekanism:chemical_dissolution_chamber	trailblazer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	Aqua regia III · Vibranium and acid recovery
+en_us	trailblazer:mekanismelements/aqua_3_other	oritech:centrifuge_block	trailblazer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	Aqua regia III · Vibranium and acid recovery
+en_us	trailblazer:mekanismelements/aqua_3_other	allthemodium:other_vibranium_ore	trailblazer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	Aqua regia III · Vibranium and acid recovery
+en_us	trailblazer:mekanismelements/aqua_3_other	allthemodium:vibranium_crystal	trailblazer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	Aqua regia III · Vibranium and acid recovery
+en_us	trailblazer:mekanismelements/aqua_3_other	allthemodium:ancient_stone	trailblazer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	Aqua regia III · Vibranium and acid recovery
+en_us	trailblazer:mekanismelements/aqua_4_ingots	allthemodium:vibranium_crystal	trailblazer:mekanismelements/aqua_4_ingots	780	780	true	2	17,0	Aqua regia IV · Vibranium finishing
+en_us	trailblazer:mekanismelements/aqua_4_ingots	mekanism:chemical_injection_chamber	trailblazer:mekanismelements/aqua_4_ingots	780	780	true	2	17,0	Aqua regia IV · Vibranium finishing
+en_us	trailblazer:mekanismelements/aqua_4_ingots	allthemodium:vibranium_ingot	trailblazer:mekanismelements/aqua_4_ingots	780	780	true	2	17,0	Aqua regia IV · Vibranium finishing
+en_us	trailblazer:mekanismsun/artificial_sun	mekanismsun:artificial_sun_casing	trailblazer:mekanismsun/artificial_sun	1261	1261	true	3	0,0	Artificial Sun, helium and daylight
+en_us	trailblazer:mekanismsun/artificial_sun	mekanismsun:artificial_sun_port	trailblazer:mekanismsun/artificial_sun	1261	1261	true	3	0,0	Artificial Sun, helium and daylight
+en_us	trailblazer:oritech/accelerator_impact	oritech:accelerator_controller	trailblazer:oritech/accelerator_impact	983	983	true	2	9,0	Colliding coal dust into a diamond
+en_us	trailblazer:oritech/accelerator_impact	oritech:accelerator_sensor	trailblazer:oritech/accelerator_impact	983	983	true	2	9,0	Colliding coal dust into a diamond
+en_us	trailblazer:oritech/accelerator_impact	oritech:accelerator_motor	trailblazer:oritech/accelerator_impact	983	983	true	2	9,0	Colliding coal dust into a diamond
+en_us	trailblazer:oritech/accelerator_loop	oritech:accelerator_controller	trailblazer:oritech/accelerator_loop	1396	1396	true	3	0,0	Closing the accelerator loop
+en_us	trailblazer:oritech/accelerator_loop	oritech:accelerator_ring	trailblazer:oritech/accelerator_loop	1396	1396	true	3	0,0	Closing the accelerator loop
+en_us	trailblazer:oritech/accelerator_loop	oritech:accelerator_motor	trailblazer:oritech/accelerator_loop	1396	1396	true	3	0,0	Closing the accelerator loop
+en_us	trailblazer:oritech/assembler	oritech:assembler_block	trailblazer:oritech/assembler	781	781	true	2	15,0	Four inputs for the Assembler
+en_us	trailblazer:oritech/assembler	oritech:processing_unit	trailblazer:oritech/assembler	781	781	true	2	15,0	Four inputs for the Assembler
+en_us	trailblazer:oritech/atomic_forge	oritech:atomic_forge_block	trailblazer:oritech/atomic_forge	1027	1027	true	3	11,0	Powering the Atomic Forge with a laser
+en_us	trailblazer:oritech/atomic_forge	oritech:laser_arm_block	trailblazer:oritech/atomic_forge	1027	1027	true	3	11,0	Powering the Atomic Forge with a laser
+en_us	trailblazer:oritech/atomic_forge	oritech:target_designator	trailblazer:oritech/atomic_forge	1027	1027	true	3	11,0	Powering the Atomic Forge with a laser
+en_us	trailblazer:oritech/foundry	oritech:foundry_block	trailblazer:oritech/foundry	1072	1072	true	3	9,0	Foundry cores and extenders
+en_us	trailblazer:oritech/foundry	oritech:machine_core_2	trailblazer:oritech/foundry	1072	1072	true	3	9,0	Foundry cores and extenders
+en_us	trailblazer:oritech/foundry	oritech:machine_extender	trailblazer:oritech/foundry	1072	1072	true	3	9,0	Foundry cores and extenders
+en_us	trailblazer:oritech/fragment_forge	oritech:fragment_forge_block	trailblazer:oritech/fragment_forge	826	826	true	2	5,0	Completing the Fragment Forge
+en_us	trailblazer:oritech/fragment_forge	oritech:enderic_compound	trailblazer:oritech/fragment_forge	826	826	true	2	5,0	Completing the Fragment Forge
+en_us	trailblazer:oritech/oil_fractions	oritech:refinery_block	trailblazer:oritech/oil_fractions	1265	1265	true	2	6,0	From crude oil to Polymer Resin
+en_us	trailblazer:oritech/oil_fractions	oritech:refinery_module_block	trailblazer:oritech/oil_fractions	1265	1265	true	2	6,0	From crude oil to Polymer Resin
+en_us	trailblazer:oritech/oil_fractions	oritech:centrifuge_block	trailblazer:oritech/oil_fractions	1265	1265	true	2	6,0	From crude oil to Polymer Resin
+en_us	trailblazer:oritech/oil_fractions	oritech:machine_fluid_addon	trailblazer:oritech/oil_fractions	1265	1265	true	2	6,0	From crude oil to Polymer Resin
+en_us	trailblazer:oritech/oil_fractions	oritech:polymer_resin	trailblazer:oritech/oil_fractions	1265	1265	true	2	6,0	From crude oil to Polymer Resin
+en_us	trailblazer:oritech/reactor_heat	oritech:reactor_controller	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	Oritech fuel, heat and shutdown
+en_us	trailblazer:oritech/reactor_heat	oritech:reactor_fuel_port	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	Oritech fuel, heat and shutdown
+en_us	trailblazer:oritech/reactor_heat	oritech:reactor_absorber_port	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	Oritech fuel, heat and shutdown
+en_us	trailblazer:oritech/reactor_heat	oritech:reactor_redstone_port	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	Oritech fuel, heat and shutdown
+en_us	trailblazer:oritech/reactor_heat	oritech:reactor_energy_port	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	Oritech fuel, heat and shutdown
+en_us	trailblazer:oritech/reactor_heat	oritech:reactor_heat_pipe	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	Oritech fuel, heat and shutdown
+en_us	trailblazer:oritech/reactor_heat	oritech:reactor_vent	trailblazer:oritech/reactor_heat	1307	1307	true	3	6,0	Oritech fuel, heat and shutdown
+en_us	trailblazer:oritech/reactor_vessel	oritech:reactor_controller	trailblazer:oritech/reactor_vessel	1274	1274	true	3	0,0	Oritech reactor frame and columns
+en_us	trailblazer:oritech/reactor_vessel	oritech:reactor_wall	trailblazer:oritech/reactor_vessel	1274	1274	true	3	0,0	Oritech reactor frame and columns
+en_us	trailblazer:oritech/reactor_vessel	oritech:reactor_rod	trailblazer:oritech/reactor_vessel	1274	1274	true	3	0,0	Oritech reactor frame and columns
+en_us	trailblazer:oritech/reactor_vessel	oritech:reactor_reflector	trailblazer:oritech/reactor_vessel	1274	1274	true	3	0,0	Oritech reactor frame and columns
+en_us	trailblazer:oritech/reactor_vessel	oritech:reactor_condenser	trailblazer:oritech/reactor_vessel	1274	1274	true	3	0,0	Oritech reactor frame and columns
+en_us	trailblazer:oritech/refinery	oritech:refinery_block	trailblazer:oritech/refinery	1087	1087	true	3	0,0	Refinery body and chamber modules
+en_us	trailblazer:oritech/refinery	oritech:refinery_module_block	trailblazer:oritech/refinery	1087	1087	true	3	0,0	Refinery body and chamber modules
+en_us	trailblazer:oritech/tainted_fraction	oritech:refinery_block	trailblazer:oritech/tainted_fraction	1067	1067	true	3	0,0	Selecting a single fraction
+en_us	trailblazer:oritech/tainted_fraction	oritech:tainted_refinery_block	trailblazer:oritech/tainted_fraction	1067	1067	true	3	0,0	Selecting a single fraction
+en_us	trailblazer:oritech/tainted_fraction	oritech:enchantment_catalyst_block	trailblazer:oritech/tainted_fraction	1067	1067	true	3	0,0	Selecting a single fraction
+en_us	trailblazer:oritech/vertical_machines	oritech:centrifuge_block	trailblazer:oritech/vertical_machines	828	828	true	2	10,0	One core above the base
+en_us	trailblazer:oritech/vertical_machines	oritech:powered_furnace_block	trailblazer:oritech/vertical_machines	828	828	true	2	10,0	One core above the base

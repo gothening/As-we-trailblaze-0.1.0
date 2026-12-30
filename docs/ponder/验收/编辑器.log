@@ -1,0 +1,208 @@
+START	1798618461807-en_us	340x245
+REGISTERED	38
+IMPORTALL	186
+REGISTERED	224
+DONE	1798618461807-en_us
+TICK	ponderer_runtime:1/trailblazer/advanced_ae/quantum_scaling	auto	ponderer:advanced_ae/quantum_scaling	1246	1246	true	3	0,0	Sizing quantum storage and co-processors
+TICK	ponderer_runtime:1/trailblazer/advanced_ae/quantum_shell	auto	ponderer:advanced_ae/quantum_shell	1120	1120	true	3	0,0	From a single Quantum Core to a computer
+TICK	ponderer_runtime:1/trailblazer/advanced_ae/reaction_chamber	auto	ponderer:advanced_ae/reaction_chamber	976	976	true	3	11,0	Automating Quantum Alloy Plates
+TICK	ponderer_runtime:1/trailblazer/alchemistry/elements_1_sorting	auto	ponderer:alchemistry/elements_1_sorting	1271	1271	true	3	23,0	Elements I · Separating oxygen and chromium
+TICK	ponderer_runtime:1/trailblazer/alchemistry/elements_2_oxide	auto	ponderer:alchemistry/elements_2_oxide	969	969	true	2	37,0	Elements II · Combining and compacting
+TICK	ponderer_runtime:1/trailblazer/alchemistry/elements_3_skull	auto	ponderer:alchemistry/elements_3_skull	905	905	true	2	18,0	Elements III · From Bone Meal to a Skeleton Skull
+TICK	ponderer_runtime:1/trailblazer/draconicevolution/fusion_crafting	auto	ponderer:draconicevolution/fusion_crafting	1344	1344	true	3	27,0	Fusion crafting an Awakened Core
+TICK	ponderer_runtime:1/trailblazer/extendedae/assembler_matrix	auto	ponderer:extendedae/assembler_matrix	1032	1032	true	2	0,0	Building and extending an Assembler Matrix
+TICK	ponderer_runtime:1/trailblazer/extendedae_plus/matrix_upgrades	auto	ponderer:extendedae_plus/matrix_upgrades	1014	1014	true	2	9,0	From individual upgrades to Hybrid Cores
+TICK	ponderer_runtime:1/trailblazer/mek_ex/builder	auto	ponderer:mek_ex/builder	957	957	true	3	9,0	Building from a preset
+TICK	ponderer_runtime:1/trailblazer/mek_ex/heart	auto	ponderer:mek_ex/heart	1521	1521	true	4	5,0	Mekanism Heart layers and wireless power
+TICK	ponderer_runtime:1/trailblazer/mek_ex/nuclear_control_tank	auto	ponderer:mek_ex/nuclear_control_tank	1050	1050	true	3	0,0	Nuclear Control Tank capacity and transfer
+TICK	ponderer_runtime:1/trailblazer/mekanism/brine_1_evaporation	auto	ponderer:mekanism/brine_1_evaporation	1289	1289	true	2	0,0	Brine I · Two linked evaporation plants
+TICK	ponderer_runtime:1/trailblazer/mekanism/brine_2_electrolysis	auto	ponderer:mekanism/brine_2_electrolysis	1295	1295	true	2	2,0	Brine II · Two electrolytic routes
+TICK	ponderer_runtime:1/trailblazer/mekanism/brine_3_alkali	auto	ponderer:mekanism/brine_3_alkali	1185	1185	true	2	9,0	Brine III · Hydroxide and apatite
+TICK	ponderer_runtime:1/trailblazer/mekanism/iron_1_acid	auto	ponderer:mekanism/iron_1_acid	1084	1084	true	2	3,0	Fivefold iron I · Sulfuric acid
+TICK	ponderer_runtime:1/trailblazer/mekanism/iron_2_gases	auto	ponderer:mekanism/iron_2_gases	1096	1096	true	2	2,0	Fivefold iron II · Hydrogen chloride and oxygen
+TICK	ponderer_runtime:1/trailblazer/mekanism/iron_3_slurry	auto	ponderer:mekanism/iron_3_slurry	1267	1267	true	2	16,0	Fivefold iron III · Slurry centrifugation
+TICK	ponderer_runtime:1/trailblazer/mekanism/iron_4_ingots	auto	ponderer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+TICK	ponderer_runtime:1/trailblazer/mekanism/liquor_1_loop	auto	ponderer:mekanism/liquor_1_loop	1564	1564	true	3	11,0	Spent Liquor I · Feed the acid line
+TICK	ponderer_runtime:1/trailblazer/mekanism/liquor_2_branches	auto	ponderer:mekanism/liquor_2_branches	1007	1007	true	2	15,0	Spent Liquor II · Four destinations
+TICK	ponderer_runtime:1/trailblazer/mekanism_extras/fuel_1_uranium	auto	ponderer:mekanism_extras/fuel_1_uranium	1053	1053	true	2	11,0	Naquadah fuel I · Uranium crystals and yellow cake
+TICK	ponderer_runtime:1/trailblazer/mekanism_extras/fuel_2_fluorides	auto	ponderer:mekanism_extras/fuel_2_fluorides	1254	1254	true	3	11,0	Naquadah fuel II · Two hexafluorides
+TICK	ponderer_runtime:1/trailblazer/mekanism_extras/fuel_3_reaction	auto	ponderer:mekanism_extras/fuel_3_reaction	1207	1207	true	2	11,0	Naquadah fuel III · The pressurized reaction
+TICK	ponderer_runtime:1/trailblazer/mekanism_extras/fuel_4_osmium	auto	ponderer:mekanism_extras/fuel_4_osmium	932	932	true	2	13,0	Naquadah fuel IV · Reclaiming osmium
+TICK	ponderer_runtime:1/trailblazer/mekanism_extras/fuel_5_membranes	auto	ponderer:mekanism_extras/fuel_5_membranes	1251	1251	true	3	6,0	Naquadah fuel V · Ionic membrane pumps
+TICK	ponderer_runtime:1/trailblazer/mekanism_extras/fuel_6_ports	auto	ponderer:mekanism_extras/fuel_6_ports	1295	1295	true	3	3,0	Naquadah fuel VI · Feeding the reactor
+TICK	ponderer_runtime:1/trailblazer/mekanism_extras/fuel_7_steam	auto	ponderer:mekanism_extras/fuel_7_steam	1185	1185	true	3	0,0	Naquadah fuel VII · Processing the steam
+TICK	ponderer_runtime:1/trailblazer/mekanism_extras/naquadah_ignition	auto	ponderer:mekanism_extras/naquadah_ignition	1257	1257	true	3	0,0	Ignition and heat recovery
+TICK	ponderer_runtime:1/trailblazer/mekanism_extras/naquadah_shell	auto	ponderer:mekanism_extras/naquadah_shell	1045	1045	true	2	0,0	Framing the Naquadah Reactor
+TICK	ponderer_runtime:1/trailblazer/mekanismelements/aqua_1_adsorption	auto	ponderer:mekanismelements/aqua_1_adsorption	1236	1236	true	3	9,0	Aqua regia I · Nitrogen and the adsorbent
+TICK	ponderer_runtime:1/trailblazer/mekanismelements/aqua_2_acids	auto	ponderer:mekanismelements/aqua_2_acids	1202	1202	true	2	5,0	Aqua regia II · From ammonia to Netherite Acid
+TICK	ponderer_runtime:1/trailblazer/mekanismelements/aqua_3_other	auto	ponderer:mekanismelements/aqua_3_other	1468	1468	true	3	10,0	Aqua regia III · Vibranium and acid recovery
+TICK	ponderer_runtime:1/trailblazer/mekanismelements/aqua_4_ingots	auto	ponderer:mekanismelements/aqua_4_ingots	780	780	true	2	17,0	Aqua regia IV · Vibranium finishing
+TICK	ponderer_runtime:1/trailblazer/mekanismsun/artificial_sun	auto	ponderer:mekanismsun/artificial_sun	1261	1261	true	3	0,0	Artificial Sun, helium and daylight
+TICK	ponderer_runtime:1/trailblazer/oritech/accelerator_impact	auto	ponderer:oritech/accelerator_impact	983	983	true	2	9,0	Colliding coal dust into a diamond
+TICK	ponderer_runtime:1/trailblazer/oritech/accelerator_loop	auto	ponderer:oritech/accelerator_loop	1396	1396	true	3	0,0	Closing the accelerator loop
+TICK	ponderer_runtime:1/trailblazer/oritech/assembler	auto	ponderer:oritech/assembler	781	781	true	2	15,0	Four inputs for the Assembler
+TICK	ponderer_runtime:1/trailblazer/oritech/atomic_forge	auto	ponderer:oritech/atomic_forge	1027	1027	true	3	11,0	Powering the Atomic Forge with a laser
+TICK	ponderer_runtime:1/trailblazer/oritech/foundry	auto	ponderer:oritech/foundry	1072	1072	true	3	9,0	Foundry cores and extenders
+TICK	ponderer_runtime:1/trailblazer/oritech/fragment_forge	auto	ponderer:oritech/fragment_forge	826	826	true	2	5,0	Completing the Fragment Forge
+TICK	ponderer_runtime:1/trailblazer/oritech/oil_fractions	auto	ponderer:oritech/oil_fractions	1265	1265	true	2	6,0	From crude oil to Polymer Resin
+TICK	ponderer_runtime:1/trailblazer/oritech/reactor_heat	auto	ponderer:oritech/reactor_heat	1307	1307	true	3	6,0	Oritech fuel, heat and shutdown
+TICK	ponderer_runtime:1/trailblazer/oritech/reactor_vessel	auto	ponderer:oritech/reactor_vessel	1274	1274	true	3	0,0	Oritech reactor frame and columns
+TICK	ponderer_runtime:1/trailblazer/oritech/refinery	auto	ponderer:oritech/refinery	1087	1087	true	3	0,0	Refinery body and chamber modules
+TICK	ponderer_runtime:1/trailblazer/oritech/tainted_fraction	auto	ponderer:oritech/tainted_fraction	1067	1067	true	3	0,0	Selecting a single fraction
+TICK	ponderer_runtime:1/trailblazer/oritech/vertical_machines	auto	ponderer:oritech/vertical_machines	828	828	true	2	10,0	One core above the base
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/metallurgic_infuser	auto	ponderer:machines/mekanism/metallurgic_infuser	806	806	true	4	5,0	Metallurgic Infuser
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/enrichment_chamber	auto	ponderer:machines/mekanism/enrichment_chamber	806	806	true	4	5,0	Enrichment Chamber
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/energized_smelter	auto	ponderer:machines/mekanism/energized_smelter	806	806	true	4	5,0	Energized Smelter
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/crusher	auto	ponderer:machines/mekanism/crusher	806	806	true	4	5,0	Crusher
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismgenerators/bio_generator	auto	ponderer:machines/mekanismgenerators/bio_generator	771	771	true	4	3,0	Bio-Generator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/digital_miner	auto	ponderer:machines/mekanism/digital_miner	840	840	true	4	3,0	Digital Miner
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/osmium_compressor	auto	ponderer:machines/mekanism/osmium_compressor	806	806	true	4	5,0	Osmium Compressor
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/combiner	auto	ponderer:machines/mekanism/combiner	806	806	true	4	8,0	Combiner
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/formulaic_assemblicator	auto	ponderer:machines/mekanism/formulaic_assemblicator	835	835	true	4	15,201	Formulaic Assemblicator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/nutritional_liquifier	auto	ponderer:machines/mekanism/nutritional_liquifier	806	806	true	4	3,0	Nutritional Liquifier
+TICK	ponderer_runtime:1/trailblazer/machines/mekmm/planting_station	auto	ponderer:machines/mekmm/planting_station	806	806	true	4	5,0	Planting Station
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/precision_sawmill	auto	ponderer:machines/mekanism/precision_sawmill	806	806	true	4	5,0	Precision Sawmill
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/chargepad	auto	ponderer:machines/mekanism/chargepad	806	806	true	4	0,118	Chargepad
+TICK	ponderer_runtime:1/trailblazer/machines/create/millstone	auto	ponderer:machines/create/millstone	806	806	true	4	5,0	Millstone
+TICK	ponderer_runtime:1/trailblazer/machines/create/encased_fan	auto	ponderer:machines/create/encased_fan	821	821	true	4	3,0	Encased Fan
+TICK	ponderer_runtime:1/trailblazer/machines/create/mechanical_mixer	auto	ponderer:machines/create/mechanical_mixer	821	821	true	4	3,0	Mechanical Mixer
+TICK	ponderer_runtime:1/trailblazer/machines/create/nozzle	auto	ponderer:machines/create/nozzle	806	806	true	4	8,0	Nozzle
+TICK	ponderer_runtime:1/trailblazer/machines/create/crushing_wheel	auto	ponderer:machines/create/crushing_wheel	806	806	true	4	10,0	Crushing Wheel
+TICK	ponderer_runtime:1/trailblazer/machines/create/mechanical_press	auto	ponderer:machines/create/mechanical_press	806	806	true	4	5,0	Mechanical Press
+TICK	ponderer_runtime:1/trailblazer/machines/mekanicalcreate/simulation_chamber	auto	ponderer:machines/mekanicalcreate/simulation_chamber	806	806	true	4	5,0	Mekanical Factory
+TICK	ponderer_runtime:1/trailblazer/machines/enderio/vat	auto	ponderer:machines/enderio/vat	771	771	true	4	6,0	VAT
+TICK	ponderer_runtime:1/trailblazer/machines/enderio/fluid_tank	auto	ponderer:machines/enderio/fluid_tank	771	771	true	4	5,0	Fluid Tank
+TICK	ponderer_runtime:1/trailblazer/machines/enderio/sag_mill	auto	ponderer:machines/enderio/sag_mill	855	855	true	4	6,0	SAG Mill
+TICK	ponderer_runtime:1/trailblazer/machines/enderio/alloy_smelter	auto	ponderer:machines/enderio/alloy_smelter	840	840	true	4	9,0	Alloy Smelter
+TICK	ponderer_runtime:1/trailblazer/machines/enderio/enchanter	auto	ponderer:machines/enderio/enchanter	771	771	true	4	11,0	Enchanter
+TICK	ponderer_runtime:1/trailblazer/machines/cobblegengalore/block_gen_iron	auto	ponderer:machines/cobblegengalore/block_gen_iron	786	786	true	4	5,0	Iron Block Generator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/basic_fluid_tank	auto	ponderer:machines/mekanism/basic_fluid_tank	771	771	true	4	0,151	Basic Fluid Tank
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismgenerators/heat_generator	auto	ponderer:machines/mekanismgenerators/heat_generator	786	786	true	4	0,129	Heat Generator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/combiner_rose_quartz	auto	ponderer:machines/mekanism/combiner_rose_quartz	553	553	true	3	9,0	Polished Rose Quartz
+TICK	ponderer_runtime:1/trailblazer/machines/create/mechanical_mixer_turbofuel	auto	ponderer:machines/create/mechanical_mixer_turbofuel	637	637	true	3	3,0	Mixing Turbo Fuel
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/chemical_oxidizer	auto	ponderer:machines/mekanism/chemical_oxidizer	806	806	true	4	3,0	Chemical Oxidizer
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/electrolytic_separator	auto	ponderer:machines/mekanism/electrolytic_separator	806	806	true	4	0,0	Electrolytic Separator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/rotary_condensentrator	auto	ponderer:machines/mekanism/rotary_condensentrator	806	806	true	4	0,0	Rotary Condensentrator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/chemical_infuser	auto	ponderer:machines/mekanism/chemical_infuser	806	806	true	4	0,0	Chemical Infuser
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/chemical_dissolution_chamber	auto	ponderer:machines/mekanism/chemical_dissolution_chamber	806	806	true	4	3,0	Chemical Dissolution Chamber
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/chemical_washer	auto	ponderer:machines/mekanism/chemical_washer	806	806	true	4	0,0	Chemical Washer
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/chemical_crystallizer	auto	ponderer:machines/mekanism/chemical_crystallizer	806	806	true	4	2,0	Chemical Crystallizer
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/chemical_injection_chamber	auto	ponderer:machines/mekanism/chemical_injection_chamber	806	806	true	4	5,0	Chemical Injection Chamber
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/purification_chamber	auto	ponderer:machines/mekanism/purification_chamber	806	806	true	4	10,0	Purification Chamber
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/pressurized_reaction_chamber	auto	ponderer:machines/mekanism/pressurized_reaction_chamber	806	806	true	4	5,0	Pressurized Reaction Chamber
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/thermal_evaporation_controller	auto	ponderer:machines/mekanism/thermal_evaporation_controller	806	806	true	4	0,0	Thermal Evaporation Controller
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/resistive_heater	auto	ponderer:machines/mekanism/resistive_heater	806	806	true	4	0,0	Resistive Heater
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/fuelwood_heater	auto	ponderer:machines/mekanism/fuelwood_heater	771	771	true	4	3,0	Fuelwood Heater
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismgenerators/advanced_solar_generator	auto	ponderer:machines/mekanismgenerators/advanced_solar_generator	819	819	true	4	0,0	Advanced Solar Generator
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/centrifuge_block	auto	ponderer:machines/oritech/centrifuge_block	855	855	true	4	6,0	Centrifuge
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/centrifuge_block_light_naphtha_resin	auto	ponderer:machines/oritech/centrifuge_block_light_naphtha_resin	602	602	true	3	5,0	Light Naphtha and Polymer Resin
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/refinery_block	auto	ponderer:machines/oritech/refinery_block	806	806	true	4	5,0	Refinery
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/refinery_block_carbon_sheet	auto	ponderer:machines/oritech/refinery_block_carbon_sheet	553	553	true	3	6,0	Reinforced Carbon Sheets
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/pump_block	auto	ponderer:machines/oritech/pump_block	806	806	true	4	0,0	Pump
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/assembler_block	auto	ponderer:machines/oritech/assembler_block	820	820	true	4	15,0	Assembler
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/fragment_forge_block	auto	ponderer:machines/oritech/fragment_forge_block	806	806	true	4	5,0	Fragment Forge
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/foundry_block	auto	ponderer:machines/oritech/foundry_block	806	806	true	4	8,0	Foundry
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/atomic_forge_block	auto	ponderer:machines/oritech/atomic_forge_block	889	889	true	4	12,0	Atomic Forge
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/deep_drill_block	auto	ponderer:machines/oritech/deep_drill_block	889	889	true	4	3,0	Bedrock Extractor
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/drone_port_block	auto	ponderer:machines/oritech/drone_port_block	855	855	true	4	6,0	Drone Port
+TICK	ponderer_runtime:1/trailblazer/machines/mekmm/cnc_stamper	auto	ponderer:machines/mekmm/cnc_stamper	806	806	true	4	5,0	CNC Stamper
+TICK	ponderer_runtime:1/trailblazer/machines/ae2/inscriber	auto	ponderer:machines/ae2/inscriber	806	806	true	4	5,0	Inscriber
+TICK	ponderer_runtime:1/trailblazer/machines/ae2/charger	auto	ponderer:machines/ae2/charger	806	806	true	4	5,0	Charger
+TICK	ponderer_runtime:1/trailblazer/machines/ae2/vibration_chamber	auto	ponderer:machines/ae2/vibration_chamber	771	771	true	4	3,0	Vibration Chamber
+TICK	ponderer_runtime:1/trailblazer/machines/create/mechanical_crafter	auto	ponderer:machines/create/mechanical_crafter	806	806	true	4	5,98	Mechanical Crafter
+TICK	ponderer_runtime:1/trailblazer/machines/create/deployer	auto	ponderer:machines/create/deployer	806	806	true	4	5,26	Deployer
+TICK	ponderer_runtime:1/trailblazer/machines/mekanicalcreate/fluid_mekanical_factory	auto	ponderer:machines/mekanicalcreate/fluid_mekanical_factory	854	854	true	4	12,0	Fluid Mekanical Factory
+TICK	ponderer_runtime:1/trailblazer/machines/enderio/slice_and_splice	auto	ponderer:machines/enderio/slice_and_splice	854	854	true	4	15,137	Slice'N'Splice
+TICK	ponderer_runtime:1/trailblazer/machines/enderio/soul_binder	auto	ponderer:machines/enderio/soul_binder	840	840	true	4	9,0	Soul Binder
+TICK	ponderer_runtime:1/trailblazer/machines/enderio/powered_spawner	auto	ponderer:machines/enderio/powered_spawner	840	840	true	4	0,10	Powered Spawner
+TICK	ponderer_runtime:1/trailblazer/machines/advanced_ae/reaction_chamber	auto	ponderer:machines/advanced_ae/reaction_chamber	806	806	true	4	5,0	Reaction Chamber
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismsun/alloyer	auto	ponderer:machines/mekanismsun/alloyer	806	806	true	4	8,0	Alloyer
+TICK	ponderer_runtime:1/trailblazer/machines/mek_ex/potion_nebulizer	auto	ponderer:machines/mek_ex/potion_nebulizer	806	806	true	4	2,0	Potion Nebulizer
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/fuel_generator_block	auto	ponderer:machines/oritech/fuel_generator_block	771	771	true	4	0,0	Fuel Generator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/enrichment_chamber_uranium_yellowcake	auto	ponderer:machines/mekanism/enrichment_chamber_uranium_yellowcake	553	553	true	3	6,0	Uranium crystals to yellowcake
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/chemical_oxidizer_oritech_plutonium	auto	ponderer:machines/mekanism/chemical_oxidizer_oritech_plutonium	553	553	true	3	3,0	Oxidizing Plutonium Dust
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/electrolytic_separator_heavy_water_deuterium	auto	ponderer:machines/mekanism/electrolytic_separator_heavy_water_deuterium	553	553	true	3	0,0	Deuterium and oxygen from heavy water
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/electrolytic_separator_potassium_hydroxide	auto	ponderer:machines/mekanism/electrolytic_separator_potassium_hydroxide	553	553	true	3	0,0	Potassium hydroxide and chlorine
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/rotary_condensentrator_compressed_air_phase	auto	ponderer:machines/mekanism/rotary_condensentrator_compressed_air_phase	553	553	true	3	0,0	Condensing compressed air
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/chemical_infuser_fusion_fuel	auto	ponderer:machines/mekanism/chemical_infuser_fusion_fuel	553	553	true	3	0,0	D-T Fuel
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/pressurized_reaction_chamber_yttrium_superconductor	auto	ponderer:machines/mekanism/pressurized_reaction_chamber_yttrium_superconductor	553	553	true	3	6,0	Superconductors from copper, yttrium and oxygen
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/pressurized_reaction_chamber_empty_crystal	auto	ponderer:machines/mekanism/pressurized_reaction_chamber_empty_crystal	553	553	true	3	6,0	Empty Crystals from Scrap Boxes
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/pressurized_reaction_chamber_waste_pellets	auto	ponderer:machines/mekanism/pressurized_reaction_chamber_waste_pellets	609	609	true	3	8,0	Polonium and Plutonium Pellets
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/thermal_evaporation_controller_seawater_potassium	auto	ponderer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	553	553	true	3	0,0	Potassium chloride from seawater
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/assembler_block_plutonium_pellets	auto	ponderer:machines/oritech/assembler_block_plutonium_pellets	553	553	true	3	15,0	Assembling Oritech Plutonium Pellets
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/assembler_block_ion_thruster	auto	ponderer:machines/oritech/assembler_block_ion_thruster	553	553	true	3	15,0	Ion Thrusters and motors
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/foundry_block_tungsten_steel	auto	ponderer:machines/oritech/foundry_block_tungsten_steel	553	553	true	3	9,0	Tungsten Steel
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismsun/alloyer_spectrum	auto	ponderer:machines/mekanismsun/alloyer_spectrum	553	553	true	3	9,0	Enriched Spectrum
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/electric_pump	auto	ponderer:machines/mekanism/electric_pump	806	806	true	4	0,0	Electric Pump
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismelements/seawater_pump	auto	ponderer:machines/mekanismelements/seawater_pump	806	806	true	4	0,0	Seawater Pump
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismelements/air_compressor	auto	ponderer:machines/mekanismelements/air_compressor	806	806	true	4	0,0	Air Compressor
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismelements/adsorption_separator	auto	ponderer:machines/mekanismelements/adsorption_separator	806	806	true	4	3,0	Adsorption Separator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/isotopic_centrifuge	auto	ponderer:machines/mekanism/isotopic_centrifuge	806	806	true	4	0,0	Isotopic Centrifuge
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/isotopic_centrifuge_waste_plutonium	auto	ponderer:machines/mekanism/isotopic_centrifuge_waste_plutonium	553	553	true	3	0,0	Plutonium from nuclear waste
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/solar_neutron_activator	auto	ponderer:machines/mekanism/solar_neutron_activator	819	819	true	4	0,0	Solar Neutron Activator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/solar_neutron_activator_lithium_tritium	auto	ponderer:machines/mekanism/solar_neutron_activator_lithium_tritium	566	566	true	3	0,0	Tritium from lithium
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/solar_neutron_activator_strontium_yttrium	auto	ponderer:machines/mekanism/solar_neutron_activator_strontium_yttrium	566	566	true	3	0,0	Strontium from uranium hexafluoride
+TICK	ponderer_runtime:1/trailblazer/machines/mek_ex/neutron_activator	auto	ponderer:machines/mek_ex/neutron_activator	846	846	true	4	0,0	Neutron Activator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismgenerators/fission_reactor_casing	auto	ponderer:machines/mekanismgenerators/fission_reactor_casing	771	771	true	4	0,0	Fission Reactor
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/boiler_casing	auto	ponderer:machines/mekanism/boiler_casing	771	771	true	4	0,0	Thermoelectric Boiler
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismgenerators/turbine_casing	auto	ponderer:machines/mekanismgenerators/turbine_casing	771	771	true	4	0,0	Industrial Turbine
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/laser	auto	ponderer:machines/mekanism/laser	806	806	true	4	0,0	Laser
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismgenerators/fusion_reactor_controller	auto	ponderer:machines/mekanismgenerators/fusion_reactor_controller	771	771	true	4	0,0	Fusion Reactor Controller
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/sps_casing	auto	ponderer:machines/mekanism/sps_casing	806	806	true	4	0,0	Supercritical Phase Shifter
+TICK	ponderer_runtime:1/trailblazer/machines/mek_ex/antimatter_supercharged_coil	auto	ponderer:machines/mek_ex/antimatter_supercharged_coil	806	806	true	4	0,0	Antimatter Supercharged Coil
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/antiprotonic_nucleosynthesizer	auto	ponderer:machines/mekanism/antiprotonic_nucleosynthesizer	806	806	true	4	5,0	Antiprotonic Nucleosynthesizer
+TICK	ponderer_runtime:1/trailblazer/machines/mekmm/large_antiprotonic_nucleosynthesizer	auto	ponderer:machines/mekmm/large_antiprotonic_nucleosynthesizer	806	806	true	4	5,0	Large Antiprotonic Nucleosynthesizer
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismelements/radiation_irradiator	auto	ponderer:machines/mekanismelements/radiation_irradiator	806	806	true	4	0,0	Radiation Irradiator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismelements/chemical_demolition_machine	auto	ponderer:machines/mekanismelements/chemical_demolition_machine	806	806	true	4	8,0	Chemical Demolition Machine
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismelements/infinity_ore_reprocessing	auto	ponderer:machines/mekanismelements/infinity_ore_reprocessing	806	806	true	4	5,0	Infinity Ore Reprocessing
+TICK	ponderer_runtime:1/trailblazer/machines/mekmm/ambient_gas_collector	auto	ponderer:machines/mekmm/ambient_gas_collector	806	806	true	4	0,0	Ambient Gas Collector
+TICK	ponderer_runtime:1/trailblazer/machines/mekmm/recycler	auto	ponderer:machines/mekmm/recycler	806	806	true	4	7,0	Recycler
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/accelerator_controller	auto	ponderer:machines/oritech/accelerator_controller	747	747	true	4	13,0	Particle Accelerator
+TICK	ponderer_runtime:1/trailblazer/machines/ae2mm/ae_particle_collider	auto	ponderer:machines/ae2mm/ae_particle_collider	806	806	true	4	8,0	AE Particle Collider
+TICK	ponderer_runtime:1/trailblazer/machines/avaritia/sculk_crafting_table	auto	ponderer:machines/avaritia/sculk_crafting_table	771	771	true	4	8,201	Sculk Crafting Table
+TICK	ponderer_runtime:1/trailblazer/machines/avaritia/nether_crafting_table	auto	ponderer:machines/avaritia/nether_crafting_table	825	825	true	4	18,321	Nether Crafting Table
+TICK	ponderer_runtime:1/trailblazer/machines/avaritia/end_crafting_table	auto	ponderer:machines/avaritia/end_crafting_table	771	771	true	4	11,1103	End Crafting Table
+TICK	ponderer_runtime:1/trailblazer/machines/avaritia/extreme_crafting_table	auto	ponderer:machines/avaritia/extreme_crafting_table	771	771	true	4	11,968	Extreme Crafting Table
+TICK	ponderer_runtime:1/trailblazer/machines/mek_ex/environmental_radiation_generator	auto	ponderer:machines/mek_ex/environmental_radiation_generator	771	771	true	4	0,0	Environmental Radiation Generator
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/osmium_compressor_sun_casing	auto	ponderer:machines/mekanism/osmium_compressor_sun_casing	553	553	true	3	6,0	Solar casings from sand and UU-Matter
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/combiner_supernova_alloy	auto	ponderer:machines/mekanism/combiner_supernova_alloy	553	553	true	3	9,0	Supernova Alloy
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/rotary_condensentrator_rocket_fuel_liquid	auto	ponderer:machines/mekanism/rotary_condensentrator_rocket_fuel_liquid	553	553	true	3	0,0	Condensing Rocket Fuel
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/chemical_infuser_rocket_fuel_chemical	auto	ponderer:machines/mekanism/chemical_infuser_rocket_fuel_chemical	553	553	true	3	0,0	Synthesizing Rocket Fuel
+TICK	ponderer_runtime:1/trailblazer/machines/advanced_ae/reaction_chamber_etrium	auto	ponderer:machines/advanced_ae/reaction_chamber_etrium	553	553	true	3	12,0	Etrium Ingots
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismsun/alloyer_extraterrestrial_alloys	auto	ponderer:machines/mekanismsun/alloyer_extraterrestrial_alloys	654	654	true	3	14,0	Calorite and Ostrum
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/accelerator_controller_black_hole_dark_matter	auto	ponderer:machines/oritech/accelerator_controller_black_hole_dark_matter	494	494	true	3	14,0	Dark Matter from two Black Holes
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism_extras/advanced_electric_pump	auto	ponderer:machines/mekanism_extras/advanced_electric_pump	843	843	true	4	0,0	Advanced Electric Pump
+TICK	ponderer_runtime:1/trailblazer/machines/avaritia_integration/neutron_collector	auto	ponderer:machines/avaritia_integration/neutron_collector	806	806	true	4	2,0	Neutron Collector
+TICK	ponderer_runtime:1/trailblazer/machines/avaritia_integration/singularity_compressor	auto	ponderer:machines/avaritia_integration/singularity_compressor	810	810	true	4	15,0	Singularity Compressor
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismsun/artificial_sun_casing	auto	ponderer:machines/mekanismsun/artificial_sun_casing	829	829	true	4	0,0	Artificial Sun
+TICK	ponderer_runtime:1/trailblazer/machines/mekanismsun/transmutator	auto	ponderer:machines/mekanismsun/transmutator	806	806	true	4	5,0	Transmutator
+TICK	ponderer_runtime:1/trailblazer/machines/draconicevolution/crafting_core	auto	ponderer:machines/draconicevolution/crafting_core	771	771	true	4	11,0	Fusion Crafting Core
+TICK	ponderer_runtime:1/trailblazer/machines/draconicevolution/stabilized_spawner	auto	ponderer:machines/draconicevolution/stabilized_spawner	771	771	true	4	0,9	Stabilized Mob Spawner
+TICK	ponderer_runtime:1/trailblazer/machines/draconicevolution/grinder	auto	ponderer:machines/draconicevolution/grinder	806	806	true	4	0,48	Mob Grinder
+TICK	ponderer_runtime:1/trailblazer/machines/oritech/black_hole_block	auto	ponderer:machines/oritech/black_hole_block	747	747	true	4	13,0	Black Hole
+TICK	ponderer_runtime:1/trailblazer/machines/projecte/condenser_mk1	auto	ponderer:machines/projecte/condenser_mk1	771	771	true	4	3,0	Energy Condenser
+TICK	ponderer_runtime:1/trailblazer/machines/projecte/collector_mk1	auto	ponderer:machines/projecte/collector_mk1	834	834	true	4	0,0	Energy Collector MK1
+TICK	ponderer_runtime:1/trailblazer/machines/projecte/relay_mk1	auto	ponderer:machines/projecte/relay_mk1	771	771	true	4	0,0	Anti-Matter Relay MK1
+TICK	ponderer_runtime:1/trailblazer/machines/ad_astra/compressor	auto	ponderer:machines/ad_astra/compressor	806	806	true	4	5,158	Compressor
+TICK	ponderer_runtime:1/trailblazer/machines/mekanism/creative_energy_cube	auto	ponderer:machines/mekanism/creative_energy_cube	771	771	true	4	0,0	Creative Energy Cube
+TICK	ponderer_runtime:1/trailblazer/machines/enderio/creative_power	auto	ponderer:machines/enderio/creative_power	771	771	true	4	0,0	Creative Power
+TICK	ponderer_runtime:1/trailblazer/machines/excessive_utilities/creative_mill	auto	ponderer:machines/excessive_utilities/creative_mill	771	771	true	4	0,0	Creative Mill
+TICK	ponderer_runtime:1/trailblazer/machines/ae2/creative_energy_cell	auto	ponderer:machines/ae2/creative_energy_cell	771	771	true	4	0,0	Creative Energy Cell
+TICK	ponderer_runtime:1/trailblazer/machines/draconicevolution/creative_op_capacitor	auto	ponderer:machines/draconicevolution/creative_op_capacitor	771	771	true	4	0,151	Creative Power Source
+FRAME	1798618461807-en_us-editor-crushing_wheel.png	ponderer:machines/create/crushing_wheel	458
+EXPORT	trailblazer:machines/create/crushing_wheel	1
+FRAME	1798618461807-en_us-editor-antimatter_supercharged_coil.png	ponderer:machines/mek_ex/antimatter_supercharged_coil	458
+EXPORT	trailblazer:machines/mek_ex/antimatter_supercharged_coil	1
+FRAME	1798618461807-en_us-editor-extreme_crafting_table.png	ponderer:machines/avaritia/extreme_crafting_table	458
+EXPORT	trailblazer:machines/avaritia/extreme_crafting_table	1
+FRAME	1798618461807-en_us-editor-ae_particle_collider.png	ponderer:machines/ae2mm/ae_particle_collider	458
+EXPORT	trailblazer:machines/ae2mm/ae_particle_collider	1
+FRAME	1798618461807-en_us-editor-iron_4_ingots.png	ponderer:mekanism/iron_4_ingots	458
+EXPORT	trailblazer:mekanism/iron_4_ingots	1
+EXPORT	trailblazer:machines/create/mechanical_mixer	1
+EXPORT	trailblazer:machines/oritech/atomic_forge_block	1
+EXPORT	trailblazer:machines/oritech/deep_drill_block	1
+EXPORT	trailblazer:machines/oritech/drone_port_block	1
+EXPORT	trailblazer:machines/create/mechanical_crafter	1
+EXPORT	trailblazer:machines/mekanism/creative_energy_cube	1
+DONE	1798618461807-en_us

@@ -1,0 +1,569 @@
+﻿编号	追加用途	场景ID	镜号	规格动作	规格机位
+M-001		trailblazer:machines/mekanism/metallurgic_infuser	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-001		trailblazer:machines/mekanism/metallurgic_infuser	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-001		trailblazer:machines/mekanism/metallurgic_infuser	3	把物品输入和灌注材料槽分屏高亮；绿色箭头从钢粉出口进熔炼炉。换类型前用 GUI 的清空操作演示。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-001		trailblazer:machines/mekanism/metallurgic_infuser	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-002		trailblazer:machines/mekanism/enrichment_chamber	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-002		trailblazer:machines/mekanism/enrichment_chamber	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-002		trailblazer:machines/mekanism/enrichment_chamber	3	打开料槽对照红石与富集红石，再把富集红石送到辅料侧。用并排格示意升级后的并行输入。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-002		trailblazer:machines/mekanism/enrichment_chamber	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-003		trailblazer:machines/mekanism/energized_smelter	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-003		trailblazer:machines/mekanism/energized_smelter	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-003		trailblazer:machines/mekanism/energized_smelter	3	从灌注机输出口接钢粉，接独立供电，镜头停在成品输出；用并排的熔炉图标说明区别。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-003		trailblazer:machines/mekanism/energized_smelter	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-004		trailblazer:machines/mekanism/crusher	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-004		trailblazer:machines/mekanism/crusher	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-004		trailblazer:machines/mekanism/crusher	3	并排显示圆石类矿物处理和植物制燃料两用途；只演示燃料主线和工厂并行槽。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-004		trailblazer:machines/mekanism/crusher	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-005		trailblazer:machines/mekanismgenerators/bio_generator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-005		trailblazer:machines/mekanismgenerators/bio_generator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-005		trailblazer:machines/mekanismgenerators/bio_generator	3	先让粉碎机出料，再手动投入发电机，最后接负载并箭头表示供电方向。保留外部启动电源图示。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-005		trailblazer:machines/mekanismgenerators/bio_generator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-006		trailblazer:machines/mekanism/digital_miner	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-006		trailblazer:machines/mekanism/digital_miner	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-006		trailblazer:machines/mekanism/digital_miner	3	对着 GUI 依次标出标签过滤、范围、精准采集与输出。放一个匹配样块和一个不匹配样块作对照。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-006		trailblazer:machines/mekanism/digital_miner	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-007		trailblazer:machines/mekanism/osmium_compressor	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-007		trailblazer:machines/mekanism/osmium_compressor	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-007		trailblazer:machines/mekanism/osmium_compressor	3	左边木炭块托盘，上方画锇输入，右侧只出现钻石；比较单槽与高级工厂同时处理。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-007		trailblazer:machines/mekanism/osmium_compressor	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-008		trailblazer:machines/mekanism/combiner	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-008		trailblazer:machines/mekanism/combiner	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-008		trailblazer:machines/mekanism/combiner	3	停顿展示两个独立物品槽，第二镜只强调辅料而非气管；输出后切基础控制电路图标。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-008		trailblazer:machines/mekanism/combiner	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-009		trailblazer:machines/mekanism/formulaic_assemblicator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-009		trailblazer:machines/mekanism/formulaic_assemblicator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-009		trailblazer:machines/mekanism/formulaic_assemblicator	3	先摆一张实际九宫格，保存公式，清空成品；补料并启用自动合成，让同一结果出现两次。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-009		trailblazer:machines/mekanism/formulaic_assemblicator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-010		trailblazer:machines/mekanism/nutritional_liquifier	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-010		trailblazer:machines/mekanism/nutritional_liquifier	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-010		trailblazer:machines/mekanism/nutritional_liquifier	3	固定机身正面，依次显示食物槽和流体输出端；出口只画液体箭头，下一机用字幕标明。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-010		trailblazer:machines/mekanism/nutritional_liquifier	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-011		trailblazer:machines/mekmm/planting_station	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-011		trailblazer:machines/mekmm/planting_station	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-011		trailblazer:machines/mekmm/planting_station	3	用桶图标在转换器上游，化学管进入种植站。收获后分两条物品箭头，一条回料，一条进箱。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-011		trailblazer:machines/mekmm/planting_station	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-012		trailblazer:machines/mekanism/precision_sawmill	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-012		trailblazer:machines/mekanism/precision_sawmill	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-012		trailblazer:machines/mekanism/precision_sawmill	3	锯木机前放原木，输出两格分别高亮木板和锯末，锯末概率以配方界面为准。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-012		trailblazer:machines/mekanism/precision_sawmill	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-013		trailblazer:machines/mekanism/chargepad	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-013		trailblazer:machines/mekanism/chargepad	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-013		trailblazer:machines/mekanism/chargepad	3	先给充能台接线，再将机器人部署到台上，聚焦定位与充电图标，不模拟物品配方。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-013		trailblazer:machines/mekanism/chargepad	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-014		trailblazer:machines/create/millstone	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-014		trailblazer:machines/create/millstone	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	轴从经验证的连接面进入，主机下分别摆工作盆、置物台或传送设备。
+M-014		trailblazer:machines/create/millstone	3	沿轴追踪动力，顶部进料后聚焦石磨内部；切镜后用漏斗收粉。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-014		trailblazer:machines/create/millstone	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	模型完成一个可辨识周期再显示产物。
+M-015		trailblazer:machines/create/encased_fan	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-015		trailblazer:machines/create/encased_fan	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	轴从经验证的连接面进入，主机下分别摆工作盆、置物台或传送设备。
+M-015		trailblazer:machines/create/encased_fan	3	从侧拍风流、水方块和传送带上的沙子；正拍出料。气流与资源图标分色。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-015		trailblazer:machines/create/encased_fan	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	模型完成一个可辨识周期再显示产物。
+M-016		trailblazer:machines/create/mechanical_mixer	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-016		trailblazer:machines/create/mechanical_mixer	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	轴从经验证的连接面进入，主机下分别摆工作盆、置物台或传送设备。
+M-016		trailblazer:machines/create/mechanical_mixer	3	先高亮工作盆、搅拌头与轴，分镜显示固体和流体进盆；结束只输出桶或管道图标。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-016		trailblazer:machines/create/mechanical_mixer	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	模型完成一个可辨识周期再显示产物。
+M-017		trailblazer:machines/create/nozzle	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-017		trailblazer:machines/create/nozzle	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	按动力轴线画传动，气流单独用粒子或箭头。
+M-017		trailblazer:machines/create/nozzle	3	从顶视镜头显示分散网附近的气流区域，安排一个实体作测试标记；独立于洗涤传送带。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-017		trailblazer:machines/create/nozzle	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用动作或发电／气流读数表现工作，取消物品出料动画。
+M-018		trailblazer:machines/create/crushing_wheel	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-018		trailblazer:machines/create/crushing_wheel	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	轴从经验证的连接面进入，主机下分别摆工作盆、置物台或传送设备。
+M-018		trailblazer:machines/create/crushing_wheel	3	正拍两轮相向转动，中间落料，底部箱收烈焰粉；切顶视再高亮动力和掉落区。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-018		trailblazer:machines/create/crushing_wheel	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	模型完成一个可辨识周期再显示产物。
+M-019		trailblazer:machines/create/mechanical_press	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-019		trailblazer:machines/create/mechanical_press	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	轴从经验证的连接面进入，主机下分别摆工作盆、置物台或传送设备。
+M-019		trailblazer:machines/create/mechanical_press	3	将圆石放在压头正下的置物台，接动力，完整播放一次下压与回程，右侧更换成品图标。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-019		trailblazer:machines/create/mechanical_press	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	模型完成一个可辨识周期再显示产物。
+M-020			1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-020			2	对照实际槽位或阀门；先画供能与介质，再显示输入。	按动力轴线画传动，气流单独用粒子或箭头。
+M-020			3	用轴承原生结构场景。把验收点放在轴是否从正确一侧传动，以及任务要求的帆。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-020			4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用动作或发电／气流读数表现工作，取消物品出料动画。
+M-021			1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-021			2	对照实际槽位或阀门；先画供能与介质，再显示输入。	按动力轴线画传动，气流单独用粒子或箭头。
+M-021			3	用大型水车原生场景指出水的流向，以及从轮轴把转动传给设备。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-021			4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用动作或发电／气流读数表现工作，取消物品出料动画。
+M-022		trailblazer:machines/mekanicalcreate/simulation_chamber	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-022		trailblazer:machines/mekanicalcreate/simulation_chamber	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-022		trailblazer:machines/mekanicalcreate/simulation_chamber	3	同镜展示机械动力机组和供电的通用动力工厂；让观众看到选择作业、进料与输出的先后。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-022		trailblazer:machines/mekanicalcreate/simulation_chamber	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-023		trailblazer:machines/enderio/vat	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-023		trailblazer:machines/enderio/vat	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	镜头显示对应导管或槽位。有电容要求时先装电容，再接供能。
+M-023		trailblazer:machines/enderio/vat	3	开 GUI 指出电容、进液、固体槽和出液；展示完成前后的桶图标。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-023		trailblazer:machines/enderio/vat	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	有液态、经验或灵魂数据时使用不同图标。
+M-024		trailblazer:machines/enderio/fluid_tank	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-024		trailblazer:machines/enderio/fluid_tank	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	镜头显示对应导管或槽位。有电容要求时先装电容，再接供能。
+M-024		trailblazer:machines/enderio/fluid_tank	3	侧拍酿液桶供液；把木棍送到储罐加工位置，输出后切橡木鸡图标。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-024		trailblazer:machines/enderio/fluid_tank	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	有液态、经验或灵魂数据时使用不同图标。
+M-025		trailblazer:machines/enderio/sag_mill	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-025		trailblazer:machines/enderio/sag_mill	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	镜头显示对应导管或槽位。有电容要求时先装电容，再接供能。
+M-025		trailblazer:machines/enderio/sag_mill	3	用输送带或漏斗从箱中送一块，另画供电；分开显示主产物与可能的副产物。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-025		trailblazer:machines/enderio/sag_mill	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	有液态、经验或灵魂数据时使用不同图标。
+M-026		trailblazer:machines/enderio/alloy_smelter	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-026		trailblazer:machines/enderio/alloy_smelter	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	镜头显示对应导管或槽位。有电容要求时先装电容，再接供能。
+M-026		trailblazer:machines/enderio/alloy_smelter	3	GUI 特写先插电容、再分格放配料，之后显示同一产物输出测试。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-026		trailblazer:machines/enderio/alloy_smelter	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	有液态、经验或灵魂数据时使用不同图标。
+M-027		trailblazer:machines/enderio/enchanter	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-027		trailblazer:machines/enderio/enchanter	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	镜头显示对应导管或槽位。有电容要求时先装电容，再接供能。
+M-027		trailblazer:machines/enderio/enchanter	3	工作台式俯拍展示书和对应配料；在铁砧处只用短切示意书到工具，最后展示原矿石。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-027		trailblazer:machines/enderio/enchanter	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	有液态、经验或灵魂数据时使用不同图标。
+M-028		trailblazer:machines/cobblegengalore/block_gen_iron	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-028		trailblazer:machines/cobblegengalore/block_gen_iron	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-028		trailblazer:machines/cobblegengalore/block_gen_iron	3	俯视显示两侧资源，顶面出口接箱；把这一段接到已有粉碎模块的输入。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-028		trailblazer:machines/cobblegengalore/block_gen_iron	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-029		trailblazer:machines/mekanism/basic_fluid_tank	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-029		trailblazer:machines/mekanism/basic_fluid_tank	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-029		trailblazer:machines/mekanism/basic_fluid_tank	3	始终使用空壳模型。用桶模式图标说明收集岩浆，铺放动作和进入发电端的流向用字幕和箭头代替罐内液面。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-029		trailblazer:machines/mekanism/basic_fluid_tank	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-030		trailblazer:machines/mekanismgenerators/heat_generator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-030		trailblazer:machines/mekanismgenerators/heat_generator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-030		trailblazer:machines/mekanismgenerators/heat_generator	3	从侧面拍岩浆邻接与发电机，最后单独表现能量线。储罐只用已通过验收的空壳。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-030		trailblazer:machines/mekanismgenerators/heat_generator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-031		trailblazer:machines/mekanism/chemical_oxidizer	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-031		trailblazer:machines/mekanism/chemical_oxidizer	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-031		trailblazer:machines/mekanism/chemical_oxidizer	3	侧拍料斗入硫，拉近化学品输出后把它连到氧的合流点；不要把输出画成液体桶。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-031		trailblazer:machines/mekanism/chemical_oxidizer	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-032		trailblazer:machines/mekanism/electrolytic_separator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-032		trailblazer:machines/mekanism/electrolytic_separator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-032		trailblazer:machines/mekanism/electrolytic_separator	3	先接液体入端，再用两条不同色的化学品箭头分开输出。让镜头停在双产物同时出现的一帧。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-032		trailblazer:machines/mekanism/electrolytic_separator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-033		trailblazer:machines/mekanism/rotary_condensentrator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-033		trailblazer:machines/mekanism/rotary_condensentrator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-033		trailblazer:machines/mekanism/rotary_condensentrator	3	左边液体管，右边加压管；用箭头方向和模式按钮特写对照蒸发与冷凝。更换方向时只用可逆示例。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-033		trailblazer:machines/mekanism/rotary_condensentrator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-034		trailblazer:machines/mekanism/chemical_infuser	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-034		trailblazer:machines/mekanism/chemical_infuser	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-034		trailblazer:machines/mekanism/chemical_infuser	3	让两条管在独立入口终止，再点亮三氧化硫出口。上下游只交代来源与去向。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-034		trailblazer:machines/mekanism/chemical_infuser	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-035		trailblazer:machines/mekanism/chemical_dissolution_chamber	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-035		trailblazer:machines/mekanism/chemical_dissolution_chamber	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-035		trailblazer:machines/mekanism/chemical_dissolution_chamber	3	铁矿从料箱进入，酸单线进入，污浆出口单独高亮。注明同名流体和化学品不能互接。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-035		trailblazer:machines/mekanism/chemical_dissolution_chamber	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-036		trailblazer:machines/mekanism/chemical_washer	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-036		trailblazer:machines/mekanism/chemical_washer	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-036		trailblazer:machines/mekanism/chemical_washer	3	并排画紫色化学品线路与蓝色流体线路，在机前分别亮起；轻石脑油用桶图标，水蒸气用文字标签。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-036		trailblazer:machines/mekanism/chemical_washer	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-037		trailblazer:machines/mekanism/chemical_crystallizer	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-037		trailblazer:machines/mekanism/chemical_crystallizer	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-037		trailblazer:machines/mekanism/chemical_crystallizer	3	化学品管末端接结晶器；落料只画固体球。末镜展示结构件以免观众误以为结晶器直接制成板。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-037		trailblazer:machines/mekanism/chemical_crystallizer	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-038		trailblazer:machines/mekanism/chemical_injection_chamber	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-038		trailblazer:machines/mekanism/chemical_injection_chamber	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-038		trailblazer:machines/mekanism/chemical_injection_chamber	3	先高亮气体输入位置，再显示矿石输入。用不同图标区分碎片与粗矿，右侧只接一台提纯仓。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-038		trailblazer:machines/mekanism/chemical_injection_chamber	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-039		trailblazer:machines/mekanism/purification_chamber	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-039		trailblazer:machines/mekanism/purification_chamber	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-039		trailblazer:machines/mekanism/purification_chamber	3	先拍有氧时的短流程；示例切换到铁碎片时保持氧管与出料方向。不同模式不叠加倍率。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-039		trailblazer:machines/mekanism/purification_chamber	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-040		trailblazer:machines/mekanism/pressurized_reaction_chamber	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-040		trailblazer:machines/mekanism/pressurized_reaction_chamber	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-040		trailblazer:machines/mekanism/pressurized_reaction_chamber	3	三条输入各从不同视觉方向进入，镜头按固体、流体、化学品顺序高亮。出晶后用短切连充能器。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-040		trailblazer:machines/mekanism/pressurized_reaction_chamber	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-041		trailblazer:machines/mekanism/thermal_evaporation_controller	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-041		trailblazer:machines/mekanism/thermal_evaporation_controller	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	流体管接支持的阀或流体面，热的连接独立高亮。
+M-041		trailblazer:machines/mekanism/thermal_evaporation_controller	3	原生场景复用塔壳成形；短场景切到阀、液流和热流，显示阀位而不重搭整座塔。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-041		trailblazer:machines/mekanism/thermal_evaporation_controller	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	结构形成和温度建立分两拍，管端的液态图标不画成化学品。
+M-042		trailblazer:machines/mekanism/resistive_heater	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-042		trailblazer:machines/mekanism/resistive_heater	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	流体管接支持的阀或流体面，热的连接独立高亮。
+M-042		trailblazer:machines/mekanism/resistive_heater	3	让电缆在加热器端结束，热连接从另一端到塔。侧拍给热前后；使用热量标记，不画流体进加热器。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-042		trailblazer:machines/mekanism/resistive_heater	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	结构形成和温度建立分两拍，管端的液态图标不画成化学品。
+M-043		trailblazer:machines/mekanism/fuelwood_heater	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-043		trailblazer:machines/mekanism/fuelwood_heater	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	流体管接支持的阀或流体面，热的连接独立高亮。
+M-043		trailblazer:machines/mekanism/fuelwood_heater	3	燃料图标从料箱入加热器，与上一机的电力入口形成对照；热箭头搭到同一种阀。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-043		trailblazer:machines/mekanism/fuelwood_heater	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	结构形成和温度建立分两拍，管端的液态图标不画成化学品。
+M-044		trailblazer:machines/mekanismgenerators/advanced_solar_generator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-044		trailblazer:machines/mekanismgenerators/advanced_solar_generator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-044		trailblazer:machines/mekanismgenerators/advanced_solar_generator	3	独立镜头先看向天空，再转到输出连接；塔角用途只在同版本结构实测通过后演示。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-044		trailblazer:machines/mekanismgenerators/advanced_solar_generator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-045			1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-045			2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-045			3	保留已有蓝图、材料检查及结构放置镜头；任务入口检查保留其本体。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-045			4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-046		trailblazer:machines/oritech/centrifuge_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-046		trailblazer:machines/oritech/centrifuge_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-046		trailblazer:machines/oritech/centrifuge_block	3	从已成形离心机开始，先以固体工序展示普通输出，再装流体处理插件，硅清洗液才接入。硅晶圆单独出料。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-046		trailblazer:machines/oritech/centrifuge_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-047		trailblazer:machines/oritech/refinery_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-047		trailblazer:machines/oritech/refinery_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-047		trailblazer:machines/oritech/refinery_block	3	保留旧塔体和油品分馏场景；新增紧凑模板只拍精炼厂接收清洗液和沙子、排出 AE2 硅。碳纤维板另段。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-047		trailblazer:machines/oritech/refinery_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-048		trailblazer:machines/oritech/pump_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-048		trailblazer:machines/oritech/pump_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-048		trailblazer:machines/oritech/pump_block	3	俯拍原油源再降到泵出口，沿管追踪到精炼厂。全程用石油桶标示流体身份。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-048		trailblazer:machines/oritech/pump_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-049		trailblazer:machines/oritech/assembler_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-049		trailblazer:machines/oritech/assembler_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-049		trailblazer:machines/oritech/assembler_block	3	复用四个料槽镜头，按真实配方依序投料；末镜从处理器指向磁通门。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-049		trailblazer:machines/oritech/assembler_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-050		trailblazer:machines/oritech/fragment_forge_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-050		trailblazer:machines/oritech/fragment_forge_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-050		trailblazer:machines/oritech/fragment_forge_block	3	沿用核心与机身展开，只在机器就绪后进末地石，并把副产物留在独立槽。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-050		trailblazer:machines/oritech/fragment_forge_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-051		trailblazer:machines/oritech/foundry_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-051		trailblazer:machines/oritech/foundry_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-051		trailblazer:machines/oritech/foundry_block	3	第一镜保留核心和拓展演示；用阶段2的还原制硅工艺引介。核阶段回访时将两路金属投入，输出钨钢。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-051		trailblazer:machines/oritech/foundry_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-052		trailblazer:machines/oritech/atomic_forge_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-052		trailblazer:machines/oritech/atomic_forge_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-052		trailblazer:machines/oritech/atomic_forge_block	3	保留绑定激光的镜头。在投料前固定光束打到主机的位置，右侧放一格成品，下个镜头字幕点明用途。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-052		trailblazer:machines/oritech/atomic_forge_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-053		trailblazer:machines/oritech/deep_drill_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-053		trailblazer:machines/oritech/deep_drill_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-053		trailblazer:machines/oritech/deep_drill_block	3	俯拍找到节点，再以剖面展示设备贴近节点和出口；不同节点只切换图标和对应配方。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-053		trailblazer:machines/oritech/deep_drill_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-054		trailblazer:machines/oritech/drone_port_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-054		trailblazer:machines/oritech/drone_port_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-054		trailblazer:machines/oritech/drone_port_block	3	用左右两个镜头摆同一对港，前镜标绑定操作和起点，后镜标到站。远距以任务要求的示意标记。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-054		trailblazer:machines/oritech/drone_port_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-055		trailblazer:machines/mekmm/cnc_stamper	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-055		trailblazer:machines/mekmm/cnc_stamper	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-055		trailblazer:machines/mekmm/cnc_stamper	3	把模板位与待加工材料位拉近。出件后对照模板是否仍在 GUI 内，副标题链接 AE2 压印器。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-055		trailblazer:machines/mekmm/cnc_stamper	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-056		trailblazer:machines/ae2/inscriber	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-056		trailblazer:machines/ae2/inscriber	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-056		trailblazer:machines/ae2/inscriber	3	前视显示模板槽与进料槽，右侧出一件印刷硅；与数控压模按不同物品入口分开。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-056		trailblazer:machines/ae2/inscriber	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-057		trailblazer:machines/ae2/charger	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-057		trailblazer:machines/ae2/charger	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-057		trailblazer:machines/ae2/charger	3	充能器供电特写，再突出手持水晶插入和取出的顺序；连接下游用直接图标。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-057		trailblazer:machines/ae2/charger	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-058		trailblazer:machines/ae2/vibration_chamber	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-058		trailblazer:machines/ae2/vibration_chamber	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-058		trailblazer:machines/ae2/vibration_chamber	3	把燃料送进机器，接线到短 ME 段，再用一个由该网络供能的设备状态做前后比较。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-058		trailblazer:machines/ae2/vibration_chamber	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-059		trailblazer:machines/create/mechanical_crafter	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-059		trailblazer:machines/create/mechanical_crafter	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	轴从经验证的连接面进入，主机下分别摆工作盆、置物台或传送设备。
+M-059		trailblazer:machines/create/mechanical_crafter	3	复用原生方向、连接和封盖镜头；加一段阵列里配料汇到输出格的俯拍。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-059		trailblazer:machines/create/mechanical_crafter	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	模型完成一个可辨识周期再显示产物。
+M-060		trailblazer:machines/create/deployer	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-060		trailblazer:machines/create/deployer	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	轴从经验证的连接面进入，主机下分别摆工作盆、置物台或传送设备。
+M-060		trailblazer:machines/create/deployer	3	按机械手原生使用模式复用开场，第二镜让工作台变成任务需要的机器，最后停在成品。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-060		trailblazer:machines/create/deployer	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	模型完成一个可辨识周期再显示产物。
+M-061			1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-061			2	对照实际槽位或阀门；先画供能与介质，再显示输入。	按动力轴线画传动，气流单独用粒子或箭头。
+M-061			3	原生的基础、串联和自动化三个场景覆盖结构与传动。验收动画需能辨识充放方向。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-061			4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用动作或发电／气流读数表现工作，取消物品出料动画。
+M-062		trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-062		trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-062		trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	3	分镜强调流体核心、端口和供电，单独画固体和流体入线。内部动力合成器功能在额外镜头说明。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-062		trailblazer:machines/mekanicalcreate/fluid_mekanical_factory	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-063			1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-063			2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-063			3	复用已验收的元素分拣和头颅场景。保留符号、分拣出口与后续工位。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-063			4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-064			1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-064			2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-064			3	从自己的绑定入口进入同一镜头链，分别让元素结合与压实成形可辨识。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-064			4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-065		trailblazer:machines/enderio/slice_and_splice	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-065		trailblazer:machines/enderio/slice_and_splice	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	镜头显示对应导管或槽位。有电容要求时先装电容，再接供能。
+M-065		trailblazer:machines/enderio/slice_and_splice	3	俯拍零件槽、工具槽与电容，阶段结尾把产物接到过滤器材料线路。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-065		trailblazer:machines/enderio/slice_and_splice	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	有液态、经验或灵魂数据时使用不同图标。
+M-066		trailblazer:machines/enderio/soul_binder	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-066		trailblazer:machines/enderio/soul_binder	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	镜头显示对应导管或槽位。有电容要求时先装电容，再接供能。
+M-066		trailblazer:machines/enderio/soul_binder	3	用灵魂瓶图标替代实体，把经验条件与电容画为两路条件；聚焦成品而非抓捕。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-066		trailblazer:machines/enderio/soul_binder	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	有液态、经验或灵魂数据时使用不同图标。
+M-067		trailblazer:machines/enderio/powered_spawner	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-067		trailblazer:machines/enderio/powered_spawner	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	镜头显示对应导管或槽位。有电容要求时先装电容，再接供能。
+M-067		trailblazer:machines/enderio/powered_spawner	3	把左右侧标成调试隔离区和输出区；先点出灵魂绑定上游，只展示一轮刷怪。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-067		trailblazer:machines/enderio/powered_spawner	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	有液态、经验或灵魂数据时使用不同图标。
+M-068		trailblazer:machines/advanced_ae/reaction_chamber	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-068		trailblazer:machines/advanced_ae/reaction_chamber	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-068		trailblazer:machines/advanced_ae/reaction_chamber	3	保留共用反应仓场景的布局、供电与输出镜头。为当前奇点配方画不同介质槽，只放当前有效配方。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-068		trailblazer:machines/advanced_ae/reaction_chamber	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-069		trailblazer:machines/mekanismsun/alloyer	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-069		trailblazer:machines/mekanismsun/alloyer	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-069		trailblazer:machines/mekanismsun/alloyer	3	第一段说明双固体和化学品三个入口。阶段3回访换成富集闪耀、中子源球、UU物质这一配方。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-069		trailblazer:machines/mekanismsun/alloyer	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-070		trailblazer:machines/mek_ex/potion_nebulizer	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-070		trailblazer:machines/mek_ex/potion_nebulizer	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-070		trailblazer:machines/mek_ex/potion_nebulizer	3	左侧拍药水流体和水蒸气分别进入，右侧切容器填充槽。对照同一药水处理前后的说明文字。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-070		trailblazer:machines/mek_ex/potion_nebulizer	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-071			1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-071			2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-071			3	独立物品入口复用化合物转粉末和头颅的压制结束镜头，突出槽位与成品。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-071			4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-072		trailblazer:machines/oritech/fuel_generator_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-072		trailblazer:machines/oritech/fuel_generator_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-072		trailblazer:machines/oritech/fuel_generator_block	3	拍核对后的燃料管与接线，做接上负载前后对比。燃料沿管进入，右侧只有能量箭头。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-072		trailblazer:machines/oritech/fuel_generator_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-073		trailblazer:machines/mekanism/electric_pump	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-073		trailblazer:machines/mekanism/electric_pump	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-073		trailblazer:machines/mekanism/electric_pump	3	先拍普通泵连水；停机插过滤升级，镜头贴近出液标签，再追到电解机。过滤条件只在这台泵上讲。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-073		trailblazer:machines/mekanism/electric_pump	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-074		trailblazer:machines/mekanismelements/seawater_pump	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-074		trailblazer:machines/mekanismelements/seawater_pump	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-074		trailblazer:machines/mekanismelements/seawater_pump	3	低机位拍取水端和液体出口，显出海水标签。侧边放蒸馏塔阀占位，氯化钾只在真正出料的工位出现。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-074		trailblazer:machines/mekanismelements/seawater_pump	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-075		trailblazer:machines/mekanismelements/air_compressor	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-075		trailblazer:machines/mekanismelements/air_compressor	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-075		trailblazer:machines/mekanismelements/air_compressor	3	先拍无遮挡位置及独立供电，用空气粒子提示来源；从化学品出口追至转换机，再用液体箭头到吸附分离器。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-075		trailblazer:machines/mekanismelements/air_compressor	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-076		trailblazer:machines/mekanismelements/adsorption_separator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-076		trailblazer:machines/mekanismelements/adsorption_separator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-076		trailblazer:machines/mekanismelements/adsorption_separator	3	俯拍空气输入与吸附材料槽，再高亮氮出口。盐水案例另开镜头，按配方标注是否消耗吸附材料。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-076		trailblazer:machines/mekanismelements/adsorption_separator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-077		trailblazer:machines/mekanism/isotopic_centrifuge	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-077		trailblazer:machines/mekanism/isotopic_centrifuge	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-077		trailblazer:machines/mekanism/isotopic_centrifuge	3	近景先展示空化学槽，接进料管，再高亮独立裂变燃料输出；另段展示核废料路线时换色换标签。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-077		trailblazer:machines/mekanism/isotopic_centrifuge	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-078		trailblazer:machines/mekanism/solar_neutron_activator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-078		trailblazer:machines/mekanism/solar_neutron_activator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-078		trailblazer:machines/mekanism/solar_neutron_activator	3	先用遮挡与移开遮挡的对照表现日照，再在两个面分别显示核废料和钋。另段展示锂活化制氚。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-078		trailblazer:machines/mekanism/solar_neutron_activator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-079		trailblazer:machines/mek_ex/neutron_activator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-079		trailblazer:machines/mek_ex/neutron_activator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-079		trailblazer:machines/mek_ex/neutron_activator	3	分两格展示普通日照机与此机的能源输入；用反应仓产物卡说明升级来源。处理过程在同一时段的暗场测试。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-079		trailblazer:machines/mek_ex/neutron_activator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-080		trailblazer:machines/mekanismgenerators/fission_reactor_casing	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-080		trailblazer:machines/mekanismgenerators/fission_reactor_casing	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-080		trailblazer:machines/mekanismgenerators/fission_reactor_casing	3	原生结构与配置镜头可保留。新增三色端口镜头，分别跟踪燃料、冷却、废料；每次只演示一种冷却模式。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-080		trailblazer:machines/mekanismgenerators/fission_reactor_casing	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-081		trailblazer:machines/mekanism/boiler_casing	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-081		trailblazer:machines/mekanism/boiler_casing	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	流体管接支持的阀或流体面，热的连接独立高亮。
+M-081		trailblazer:machines/mekanism/boiler_casing	3	沿用锅炉剖面。新增一镜水和热冷却剂同时到达阀，后镜把蒸汽和回流画到不同方向。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-081		trailblazer:machines/mekanism/boiler_casing	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	结构形成和温度建立分两拍，管端的液态图标不画成化学品。
+M-082		trailblazer:machines/mekanismgenerators/turbine_casing	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-082		trailblazer:machines/mekanismgenerators/turbine_casing	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-082		trailblazer:machines/mekanismgenerators/turbine_casing	3	保留原生转子及运行镜头；另拍锅炉蒸汽进涡轮和回水方向，供电线和水管分开。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-082		trailblazer:machines/mekanismgenerators/turbine_casing	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-083		trailblazer:machines/mekanism/laser	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-083		trailblazer:machines/mekanism/laser	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-083		trailblazer:machines/mekanism/laser	3	独立激光机镜头演示朝向和对准。点火仅可作为下游图示，不重复现有聚变或硅岩结构搭建。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-083		trailblazer:machines/mekanism/laser	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-084		trailblazer:machines/mekanismgenerators/fusion_reactor_controller	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-084		trailblazer:machines/mekanismgenerators/fusion_reactor_controller	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-084		trailblazer:machines/mekanismgenerators/fusion_reactor_controller	3	复用原生搭建、燃料和点火场景。只追加把重水与锂两支产物汇入化学灌注器的短桥段。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-084		trailblazer:machines/mekanismgenerators/fusion_reactor_controller	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-085		trailblazer:machines/mekanism/sps_casing	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-085		trailblazer:machines/mekanism/sps_casing	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-085		trailblazer:machines/mekanism/sps_casing	3	使用原生视角展示外壳，再仅拍钋进料、能量路径与反物质输出。普通线圈和增压线圈使用同一结构切页。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-085		trailblazer:machines/mekanism/sps_casing	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-086		trailblazer:machines/mek_ex/antimatter_supercharged_coil	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-086		trailblazer:machines/mek_ex/antimatter_supercharged_coil	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-086		trailblazer:machines/mek_ex/antimatter_supercharged_coil	3	保持同一台结构，切换到真实的增压线圈安装位置。仅展示同负载测试读出的变化，不写具体倍率。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-086		trailblazer:machines/mek_ex/antimatter_supercharged_coil	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-087		trailblazer:machines/mekanism/antiprotonic_nucleosynthesizer	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-087		trailblazer:machines/mekanism/antiprotonic_nucleosynthesizer	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-087		trailblazer:machines/mekanism/antiprotonic_nucleosynthesizer	3	俯拍固体入口，独立高亮反物质输入；把闪耀产物交给后续合金。UU物质镜头另拍空晶体。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-087		trailblazer:machines/mekanism/antiprotonic_nucleosynthesizer	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-088		trailblazer:machines/mekmm/large_antiprotonic_nucleosynthesizer	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-088		trailblazer:machines/mekmm/large_antiprotonic_nucleosynthesizer	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-088		trailblazer:machines/mekmm/large_antiprotonic_nucleosynthesizer	3	以普通机为对比卡。展示大型机成立、各真实接口和同配方一次完整运行，按真实结构确定能否直接同配方复用。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-088		trailblazer:machines/mekmm/large_antiprotonic_nucleosynthesizer	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-089		trailblazer:machines/mekanismelements/radiation_irradiator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-089		trailblazer:machines/mekanismelements/radiation_irradiator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-089		trailblazer:machines/mekanismelements/radiation_irradiator	3	以源球位置为焦点，两个镜头分别强调送入化学品与取出产物。源球是否消耗随配方与机器实现核对。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-089		trailblazer:machines/mekanismelements/radiation_irradiator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-090		trailblazer:machines/mekanismelements/chemical_demolition_machine	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-090		trailblazer:machines/mekanismelements/chemical_demolition_machine	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-090		trailblazer:machines/mekanismelements/chemical_demolition_machine	3	把固体主产物与副产物从同一机器引到两个示意槽。明确画出输入是 HDPE 板和氯化氢。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-090		trailblazer:machines/mekanismelements/chemical_demolition_machine	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-091		trailblazer:machines/mekanismelements/infinity_ore_reprocessing	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-091		trailblazer:machines/mekanismelements/infinity_ore_reprocessing	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-091		trailblazer:machines/mekanismelements/infinity_ore_reprocessing	3	在同一开场放三种机器作为比较，后续只聚焦再处理机；按资源类型绘制其真实输入输出。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-091		trailblazer:machines/mekanismelements/infinity_ore_reprocessing	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-092		trailblazer:machines/mekmm/ambient_gas_collector	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-092		trailblazer:machines/mekmm/ambient_gas_collector	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-092		trailblazer:machines/mekmm/ambient_gas_collector	3	先亮环境提示，再显示化学品槽由空到有。出口画向加压反应室的单向线。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-092		trailblazer:machines/mekmm/ambient_gas_collector	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-093		trailblazer:machines/mekmm/recycler	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-093		trailblazer:machines/mekmm/recycler	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-093		trailblazer:machines/mekmm/recycler	3	用收集箱给回收机多次入料，概率只在查到实际值后字幕；废料与种子案例分开。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-093		trailblazer:machines/mekmm/recycler	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-094		trailblazer:machines/oritech/accelerator_controller	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-094		trailblazer:machines/oritech/accelerator_controller	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-094		trailblazer:machines/oritech/accelerator_controller	3	沿用闭环搭建与传感器，删去新场景中的重复搭建。展示两发入环、读数、输出钚粉，并在末镜分叉。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-094		trailblazer:machines/oritech/accelerator_controller	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-095		trailblazer:machines/oritech/assembler_block_ion_thruster	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-095		trailblazer:machines/oritech/assembler_block_ion_thruster	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-095		trailblazer:machines/oritech/assembler_block_ion_thruster	3	切连接图给出强化碳纤维板到推进器、推进器到马达的配方关系；主镜展示可见部件，成品与加速器环路分开。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-095		trailblazer:machines/oritech/assembler_block_ion_thruster	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-096		trailblazer:machines/ae2mm/ae_particle_collider	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-096		trailblazer:machines/ae2mm/ae_particle_collider	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-096		trailblazer:machines/ae2mm/ae_particle_collider	3	开镜对照传统环路。新机只拍真实接口、进料与终端库存变化，禁止根据任务说明推断内部并行率。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-096		trailblazer:machines/ae2mm/ae_particle_collider	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-097		trailblazer:machines/avaritia/sculk_crafting_table	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-097		trailblazer:machines/avaritia/sculk_crafting_table	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-097		trailblazer:machines/avaritia/sculk_crafting_table	3	只拍打开工作台后的实际配方网格、物品入格与单成品。用任务箭头链接下一阶。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-097		trailblazer:machines/avaritia/sculk_crafting_table	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-098		trailblazer:machines/avaritia/nether_crafting_table	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-098		trailblazer:machines/avaritia/nether_crafting_table	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-098		trailblazer:machines/avaritia/nether_crafting_table	3	与上一阶并排介绍，单独放一次该阶段配方。下游的砍树动作只在成品说明镜头出现。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-098		trailblazer:machines/avaritia/nether_crafting_table	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-099		trailblazer:machines/avaritia/end_crafting_table	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-099		trailblazer:machines/avaritia/end_crafting_table	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-099		trailblazer:machines/avaritia/end_crafting_table	3	切到终末工作台专用网格，着色示意关键材料位置；只保留最小组装动画。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-099		trailblazer:machines/avaritia/end_crafting_table	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-100		trailblazer:machines/avaritia/extreme_crafting_table	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-100		trailblazer:machines/avaritia/extreme_crafting_table	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-100		trailblazer:machines/avaritia/extreme_crafting_table	3	展示第一次取得该工作台和随后能做的成品为两个时点。留白等待第四阶段材料，避免前视误导。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-100		trailblazer:machines/avaritia/extreme_crafting_table	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-101		trailblazer:machines/mek_ex/environmental_radiation_generator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-101		trailblazer:machines/mek_ex/environmental_radiation_generator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-101		trailblazer:machines/mek_ex/environmental_radiation_generator	3	分三帧拍环境读数、吸收状态与供电状态。辐射用示意范围和 GUI 数字，不从核废料罐直接画输入箭头。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-101		trailblazer:machines/mek_ex/environmental_radiation_generator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-102		trailblazer:machines/mekanism_extras/advanced_electric_pump	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-102		trailblazer:machines/mekanism_extras/advanced_electric_pump	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	先在 GUI 或实际阀面辨认液态和化学品的接口；物品槽另高亮。
+M-102		trailblazer:machines/mekanism_extras/advanced_electric_pump	3	保留旧硅岩镜头。另起机器入口，先对比普通过滤升级，然后特写离子膜和真实抽取液。下游在短产线末端用化学灌注与冷凝表示。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-102		trailblazer:machines/mekanism_extras/advanced_electric_pump	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	流体用桶和流向，化学品用命名图标和加压管。空罐保持壳体可见。
+M-103		trailblazer:machines/avaritia_integration/neutron_collector	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-103		trailblazer:machines/avaritia_integration/neutron_collector	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-103		trailblazer:machines/avaritia_integration/neutron_collector	3	开头区分普通中子收集器和集成机，连接化学品及能量。变体支线只在资源确实输出后上字幕。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-103		trailblazer:machines/avaritia_integration/neutron_collector	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-104		trailblazer:machines/avaritia_integration/singularity_compressor	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-104		trailblazer:machines/avaritia_integration/singularity_compressor	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-104		trailblazer:machines/avaritia_integration/singularity_compressor	3	突出批量积累输入与奇点压缩机状态，再用输出箭头去锇压缩机。接上人造太阳外壳成品卡。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-104		trailblazer:machines/avaritia_integration/singularity_compressor	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-105		trailblazer:machines/mekanismsun/artificial_sun_casing	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-105		trailblazer:machines/mekanismsun/artificial_sun_casing	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	开场标明入料、供能和输出各自的连接；有阀时用结构剖面看清端口方向。
+M-105		trailblazer:machines/mekanismsun/artificial_sun_casing	3	复用人造太阳既有壳体。加一段十重压缩沙到外壳的材料卡，再以双色分别画氦与能量出口。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-105		trailblazer:machines/mekanismsun/artificial_sun_casing	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	副产物、冷却剂与成品单独命名，输出方向可识别。
+M-106		trailblazer:machines/mekanismsun/transmutator	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-106		trailblazer:machines/mekanismsun/transmutator	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-106		trailblazer:machines/mekanismsun/transmutator	3	前镜强调产物图标为小块碎片。切回熄灭的旧配方卡，仅使用当前的回响碎片输入。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-106		trailblazer:machines/mekanismsun/transmutator	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-107		trailblazer:machines/draconicevolution/crafting_core	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-107		trailblazer:machines/draconicevolution/crafting_core	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-107		trailblazer:machines/draconicevolution/crafting_core	3	沿用注入器供能与摆位；新增觉醒核心实际配方的俯视投料，按配方指示核心级别。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-107		trailblazer:machines/draconicevolution/crafting_core	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-108			1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-108			2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-108			3	保留反应堆布局与操作两章。阶段四用嬗变支线的产物卡过渡，不新增重复的启动过程。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-108			4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-109		trailblazer:machines/draconicevolution/stabilized_spawner	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-109		trailblazer:machines/draconicevolution/stabilized_spawner	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-109		trailblazer:machines/draconicevolution/stabilized_spawner	3	俯拍笼体与生产空间，GUI 或工具动作只展示已实测的配置。以进入磨床范围的单个生物作结。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-109		trailblazer:machines/draconicevolution/stabilized_spawner	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-110		trailblazer:machines/draconicevolution/grinder	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-110		trailblazer:machines/draconicevolution/grinder	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-110		trailblazer:machines/draconicevolution/grinder	3	开头保持主机可见，再用方框标磨床作用区。最后只展示一个掉落物槽和收集方向。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-110		trailblazer:machines/draconicevolution/grinder	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-111		trailblazer:machines/oritech/black_hole_block	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-111		trailblazer:machines/oritech/black_hole_block	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-111		trailblazer:machines/oritech/black_hole_block	3	用两个物品图标送入加速器，对撞只复用既有环路结构；单独展示黑洞方块本身时用惰性演示区。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-111		trailblazer:machines/oritech/black_hole_block	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-112		trailblazer:machines/projecte/condenser_mk1	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-112		trailblazer:machines/projecte/condenser_mk1	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	EMC 用专用路径；相邻方块和输出读数都在镜头内。
+M-112		trailblazer:machines/projecte/condenser_mk1	3	近拍先放目标再放供给物。红物质只在其 EMC 与可转化性实际确认后用作示例。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-112		trailblazer:machines/projecte/condenser_mk1	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	字幕使用 EMC，供给物只在对应槽位消失。
+M-113		trailblazer:machines/projecte/collector_mk1	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-113		trailblazer:machines/projecte/collector_mk1	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	EMC 用专用路径；相邻方块和输出读数都在镜头内。
+M-113		trailblazer:machines/projecte/collector_mk1	3	用一条紫色示意路径代替物品箭头，连接到附近装置，并以 EMC 读数变化验收。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-113		trailblazer:machines/projecte/collector_mk1	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	字幕使用 EMC，供给物只在对应槽位消失。
+M-114		trailblazer:machines/projecte/relay_mk1	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-114		trailblazer:machines/projecte/relay_mk1	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	EMC 用专用路径；相邻方块和输出读数都在镜头内。
+M-114		trailblazer:machines/projecte/relay_mk1	3	以侧镜展示收集器、继电器、凝聚器三者接触关系；镜头在继电器的输入和输出各停一拍。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-114		trailblazer:machines/projecte/relay_mk1	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	字幕使用 EMC，供给物只在对应槽位消失。
+M-115		trailblazer:machines/ad_astra/compressor	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-115		trailblazer:machines/ad_astra/compressor	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-115		trailblazer:machines/ad_astra/compressor	3	只先定机身、能源与输入输出镜头。原 Desh、Ostrum 和 Calorite 板被按输出移除，未找到生效替代前锁定出料镜头。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-115		trailblazer:machines/ad_astra/compressor	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-116			1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-116			2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-116			3	只做空罐渲染校验，保持现有结构、镜头和字幕。机器其它用途使用独立入口。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-116			4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-117		trailblazer:machines/mekanism/creative_energy_cube	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-117		trailblazer:machines/mekanism/creative_energy_cube	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-117		trailblazer:machines/mekanism/creative_energy_cube	3	独立终局画面同时展示能量面设置和可读负载。避免用测试设备倒流覆盖前四阶段供电叙事。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-117		trailblazer:machines/mekanism/creative_energy_cube	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-118		trailblazer:machines/enderio/creative_power	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-118		trailblazer:machines/enderio/creative_power	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	镜头显示对应导管或槽位。有电容要求时先装电容，再接供能。
+M-118		trailblazer:machines/enderio/creative_power	3	以创意能源和端设备两个近景呈现供电方向。迁移到实际方块形态前，以物品入口核对。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-118		trailblazer:machines/enderio/creative_power	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	有液态、经验或灵魂数据时使用不同图标。
+M-119		trailblazer:machines/excessive_utilities/creative_mill	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-119		trailblazer:machines/excessive_utilities/creative_mill	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-119		trailblazer:machines/excessive_utilities/creative_mill	3	拍创造磨坊及同模组的 GP 读数，用视觉上不同的线区别于 FE 电缆。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-119		trailblazer:machines/excessive_utilities/creative_mill	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-120		trailblazer:machines/ae2/creative_energy_cell	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-120		trailblazer:machines/ae2/creative_energy_cell	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有机核时先验证机器展开；有 ME 网络时显示网络连接与库存。
+M-120		trailblazer:machines/ae2/creative_energy_cell	3	连接 ME 线和终端，在终端的可访问状态上停拍，禁止把 FE 线直接接法画成唯一机制。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-120		trailblazer:machines/ae2/creative_energy_cell	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	输送类与网络类接口分开提示，同一条线不代表两种介质。
+M-123		trailblazer:machines/draconicevolution/creative_op_capacitor	1	放置主机及右侧终点；入端先保持空置。	三分之四视角，框主机再扫向下游
+M-123		trailblazer:machines/draconicevolution/creative_op_capacitor	2	对照实际槽位或阀门；先画供能与介质，再显示输入。	有配方的主机显式区分输入、能源、输出。无配方设备按右侧验收动作呈现。
+M-123		trailblazer:machines/draconicevolution/creative_op_capacitor	3	分镜比较两种电容及各自介质，终局两个物品各从自己的入口挂相同短引导。	高亮本镜所述关键槽位、界面或动作。换面采用短切；需要看管线时才轻转。
+M-123		trailblazer:machines/draconicevolution/creative_op_capacitor	4	让一件代表性输出、收集状态或有效读数停留，沿对应介质箭头指到下游。	用实物或读数区分有效运行与静态摆放。
+M-002	uranium_yellowcake	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-002	uranium_yellowcake	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	B	从倍矿线取得铀晶体；在富集仓出料口标铀黄饼，箭头指向氧化铀节点。	
+M-002	uranium_yellowcake	trailblazer:machines/mekanism/enrichment_chamber_uranium_yellowcake	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-007	sun_casing	trailblazer:machines/mekanism/osmium_compressor_sun_casing	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-007	sun_casing	trailblazer:machines/mekanism/osmium_compressor_sun_casing	B	从奇点压缩机取得十重压缩沙，再在锇压缩机合成人造太阳外壳；辅料以该配方的字段为准。	
+M-007	sun_casing	trailblazer:machines/mekanism/osmium_compressor_sun_casing	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-008	rose_quartz	trailblazer:machines/mekanism/combiner_rose_quartz	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-008	rose_quartz	trailblazer:machines/mekanism/combiner_rose_quartz	B	充能赛特斯与富集红石走两个物品槽，磨制玫瑰石英送电子管线。	
+M-008	rose_quartz	trailblazer:machines/mekanism/combiner_rose_quartz	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-008	supernova_alloy	trailblazer:machines/mekanism/combiner_supernova_alloy	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-008	supernova_alloy	trailblazer:machines/mekanism/combiner_supernova_alloy	B	中子合金与星燃料走两个物品入口，出超新星合金。这里只讲融合机版本。	
+M-008	supernova_alloy	trailblazer:machines/mekanism/combiner_supernova_alloy	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-016	turbofuel	trailblazer:machines/create/mechanical_mixer_turbofuel	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-016	turbofuel	trailblazer:machines/create/mechanical_mixer_turbofuel	B	让原油和辐水晶进入工作盆，使用带条件的有效配方产出涡轮燃料。	
+M-016	turbofuel	trailblazer:machines/create/mechanical_mixer_turbofuel	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-031	oritech_plutonium	trailblazer:machines/mekanism/chemical_oxidizer_oritech_plutonium	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-031	oritech_plutonium	trailblazer:machines/mekanism/chemical_oxidizer_oritech_plutonium	B	粒子加速器来的钚粉走物品线。化学氧化后才进入 Mekanism 化学管。	
+M-031	oritech_plutonium	trailblazer:machines/mekanism/chemical_oxidizer_oritech_plutonium	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-032	heavy_water_deuterium	trailblazer:machines/mekanism/electrolytic_separator_heavy_water_deuterium	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-032	heavy_water_deuterium	trailblazer:machines/mekanism/electrolytic_separator_heavy_water_deuterium	B	从带过滤升级的电动泵接重水，特写氘输出；另一路副产物按配方单独标。	
+M-032	heavy_water_deuterium	trailblazer:machines/mekanism/electrolytic_separator_heavy_water_deuterium	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-032	potassium_hydroxide	trailblazer:machines/mekanism/electrolytic_separator_potassium_hydroxide	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-032	potassium_hydroxide	trailblazer:machines/mekanism/electrolytic_separator_potassium_hydroxide	B	从海水蒸馏段取得氯化钾路线中间物。让电解产物标签准确对应液态输入。	
+M-032	potassium_hydroxide	trailblazer:machines/mekanism/electrolytic_separator_potassium_hydroxide	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-033	rocket_fuel_liquid	trailblazer:machines/mekanism/rotary_condensentrator_rocket_fuel_liquid	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-033	rocket_fuel_liquid	trailblazer:machines/mekanism/rotary_condensentrator_rocket_fuel_liquid	B	镜头从化学管沿转换器追至液体管，以桶图标结束；不出现火箭组装或发射设备。	
+M-033	rocket_fuel_liquid	trailblazer:machines/mekanism/rotary_condensentrator_rocket_fuel_liquid	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-033	compressed_air_phase	trailblazer:machines/mekanism/rotary_condensentrator_compressed_air_phase	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-033	compressed_air_phase	trailblazer:machines/mekanism/rotary_condensentrator_compressed_air_phase	B	空压机送来压缩空气化学品，冷凝端输出同名流体，吸附分离器接这一路。	
+M-033	compressed_air_phase	trailblazer:machines/mekanism/rotary_condensentrator_compressed_air_phase	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-034	fusion_fuel	trailblazer:machines/mekanism/chemical_infuser_fusion_fuel	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-034	fusion_fuel	trailblazer:machines/mekanism/chemical_infuser_fusion_fuel	B	独立进氘和氚，以聚变燃料化学品出料。末镜只展示聚变供料口。	
+M-034	fusion_fuel	trailblazer:machines/mekanism/chemical_infuser_fusion_fuel	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-034	rocket_fuel_chemical	trailblazer:machines/mekanism/chemical_infuser_rocket_fuel_chemical	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-034	rocket_fuel_chemical	trailblazer:machines/mekanism/chemical_infuser_rocket_fuel_chemical	B	富硅岩燃料化学品和甲烷分别接入，产出火箭燃料化学品；液化另经转换器。	
+M-034	rocket_fuel_chemical	trailblazer:machines/mekanism/chemical_infuser_rocket_fuel_chemical	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-040	yttrium_superconductor	trailblazer:machines/mekanism/pressurized_reaction_chamber_yttrium_superconductor	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-040	yttrium_superconductor	trailblazer:machines/mekanism/pressurized_reaction_chamber_yttrium_superconductor	B	铜锭、液态钇、氧化学品三路进加压反应室。超导体出料后进入加速器任务。	
+M-040	yttrium_superconductor	trailblazer:machines/mekanism/pressurized_reaction_chamber_yttrium_superconductor	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-040	empty_crystal	trailblazer:machines/mekanism/pressurized_reaction_chamber_empty_crystal	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-040	empty_crystal	trailblazer:machines/mekanism/pressurized_reaction_chamber_empty_crystal	B	接回收机的废料和环境气体收集器支线；只以实际配方介质画三条线。空晶体送核合成。	
+M-040	empty_crystal	trailblazer:machines/mekanism/pressurized_reaction_chamber_empty_crystal	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-040	waste_pellets	trailblazer:machines/mekanism/pressurized_reaction_chamber_waste_pellets	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-040	waste_pellets	trailblazer:machines/mekanism/pressurized_reaction_chamber_waste_pellets	B	钋、钚各用一个独立切片，以实际配方核对共同基材和副产物位置。	
+M-040	waste_pellets	trailblazer:machines/mekanism/pressurized_reaction_chamber_waste_pellets	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-041	seawater_potassium	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-041	seawater_potassium	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	B	把海水泵出液送蒸馏塔，塔阀出口只使用已核实的氯化钾形态。	
+M-041	seawater_potassium	trailblazer:machines/mekanism/thermal_evaporation_controller_seawater_potassium	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-046	light_naphtha_resin	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-046	light_naphtha_resin	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	B	使用流体处理插件，镜头分别讲轻石脑油制树脂、树脂到塑料。	
+M-046	light_naphtha_resin	trailblazer:machines/oritech/centrifuge_block_light_naphtha_resin	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-047	carbon_sheet	trailblazer:machines/oritech/refinery_block_carbon_sheet	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-047	carbon_sheet	trailblazer:machines/oritech/refinery_block_carbon_sheet	B	碳纤维与配方指定流体进入精炼厂，强化碳纤维板出料后连接推进器材料卡。	
+M-047	carbon_sheet	trailblazer:machines/oritech/refinery_block_carbon_sheet	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-049	plutonium_pellets	trailblazer:machines/oritech/assembler_block_plutonium_pellets	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-049	plutonium_pellets	trailblazer:machines/oritech/assembler_block_plutonium_pellets	B	切到 Oritech 钚粉与独立固体料槽。成品为 Oritech 钚球，勿替换成 Mekanism 钚球。	
+M-049	plutonium_pellets	trailblazer:machines/oritech/assembler_block_plutonium_pellets	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-049	ion_thruster	trailblazer:machines/oritech/assembler_block_ion_thruster	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-049	ion_thruster	trailblazer:machines/oritech/assembler_block_ion_thruster	B	四个物品槽中辨认两份强化碳纤维板、高级电池与磁通门；按配方收取离子推进器，用马达任务图标作结。	
+M-049	ion_thruster	trailblazer:machines/oritech/assembler_block_ion_thruster	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-051	tungsten_steel	trailblazer:machines/oritech/foundry_block_tungsten_steel	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-051	tungsten_steel	trailblazer:machines/oritech/foundry_block_tungsten_steel	B	两个固体料源在铸造器汇合，产出钨钢；用高级感应外壳图标结束。	
+M-051	tungsten_steel	trailblazer:machines/oritech/foundry_block_tungsten_steel	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-068	etrium	trailblazer:machines/advanced_ae/reaction_chamber_etrium	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-068	etrium	trailblazer:machines/advanced_ae/reaction_chamber_etrium	B	展示当前反应仓配方中的材料和液体，产出爱特利姆锭；不附带已移除的压板配方。	
+M-068	etrium	trailblazer:machines/advanced_ae/reaction_chamber_etrium	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-069	spectrum	trailblazer:machines/mekanismsun/alloyer_spectrum	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-069	spectrum	trailblazer:machines/mekanismsun/alloyer_spectrum	B	富集闪耀、中子源球与 UU 物质进入各自输入，出富集光谱。	
+M-069	spectrum	trailblazer:machines/mekanismsun/alloyer_spectrum	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-069	extraterrestrial_alloys	trailblazer:machines/mekanismsun/alloyer_extraterrestrial_alloys	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-069	extraterrestrial_alloys	trailblazer:machines/mekanismsun/alloyer_extraterrestrial_alloys	B	分镜展示两种天外材料的真实配方。对应材料出机器后结束，不进入火箭作业。	
+M-069	extraterrestrial_alloys	trailblazer:machines/mekanismsun/alloyer_extraterrestrial_alloys	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-077	waste_plutonium	trailblazer:machines/mekanism/isotopic_centrifuge_waste_plutonium	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-077	waste_plutonium	trailblazer:machines/mekanism/isotopic_centrifuge_waste_plutonium	B	核废料沿化学品管进入，钚从另一端出来；切换到钚球节点，避免与 Oritech 钚粉混用。	
+M-077	waste_plutonium	trailblazer:machines/mekanism/isotopic_centrifuge_waste_plutonium	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-078	lithium_tritium	trailblazer:machines/mekanism/solar_neutron_activator_lithium_tritium	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-078	lithium_tritium	trailblazer:machines/mekanism/solar_neutron_activator_lithium_tritium	B	从锂的正确化学品入口送入活化器；氚与电解重水得到的氘在下游汇合。	
+M-078	lithium_tritium	trailblazer:machines/mekanism/solar_neutron_activator_lithium_tritium	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-078	strontium_yttrium	trailblazer:machines/mekanism/solar_neutron_activator_strontium_yttrium	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-078	strontium_yttrium	trailblazer:machines/mekanism/solar_neutron_activator_strontium_yttrium	B	六氟化铀活化的输出先标锶；后续钇及超导体由各自工位处理。	
+M-078	strontium_yttrium	trailblazer:machines/mekanism/solar_neutron_activator_strontium_yttrium	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	
+M-094	black_hole_dark_matter	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	A	沿用主机中心构图，新一段从本场景上游开始；显示正确介质和入端。	
+M-094	black_hole_dark_matter	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	B	双黑洞按当前对撞配方入环，出暗物质；EMC支线另看能源凝聚器。	
+M-094	black_hole_dark_matter	trailblazer:machines/oritech/accelerator_controller_black_hole_dark_matter	C	在出端停住，输出图标后接下游任务。将配方表显示过的资源介质做成可见区分。	

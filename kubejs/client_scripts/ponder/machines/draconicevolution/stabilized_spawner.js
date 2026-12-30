@@ -1,0 +1,65 @@
+// priority: -427
+// 109 | mechanic / verification stop
+// Generated with tools/ponder. Edit the Ponderer scene and import its bridge before rebuilding.
+Ponder.registry(event => {
+  const id = "trailblazer:machines/draconicevolution/stabilized_spawner"
+  if (!Item.exists("draconicevolution:stabilized_spawner")) return
+  const entries = ["draconicevolution:stabilized_spawner"].filter(item => Item.exists(item))
+  event.create(entries).scene(id, "Stabilized Mob Spawner", id, (scene, util) => {
+    const g = awtMachineGuide(scene, "trailblazer.ponder.machines/draconicevolution/stabilized_spawner.", 9, 0.706, -0.2, [-67,49,109], 4)
+    g.show([4,1,4,4,2,4], Facing.DOWN)
+    g.show([1,1,3,3,1,5], Facing.DOWN)
+    g.show([1,2,5], Facing.DOWN)
+    g.show([3,2,5], Facing.DOWN)
+    scene.idle(19)
+
+    scene.addKeyframe()
+    g.text("one", [4.0,2.0,4.0], 107)
+    g.frame([4,2,4], "white", 72)
+    scene.idle(39)
+    g.frame([2,2,4], "out", 41)
+    scene.idle(26)
+    g.turn(35, -32, 24)
+    scene.idle(24)
+    scene.idle(20)
+
+    scene.addKeyframe()
+    g.text("two", [4.0,2.0,4.0], 164)
+    g.frame([4,2,4], "feed", 54)
+    g.show([7,1,4,7,2,4], Facing.EAST)
+    scene.idle(14)
+    g.frame([7,2,4], "white", 44)
+    scene.idle(26)
+    scene.idle(138)
+
+    scene.addKeyframe()
+    g.text("three", [4.0,2.0,4.0], 187)
+    g.frame([4,2,4], "white", 83)
+    scene.idle(13)
+    scene.idle(186)
+    g.turn(-35, 32, 24)
+    scene.idle(24)
+    scene.idle(28)
+
+    scene.addKeyframe()
+    g.text("four", [2.0,2.0,4.0], 172)
+    scene.idle(17)
+    scene.overlay.showOutline(PonderPalette.SLOW, "tb_29", [1,2,3], 89)
+    const entity30 = scene.world.createEntity(level => {
+      const e = level.createEntity("minecraft:zombie")
+      e.setPos(2.5, 2, 4.5)
+      e.mergeNbt({"NoAI":true,"Silent":true,"Invulnerable":true,"PersistenceRequired":true})
+      return e
+    })
+    scene.idle(9)
+    scene.idle(39)
+    scene.world.removeEntity(entity30)
+    g.done([2,2,4])
+    g.frame([2,2,4], "good", 54)
+    scene.idle(133)
+    scene.markAsFinished()
+  })
+})
+
+// PONDERER_BRIDGE_ID trailblazer:machines/draconicevolution/stabilized_spawner
+// PONDERER_BRIDGE_JSON_BASE64 eyJpZCI6InRyYWlsYmxhemVyOm1hY2hpbmVzL2RyYWNvbmljZXZvbHV0aW9uL3N0YWJpbGl6ZWRfc3Bhd25lciIsImludGVybmFsSWQiOiJ0cmFpbGJsYXplcjptYWNoaW5lcy9kcmFjb25pY2V2b2x1dGlvbi9zdGFiaWxpemVkX3NwYXduZXIiLCJmb3JtYXRWZXJzaW9uIjoxLCJlZGl0YWJsZSI6dHJ1ZSwidGl0bGUiOnsiemhfY24iOiLnqLPlrprliLfmgKrnrLwiLCJlbl91cyI6IlN0YWJpbGl6ZWQgTW9iIFNwYXduZXIifSwiaXRlbXMiOlsiZHJhY29uaWNldm9sdXRpb246c3RhYmlsaXplZF9zcGF3bmVyIl0sInN0cnVjdHVyZXMiOlsidHJhaWxibGF6ZXI6bWFjaGluZXMvZHJhY29uaWNldm9sdXRpb24vc3RhYmlsaXplZF9zcGF3bmVyIl0sInRhZ3MiOltdLCJzY2VuZXMiOlt7ImlkIjoidHJhaWxibGF6ZXI6bWFjaGluZXMvZHJhY29uaWNldm9sdXRpb24vc3RhYmlsaXplZF9zcGF3bmVyIiwidGl0bGUiOnsiemhfY24iOiLnqLPlrprliLfmgKrnrLwiLCJlbl91cyI6IlN0YWJpbGl6ZWQgTW9iIFNwYXduZXIifSwic3RlcHMiOlt7InR5cGUiOiJzaG93X3N0cnVjdHVyZSIsImlkIjoiaW50cm9fMDAxIiwic3RydWN0dXJlIjoidHJhaWxibGF6ZXI6bWFjaGluZXMvZHJhY29uaWNldm9sdXRpb24vc3RhYmlsaXplZF9zcGF3bmVyIiwic2NhbGUiOjAuNzA2LCJibG9ja1BvcyI6WzAsMCwwXSwiYmxvY2tQb3MyIjpbOCwwLDhdLCJwYXJhbWV0ZXJzIjp7InNpemUiOjksIm9mZnNldFkiOi0wLjJ9fSx7InR5cGUiOiJpZGxlIiwiaWQiOiJpbnRyb18wMDIiLCJkdXJhdGlvbiI6MTZ9LHsidHlwZSI6InNob3dfc2VjdGlvbl9hbmRfbWVyZ2UiLCJpZCI6ImludHJvXzAwMyIsImRpcmVjdGlvbiI6ImRvd24iLCJkdXJhdGlvbiI6MTUsImVudHJhbmNlQW5pbWF0aW9uIjoiZmFkZSIsImJsb2NrUG9zIjpbNCwxLDRdLCJibG9ja1BvczIiOls0LDIsNF19LHsidHlwZSI6InNob3dfc2VjdGlvbl9hbmRfbWVyZ2UiLCJpZCI6ImludHJvXzAwNCIsImRpcmVjdGlvbiI6ImRvd24iLCJkdXJhdGlvbiI6MTUsImVudHJhbmNlQW5pbWF0aW9uIjoiZmFkZSIsImJsb2NrUG9zIjpbMSwxLDNdLCJibG9ja1BvczIiOlszLDEsNV19LHsidHlwZSI6InNob3dfc2VjdGlvbl9hbmRfbWVyZ2UiLCJpZCI6ImludHJvXzAwNSIsImRpcmVjdGlvbiI6ImRvd24iLCJkdXJhdGlvbiI6MTUsImVudHJhbmNlQW5pbWF0aW9uIjoiZmFkZSIsImJsb2NrUG9zIjpbMSwyLDVdLCJibG9ja1BvczIiOlsxLDIsNV19LHsidHlwZSI6InNob3dfc2VjdGlvbl9hbmRfbWVyZ2UiLCJpZCI6ImludHJvXzAwNiIsImRpcmVjdGlvbiI6ImRvd24iLCJkdXJhdGlvbiI6MTUsImVudHJhbmNlQW5pbWF0aW9uIjoiZmFkZSIsImJsb2NrUG9zIjpbMywyLDVdLCJibG9ja1BvczIiOlszLDIsNV19LHsidHlwZSI6ImlkbGUiLCJpZCI6ImludHJvXzAwNyIsImR1cmF0aW9uIjoxOX0seyJ0eXBlIjoidGV4dCIsImlkIjoib25lIiwidGV4dCI6eyJ6aF9jbiI6Iui/meS4gOermeaYr+eos+WumuWIt+aAquesvOOAgiIsImVuX3VzIjoiVGhpcyBzdGF0aW9uIGlzIHRoZSBTdGFiaWxpemVkIE1vYiBTcGF3bmVyLiJ9LCJkdXJhdGlvbiI6MTA3LCJjb2xvciI6IndoaXRlIiwicGxhY2VOZWFyVGFyZ2V0Ijp0cnVlLCJhdHRhY2hLZXlGcmFtZSI6dHJ1ZSwicG9pbnQiOls0LjUsMi44LDQuNV19LHsidHlwZSI6ImhpZ2hsaWdodF9zZWN0aW9uIiwiaWQiOiJvbmVfMDA5IiwiY29sb3IiOiJ3aGl0ZSIsImR1cmF0aW9uIjo3MiwiYmxvY2tQb3MiOls0LDIsNF0sImJsb2NrUG9zMiI6WzQsMiw0XX0seyJ0eXBlIjoiaWRsZSIsImlkIjoib25lXzAxMCIsImR1cmF0aW9uIjozOX0seyJ0eXBlIjoiaGlnaGxpZ2h0X3NlY3Rpb24iLCJpZCI6Im9uZV8wMTEiLCJjb2xvciI6Im91dHB1dCIsImR1cmF0aW9uIjo0MSwiYmxvY2tQb3MiOlsyLDIsNF0sImJsb2NrUG9zMiI6WzIsMiw0XX0seyJ0eXBlIjoiaWRsZSIsImlkIjoib25lXzAxMiIsImR1cmF0aW9uIjoyNn0seyJ0eXBlIjoicm90YXRlX2NhbWVyYV95IiwiaWQiOiJvbmVfMDEzIiwiZGVncmVlcyI6MzUsImR1cmF0aW9uIjoyNCwiZGVncmVlc1giOi0zMn0seyJ0eXBlIjoiaWRsZSIsImlkIjoib25lXzAxNCIsImR1cmF0aW9uIjoyMH0seyJ0eXBlIjoidGV4dCIsImlkIjoidHdvIiwidGV4dCI6eyJ6aF9jbiI6IuWFiOS7juS4iuaWueajgOafpeWIt+aAquesvOWbm+WRqOOAgueVmeWHuuS4gOadoemAmuW+gOejqOW6iueahOi3r+W+hOOAgiIsImVuX3VzIjoiSW5zcGVjdCB0aGUgc3Bhd25lciBmcm9tIGFib3ZlLiBMZWF2ZSBhIGNsZWFyIHBhdGggdG8gdGhlIEdyaW5kZXIuIn0sImR1cmF0aW9uIjoxNjQsImNvbG9yIjoiaW5wdXQiLCJwbGFjZU5lYXJUYXJnZXQiOnRydWUsImF0dGFjaEtleUZyYW1lIjp0cnVlLCJwb2ludCI6WzQuNSwyLjgsNC41XX0seyJ0eXBlIjoiaGlnaGxpZ2h0X3NlY3Rpb24iLCJpZCI6InR3b18wMTYiLCJjb2xvciI6ImlucHV0IiwiZHVyYXRpb24iOjU0LCJibG9ja1BvcyI6WzQsMiw0XSwiYmxvY2tQb3MyIjpbNCwyLDRdfSx7InR5cGUiOiJzaG93X3NlY3Rpb25fYW5kX21lcmdlIiwiaWQiOiJ0d29fMDE3IiwiZGlyZWN0aW9uIjoiZWFzdCIsImR1cmF0aW9uIjoxNSwiZW50cmFuY2VBbmltYXRpb24iOiJmYWRlIiwiYmxvY2tQb3MiOls3LDEsNF0sImJsb2NrUG9zMiI6WzcsMiw0XX0seyJ0eXBlIjoiaWRsZSIsImlkIjoidHdvXzAxOCIsImR1cmF0aW9uIjoxNH0seyJ0eXBlIjoiaGlnaGxpZ2h0X3NlY3Rpb24iLCJpZCI6InR3b18wMTkiLCJjb2xvciI6IndoaXRlIiwiZHVyYXRpb24iOjQ0LCJibG9ja1BvcyI6WzcsMiw0XSwiYmxvY2tQb3MyIjpbNywyLDRdfSx7InR5cGUiOiJpZGxlIiwiaWQiOiJ0d29fMDIwIiwiZHVyYXRpb24iOjI2fSx7InR5cGUiOiJpZGxlIiwiaWQiOiJ0d29fMDIxIiwiZHVyYXRpb24iOjEzOH0seyJ0eXBlIjoidGV4dCIsImlkIjoidGhyZWUiLCJ0ZXh0Ijp7InpoX2NuIjoi5YWI5riF5Ye65Yi35oCq56m66Ze044CC5Y+q55yL5LiA5Y+q5rWL6K+V55Sf54mp5aaC5L2V6L+b5YWl56Oo5bqK6IyD5Zu077yM6YWN572u5Lul5b2T5YmN5py65Z6L5Li65YeG44CCIiwiZW5fdXMiOiJDbGVhciB0aGUgc3Bhd25pbmcgYXJlYS4gRm9sbG93IG9uZSB0ZXN0IG1vYiBpbnRvIHRoZSBncmluZGVyJ3MgcmFuZ2UgYW5kIGNoZWNrIHRoZSBzZXR0aW5ncyBvbiB0aGlzIHNwYXduZXIuIn0sImR1cmF0aW9uIjoxODcsImNvbG9yIjoid2hpdGUiLCJwbGFjZU5lYXJUYXJnZXQiOnRydWUsImF0dGFjaEtleUZyYW1lIjp0cnVlLCJwb2ludCI6WzQuNSwyLjgsNC41XX0seyJ0eXBlIjoiaGlnaGxpZ2h0X3NlY3Rpb24iLCJpZCI6InRocmVlXzAyMyIsImNvbG9yIjoid2hpdGUiLCJkdXJhdGlvbiI6ODMsImJsb2NrUG9zIjpbNCwyLDRdLCJibG9ja1BvczIiOls0LDIsNF19LHsidHlwZSI6ImlkbGUiLCJpZCI6InRocmVlXzAyNCIsImR1cmF0aW9uIjoxM30seyJ0eXBlIjoiaWRsZSIsImlkIjoidGhyZWVfMDI1IiwiZHVyYXRpb24iOjE4Nn0seyJ0eXBlIjoicm90YXRlX2NhbWVyYV95IiwiaWQiOiJ0aHJlZV8wMjYiLCJkZWdyZWVzIjotMzUsImR1cmF0aW9uIjoyNCwiZGVncmVlc1giOjMyfSx7InR5cGUiOiJpZGxlIiwiaWQiOiJ0aHJlZV8wMjciLCJkdXJhdGlvbiI6Mjh9LHsidHlwZSI6InRleHQiLCJpZCI6ImZvdXIiLCJ0ZXh0Ijp7InpoX2NuIjoi56Gu6K6k6L+Z5Y+q55Sf54mp6L+b5YWl56Oo5bqK55qE5bel5L2c5Yy677yM5YaN5qOA5p+l5o6J6JC954mp5pS26ZuG44CCIiwiZW5fdXMiOiJDaGVjayB0aGF0IHRoZSBtb2IgZW50ZXJzIHRoZSBHcmluZGVyJ3Mgd29ya2luZyBhcmVhIGJlZm9yZSBpbnNwZWN0aW5nIGRyb3AgY29sbGVjdGlvbi4ifSwiZHVyYXRpb24iOjE3MiwiY29sb3IiOiJvdXRwdXQiLCJwbGFjZU5lYXJUYXJnZXQiOnRydWUsImF0dGFjaEtleUZyYW1lIjp0cnVlLCJwb2ludCI6WzIuNSwyLjgsNC41XX0seyJ0eXBlIjoiaWRsZSIsImlkIjoiZm91cl8wMjkiLCJkdXJhdGlvbiI6MTd9LHsidHlwZSI6ImhpZ2hsaWdodF9zZWN0aW9uIiwiaWQiOiJmb3VyXzAzMCIsImNvbG9yIjoic2xvdyIsImR1cmF0aW9uIjo4OSwiYmxvY2tQb3MiOlsxLDIsM10sImJsb2NrUG9zMiI6WzEsMiwzXX0seyJ0eXBlIjoiY3JlYXRlX2VudGl0eSIsImlkIjoiZm91cl8wMzEiLCJlbnRpdHkiOiJtaW5lY3JhZnQ6em9tYmllIiwicG9zIjpbMi41LDIsNC41XSwibGlua0lkIjoibW9iIiwibmJ0Ijoie1wiTm9BSVwiOnRydWUsXCJTaWxlbnRcIjp0cnVlLFwiSW52dWxuZXJhYmxlXCI6dHJ1ZSxcIlBlcnNpc3RlbmNlUmVxdWlyZWRcIjp0cnVlfSJ9LHsidHlwZSI6ImlkbGUiLCJpZCI6ImZvdXJfMDMyIiwiZHVyYXRpb24iOjl9LHsidHlwZSI6ImlkbGUiLCJpZCI6ImZvdXJfMDMzIiwiZHVyYXRpb24iOjM5fSx7InR5cGUiOiJjbGVhcl9lbnRpdGllcyIsImlkIjoiZm91cl8wMzQiLCJsaW5rSWQiOiJtb2IiLCJmdWxsU2NlbmUiOnRydWV9LHsidHlwZSI6ImluZGljYXRlX3N1Y2Nlc3MiLCJpZCI6ImZvdXJfMDM1IiwiYmxvY2tQb3MiOlsyLDIsNF19LHsidHlwZSI6ImhpZ2hsaWdodF9zZWN0aW9uIiwiaWQiOiJmb3VyXzAzNiIsImNvbG9yIjoiZ3JlZW4iLCJkdXJhdGlvbiI6NTQsImJsb2NrUG9zIjpbMiwyLDRdLCJibG9ja1BvczIiOlsyLDIsNF19LHsidHlwZSI6ImlkbGUiLCJpZCI6ImZvdXJfMDM3IiwiZHVyYXRpb24iOjEzM31dfV19

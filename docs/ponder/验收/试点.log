@@ -1,0 +1,19 @@
+TICK	trailblazer:mekanism/iron_4_ingots	auto	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:chemical_injection_chamber	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:purification_chamber	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:crusher	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:enrichment_chamber	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:energized_smelter	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:crystal_iron	trailblazer:mekanism/iron_4_ingots	1042	1042	true	2	29,0	铁矿五倍 · 五个晶体到五锭
+IMPORT	trailblazer:mekanism/liquor_1_loop	0
+IMPORT	trailblazer:mekanism/iron_4_ingots	1
+EDIT	trailblazer:mekanism/iron_4_ingots	1
+EDIT	trailblazer:mekanism/iron_4_ingots	1
+EXPORT	trailblazer:mekanism/iron_4_ingots	1
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:crystal_iron	trailblazer:mekanism/iron_4_ingots	1047	1047	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:chemical_injection_chamber	trailblazer:mekanism/iron_4_ingots	1047	1047	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:purification_chamber	trailblazer:mekanism/iron_4_ingots	1047	1047	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:crusher	trailblazer:mekanism/iron_4_ingots	1047	1047	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:enrichment_chamber	trailblazer:mekanism/iron_4_ingots	1047	1047	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:energized_smelter	trailblazer:mekanism/iron_4_ingots	1047	1047	true	2	29,0	Fivefold iron IV · Five crystals to five ingots
+TICK	trailblazer:mekanism/iron_4_ingots	mekanism:crystal_iron	trailblazer:mekanism/iron_4_ingots	1047	1047	true	2	29,0	Fivefold iron IV · Five crystals to five ingots

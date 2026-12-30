@@ -1,0 +1,63 @@
+// priority: -431
+// 113 | mechanic / verification stop
+// Generated with tools/ponder. Edit the Ponderer scene and import its bridge before rebuilding.
+Ponder.registry(event => {
+  const id = "trailblazer:machines/projecte/collector_mk1"
+  if (!Item.exists("projecte:collector_mk1")) return
+  const entries = ["projecte:collector_mk1"].filter(item => Item.exists(item))
+  event.create(entries).scene(id, "Energy Collector MK1", id, (scene, util) => {
+    const g = awtMachineGuide(scene, "trailblazer.ponder.machines/projecte/collector_mk1.", 9, 0.571, -0.92, [-84,30,89], 4)
+    g.show([4,1,4,4,2,4], Facing.DOWN)
+    g.show([3,5,3,5,5,5], Facing.DOWN)
+    scene.idle(19)
+
+    scene.addKeyframe()
+    g.text("one", [4.0,2.0,4.0], 107)
+    g.frame([4,2,4], "white", 72)
+    scene.idle(39)
+    g.show([3,1,4,3,2,4], Facing.WEST)
+    g.frame([3,2,4], "out", 41)
+    scene.idle(26)
+    g.turn(14, 0, 24)
+    scene.idle(24)
+    scene.idle(20)
+    g.frame([4,5,4], "bad", 32)
+    scene.idle(28)
+    scene.world.hideSection([3,5,3,5,5,5], Facing.UP)
+    scene.idle(20)
+    g.show([4,4,4], Facing.DOWN)
+    scene.idle(15)
+
+    scene.addKeyframe()
+    g.text("two", [4.0,2.0,4.0], 164)
+    g.frame([4,2,4], "feed", 54)
+    g.show([7,1,4,7,2,4], Facing.EAST)
+    scene.idle(14)
+    g.frame([7,2,4], "white", 44)
+    scene.idle(26)
+    scene.idle(138)
+
+    scene.addKeyframe()
+    g.text("three", [4.0,2.0,4.0], 187)
+    g.frame([4,2,4], "white", 83)
+    scene.idle(13)
+    scene.idle(186)
+    g.turn(-14, 0, 24)
+    scene.idle(24)
+    scene.idle(28)
+
+    scene.addKeyframe()
+    g.text("four", [3.0,2.0,4.0], 172)
+    scene.idle(17)
+    scene.overlay.showOutline(PonderPalette.SLOW, "tb_34", [3,2,4], 89)
+    g.arrow([4.5,3.2,4.5], [3.5,3.2,4.5], "water", 89)
+    scene.idle(9)
+    g.done([3,2,4])
+    g.frame([3,2,4], "good", 54)
+    scene.idle(172)
+    scene.markAsFinished()
+  })
+})
+
+// PONDERER_BRIDGE_ID trailblazer:machines/projecte/collector_mk1
+// PONDERER_BRIDGE_JSON_BASE64 eyJpZCI6InRyYWlsYmxhemVyOm1hY2hpbmVzL3Byb2plY3RlL2NvbGxlY3Rvcl9tazEiLCJpbnRlcm5hbElkIjoidHJhaWxibGF6ZXI6bWFjaGluZXMvcHJvamVjdGUvY29sbGVjdG9yX21rMSIsImZvcm1hdFZlcnNpb24iOjEsImVkaXRhYmxlIjp0cnVlLCJ0aXRsZSI6eyJ6aF9jbiI6IuiDvemHj+aUtumbhuWZqE1LMSIsImVuX3VzIjoiRW5lcmd5IENvbGxlY3RvciBNSzEifSwiaXRlbXMiOlsicHJvamVjdGU6Y29sbGVjdG9yX21rMSJdLCJzdHJ1Y3R1cmVzIjpbInRyYWlsYmxhemVyOm1hY2hpbmVzL3Byb2plY3RlL2NvbGxlY3Rvcl9tazEiXSwidGFncyI6W10sInNjZW5lcyI6W3siaWQiOiJ0cmFpbGJsYXplcjptYWNoaW5lcy9wcm9qZWN0ZS9jb2xsZWN0b3JfbWsxIiwidGl0bGUiOnsiemhfY24iOiLog73ph4/mlLbpm4blmahNSzEiLCJlbl91cyI6IkVuZXJneSBDb2xsZWN0b3IgTUsxIn0sInN0ZXBzIjpbeyJ0eXBlIjoic2hvd19zdHJ1Y3R1cmUiLCJpZCI6ImludHJvXzAwMSIsInN0cnVjdHVyZSI6InRyYWlsYmxhemVyOm1hY2hpbmVzL3Byb2plY3RlL2NvbGxlY3Rvcl9tazEiLCJzY2FsZSI6MC41NzEsImJsb2NrUG9zIjpbMCwwLDBdLCJibG9ja1BvczIiOls4LDAsOF0sInBhcmFtZXRlcnMiOnsic2l6ZSI6OSwib2Zmc2V0WSI6LTAuOTJ9fSx7InR5cGUiOiJpZGxlIiwiaWQiOiJpbnRyb18wMDIiLCJkdXJhdGlvbiI6MTZ9LHsidHlwZSI6InNob3dfc2VjdGlvbl9hbmRfbWVyZ2UiLCJpZCI6ImludHJvXzAwMyIsImRpcmVjdGlvbiI6ImRvd24iLCJkdXJhdGlvbiI6MTUsImVudHJhbmNlQW5pbWF0aW9uIjoiZmFkZSIsImJsb2NrUG9zIjpbNCwxLDRdLCJibG9ja1BvczIiOls0LDIsNF19LHsidHlwZSI6InNob3dfc2VjdGlvbl9hbmRfbWVyZ2UiLCJpZCI6ImludHJvXzAwNCIsImRpcmVjdGlvbiI6ImRvd24iLCJkdXJhdGlvbiI6MTUsImVudHJhbmNlQW5pbWF0aW9uIjoiZmFkZSIsImJsb2NrUG9zIjpbMyw1LDNdLCJibG9ja1BvczIiOls1LDUsNV19LHsidHlwZSI6ImlkbGUiLCJpZCI6ImludHJvXzAwNSIsImR1cmF0aW9uIjoxOX0seyJ0eXBlIjoidGV4dCIsImlkIjoib25lIiwidGV4dCI6eyJ6aF9jbiI6Iui/meS4gOermeaYr+iDvemHj+aUtumbhuWZqE1LMeOAgiIsImVuX3VzIjoiVGhpcyBzdGF0aW9uIGlzIHRoZSBFbmVyZ3kgQ29sbGVjdG9yIE1LMS4ifSwiZHVyYXRpb24iOjEwNywiY29sb3IiOiJ3aGl0ZSIsInBsYWNlTmVhclRhcmdldCI6dHJ1ZSwiYXR0YWNoS2V5RnJhbWUiOnRydWUsInBvaW50IjpbNC41LDIuOCw0LjVdfSx7InR5cGUiOiJoaWdobGlnaHRfc2VjdGlvbiIsImlkIjoib25lXzAwNyIsImNvbG9yIjoid2hpdGUiLCJkdXJhdGlvbiI6NzIsImJsb2NrUG9zIjpbNCwyLDRdLCJibG9ja1BvczIiOls0LDIsNF19LHsidHlwZSI6ImlkbGUiLCJpZCI6Im9uZV8wMDgiLCJkdXJhdGlvbiI6Mzl9LHsidHlwZSI6InNob3dfc2VjdGlvbl9hbmRfbWVyZ2UiLCJpZCI6Im9uZV8wMDkiLCJkaXJlY3Rpb24iOiJ3ZXN0IiwiZHVyYXRpb24iOjE1LCJlbnRyYW5jZUFuaW1hdGlvbiI6ImZhZGUiLCJibG9ja1BvcyI6WzMsMSw0XSwiYmxvY2tQb3MyIjpbMywyLDRdfSx7InR5cGUiOiJoaWdobGlnaHRfc2VjdGlvbiIsImlkIjoib25lXzAxMCIsImNvbG9yIjoib3V0cHV0IiwiZHVyYXRpb24iOjQxLCJibG9ja1BvcyI6WzMsMiw0XSwiYmxvY2tQb3MyIjpbMywyLDRdfSx7InR5cGUiOiJpZGxlIiwiaWQiOiJvbmVfMDExIiwiZHVyYXRpb24iOjI2fSx7InR5cGUiOiJyb3RhdGVfY2FtZXJhX3kiLCJpZCI6Im9uZV8wMTIiLCJkZWdyZWVzIjoxNCwiZHVyYXRpb24iOjI0fSx7InR5cGUiOiJpZGxlIiwiaWQiOiJvbmVfMDEzIiwiZHVyYXRpb24iOjIwfSx7InR5cGUiOiJoaWdobGlnaHRfc2VjdGlvbiIsImlkIjoib25lXzAxNCIsImNvbG9yIjoicmVkIiwiZHVyYXRpb24iOjMyLCJibG9ja1BvcyI6WzQsNSw0XSwiYmxvY2tQb3MyIjpbNCw1LDRdfSx7InR5cGUiOiJpZGxlIiwiaWQiOiJvbmVfMDE1IiwiZHVyYXRpb24iOjI4fSx7InR5cGUiOiJoaWRlX3NlY3Rpb24iLCJpZCI6Im9uZV8wMTYiLCJkaXJlY3Rpb24iOiJ1cCIsImR1cmF0aW9uIjoxNSwiYmxvY2tQb3MiOlszLDUsM10sImJsb2NrUG9zMiI6WzUsNSw1XX0seyJ0eXBlIjoiaWRsZSIsImlkIjoib25lXzAxNyIsImR1cmF0aW9uIjoyMH0seyJ0eXBlIjoic2hvd19zZWN0aW9uX2FuZF9tZXJnZSIsImlkIjoib25lXzAxOCIsImRpcmVjdGlvbiI6ImRvd24iLCJkdXJhdGlvbiI6MTUsImVudHJhbmNlQW5pbWF0aW9uIjoiZmFkZSIsImJsb2NrUG9zIjpbNCw0LDRdLCJibG9ja1BvczIiOls0LDQsNF19LHsidHlwZSI6ImlkbGUiLCJpZCI6Im9uZV8wMTkiLCJkdXJhdGlvbiI6MTV9LHsidHlwZSI6InRleHQiLCJpZCI6InR3byIsInRleHQiOnsiemhfY24iOiLlnKjmnInlhYnnhafnmoTkvY3nva7mlL7kuIvmlLbpm4blmajvvIzorqnlroPntKfmjKjnu6fnlLXlmajjgIIiLCJlbl91cyI6IlBsYWNlIHRoZSBjb2xsZWN0b3IgaW4gdGhlIGxpZ2h0LCBkaXJlY3RseSBiZXNpZGUgdGhlIHJlbGF5LiJ9LCJkdXJhdGlvbiI6MTY0LCJjb2xvciI6ImlucHV0IiwicGxhY2VOZWFyVGFyZ2V0Ijp0cnVlLCJhdHRhY2hLZXlGcmFtZSI6dHJ1ZSwicG9pbnQiOls0LjUsMi44LDQuNV19LHsidHlwZSI6ImhpZ2hsaWdodF9zZWN0aW9uIiwiaWQiOiJ0d29fMDIxIiwiY29sb3IiOiJpbnB1dCIsImR1cmF0aW9uIjo1NCwiYmxvY2tQb3MiOls0LDIsNF0sImJsb2NrUG9zMiI6WzQsMiw0XX0seyJ0eXBlIjoic2hvd19zZWN0aW9uX2FuZF9tZXJnZSIsImlkIjoidHdvXzAyMiIsImRpcmVjdGlvbiI6ImVhc3QiLCJkdXJhdGlvbiI6MTUsImVudHJhbmNlQW5pbWF0aW9uIjoiZmFkZSIsImJsb2NrUG9zIjpbNywxLDRdLCJibG9ja1BvczIiOls3LDIsNF19LHsidHlwZSI6ImlkbGUiLCJpZCI6InR3b18wMjMiLCJkdXJhdGlvbiI6MTR9LHsidHlwZSI6ImhpZ2hsaWdodF9zZWN0aW9uIiwiaWQiOiJ0d29fMDI0IiwiY29sb3IiOiJ3aGl0ZSIsImR1cmF0aW9uIjo0NCwiYmxvY2tQb3MiOls3LDIsNF0sImJsb2NrUG9zMiI6WzcsMiw0XX0seyJ0eXBlIjoiaWRsZSIsImlkIjoidHdvXzAyNSIsImR1cmF0aW9uIjoyNn0seyJ0eXBlIjoiaWRsZSIsImlkIjoidHdvXzAyNiIsImR1cmF0aW9uIjoxMzh9LHsidHlwZSI6InRleHQiLCJpZCI6InRocmVlIiwidGV4dCI6eyJ6aF9jbiI6IuiuqeaUtumbhuWZqOiOt+W+l+WFieeFp+OAguinguWvn+ebuOmCu+e7p+eUteWZqOeahCBFTUMg5piv5ZCm5aKe5Yqg44CCIiwiZW5fdXMiOiJFeHBvc2UgdGhlIGNvbGxlY3RvciB0byBsaWdodC4gV2F0Y2ggdGhlIEVNQyBzdG9yZWQgYnkgdGhlIGFkamFjZW50IHJlbGF5LiJ9LCJkdXJhdGlvbiI6MTg3LCJjb2xvciI6IndoaXRlIiwicGxhY2VOZWFyVGFyZ2V0Ijp0cnVlLCJhdHRhY2hLZXlGcmFtZSI6dHJ1ZSwicG9pbnQiOls0LjUsMi44LDQuNV19LHsidHlwZSI6ImhpZ2hsaWdodF9zZWN0aW9uIiwiaWQiOiJ0aHJlZV8wMjgiLCJjb2xvciI6IndoaXRlIiwiZHVyYXRpb24iOjgzLCJibG9ja1BvcyI6WzQsMiw0XSwiYmxvY2tQb3MyIjpbNCwyLDRdfSx7InR5cGUiOiJpZGxlIiwiaWQiOiJ0aHJlZV8wMjkiLCJkdXJhdGlvbiI6MTN9LHsidHlwZSI6ImlkbGUiLCJpZCI6InRocmVlXzAzMCIsImR1cmF0aW9uIjoxODZ9LHsidHlwZSI6InJvdGF0ZV9jYW1lcmFfeSIsImlkIjoidGhyZWVfMDMxIiwiZGVncmVlcyI6LTE0LCJkdXJhdGlvbiI6MjR9LHsidHlwZSI6ImlkbGUiLCJpZCI6InRocmVlXzAzMiIsImR1cmF0aW9uIjoyOH0seyJ0eXBlIjoidGV4dCIsImlkIjoiZm91ciIsInRleHQiOnsiemhfY24iOiLmo4Dmn6Xnu6fnlLXlmajnmoQgRU1DIOivu+aVsO+8jOWGjeaKiuiDvemHj+S6pOe7meWHneiBmuWZqOOAgiIsImVuX3VzIjoiQ2hlY2sgdGhlIHJlbGF5J3MgRU1DIHJlYWRpbmcgYmVmb3JlIHBhc3NpbmcgZW5lcmd5IHRvIHRoZSBjb25kZW5zZXIuIn0sImR1cmF0aW9uIjoxNzIsImNvbG9yIjoib3V0cHV0IiwicGxhY2VOZWFyVGFyZ2V0Ijp0cnVlLCJhdHRhY2hLZXlGcmFtZSI6dHJ1ZSwicG9pbnQiOlszLjUsMi44LDQuNV19LHsidHlwZSI6ImlkbGUiLCJpZCI6ImZvdXJfMDM0IiwiZHVyYXRpb24iOjE3fSx7InR5cGUiOiJoaWdobGlnaHRfc2VjdGlvbiIsImlkIjoiZm91cl8wMzUiLCJjb2xvciI6InNsb3ciLCJkdXJhdGlvbiI6ODksImJsb2NrUG9zIjpbMywyLDRdLCJibG9ja1BvczIiOlszLDIsNF19LHsidHlwZSI6ImhpZ2hsaWdodF9zZWN0aW9uIiwiaWQiOiJmb3VyXzAzNiIsImNvbG9yIjoic2xvdyIsImR1cmF0aW9uIjo4OSwiYmxvY2tQb3MiOlszLDIsNF0sImJsb2NrUG9zMiI6WzQsMiw0XSwicGFyYW1ldGVycyI6eyJmbG93IjoiRU1DIiwic291cmNlIjpbNC41LDMuMiw0LjVdLCJ0YXJnZXQiOlszLjUsMy4yLDQuNV19fSx7InR5cGUiOiJpZGxlIiwiaWQiOiJmb3VyXzAzNyIsImR1cmF0aW9uIjo5fSx7InR5cGUiOiJpbmRpY2F0ZV9zdWNjZXNzIiwiaWQiOiJmb3VyXzAzOCIsImJsb2NrUG9zIjpbMywyLDRdfSx7InR5cGUiOiJoaWdobGlnaHRfc2VjdGlvbiIsImlkIjoiZm91cl8wMzkiLCJjb2xvciI6ImdyZWVuIiwiZHVyYXRpb24iOjU0LCJibG9ja1BvcyI6WzMsMiw0XSwiYmxvY2tQb3MyIjpbMywyLDRdfSx7InR5cGUiOiJpZGxlIiwiaWQiOiJmb3VyXzA0MCIsImR1cmF0aW9uIjoxNzJ9XX1dfQ==

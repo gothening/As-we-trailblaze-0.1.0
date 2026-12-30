@@ -1,0 +1,18 @@
+22 [02:45:39] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded 206/206 KubeJS client scripts in 0.236 s with 0 errors and 0 warnings
+22 [02:46:29] [Render thread/INFO] [KubeJS Server/]: Added 51 recipes, removed 23 recipes, modified 1 recipes, with 0 failed recipes taking 1.097 s in total
+22 [02:46:16] [modloading-sync-worker/ERROR] [minecraft/Util]: Entity chicken_roost:c_vanilla has no attributes
+22 [02:46:54] [ProjectE UUID Checker Server/ERROR] [mo.pr.PECore/FATAL]: Caught exception in UUID Checker thread!
+23 [02:48:33] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded 206/206 KubeJS client scripts in 0.235 s with 0 errors and 0 warnings
+23 [02:49:03] [Render thread/INFO] [KubeJS Server/]: Added 51 recipes, removed 23 recipes, modified 1 recipes, with 0 failed recipes taking 1.033 s in total
+23 [02:48:50] [modloading-sync-worker/ERROR] [minecraft/Util]: Entity chicken_roost:c_vanilla has no attributes
+23 [02:49:28] [ProjectE UUID Checker Server/ERROR] [mo.pr.PECore/FATAL]: Caught exception in UUID Checker thread!
+24 [02:53:01] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded 187/187 KubeJS client scripts in 1.217 s with 0 errors and 0 warnings
+24 [02:53:22] [Render thread/INFO] [KubeJS Server/]: Added 51 recipes, removed 23 recipes, modified 1 recipes, with 0 failed recipes taking 1.050 s in total
+24 [02:53:09] [modloading-sync-worker/ERROR] [minecraft/Util]: Entity chicken_roost:c_vanilla has no attributes
+24 [02:54:47] [Render thread/ERROR] [minecraft/Util]: Entity chicken_roost:c_vanilla has no attributes
+26 [03:02:51] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded 206/206 KubeJS client scripts in 0.273 s with 0 errors and 0 warnings
+26 [03:03:11] [Render thread/INFO] [KubeJS Server/]: Added 51 recipes, removed 23 recipes, modified 1 recipes, with 0 failed recipes taking 1.117 s in total
+26 [03:02:58] [modloading-sync-worker/ERROR] [minecraft/Util]: Entity chicken_roost:c_vanilla has no attributes
+26 [03:05:59] [Render thread/ERROR] [minecraft/Util]: Entity chicken_roost:c_vanilla has no attributes
+31	[15:56:32] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded 206/206 KubeJS client scripts in 1.28 s with 0 errors and 0 warnings
+32	[16:00:10] [modloading-worker-0/INFO] [KubeJS Client/]: Loaded 206/206 KubeJS client scripts in 0.273 s with 0 errors and 0 warnings

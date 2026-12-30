@@ -1,0 +1,109 @@
+# key|第二镜|second shot|末镜（空白沿用专用提示）|last shot
+001|先接电。把富集铁和供碳的灌注材料分开备好。|Connect power. Keep Enriched Iron separate from the carbon source.||
+002|把红石粉送入已经通电的富集仓。|Feed Redstone Dust into the powered chamber.|从成品槽取出富集红石，交给冶金灌注机。|Take Enriched Redstone from the output to the Metallurgic Infuser.
+003|接入钢粉和电力。旁边的普通熔炉用来对照供能方式。|Supply Steel Dust and power. Compare the energy source with a regular furnace.||
+004|这次用竹子作原料。圆石走另一条粉碎配方。|Start with bamboo. Cobblestone uses a separate crushing recipe.||
+005|粉碎机先靠启动电源制出第一批生物燃料。|Start the Crusher on external power to make the first batch of Bio Fuel.|把发电机接到粉碎机或独立负载上，确认用电端有了供电。|Connect the generator to the Crusher or another load. Check for power at the load.
+006|给采矿机接电。在范围内放一块铁矿石和一块煤矿石作对照。|Power the miner. Place iron ore and coal ore inside its range for comparison.||
+007|准备十个木炭块。锇从化学品输入端接入。|Prepare ten Charcoal Blocks. Connect osmium to the chemical input.|压缩完成后取走钻石。升级为工厂可以并行加工多批。|Collect the diamond. A factory upgrade can compress several batches in parallel.
+008|分别准备锇锭和富集红石。两者都走物品输入。|Supply Osmium Ingots and Enriched Redstone as two separate item inputs.|取出四个基础控制电路，留给后续机器合成。|Take four Basic Control Circuits for the next machine crafts.
+009|准备合成公式、钢锭、玻璃和铝锭。|Prepare a Crafting Formula, steel, glass and an aluminium ingot.||
+010|给液化器供电。在食物槽里放入腐肉。|Power the Liquifier and place Rotten Flesh in the food slot.||
+011|先把液态营养糊剂转成化学品，再把它和棕色蘑菇分别送入种植站。|Convert Nutritional Paste into a chemical. Supply it separately from the Brown Mushroom.|每轮需要 200 单位营养糊剂。原料槽中的蘑菇可以继续使用。|Each cycle needs 200 units of paste. The mushroom in the input slot stays for the next cycle.
+012|接通电力，把橡木原木放进锯木机。|Power the Sawmill and feed it an Oak Log.||
+013|给充能台接电，再拿出需要补充电量的机器人。|Power the Chargepad and bring a Robit that needs charging.||
+014|给石磨接上转动的轴，准备一份小麦。|Connect the Millstone to a rotating shaft and prepare wheat.|用漏斗接走小麦粉。配方还有机会额外产粉或掉落种子。|Collect Wheat Flour in the hopper. Extra flour and seeds are possible by-products.
+015|让水处于鼓风机和沙子之间。把沙子放到气流经过的位置。|Put water between the fan and the sand. Place the sand in the airflow.||
+016|接上动力，在搅拌头下放工作盆。把盐和水分别送入盆中。|Power the mixer and place a Basin below its head. Add salt and water separately.|从工作盆抽出盐水，接到电解分离器的流体输入。|Drain the brine into the Electrolytic Separator's fluid input.
+017|先驱动鼓风机，再把分散网装到出风侧。|Start the fan and fit the diffuser to its outlet.||
+018|给两轮接入方向相反的动力，准备一份岩浆膏。|Drive the wheels in opposite directions. Prepare one Magma Cream.|在下方收取烈焰粉，留作燃料或后续材料。|Collect Blaze Powder below the wheels for fuel or crafting.
+019|把圆石送到动力冲压机下方的置物台上。|Set Cobblestone on the Depot under the powered press.||
+022|普通冲压机靠旋转动力工作。旁边的工厂使用电力。|The press runs on rotation. The factory beside it uses electricity.|这两种设备都能把圆石冲压成深板岩圆石。|Both setups press Cobblestone into Cobbled Deepslate.
+023|向酿液桶注入一桶水，再准备肉类和作物。|Fill the Vat with one bucket of water. Prepare meat and a crop.||
+024|准备一根木棍，从酿液桶接出 100 mB 营养精华液。|Prepare a stick and draw 100 mB of Nutrient Distillation from the Vat.|拿取营养精华棒，继续橡木鸡任务。|Take the Nutritious Stick to the Oak Chicken quest.
+025|先装电容并接电。从箱中取一块无限粉块交给半自磨机。|Fit a capacitor and supply power. Feed one Block of Grains of Infinity from storage.||
+026|插入电容并供电，准备铁锭和铜锭各一枚。|Fit a capacitor and supply power. Prepare one Iron Ingot and one Copper Ingot.|取出两枚导电合金锭，用来制造末影接口的元件。|Collect two Conductive Alloy Ingots for Ender IO components.
+027|放入书与笔和黏液球，另备 15 颗青金石与足够的经验。|Supply a Book and Quill, a Slimeball, 15 Lapis Lazuli and enough experience.|在铁砧上为镐附上精准采集，就能把原矿石送去增产。|Apply Silk Touch to the pickaxe at an anvil. Mine intact ore for processing.
+028|把铁质刷石机放在水和岩浆之间，在上方留出收集位置。|Set the Iron Block Generator between water and lava. Leave room for storage above it.||
+029|看岩浆桶图标辨认流体。罐体只展示空壳。|The Lava Bucket icon identifies the fluid. The tank shell stays empty.|把岩浆送到热力发电机旁，继续检查发电条件。|Move the lava beside a Heat Generator and check the conditions for power generation.
+030|把岩浆放到发电机的相邻位置。空罐只表示中转环节。|Place lava beside the generator. The empty tank marks the transfer step.|从发电机的输出端接线，确认富集仓能收到电力。|Wire the output to the Enrichment Chamber and check that it receives power.
+031|给化学氧化机接电，用漏斗把硫粉送进物品槽。|Power the Chemical Oxidizer. Feed Sulfur Dust through a hopper.|二氧化硫走加压管，在化学灌注器里与氧气汇合。|Carry sulfur dioxide through a pressurized tube to meet oxygen in the Chemical Infuser.
+032|先接水和电，再给两种气体各留一个出口。|Supply water and power. Leave a separate outlet for each gas.||
+033|接上水管和加压管，先把转换机切到蒸发方向。|Connect a water pipe and a pressurized tube. Start in the fluid-to-chemical mode.||
+034|从氧化机接入二氧化硫，从电解分离器接入氧。|Bring sulfur dioxide from the Oxidizer and oxygen from the Separator.|把三氧化硫送去下一个灌注器，加入水蒸气制硫酸。|Transfer sulfur trioxide to another infuser and add water vapor to make sulfuric acid.
+035|把铁矿石送到物品侧。两种同名硫酸中要选化学品。|Feed iron ore as an item. Choose sulfuric acid in chemical form.|用加压管接走污浊铁矿浆，送入化学清洗机。|Send Dirty Iron Slurry through a pressurized tube to the Chemical Washer.
+036|轻石脑油用流体管输送，水蒸气用加压管输送。|Pipe in liquid naphtha and supply water vapor through a pressurized tube.|每 2 mB 轻石脑油配 10 单位水蒸气，得到 1 单位乙烯。把它送去结晶。|Combine 2 mB of naphtha with 10 units of water vapor. Send the resulting unit of ethene to the Crystallizer.
+037|把清洗机产出的乙烯接入结晶器的化学品输入。|Connect ethene from the Washer to the Crystallizer's chemical input.|每 100 单位乙烯得到一颗 HDPE 球。收好后再加工成板。|Every 100 units of ethene yield one HDPE Pellet. Process the pellets into sheets later.
+038|先接氯化氢的加压管，再从料箱送入铁矿石。|Supply hydrogen chloride through a pressurized tube before inserting iron ore.|从这一批取出四个铁碎片，交给提纯仓。|Take four Iron Shards from this batch to the Purification Chamber.
+039|先接氧气，再选择铁矿石或上游的铁碎片。|Supply oxygen, then choose iron ore or Iron Shards from the previous step.||
+040|先放粗硅，再接 100 mB 熔岩和 100 单位氧气。|Insert Raw Silicon, then supply 100 mB of lava and 100 units of oxygen.|取出赛特斯石英水晶，送到充能器中。|Transfer the Certus Quartz Crystal to a Charger.
+041|在成形的塔上分别接入水和热源。|Connect water and a separate heat source to the assembled tower.||
+042|让电缆通到电阻型加热器，热导线从加热器接到塔阀。|Wire the Resistive Heater to power and run a heat conductor to the tower valve.|检查阀端是否升温，再观察蒸馏塔的产量变化。|Check for rising temperature at the valve, then watch the tower's production rate.
+043|从箱子里取煤，放进固体燃料加热器。|Take coal from the chest and feed it to the Fuelwood Heater.|把热量送到同一处塔阀。换热源时保留这段热导线。|Deliver heat to the same valve. Keep this conductor when switching heaters.
+044|在白天检查太阳能板上方有没有遮挡，再接储能设备。|In daylight, check the space above the panels and connect an Energy Cube.||
+046|离心机顶部装好核心后，在侧面接流体处理插件。|Fit the core above the Centrifuge and attach a Fluid Addon on the side.|一份碳纤维配 1,000 mB 硅清洗液，得到四片硅晶圆。|One Carbon Fibre Strand and 1,000 mB of Silicon Wash yield four Silicon Wafers.
+047|给精炼厂接电。沙子进物品槽，硅清洗液走流体入口。|Power the Refinery. Insert sand in the item slot and pipe in Silicon Wash.||
+048|把通电的泵放在油源上方。桶图标标出原油的位置。|Place a powered pump over the oil source. Follow the Crude Oil Bucket icon.|把原油送到精炼厂。分馏可以接着看油品教程。|Send the crude oil to the Refinery. Continue with the oil fractionation lesson.
+049|先搭好装配器的机器核心，再依次检查四个料槽。|Fit the Assembler's machine cores, then check the four input slots in order.|取出处理器，留给磁通门合成。|Keep the Processing Unit for the Flux Gate recipe.
+050|确认机器已经展开，再把末地石送入进料口。|Wait for the machine to assemble before feeding in End Stone.||
+051|给铸造器供电。准备二氧化硅粉和煤粉各一份。|Power the Foundry. Prepare one Silicon Dioxide Dust and one Coal Dust.|收取 AE2 硅。需要印刷硅时，把它送入压印器。|Collect AE2 Silicon and send it to the Inscriber for Printed Silicon.
+052|给激光臂供电，保持红石信号关闭。|Power the Laser Arm and leave its redstone signal off.|收取高级计算引擎，供后续高级部件合成。|Collect the Advanced Computing Engine for later machine components.
+053|从上方找到铁资源节点。让钻头对准矿层，电缆接到激光臂。|Align the drill over an iron node. Connect power to the Laser Arm.|这里收取完整铁矿石，可以继续送进化学溶解室。|Take intact Iron Ore to the Chemical Dissolution Chamber for further processing.
+054|算两港间距时，把 X、Y、Z 三个方向相隔的格数相加。总计至少 50 格。|Space the ports at least 50 blocks apart. Add the distances along X, Y and Z.|在基地端核对收到的铁矿石。两座港口的间距仅作示意。|Check the Iron Ore at the receiving port. The distance between ports is schematic.
+055|接通电力，分别准备硅压印模板和硅。|Connect power and prepare a Silicon Press and a piece of Silicon.|取走印刷硅，继续处理器组装。模板位要单独检查。|Remove the Printed Silicon for processor assembly and check the press slot.
+056|让压印器接入 AE 供能，备好硅和硅压印模板。|Supply AE power to the Inscriber. Prepare Silicon and a Silicon Press.|把印刷硅留给下一步处理器组装。|Set aside Printed Silicon for the processor assembly step.
+057|先给充能器接电，手持一颗普通赛特斯石英水晶。|Power the Charger and hold a regular Certus Quartz Crystal.|把充能赛特斯石英水晶交给融合机，接着制作玫瑰石英。|Take the Charged Certus Quartz Crystal to the Combiner for Rose Quartz.
+058|给谐振仓放入煤，用一小段 ME 线接上充能器。|Insert coal into the Vibration Chamber. Connect a Charger with a short ME cable.|检查充能器里的水晶。燃料耗尽时，记得给小型网络补充能源。|Check the crystal in the Charger. Refill the chamber when the network runs low on fuel.
+059|接上旋转动力，把四个动力合成器排成两行两列。|Supply rotation and arrange four Mechanical Crafters in a two-by-two square.||
+060|把工作台送上置物台。给机械手接上旋转动力和钢制机壳。|Set a Crafting Table on the Depot. Give the Deployer rotation and a Steel Casing.|等机械手抬起，取走公式装配器。|Wait for the hand to lift, then collect the Formulaic Assemblicator.
+062|检查流体核心与端口。搅拌作业和内置动力合成器的合成作业分开选择。|Check the fluid core and ports. Mixing and Mechanical Crafter operations use different modes.|收取两颗福鲁伊克斯水晶，接着制作 ME 线缆。|Take both Fluix Crystals and use them for ME cabling.
+065|装好电容，在工具位放入斧和剪刀。|Fit a capacitor. Place an axe and shears in the tool slots.|取出 Z-逻辑控制器，留给高级物品过滤器。|Keep the Z-Logic Controller for the Advanced Item Filter.
+066|先安装电容，取出装有末影人灵魂的灵魂瓶。|Install the capacitor. Use a Soul Vial containing an Enderman.||
+067|用已绑定末影人灵魂的刷怪笼。把调试区和收集区隔开。|Use a spawner bound to an Enderman. Separate the test area from the collection area.||
+068|先给反应仓供电。物质球放物品槽，熔岩接流体端。|Power the chamber. Keep the Matter Balls in the item slot and feed lava through the fluid port.|从输出槽取出奇点，留给后续量子工业配方。|Take the Singularity from the output slot and keep it for quantum recipes.
+069|先给合金炉供电，再接入两种粉末和一种化学品。|Power the Alloyer before connecting two powders and a chemical.||
+070|接通电力，把药水和水蒸气分开输送。|Power the machine. Supply the potion and water vapor separately.|取出雾化药水。普通迅捷药水的速度效果从 3 分钟延长到 30 分钟。|Collect the nebulized potion. The regular Swiftness effect lasts 30 minutes here, up from 3.
+072|从油品线引出一股原油。先保持右边的负载断开。|Divert some crude oil from the oil line. Leave the load on the right disconnected at first.|观察离心机的能量条。接上电缆后再看它能否供电。|Watch the Centrifuge's energy bar as you connect the generator.
+073|让泵底贴着水源。先不装升级，抽一次普通水。|Put the intake directly above a water source and pump ordinary water without an upgrade.|确认出液变为重水，再送到电解分离器制氘。|Check that the outlet now contains Heavy Water. Send it to the Electrolytic Separator for deuterium.
+074|取水口正下方要有水源。先检查泵所在的生物群系。|Place a water source directly under the intake. Check the biome at the pump.|从泵顶接走海水，送进蒸馏塔制氯化钾。|Pipe seawater from the top into the evaporation plant for potassium chloride.
+075|给压缩机单独接电，检查周围的进气空间。|Give the compressor its own power connection and check the air intake.|把冷凝后的液态压缩空气送到吸附分离器。|Send the condensed liquid air to the Adsorption Separator.
+076|从上方看，液态压缩空气和木炭粉各有一个入口。|From above, locate the liquid air inlet and the Charcoal Dust slot.||
+077|先看空的化学品槽，再把六氟化铀接到输入侧。|Check the empty chemical tanks before feeding Uranium Hexafluoride.|核对出口标签后，向裂变反应堆输送裂变燃料。|Check the outlet label before sending Fissile Fuel to the reactor.
+078|把核废料接进活化器。先保留上方的遮光块。|Feed Nuclear Waste to the activator. Leave the shade in place for now.|取出的钋可制成钋球，也可进入超临界移相器。|Use Polonium for pellets or send it to the Supercritical Phase Shifter.
+079|保留头顶的遮挡。左边是太阳能机，给电动机另接电缆。|Keep the roof in place. Compare the solar machine on the left with the wired activator.|遮挡下，通电的机器把 10 单位核废料转成了 1 单位钋。|Under cover, the powered machine converted 10 units of Nuclear Waste to 1 unit of Polonium.
+080|先选水冷。找出燃料入口和独立的冷却水入口。|Select water cooling. Locate separate ports for fuel and coolant.||
+081|把水和过热钠分别引到锅炉阀。|Route water and Superheated Sodium to separate Boiler Valves.||
+082|从锅炉接入蒸汽。找到回水管和供电线各自的出口。|Bring in steam from the boiler. Locate the water return and the power cable.||
+083|给发射器接电，沿发射方向找到增幅器。|Power the Laser and locate the Amplifier along its firing line.|沿光路继续检查聚变点火组件。完整点火步骤见反应堆教程。|Trace the beam to the fusion ignition assembly. Continue with the reactor lesson for ignition.
+084|重水电解制氘，锂经活化制氚。两条管线在这里汇合。|Electrolyze Heavy Water for deuterium and activate lithium for tritium. Bring the two lines together here.||
+085|找到带线圈的供能端口。把钋和反物质的接口分开。|Locate the coiled power port. Keep the Polonium input and Antimatter output separate.|将反物质接到核合成器。也可以把它加工成反物质球。|Route Antimatter to the Nucleosynthesizer or process it into pellets.
+086|先看普通线圈。电力从外侧端口送入，钋走另一侧的化学品接口。|Start with the standard coil. Connect power to the outer port and supply Polonium through a separate port.|供电相同时，增压线圈更早产出反物质。查看输出槽，确认能接入核合成器。|At the same input power the upgraded coil produced Antimatter sooner. Check the output before connecting a Nucleosynthesizer.
+087|给机器接电，准备一份富集热核和一单位反物质。|Power the machine. Prepare one Enriched Thermonuclear and one unit of Antimatter.|把富集闪耀送到合金炉，继续制作富集光谱。|Take Enriched Shining to the Alloyer for Enriched Spectrum.
+088|对照普通机。大型机展开后占三格见方，转到背面找接口。|Compare the standard model with the three-block-wide machine. Turn to the back to locate its ports.|从背面上排中间取出一份 UU 物质。断电时两路原料会留在机内。|Extract one UU Matter at the upper center on the back. Both ingredients stay in place without power.
+089|先给辐照器接电，再检查中子源球的物品槽。|Power the Irradiator and locate the Neutron Source Pellet slot.|确认出口是锎，再接到后续活化或中子源生产线。|Check for Californium at the outlet before connecting the next activation or neutron source line.
+090|一块 HDPE 板进物品槽。氯化氢从化学品管送入。|Feed one HDPE Sheet into the item slot. Pipe in Hydrogen Chloride.|收取聚氯乙烯板。另一个槽里的乙烯也要用物品管搬运。|Collect the PVC Plate. Use item transport for the Ethylene in the second slot as well.
+091|对照富集仓和清洗机，这次把污浊铁粉交给中央的再处理机。|Compare the Enrichment Chamber and Washer. Feed Dirty Iron Dust to the Reprocessor in the center.|把铁粉送进通电的熔炼室，继续烧炼铁锭。|Send Iron Dust to an Energized Smelter for iron ingots.
+092|在主世界给采集器供电。先留着上方的遮挡，再观察空槽。|Power the collector in the Overworld. Leave the cover in place and check the empty tank.|把收集到的不稳定维度气体送入加压反应室，继续制作空晶体。|Route Unstable Dimensional Gas to the Pressurized Reaction Chamber for Empty Crystals.
+093|把收集箱里的泥土分几次投入回收机。|Feed several batches of dirt from the chest into the Recycler.||
+094|利用已有闭环。先检查传感器，再准备铀粉和辐水晶。|Use the existing loop. Check the sensor and prepare Uranium Dust and Fluxite.||
+096|对照传统加速环。给 AE 粒子对撞机接通网络，先看终端库存。|Compare the accelerator ring with the AE Particle Collider. Power the network and check storage first.|有可用存储时，终端增加一份钚粉。存储不可用时检查机器输出槽。|With storage available, the terminal gains one Plutonium Dust. Otherwise check the machine's output slot.
+097|||收起哭泣的黑曜石，再查看通向炼狱工作台的任务。|Collect Crying Obsidian and check the quest leading to the next table.
+099|||取出终焉工作台。下一阶可以使用九行九列的极限合成网格。|Take the Extreme Crafting Table. It unlocks a nine-by-nine crafting grid.
+101|先看环境读数。测试世界的背景值是 0.1 μSv/h。|Check the ambient reading first. The test world measured 0.1 µSv/h.|接上负载后储能下降。断开负载，储能又开始回升。|Stored energy fell under load. Disconnecting the load let the buffer refill.
+102|普通过滤升级用于抽重水。这里给先进电动泵装离子膜升级。|The Filter Upgrade is for Heavy Water. Install the Ionic Membrane Upgrade in this advanced pump.|先把富硅岩燃料转成化学品，与甲烷灌注后再冷凝成火箭燃料。|Convert Rich Naquadah Fuel to a chemical. Infuse it with methane, then condense the Rocket Fuel.
+103|对照普通收集器。先给集成机充电，再接加压管。|Compare the regular collector. Charge the integration model before connecting its pressurized tube.|从物品槽取出中子锭。复制收集器是另一条配方。|Collect the Neutronium Ingot from the item slot. Duplicating the collector uses a separate recipe.
+104|先核对机型。奇点压缩机拒收五重压缩沙，改用基础中子态素压缩机。|The Singularity Compressor rejects this sand. Switch to the Neutronium Compressor.|把十重压缩沙送入锇压缩机，加入 UU 物质制作人造太阳外壳。|Feed the Decuple Compressed Sand to the Osmium Compressor with UU Matter for an Artificial Sun Casing.
+105|十重压缩沙可加工成太阳外壳。这里沿用已经搭好的结构。|Decuple Compressed Sand is used for the casing. Start with the assembled Artificial Sun.|检查负载有没有收到电力，再确认储罐中收集的是氦。|Check for power at the load and helium in the Chemical Tank.
+106|先接电，核对目标图标的大小。这里使用一枚回响碎片。|Connect power and check the size of the target fragment. Use one Echo Shard.||
+107|俯看注入器的摆位。先检查每个注入器的等级和供能。|Look down on the injectors. Check the tier and power supply of each one.||
+109|先从上方检查刷怪笼四周。留出一条通往磨床的路径。|Inspect the spawner from above. Leave a clear path to the Grinder.|确认这只生物进入磨床的工作区，再检查掉落物收集。|Check that the mob enters the Grinder's working area before inspecting drop collection.
+110|接好供电线和收集端，再让一只测试生物进入范围。|Connect power and a collection point before letting one test mob enter the area.|检查漏斗是否收到了掉落物。这里以腐肉为例。|Check the hopper for drops. This example shows Rotten Flesh.
+111|沿用已经闭合的环路。准备两个黑洞物品。|Start with a closed accelerator loop and two Black Hole items.|在对撞出口收取暗物质，留给后面的红物质路线。|Collect Dark Matter at the collision output and keep it for Red Matter.
+112|先选目标物。把目标样品与提供 EMC 的物品分开。|Choose a target first. Keep the sample separate from the items that supply EMC.||
+113|在有光照的位置放下收集器，让它紧挨继电器。|Place the collector in the light, directly beside the relay.|检查继电器的 EMC 读数，再把能量交给凝聚器。|Check the relay's EMC reading before passing energy to the condenser.
+114|从侧面看，继电器放在收集器与凝聚器之间。|From the side, check that the relay sits between the collector and condenser.|检查凝聚器的 EMC 是否增加，接着选择转化目标。|Watch the condenser's EMC rise, then choose a target item.
+117|在终局测试台上，给创造能量立方接一台独立的粉碎机。|At the endgame test bench, connect the Creative Energy Cube to a single Crusher.|顺着电缆检查粉碎机的储能条。这里单独测试供电。|Follow the cable to the Crusher's energy bar and check that it charges.
+118|先检查创造能源的物品图标，准备一台装好电容的 SAG 磨粉机。|Check the Creative Power item and prepare a SAG Mill with a capacitor installed.|观察磨粉机是否获得电力，再接入实际测试线路。|Check the mill's power buffer before extending the test circuit.
+119|先记下放置前的 GP 供给读数，再放下创造磨坊。|Note the GP supply before placing the Creative Mill.||
+120|用一小段 ME 线接入驱动器和终端。|Connect a drive and a terminal with a short run of ME cable.|打开终端，确认这个小型网络已能访问存储。|Open the terminal and check that the network can access storage.
+123|先对照两个物品图标，再看各自标出的能量单位。|Compare the two capacitor icons and read the energy unit on each.|给匹配的测试负载供电，分别检查 OP 与 FE 读数。|Connect compatible loads and check the OP and FE readings separately.

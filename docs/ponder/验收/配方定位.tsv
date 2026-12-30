@@ -1,0 +1,138 @@
+﻿配方ID	关联分镜	配方管理器	JEI分类	展示ID	已实例化布局数
+ad_astra:compressing/iron_plate_from_compressing_iron_ingot	115	已注册	ad_astra:compressing	ad_astra:compressing/iron_plate_from_compressing_iron_ingot	1
+advanced_ae:singularity	068	已注册	advanced_ae:reaction_chamber	advanced_ae:singularity	1
+ae2:charger/charged_certus_quartz_crystal	057	已注册	ae2:charger	ae2:charger/charged_certus_quartz_crystal	1
+ae2:inscriber/silicon_print	056	已注册	ae2:inscriber	ae2:inscriber/silicon_print	1
+avaritia:blaze_axe	098	已注册	avaritia:nether_craft	avaritia:blaze_axe	1
+avaritia:extreme_crafting_table	099	已注册	avaritia:end_craft	avaritia:extreme_crafting_table	1
+avaritia:infinity_ingot	100	已注册	avaritia:extreme_craft	avaritia:infinity_ingot	1
+avaritia_tweak:avaritia_crafting_table	099	已注册	avaritia:end_craft	avaritia_tweak:avaritia_crafting_table	1
+avaritia_tweak:from_5xsand_to_10xsand	104	已注册	avaritia:compressor	avaritia_tweak:from_5xsand_to_10xsand	1
+brineline:brine_electrolysis	032	已注册	ae2mm:ae_factory_processing | mekanism:separating	brineline:brine_electrolysis	2
+brineline:lithium_adsorption	076	已注册	mekanismelements:adsorption	brineline:lithium_adsorption	1
+brineline:lithium_evaporation	041	已注册	ae2mm:ae_factory_processing | mekanism:evaporating	brineline:lithium_evaporation	2
+cobblegengalore:blockgen/atm/ancient_stone	028	已注册	cobblegengalore:blockgen	cobblegengalore:blockgen/atm/ancient_stone	1
+cobblegengalore:blockgen/cobblestone	028	已注册	cobblegengalore:blockgen	cobblegengalore:blockgen/cobblestone	1
+create:deploying/formulaic_assemblicator_from_crafting_table	009 | 060	已注册	create:deploying	create:deploying/formulaic_assemblicator_from_crafting_table	1
+create:milling/wheat	014	已注册	create:crushing | create:milling	create:milling/wheat	2
+create:mixing/compat/ae2/fluix_crystal	062	已注册	create:mixing | mekanicalcreate:fluid_mekanical_factory	create:mixing/compat/ae2/fluix_crystal | create:mixing/compat/ae2/fluix_crystal/mekanicalcreate_mixing/create_mechanical_mixer	2
+create:pressing/iron_ingot	019	已注册	create:pressing	create:pressing/iron_ingot	1
+create:splashing/sand	015	已注册	create:fan_washing	create:splashing/sand	1
+draconicevolution:components/awakened_core	107	已注册	ae2mm:ae_crafting_core | draconicevolution:fusion_crafting	draconicevolution:components/awakened_core	2
+draconicevolution:machines/awakened_crafting_injector	107	已注册	ae2mm:ae_crafting_core | draconicevolution:fusion_crafting	draconicevolution:machines/awakened_crafting_injector	2
+enderio:alloy_smelting/conductive_alloy_ingot	026	已注册	ae2mm:ae_factory_processing | enderio:alloy_smelting	enderio:alloy_smelting/conductive_alloy_ingot	2
+enderio:enchanting/silk_touch	027	已注册	enderio:enchanter	enderio:enchanting/silk_touch_1	1
+enderio:fermenting/fluid_nutrient_distillation_still	023	已注册	enderio:vat_fermenting	enderio:fermenting/fluid_nutrient_distillation_still	1
+enderio:slicing/z_logic_controller	065	已注册	enderio:slicing	enderio:slicing/z_logic_controller	1
+enderio:soulbinding/ender_crystal	066	已注册	enderio:soul_binding	enderio:soulbinding/ender_crystal	1
+enderio:soulbinding/powered_spawner	066	已注册	enderio:soul_binding	enderio:soulbinding/powered_spawner	1
+enderio_evolution:sag_milling/infinity_dust_block	025	已注册	ae2mm:ae_factory_processing | enderio:sagmilling	enderio_evolution:sag_milling/infinity_dust_block	2
+kubejs:alloying/calorite	extraterrestrial_alloys	已注册	mekanism:alloyer	kubejs:alloying/calorite	1
+kubejs:alloying/ostrum	extraterrestrial_alloys	已注册	mekanism:alloyer	kubejs:alloying/ostrum	1
+kubejs:alloying/ostrum1	extraterrestrial_alloys	已注册	mekanism:alloyer	kubejs:alloying/ostrum1	1
+kubejs:alloying/polyvinyl_chloride	069	已注册	mekanism:alloyer	kubejs:alloying/polyvinyl_chloride	1
+kubejs:alloying/radiance_dust	069	已注册	mekanism:alloyer	kubejs:alloying/radiance_dust	1
+kubejs:alloying/spectrum	069 | spectrum	已注册	mekanism:alloyer	kubejs:alloying/spectrum	1
+kubejs:artificial_sun_casing_from_compressed_sand_10	sun_casing | 104 | 105	已注册	ae2mm:ae_factory_processing | mekanism:compressing	kubejs:artificial_sun_casing_from_compressed_sand_10	2
+kubejs:brown_mushroom_from_nutritional_paste	011	已注册	mekanism:planting	kubejs:brown_mushroom_from_nutritional_paste	1
+kubejs:chemical_demolition/hdpe	090	已注册	mekanismelements:chemical_demolition	kubejs:chemical_demolition/hdpe	1
+kubejs:chemical_infusing/rocket_fuel	034 | rocket_fuel_chemical | 102	已注册	ae2mm:ae_factory_processing | mekanism:chemical_infusing	kubejs:chemical_infusing/rocket_fuel	2
+kubejs:chicken_food_tier_1_from_nutrient_distillation	024	已注册	enderio:tank	kubejs:chicken_food_tier_1_from_nutrient_distillation	1
+kubejs:combining/kubejs_polished_rose_quartz_from_charged_certus_quartz_crystal	008 | rose_quartz	已注册	mekanism:combining	kubejs:combining/kubejs_polished_rose_quartz_from_charged_certus_quartz_crystal	1
+kubejs:combining/kubejs_supernova_alloy_from_star_fuel	supernova_alloy	已注册	mekanism:combining	kubejs:combining/kubejs_supernova_alloy_from_star_fuel	1
+kubejs:combining/mekanism_control_circuit_basic	008	已注册	mekanism:combining	kubejs:combining/mekanism_control_circuit_basic	1
+kubejs:crush_magma_cream_to_blaze_powder	018	已注册	create:crushing	kubejs:crush_magma_cream_to_blaze_powder	1
+kubejs:curium_from_mekanismelements_curium	037	已注册	ae2mm:ae_factory_processing | mekanism:crystallizing	kubejs:curium_from_mekanismelements_curium	2
+kubejs:dew_of_the_void_from_liquid_darkness	023	已注册	enderio:vat_fermenting	kubejs:dew_of_the_void_from_liquid_darkness	1
+kubejs:diamond_from_charcoal_blocks	007	已注册	ae2mm:ae_factory_processing | mekanism:compressing	kubejs:diamond_from_charcoal_blocks	2
+kubejs:electric_neutron_activator_from_reaction_chamber	068 | 079	已注册	advanced_ae:reaction_chamber	kubejs:electric_neutron_activator_from_reaction_chamber	1
+kubejs:ender_pearl_from_enderman_soul_vial	066	已注册	enderio:soul_binding	kubejs:ender_pearl_from_enderman_soul_vial	1
+kubejs:enriching/yellow_cake_uranium_from_crystal_uranium	002 | uranium_yellowcake	已注册	ae2mm:ae_factory_processing | mekanism:enriching	kubejs:enriching/yellow_cake_uranium_from_crystal_uranium	2
+kubejs:ethene_from_naphtha	036	已注册	ae2mm:ae_factory_processing | mekanism:washing	kubejs:ethene_from_naphtha	2
+kubejs:etrium	etrium	已注册	advanced_ae:reaction_chamber	kubejs:etrium	1
+kubejs:hdpe_pellet_from_ethene	037	已注册	ae2mm:ae_factory_processing | mekanism:crystallizing	kubejs:hdpe_pellet_from_ethene	2
+kubejs:lazy_crushed_deepslate	018	已注册	create:crushing	kubejs:lazy_crushed_deepslate	1
+kubejs:mekanism_steel_casing	009	已注册	create:automatic_shaped | minecraft:crafting	kubejs:mekanism_steel_casing	2
+kubejs:mekanismelements_helium_from_mekanismsun_helium	105	已注册	mekanism:condensentrating | mekanism:decondensentrating	kubejs:/condensentrating/mekanismelements_helium_from_mekanismsun_helium | kubejs:/decondensentrating/mekanismelements_helium_from_mekanismsun_helium	2
+kubejs:mixing_salt_to_brine	016	已注册	create:mixing	kubejs:mixing_salt_to_brine	1
+kubejs:neutron_collector_duplication	103	已注册	advanced_ae:reaction_chamber	kubejs:neutron_collector_duplication	1
+kubejs:nutritious_stick_from_nutrient_distillation	024	已注册	enderio:tank	kubejs:nutritious_stick_from_nutrient_distillation	1
+kubejs:oritech/deepdrill/iron_ore	053	已注册	无独立页面		0
+kubejs:oritech/particle_accelerator/darkmatter	094 | black_hole_dark_matter | 111	已注册	ae2mm:ae_particle_collider | oritech:particle_collision	kubejs:oritech/particle_accelerator/darkmatter	2
+kubejs:plutonium_from_oritech_plutonium_dust	031 | oritech_plutonium	已注册	ae2mm:ae_factory_processing | mekanism:oxidizing	kubejs:plutonium_from_oritech_plutonium_dust	2
+kubejs:polished_rose_quartz_from_charged_certus_quartz_crystal	057	已注册	ae2mm:ae_factory_processing | mekanism:metallurgic_infusing	kubejs:polished_rose_quartz_from_charged_certus_quartz_crystal	2
+kubejs:press_cobblestone_to_cobbled_deepslate	019 | 022	已注册	create:pressing | mekanicalcreate:fluid_mekanical_factory | mekanicalcreate:simulation_chamber	kubejs:press_cobblestone_to_cobbled_deepslate | kubejs:press_cobblestone_to_cobbled_deepslate/mekanicalcreate_pressing/create_mechanical_press	3
+kubejs:recycler/seeds_to_bio_fuel	093	已注册	mekanism:recycling	kubejs:recycler/seeds_to_bio_fuel	1
+kubejs:red_mushroom_from_nutritional_paste	011	已注册	mekanism:planting	kubejs:red_mushroom_from_nutritional_paste	1
+kubejs:rotary/rocket_fuel	033 | rocket_fuel_liquid | rocket_fuel_chemical | 102	已注册	mekanism:condensentrating | mekanism:decondensentrating	kubejs:/condensentrating/rotary/rocket_fuel | kubejs:/decondensentrating/rotary/rocket_fuel	2
+kubejs:sequenced_assembly/pressurized_reaction_chamber	060	已注册	create:sequenced_assembly	kubejs:sequenced_assembly/pressurized_reaction_chamber	1
+kubejs:silicon/reduction_with_coal	051	已注册	oritech:foundry	kubejs:silicon/reduction_with_coal	1
+kubejs:superconductor_from_yttrium_and_oxygen	040 | yttrium_superconductor | strontium_yttrium	已注册	ae2mm:ae_factory_processing | mekanism:reaction	kubejs:superconductor_from_yttrium_and_oxygen	2
+kubejs:transmutation/chaotic	106	已注册	mekanism:transmutation	kubejs:transmutation/chaotic	1
+kubejs:transmutation/uumatter	106	已注册	mekanism:transmutation	kubejs:transmutation/uumatter	1
+kubejs:tungstensteel_from_tungsten_ingot_and_steel	051 | tungsten_steel	已注册	oritech:foundry	kubejs:tungstensteel_from_tungsten_ingot_and_steel	1
+mekanism:chemical_infusing/hydrogen_chloride	034	已注册	ae2mm:ae_factory_processing | mekanism:chemical_infusing	mekanism:chemical_infusing/hydrogen_chloride	2
+mekanism:chemical_infusing/sulfur_trioxide	034	已注册	ae2mm:ae_factory_processing | mekanism:chemical_infusing	mekanism:chemical_infusing/sulfur_trioxide	2
+mekanism:collector/ingot_from_polonium	103	已注册	mekanism:collector	mekanism:collector/ingot_from_polonium	1
+mekanism:crushing/biofuel/bamboo	004	已注册	ae2mm:ae_factory_processing | mekanism:crushing	mekanism:crushing/biofuel/bamboo	2
+mekanism:enriching/enriched/redstone	002	已注册	ae2mm:ae_factory_processing | mekanism:enriching	mekanism:enriching/enriched/redstone	2
+mekanism:evaporating/brine	041	已注册	ae2mm:ae_factory_processing | mekanism:evaporating	mekanism:evaporating/brine	2
+mekanism:oxidizing/sulfur_dioxide	031	已注册	ae2mm:ae_factory_processing | mekanism:oxidizing	mekanism:oxidizing/sulfur_dioxide	2
+mekanism:processing/iron/clump/from_ore	039	已注册	ae2mm:ae_factory_processing | mekanism:purifying	mekanism:processing/iron/clump/from_ore	2
+mekanism:processing/iron/clump/from_shard	039	已注册	ae2mm:ae_factory_processing | mekanism:purifying	mekanism:processing/iron/clump/from_shard	2
+mekanism:processing/iron/shard/from_ore	038	已注册	ae2mm:ae_factory_processing | mekanism:injecting	mekanism:processing/iron/shard/from_ore	2
+mekanism:processing/iron/slurry/clean	036	已注册	ae2mm:ae_factory_processing | mekanism:washing	mekanism:processing/iron/slurry/clean	2
+mekanism:processing/iron/slurry/dirty/from_ore	035	已注册	ae2mm:ae_factory_processing | mekanism:dissolution	mekanism:processing/iron/slurry/dirty/from_ore	2
+mekanism:processing/lategame/plutonium	077 | waste_plutonium	已注册	ae2mm:ae_factory_processing | mekanism:centrifuging	mekanism:processing/lategame/plutonium	2
+mekanism:processing/lategame/plutonium_pellet/from_reaction	waste_pellets	已注册	ae2mm:ae_factory_processing | mekanism:reaction	mekanism:processing/lategame/plutonium_pellet/from_reaction	2
+mekanism:processing/lategame/polonium	078 | 079	已注册	ae2mm:ae_factory_processing | mekanism:activating	mekanism:processing/lategame/polonium	2
+mekanism:processing/lategame/polonium_pellet/from_reaction	waste_pellets	已注册	ae2mm:ae_factory_processing | mekanism:reaction	mekanism:processing/lategame/polonium_pellet/from_reaction	2
+mekanism:processing/steel/enriched_iron_to_dust	001	已注册	ae2mm:ae_factory_processing | mekanism:metallurgic_infusing	mekanism:processing/steel/enriched_iron_to_dust	2
+mekanism:processing/steel/ingot/from_dust_smelting	003	已注册	minecraft:smelting	mekanism:processing/steel/ingot/from_dust_smelting	1
+mekanism:processing/uranium/fissile_fuel	077	已注册	ae2mm:ae_factory_processing | mekanism:centrifuging	mekanism:processing/uranium/fissile_fuel	2
+mekanism:processing/uranium/hydrofluoric_acid	035	已注册	ae2mm:ae_factory_processing | mekanism:dissolution	mekanism:processing/uranium/hydrofluoric_acid	2
+mekanism:reaction/certus_quartz_from_raw_silicon	040	已注册	ae2mm:ae_factory_processing | mekanism:reaction	mekanism:reaction/certus_quartz_from_raw_silicon	2
+mekanism:rotary/sulfuric_acid	033	已注册	mekanism:condensentrating | mekanism:decondensentrating	mekanism:/condensentrating/rotary/sulfuric_acid | mekanism:/decondensentrating/rotary/sulfuric_acid	2
+mekanism:rotary/water_vapor	033	已注册	mekanism:condensentrating | mekanism:decondensentrating	mekanism:/condensentrating/rotary/water_vapor | mekanism:/decondensentrating/rotary/water_vapor	2
+mekanism:sawing/log/oak	012	已注册	ae2mm:ae_factory_processing | mekanism:sawing	mekanism:sawing/log/oak	2
+mekanism:separator/water	032	已注册	ae2mm:ae_factory_processing | mekanism:separating	mekanism:separator/water	2
+mekanism_extras:metallurgic_infusing/alloy/radiance	001	已注册	ae2mm:ae_factory_processing | mekanism:metallurgic_infusing	mekanism_extras:metallurgic_infusing/alloy/radiance	2
+mekanism_extras:nucleosynthesizing/enriched_shining	087 | 088	已注册	ae2mm:ae_factory_processing | mekanism:nucleosynthesizing	mekanism_extras:nucleosynthesizing/enriched_shining	2
+mekanism_extras:rotary/rich_naquadah_fuel	102	已注册	mekanism:condensentrating | mekanism:decondensentrating	mekanism_extras:/condensentrating/rotary/rich_naquadah_fuel | mekanism_extras:/decondensentrating/rotary/rich_naquadah_fuel	2
+mekanismelements:activating/strontium	078 | strontium_yttrium	已注册	ae2mm:ae_factory_processing | mekanism:activating	mekanismelements:activating/strontium	2
+mekanismelements:adsorption/nitrogen	compressed_air_phase | 076	已注册	mekanismelements:adsorption	mekanismelements:adsorption/nitrogen	1
+mekanismelements:evaporating/potassium_chloride	041 | seawater_potassium | 074	已注册	ae2mm:ae_factory_processing | mekanism:evaporating	mekanismelements:evaporating/potassium_chloride	2
+mekanismelements:infinity_ore_reprocessing/dirty_iron	091	已注册	mekanismelements:infinity_ore_reprocessing	mekanismelements:infinity_ore_reprocessing/dirty_iron	1
+mekanismelements:infinity_ore_reprocessing/dirty_osmium	091	已注册	mekanismelements:infinity_ore_reprocessing	mekanismelements:infinity_ore_reprocessing/dirty_osmium	1
+mekanismelements:radiation_irradiating/californium	089	已注册	mekanismelements:radiation_irradiating	mekanismelements:radiation_irradiating/californium	1
+mekanismelements:rotary/compressed_air	compressed_air_phase | 076	已注册	mekanism:condensentrating | mekanism:decondensentrating	mekanismelements:/condensentrating/rotary/compressed_air | mekanismelements:/decondensentrating/rotary/compressed_air	2
+mekanismelements:separating/potassium_chloride	032 | potassium_hydroxide	已注册	ae2mm:ae_factory_processing | mekanism:separating	mekanismelements:separating/potassium_chloride	2
+mekanismgenerators:activating/tritium	078 | lithium_tritium	已注册	ae2mm:ae_factory_processing | mekanism:activating	mekanismgenerators:activating/tritium	2
+mekanismgenerators:chemical_infusing/fusion_fuel	034 | fusion_fuel | 084	已注册	ae2mm:ae_factory_processing | mekanism:chemical_infusing	mekanismgenerators:chemical_infusing/fusion_fuel	2
+mekanismgenerators:separator/heavy_water	032 | heavy_water_deuterium | 073	已注册	ae2mm:ae_factory_processing | mekanism:separating	mekanismgenerators:separator/heavy_water	2
+mekmm:compat/ae2/stamper/printed_logic_processor	055	已注册	mekanism:stamping	mekmm:compat/ae2/stamper/printed_logic_processor	1
+mekmm:compat/ae2/stamper/printed_silicon	055	已注册	mekanism:stamping	mekmm:compat/ae2/stamper/printed_silicon	1
+mekmm:nucleosynthesizing/uu_matter	087 | 088	已注册	ae2mm:ae_factory_processing | mekanism:nucleosynthesizing	mekmm:nucleosynthesizing/uu_matter	2
+mekmm:reaction/empty_crystal	040 | empty_crystal | 092	已注册	ae2mm:ae_factory_processing | mekanism:reaction	mekmm:reaction/empty_crystal	2
+mekmm:recycler/from_dirt	093	已注册	mekanism:recycling	mekmm:recycler/from_dirt	1
+minecraft:crafting_table	059	已注册	create:automatic_packing | create:automatic_shaped | minecraft:crafting	minecraft:crafting_table	3
+minecraft:crying_obsidian	097	已注册	avaritia:sculk_craft	minecraft:crying_obsidian	1
+oritech:assembler/ionthruster	ion_thruster	已注册	oritech:assembler	oritech:assembler/ionthruster	1
+oritech:assembler/plutoniumpelletbasic	049 | plutonium_pellets	已注册	oritech:assembler	oritech:assembler/plutoniumpelletbasic	1
+oritech:assembler/processingunit	049	已注册	oritech:assembler	oritech:assembler/processingunit	1
+oritech:atomicforge/advcomputer	052	已注册	oritech:atomic_forge	oritech:atomicforge/advcomputer	1
+oritech:atomicforge/aicomputer	052	已注册	oritech:atomic_forge	oritech:atomicforge/aicomputer	1
+oritech:centrifuge/clump/platinum	046	已注册	oritech:centrifuge	oritech:centrifuge/clump/platinum	1
+oritech:centrifuge/fluid/naptharesin	046 | light_naphtha_resin	已注册	oritech:centrifuge_fluid	oritech:centrifuge/fluid/naptharesin	1
+oritech:centrifuge/fluid/polymerresin	light_naphtha_resin	已注册	oritech:centrifuge_fluid	oritech:centrifuge/fluid/polymerresin	1
+oritech:centrifuge/fluid/siliconwafers	046	已注册	oritech:centrifuge_fluid	oritech:centrifuge/fluid/siliconwafers	1
+oritech:centrifuge/fluid/siliconwash	046	已注册	oritech:centrifuge_fluid	oritech:centrifuge/fluid/siliconwash	1
+oritech:fuelgen/crude	072	已注册	oritech:fuel_generator	oritech:fuelgen/crude	1
+oritech:grinder/stone_enderic	050	已注册	oritech:grinder	oritech:grinder/stone_enderic	1
+oritech:mixing/compat/create/turbofuel	016 | turbofuel	已注册	create:mixing	oritech:mixing/compat/create/turbofuel	1
+oritech:particle/plutonium	094 | 096	已注册	ae2mm:ae_particle_collider | oritech:particle_collision	oritech:particle/plutonium	2
+oritech:refinery/carbonsheet	047 | carbon_sheet	已注册	oritech:refinery	oritech:refinery/carbonsheet	1
+oritech:refinery/heavyoil	047	已注册	oritech:refinery	oritech:refinery/heavyoil	1
+oritech:refinery/oilbase	047	已注册	oritech:refinery	oritech:refinery/oilbase	1
+oritech:refinery/siliconwashing	047	已注册	oritech:refinery	oritech:refinery/siliconwashing	1
+welt_tech:oritech/assembler/strontium_industrial_glass	049	已注册	oritech:assembler	welt_tech:oritech/assembler/strontium_industrial_glass	1
